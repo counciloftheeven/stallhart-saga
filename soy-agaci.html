@@ -101,6 +101,11 @@ body{background:var(--bg);color:var(--parch);font-family:var(--font-body);font-s
   .ft-tools { top: auto; bottom: 1rem; left: 1rem; flex-direction: row; gap: 4px; }
   .ft-btn { width: 40px; height: 40px; font-size: 1.2rem; }
 }
+html[data-theme="light"] .tree-tabs{background:var(--surface)}
+html[data-theme="light"] .ft-btn{background:var(--panel-glass);color:var(--parch);box-shadow:var(--shadow-soft)}
+html[data-theme="light"] .ft-btn:hover{background:var(--surface);color:var(--gold)}
+html[data-theme="light"] .ipanel{background:var(--panel-glass);box-shadow:var(--shadow-elevated)}
+html[data-theme="light"] .hint-text{background:var(--panel-glass);color:var(--parch)}
 </style>
 <script src="assets/js/router.js?v=3.2"></script>
 <link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
@@ -132,7 +137,7 @@ body{background:var(--bg);color:var(--parch);font-family:var(--font-body);font-s
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.3"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script src="assets/js/familytree.js?v=3.2"></script>
 <script>
@@ -312,6 +317,10 @@ document.addEventListener('langchange', e=>{
   draw();
   if (activeId) showInfo(activeId);
 });
+document.addEventListener('themechange', ()=>{
+  const svg = stage.querySelector('svg.ft-svg');
+  if (svg && cur) svg.setAttribute('style', FT.themeVars(cur));
+});
 window.addEventListener('hashchange', ()=>{
   const t = TREES.find(x=>x.id===SWRoute.id('soy-agaci'));
   if (t && t!==cur) showTree(t, true);
@@ -323,6 +332,6 @@ applyLang();
 init();
 </script>
 
-</body><script src="assets/js/page-editor.js?v=1.0" defer></script>
-
+<script src="assets/js/page-editor.js?v=1.0" defer></script>
+</body>
 </html>

@@ -53,32 +53,28 @@
 }
 .ctb-btn {
   font-family: var(--font-display);
-  font-size: .95rem;
-  letter-spacing: .06em;
+  font-size: .92rem;
+  letter-spacing: .04em;
   color: var(--parchd);
   background: var(--surface);
   border: 1px solid var(--border);
-  padding: .65rem 1.6rem;
+  padding: .62rem 1.5rem;
   cursor: pointer;
-  transition: all .2s ease;
+  transition: border-color .16s cubic-bezier(0.16, 1, 0.3, 1), color .16s cubic-bezier(0.16, 1, 0.3, 1), background-color .16s cubic-bezier(0.16, 1, 0.3, 1);
   display: inline-flex;
   align-items: center;
-  gap: .55rem;
-  border-radius: 2px;
+  gap: .5rem;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 .ctb-btn:hover {
   color: var(--parchl);
   border-color: var(--gold-line);
 }
 .ctb-btn.on {
-  color: var(--gold);
+  color: var(--gold-ink);
   border-color: var(--gold);
-  background: rgba(196,150,42,.12);
-  box-shadow: 0 0 14px rgba(196,150,42,.18);
-}
-.ctb-icon {
-  font-size: 1.05rem;
-  line-height: 1;
+  background: var(--tint-copper);
 }
 
 html[data-theme="light"] .char-tabs-bar {
@@ -348,10 +344,9 @@ html[data-theme="light"] .ctb-btn.on {
   flex-direction: column;
   gap: .85rem;
   margin-bottom: 1.8rem;
-  background: rgba(14, 10, 6, 0.55);
+  background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 4px;
-  padding: 1rem 1.15rem;
+  padding: 1rem 1.2rem;
 }
 .ct-primary-row {
   display: flex;
@@ -364,8 +359,8 @@ html[data-theme="light"] .ctb-btn.on {
   align-items: center;
   gap: 1.25rem;
   flex-wrap: wrap;
-  padding-top: .65rem;
-  border-top: 1px dashed rgba(184,115,51,.2);
+  padding-top: .7rem;
+  border-top: 1px solid var(--border);
 }
 .ct-pill-group {
   display: flex;
@@ -420,72 +415,63 @@ html[data-theme="light"] .ctb-btn.on {
 }
 #char-search::placeholder { color: var(--parchd); }
 
-/* Karakter Görsel Durum Damgaları (Seals) */
+/* Karakter Kartları — Sade tek çerçeve + unboxed durum metni */
 .cc {
   position: relative;
-  overflow: hidden;
-  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform .18s cubic-bezier(0.16, 1, 0.3, 1), border-color .18s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .cc:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(0,0,0,.35);
+  border-color: var(--gold-line);
 }
-.cc.status-deceased {
-  border-color: rgba(120, 25, 25, 0.45);
-  background: radial-gradient(circle at top right, rgba(45, 12, 12, 0.25), var(--card) 75%);
+.cc.status-deceased .cc-desc { opacity: .88; }
+.cc-status-inline {
+  color: var(--parchd);
+  font-style: normal;
+  font-size: .72rem;
 }
-.cc.status-deceased::before, .cc.status-deceased::after {
-  border-color: rgba(180, 40, 40, 0.5);
-}
-.cc.status-deceased .cc-name {
-  color: #e4d7cb;
-}
-.cc.status-deceased .cc-desc {
-  opacity: .88;
-}
-.cc.status-alive {
-  border-color: rgba(196, 150, 42, 0.35);
-}
-.cc.status-historical {
-  border-color: rgba(135, 110, 75, 0.35);
-  background: radial-gradient(circle at top right, rgba(40, 30, 18, 0.3), var(--card) 75%);
-}
-
-.cc-status-seal {
-  position: absolute;
-  top: .85rem;
-  right: .85rem;
-  display: inline-flex;
+.cc-status-inline.deceased { color: var(--bloodb); }
+.cc-card-actions {
+  margin-top: 1rem;
+  padding-top: .75rem;
+  border-top: 1px solid var(--border);
+  display: flex;
   align-items: center;
-  gap: .25rem;
+  justify-content: space-between;
+  gap: .5rem;
+}
+.cc-card-actions-l {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+}
+.cc-preview-btn,
+.cc-bookmark {
+  position: static;
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--parchd);
+  font-size: .74rem;
+  padding: .26rem .65rem;
+  cursor: pointer;
+  transition: border-color .16s cubic-bezier(0.16, 1, 0.3, 1), color .16s cubic-bezier(0.16, 1, 0.3, 1);
   font-family: var(--font-display);
-  font-size: .6rem;
-  letter-spacing: .12em;
-  font-weight: 500;
-  text-transform: uppercase;
-  padding: .18rem .5rem;
-  border-radius: 2px;
-  line-height: 1;
-  user-select: none;
-  z-index: 2;
+  white-space: nowrap;
 }
-.seal-deceased {
-  background: linear-gradient(135deg, rgba(82, 14, 14, 0.95), rgba(42, 8, 8, 0.98));
-  border: 1px solid rgba(220, 60, 60, 0.65);
-  color: #ffc4c4;
-  box-shadow: 0 2px 8px rgba(180, 20, 20, 0.35);
+.cc-preview-btn:hover,
+.cc-bookmark:hover { border-color: var(--gold-line); color: var(--gold-ink); }
+.cc-bookmark.bookmarked { border-color: var(--gold-line); color: var(--gold-ink); background: var(--tint-copper); }
+.cc-open-link {
+  font-family: var(--font-display);
+  font-size: .76rem;
+  color: var(--gold-ink);
+  text-decoration: none;
+  white-space: nowrap;
 }
-.seal-alive {
-  background: linear-gradient(135deg, rgba(28, 20, 10, 0.95), rgba(50, 35, 15, 0.98));
-  border: 1px solid rgba(212, 175, 55, 0.65);
-  color: #faeac4;
-  box-shadow: 0 2px 8px rgba(212, 175, 55, 0.25);
-}
-.seal-historical {
-  background: linear-gradient(135deg, rgba(28, 24, 20, 0.95), rgba(40, 32, 26, 0.98));
-  border: 1px solid rgba(160, 130, 95, 0.5);
-  color: #e0d4c5;
-}
+.cc-open-link:hover { color: var(--parchl); text-decoration: underline; }
 
 .filter-sep {
   width: 1px; height: 20px; background: var(--border); flex-shrink: 0;
@@ -496,6 +482,7 @@ html[data-theme="light"] .ctb-btn.on {
   margin-left: auto;
   font-family: var(--font-display); font-style: italic;
   font-size: .78rem; color: var(--parchd);
+  font-variant-numeric: tabular-nums;
 }
 
 /* Boş durum */
@@ -504,35 +491,24 @@ html[data-theme="light"] .ctb-btn.on {
   padding: 3rem; font-style: italic; color: var(--parchd); font-size: .9rem;
 }
 
-/* Durum rozeti */
+/* Durum metni (modal içi) */
 .status-badge {
-  display: inline-flex; align-items: center; gap: 4px;
-  font-size: .68rem; font-family: var(--font-display); font-style: italic;
-  padding: 2px 7px; border: 1px solid;
+  display: inline-block;
+  font-size: .78rem; font-family: var(--font-display); font-style: italic;
+  padding: 0; border: none;
 }
-.status-badge.alive      { color: var(--goldd);  border-color: var(--gold-line); }
-.status-badge.deceased   { color: var(--bloodb); border-color: var(--bloodb); }
-.status-badge.historical { color: var(--parchd); border-color: var(--border); }
-
-/* Yer imi düğmesi */
-.cc-bookmark {
-  position: absolute; bottom: 1rem; right: 1rem;
-  background: none; border: 1px solid var(--border);
-  color: var(--parchd); font-size: .7rem; padding: 2px 6px;
-  cursor: pointer; transition: .15s; font-family: var(--font-display);
-  font-style: italic; z-index: 1;
-}
-.cc-bookmark:hover     { border-color: var(--gold-line); color: var(--gold); }
-.cc-bookmark.bookmarked { border-color: var(--gold-line); color: var(--gold); background: rgba(196,150,42,.08); }
+.status-badge.alive      { color: var(--gold-ink); }
+.status-badge.deceased   { color: var(--bloodb); }
+.status-badge.historical { color: var(--parchd); }
 
 /* Sadece yer imleri butonu */
-.f-btn.bookmarks-only.on { border-color: var(--gold-line); color: var(--goldd); }
+.f-btn.bookmarks-only.on { border-color: var(--gold-line); color: var(--gold-ink); }
 
 /* Modal ilişkiler */
 .modal-rels { margin-top: 1.25rem; }
 .modal-rels-title {
   font-family: var(--font-display); font-style: italic;
-  font-size: .78rem; color: var(--goldd); margin-bottom: .6rem;
+  font-size: .78rem; color: var(--gold-ink); margin-bottom: .6rem;
 }
 .modal-rels-list { display: flex; flex-wrap: wrap; gap: .5rem; }
 .modal-rel-tag {
@@ -545,29 +521,20 @@ html[data-theme="light"] .ctb-btn.on {
   color: var(--parch);
   background: var(--surface);
   cursor: pointer;
-  transition: all .18s ease;
+  transition: border-color .16s cubic-bezier(0.16, 1, 0.3, 1), color .16s cubic-bezier(0.16, 1, 0.3, 1);
   text-decoration: none;
   font-family: var(--font-display);
-  border-radius: 3px;
-  position: relative;
-}
-.modal-rel-tag.ally {
-  border-left: 3px solid var(--gold);
 }
 .modal-rel-tag.ally:hover {
   border-color: var(--gold-line);
-  color: var(--goldb);
-  box-shadow: 0 0 10px rgba(196,150,42,.3);
-  transform: translateY(-1px);
+  color: var(--gold-ink);
 }
 .modal-rel-tag.enemy {
-  border-left: 3px solid #d33838;
+  border-color: color-mix(in srgb, var(--bloodb) 45%, var(--border));
 }
 .modal-rel-tag.enemy:hover {
-  border-color: #d33838;
-  color: #ff7575;
-  box-shadow: 0 0 10px rgba(184,20,20,.35);
-  transform: translateY(-1px);
+  border-color: var(--bloodb);
+  color: var(--bloodb);
 }
 
 /* Etiket filtre çipleri */
@@ -601,20 +568,52 @@ html[data-theme="light"] .ctb-btn.on {
 .emp-epoch-title { font-family: var(--font-display); font-size: 1.35rem; color: var(--gold); display: flex; align-items: center; gap: .6rem; }
 .emp-epoch-years { font-family: var(--font-display); font-size: .85rem; color: var(--parchd); font-style: italic; }
 .emp-chron-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.25rem; }
-.emp-chron-card { background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--gold-line); padding: 1.25rem 1.4rem; border-radius: 2px; position: relative; transition: all .2s ease; display: flex; flex-direction: column; }
-.emp-chron-card:hover { border-color: var(--gold); transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,.4), 0 0 16px rgba(196,150,42,.15); }
-.emp-num-seal { position: absolute; top: 1rem; right: 1.2rem; font-family: var(--font-display); font-size: .8rem; font-weight: 700; color: var(--gold); background: rgba(196,150,42,.12); border: 1px solid rgba(196,150,42,.3); padding: .15rem .5rem; border-radius: 2px; }
+.emp-chron-card { background: var(--surface); border: 1px solid var(--border); padding: 1.35rem 1.45rem; position: relative; transition: border-color .18s cubic-bezier(0.16, 1, 0.3, 1), transform .18s cubic-bezier(0.16, 1, 0.3, 1); display: flex; flex-direction: column; }
+.emp-chron-card:hover { border-color: var(--gold-line); transform: translateY(-2px); }
+.emp-num-seal { position: absolute; top: 1.15rem; right: 1.25rem; font-family: var(--font-display); font-size: .78rem; color: var(--gold-ink); font-variant-numeric: tabular-nums; }
 .emp-chron-name { font-family: var(--font-display); font-size: 1.15rem; color: var(--parchl); margin-bottom: .25rem; padding-right: 2.5rem; }
 .emp-chron-epi { font-size: .82rem; color: var(--goldd); font-style: italic; margin-bottom: .6rem; }
-.emp-chron-reign { font-size: .78rem; color: var(--parch); background: rgba(0,0,0,.25); padding: .35rem .65rem; border-left: 2px solid var(--gold); margin-bottom: .85rem; border-radius: 1px; }
-.emp-chron-meaning { font-size: .76rem; color: var(--parchd); line-height: 1.4; margin-bottom: .85rem; font-style: italic; border-bottom: 1px solid rgba(255,255,255,.05); padding-bottom: .6rem; }
-.emp-chron-traits { font-size: .8rem; color: var(--parch); line-height: 1.45; margin-bottom: 1rem; flex: 1; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-.emp-chron-footer { display: flex; align-items: center; justify-content: space-between; margin-top: auto; padding-top: .75rem; border-top: 1px solid rgba(255,255,255,.08); }
-.emp-chron-link { font-family: var(--font-display); font-size: .78rem; color: var(--gold); text-decoration: none; font-style: italic; display: inline-flex; align-items: center; gap: .3rem; transition: all .15s; }
-.emp-chron-link:hover { color: var(--parchl); transform: translateX(3px); }
-.cc-crown-badge { display: inline-block; font-family: var(--font-display); font-size: .65rem; color: var(--gold); background: rgba(196,150,42,.12); border: 1px solid rgba(196,150,42,.3); padding: .1rem .4rem; border-radius: 2px; margin-top: .3rem; margin-right: .3rem; }
-.modal-full-article-btn { display: inline-flex; align-items: center; gap: .5rem; background: linear-gradient(135deg, rgba(196,150,42,.2), rgba(196,150,42,.08)); border: 1px solid var(--gold-line); color: var(--gold); font-family: var(--font-display); font-size: .85rem; padding: .6rem 1.4rem; text-decoration: none; border-radius: 2px; transition: all .2s; box-shadow: 0 4px 12px rgba(0,0,0,.3); }
-.modal-full-article-btn:hover { background: var(--gold); color: #0c121f; border-color: var(--gold); box-shadow: 0 6px 18px rgba(196,150,42,.35); transform: translateY(-1px); }
+.emp-chron-reign { font-size: .78rem; color: var(--parch); padding: .35rem 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); margin-bottom: .85rem; font-variant-numeric: tabular-nums; }
+.emp-chron-meaning { font-size: .76rem; color: var(--parchd); line-height: 1.45; margin-bottom: .85rem; font-style: italic; }
+.emp-chron-traits { font-size: .8rem; color: var(--parch); line-height: 1.5; margin-bottom: 1rem; flex: 1; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.emp-chron-footer { display: flex; align-items: center; justify-content: space-between; margin-top: auto; padding-top: .75rem; border-top: 1px solid var(--border); }
+.emp-chron-link { font-family: var(--font-display); font-size: .78rem; color: var(--gold-ink); text-decoration: none; font-style: italic; display: inline-flex; align-items: center; gap: .3rem; transition: color .15s; }
+.emp-chron-link:hover { color: var(--parchl); }
+.cc-crown-badge { display: inline-block; font-family: var(--font-display); font-size: .68rem; color: var(--gold-ink); margin-top: .3rem; margin-right: .3rem; }
+.modal-full-article-btn { display: inline-flex; align-items: center; gap: .5rem; background: var(--tint-copper); border: 1px solid var(--gold-line); color: var(--gold-ink); font-family: var(--font-display); font-size: .85rem; padding: .6rem 1.4rem; text-decoration: none; transition: background-color .18s, color .18s; }
+.modal-full-article-btn:hover { background: var(--gold); color: var(--on-gold); border-color: var(--gold); }
+
+/* ── IŞIK TEMASI (KARAKTERLER & SOY AĞACI) ──────────── */
+html[data-theme="light"] .tree-tabs { background: var(--deep); }
+html[data-theme="light"] .ft-btn,
+html[data-theme="light"] .ipanel,
+html[data-theme="light"] .hint-text {
+  background: var(--panel-glass);
+  color: var(--parchd);
+}
+html[data-theme="light"] .ip-char-go,
+html[data-theme="light"] .cc-bookmark.bookmarked,
+html[data-theme="light"] .tag-chip.on {
+  background: var(--tint-copper);
+}
+html[data-theme="light"] .ip-char-go:hover {
+  background: var(--tint-copper-md);
+}
+html[data-theme="light"] .char-toolbar {
+  background: var(--surface);
+}
+html[data-theme="light"] .ct-filter-row,
+html[data-theme="light"] .emp-chron-meaning,
+html[data-theme="light"] .emp-chron-footer {
+  border-color: var(--border);
+}
+html[data-theme="light"] .modal-rel-tag.enemy {
+  border-color: color-mix(in srgb, var(--bloodb) 45%, var(--border));
+}
+html[data-theme="light"] .modal-rel-tag.enemy:hover {
+  border-color: var(--bloodb);
+  color: var(--bloodb);
+}
 </style>
 <script src="assets/js/router.js?v=3.2"></script>
 <link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
@@ -632,11 +631,9 @@ html[data-theme="light"] .ctb-btn.on {
   <!-- Ana Sekmeler (Karakter Rehberi / Soy Ağacı) -->
   <div class="char-tabs-bar" role="tablist" aria-label="Karakter Rehberi Bölümleri" data-tr="Karakter Rehberi Bölümleri" data-en="Character Guide Sections" data-i18n-attr="aria-label">
     <button class="ctb-btn on" id="tab-chars" type="button" role="tab" aria-selected="true" aria-controls="view-chars" data-tab="chars">
-      <span class="ctb-icon">👤</span>
       <span data-tr="Karakter Rehberi" data-en="Character Guide">Karakter Rehberi</span>
     </button>
     <button class="ctb-btn" id="tab-tree" type="button" role="tab" aria-selected="false" aria-controls="view-tree" data-tab="tree">
-      <span class="ctb-icon">🌳</span>
       <span data-tr="Soy Ağacı" data-en="Family Tree">Soy Ağacı</span>
     </button>
   </div>
@@ -656,12 +653,12 @@ html[data-theme="light"] .ctb-btn.on {
 
           <!-- Eyalet / Köken Seçimi -->
           <select class="ct-select" id="f-province" aria-label="Eyalet veya Bölge" data-tr="Eyalet veya Bölge" data-en="Province or Region" data-i18n-attr="aria-label">
-            <option value="all">📍 Tüm Eyalet & Bölgeler</option>
+            <option value="all">Tüm Eyalet &amp; Bölgeler</option>
           </select>
 
           <!-- Sıralama -->
           <select class="ct-select" id="f-sort" aria-label="Sıralama" data-tr="Sıralama" data-en="Sort" data-i18n-attr="aria-label">
-            <option value="default" data-tr="↕ Sıralama: Varsayılan" data-en="↕ Sort: Default">↕ Sıralama: Varsayılan</option>
+            <option value="default" data-tr="Sıralama: Varsayılan" data-en="Sort: Default">Sıralama: Varsayılan</option>
             <option value="name-asc" data-tr="A → Z (İsim)" data-en="A → Z (Name)">A → Z (İsim)</option>
             <option value="name-desc" data-tr="Z → A (İsim)" data-en="Z → A (Name)">Z → A (İsim)</option>
             <option value="house" data-tr="Haneye Göre" data-en="By House">Haneye Göre</option>
@@ -669,10 +666,10 @@ html[data-theme="light"] .ctb-btn.on {
           </select>
 
           <!-- Filtreleri Sıfırla -->
-          <button type="button" class="f-btn ct-reset-btn" id="f-reset" title="Tüm filtreleri sıfırla" data-title-en="Reset all filters" data-tr="↺ Sıfırla" data-en="↺ Reset">↺ Sıfırla</button>
+          <button type="button" class="f-btn ct-reset-btn" id="f-reset" title="Tüm filtreleri sıfırla" data-title-en="Reset all filters" data-tr="Sıfırla" data-en="Reset">Sıfırla</button>
 
           <!-- Yer İmleri -->
-          <button class="f-btn bookmarks-only" id="f-bookmarks">☆ Yer İmleri</button>
+          <button class="f-btn bookmarks-only" id="f-bookmarks">Yer İmleri</button>
 
           <!-- Karakter Sayacı -->
           <span class="char-count" id="char-count"></span>
@@ -695,9 +692,9 @@ html[data-theme="light"] .ctb-btn.on {
           <div class="ct-pill-group">
             <span class="fb-label" data-tr="Durum:" data-en="Status:">Durum:</span>
             <button class="f-btn on" data-status="all" id="f-status-all" data-tr="Tümü" data-en="All">Tümü</button>
-            <button class="f-btn" data-status="alive" id="f-alive">✨ Yaşıyor</button>
-            <button class="f-btn" data-status="deceased" id="f-deceased">🩸 Ölü / Mevt</button>
-            <button class="f-btn" data-status="historical" id="f-historical">📜 Tarihsel</button>
+            <button class="f-btn" data-status="alive" id="f-alive">Yaşıyor</button>
+            <button class="f-btn" data-status="deceased" id="f-deceased">Vefat</button>
+            <button class="f-btn" data-status="historical" id="f-historical">Tarihsel</button>
           </div>
         </div>
       </div>
@@ -746,7 +743,7 @@ html[data-theme="light"] .ctb-btn.on {
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.3"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script src="assets/js/familytree.js?v=3.2"></script>
 <script>
@@ -864,20 +861,14 @@ function populateProvinces() {
   });
   const sorted = Array.from(provinces).sort((a,b) => a.localeCompare(b, 'tr'));
   const l = Lang.get();
-  select.innerHTML = `<option value="all">${l === 'tr' ? '📍 Tüm Eyalet & Bölgeler' : '📍 All Regions & Origins'}</option>` +
+  select.innerHTML = `<option value="all">${l === 'tr' ? 'Tüm Eyalet & Bölgeler' : 'All Regions & Origins'}</option>` +
     sorted.map(p => `<option value="${esc(p)}">${esc(p)}</option>`).join('');
 }
 
-function statusSealHTML(status, l) {
-  if (status === 'deceased') {
-    return `<div class="cc-status-seal seal-deceased" title="${l === 'tr' ? 'Hayatını Kaybetti' : 'Deceased'}"><span>🩸 ${l === 'tr' ? 'MEVT' : 'FALLEN'}</span></div>`;
-  }
-  if (status === 'alive') {
-    return `<div class="cc-status-seal seal-alive" title="${l === 'tr' ? 'Hayatta' : 'Alive'}"><span>✨ ${l === 'tr' ? 'HAYATTA' : 'ALIVE'}</span></div>`;
-  }
-  if (status === 'historical') {
-    return `<div class="cc-status-seal seal-historical" title="${l === 'tr' ? 'Tarihî Şahsiyet' : 'Historical'}"><span>📜 ${l === 'tr' ? 'TARİHÎ' : 'HISTORIC'}</span></div>`;
-  }
+function statusText(status, l) {
+  if (status === 'deceased') return l === 'tr' ? 'Vefat' : 'Deceased';
+  if (status === 'alive') return l === 'tr' ? 'Hayatta' : 'Alive';
+  if (status === 'historical') return l === 'tr' ? 'Tarihsel' : 'Historical';
   return '';
 }
 
@@ -945,21 +936,28 @@ function render() {
   document.getElementById('char-grid').innerHTML = filtered.map(c => {
     const isBookmarked = bms.includes(c.id);
     const bio = t(c.bio);
+    const st = statusText(c.status, l);
     return `
       <div class="cc ${groupClass(c.group)} status-${c.status}" title="${esc(t(c.name))}"
-           data-id="${c.id}" role="article"
-           style="cursor:pointer; padding-bottom:3rem;">
-        ${statusSealHTML(c.status, l)}
-        <p class="cc-house">${esc(t(c.house))}</p>
-        <h3 class="cc-name">${esc(t(c.name))}</h3>
-        <p class="cc-role">${esc(t(c.title))}</p>
-        <p class="cc-desc">${esc(bio.substring(0, 130))}${bio.length > 130 ? '…' : ''}</p>
-        ${t(c.epi) ? `<span class="cc-epi">${esc(t(c.epi))}</span>` : ''}
-        <button class="cc-bookmark ${isBookmarked ? 'bookmarked' : ''}"
-                data-bm="${c.id}"
-                aria-label="${isBookmarked ? (Lang.get() === 'tr' ? 'Yer imini kaldır' : 'Remove bookmark') : (Lang.get() === 'tr' ? 'Yer imi ekle' : 'Add bookmark')}">
-          ${isBookmarked ? '★' : '☆'}
-        </button>
+           data-id="${c.id}" role="article" style="cursor:pointer;">
+        <div>
+          <p class="cc-house">${esc(t(c.house))}${st ? `<span class="cc-status-inline ${c.status === 'deceased' ? 'deceased' : ''}"> · ${esc(st)}</span>` : ''}</p>
+          <h3 class="cc-name">${esc(t(c.name))}</h3>
+          <p class="cc-role">${esc(t(c.title))}</p>
+          <p class="cc-desc">${esc(bio.substring(0, 130))}${bio.length > 130 ? '…' : ''}</p>
+          ${t(c.epi) ? `<span class="cc-epi">${esc(t(c.epi))}</span>` : ''}
+        </div>
+        <div class="cc-card-actions">
+          <div class="cc-card-actions-l">
+            <button type="button" class="cc-preview-btn" data-preview="${c.id}">${l === 'tr' ? 'Önizle' : 'Preview'}</button>
+            <button type="button" class="cc-bookmark ${isBookmarked ? 'bookmarked' : ''}"
+                    data-bm="${c.id}"
+                    aria-label="${isBookmarked ? (l === 'tr' ? 'Yer imini kaldır' : 'Remove bookmark') : (l === 'tr' ? 'Yer imi ekle' : 'Add bookmark')}">
+              ${isBookmarked ? '★' : '☆'}
+            </button>
+          </div>
+          <a class="cc-open-link" href="${SWRoute.href('karakter', c.id)}">${l === 'tr' ? 'Profil →' : 'Profile →'}</a>
+        </div>
       </div>`;
   }).join('');
 
@@ -1076,8 +1074,15 @@ document.querySelectorAll('[data-status]').forEach(btn => {
   });
 });
 
-/* Kart tıklaması + yer imi düğmesi */
+/* Kart tıklaması + yer imi + hızlı önizleme */
 document.getElementById('char-grid').addEventListener('click', e => {
+  const prevBtn = e.target.closest('.cc-preview-btn');
+  if (prevBtn) {
+    e.stopPropagation();
+    const item = charMap[prevBtn.dataset.preview];
+    if (item && Wiki.Preview) Wiki.Preview.open({ type: 'character', item });
+    return;
+  }
   const bm = e.target.closest('.cc-bookmark');
   if (bm) {
     e.stopPropagation();
@@ -1089,6 +1094,7 @@ document.getElementById('char-grid').addEventListener('click', e => {
     if (bookmarksOnly) render();
     return;
   }
+  if (e.target.closest('a')) return;
   const card = e.target.closest('.cc[data-id]');
   if (card) window.location.href = SWRoute.href('karakter', card.dataset.id);
 });
@@ -1363,9 +1369,9 @@ function applyLang(l) {
     'f-arhan':'tr:Arhan|en:Arhan', 'f-solgar':'tr:Solgar|en:Solgar',
     'f-selya':'tr:Selya|en:Selya', 'f-rebel':'tr:İsyancılar|en:Rebels',
     'f-arathen':'tr:Arathen|en:Arathen',
-    'f-alive':'tr:Yaşıyor|en:Alive', 'f-deceased':'tr:Ölü|en:Deceased',
+    'f-alive':'tr:Yaşıyor|en:Alive', 'f-deceased':'tr:Vefat|en:Deceased',
     'f-historical':'tr:Tarihsel|en:Historical',
-    'f-bookmarks':'tr:☆ Yer İmleri|en:☆ Bookmarks'
+    'f-bookmarks':'tr:Yer İmleri|en:Bookmarks'
   };
   Object.entries(labels).forEach(([id, val]) => {
     const el = document.getElementById(id);
@@ -1381,8 +1387,9 @@ function applyLang(l) {
 }
 
 initWiki({ onLangChange: applyLang });
+document.addEventListener('themechange', () => { if (treeLoaded && curTree) drawTree(); });
 init();
 </script>
+<script src="assets/js/page-editor.js?v=1.0" defer></script>
 </body>
 </html>
-<script src="assets/js/page-editor.js?v=1.0" defer></script>

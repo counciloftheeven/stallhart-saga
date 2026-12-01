@@ -29,7 +29,13 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Modern+Antiqua&family=IM+Fell+English:ital@0;1&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap">
 <link rel="stylesheet" href="assets/css/styles.css?v=3.2">
 <link rel="stylesheet" href="assets/css/kurultay.css?v=3.2">
-<style>#frt-sec { background: var(--bg); min-height: 60vh; }</style>
+<style>
+#frt-sec { background: var(--bg); min-height: 60vh; }
+.ft-tag.canon { border-color: #b784f7; color: #d5abff; }
+.ft-tag.poll { border-color: #64b5f6; color: #90caf9; }
+html[data-theme="light"] .ft-tag.canon { border-color: #6d41a1; color: #5b2d90; background: rgba(109, 65, 161, 0.08); }
+html[data-theme="light"] .ft-tag.poll { border-color: #24689c; color: #195482; background: rgba(36, 104, 156, 0.08); }
+</style>
 <script src="assets/js/router.js?v=3.2"></script>
 <link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
 <script src="assets/js/icons.js?v=1.0" defer></script>
@@ -58,7 +64,7 @@
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.3"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script src="assets/js/kurultay-seed.js?v=3.2"></script>
 <script src="assets/js/kurultay.js?v=3.2"></script>
@@ -86,8 +92,8 @@ function fkHeadHTML(l) {
       <div class="fk-tags">
         <span class="ft-tag${thread.category_id === 'duyuru' ? ' duyuru' : ''}">${esc(K.catLabel(cat, l))}</span>
         ${thread.is_pinned ? `<span class="ft-tag" style="border-color:var(--gold);color:var(--gold)">${l === 'tr' ? 'Sabitlenmiş' : 'Pinned'}</span>` : ''}
-        ${thread.is_canonized ? `<span class="ft-tag" style="border-color:#b784f7;color:#d5abff">🔮 ${l === 'tr' ? 'Doğrulanan Kehanet' : 'Canonized'}</span>` : ''}
-        ${thread.poll ? `<span class="ft-tag" style="border-color:#64b5f6;color:#90caf9">📊 ${l === 'tr' ? 'Anket' : 'Poll'}</span>` : ''}
+        ${thread.is_canonized ? `<span class="ft-tag canon">🔮 ${l === 'tr' ? 'Doğrulanan Kehanet' : 'Canonized'}</span>` : ''}
+        ${thread.poll ? `<span class="ft-tag poll">📊 ${l === 'tr' ? 'Anket' : 'Poll'}</span>` : ''}
         ${thread.is_locked ? `<span class="ft-tag">${l === 'tr' ? 'Kilitli' : 'Locked'}</span>` : ''}
       </div>
       <h1 class="fk-title">${esc(l === 'tr' ? thread.title : (thread.title_en || thread.title))}</h1>

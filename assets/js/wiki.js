@@ -1,4 +1,3 @@
-const __swEn = () => { try { return localStorage.getItem('sw-lang') === 'en'; } catch (e) { return false; } };
 /* SWRICH:BEGIN (assets/js/sw-rich.js kaynağından gömülüdür) */
 /* ═══════════════════════════════════════════════════════════
    SWRich — Zengin metin (HTML) ortak yardımcıları
@@ -243,6 +242,7 @@ var Wiki = (typeof window !== 'undefined' ? (window.Wiki = window.Wiki || {}) : 
 var QuoteCard = (typeof window !== 'undefined' ? (window.QuoteCard = window.QuoteCard || {}) : {});
 
 (function () {
+  const __swEn = () => { try { return localStorage.getItem('sw-lang') === 'en'; } catch (e) { return false; } };
   var _root = typeof window !== 'undefined' ? window : (typeof globalThis !== 'undefined' ? globalThis : this);
   if (_root) {
     _root.Wiki = _root.Wiki || {};
@@ -374,9 +374,9 @@ function renderError(target, err) {
   if (!el) return;
   const file = location.protocol === 'file:';
   el.innerHTML =
-    '<div style="padding:1.5rem;border:1px solid #5C1A1A;background:rgba(92,26,26,.08);' +
-    'color:#D4C0A0;font-style:italic;font-size:.86rem;line-height:1.8">' +
-    '<strong style="color:#8B2A2A;font-style:normal">' + (__swEn() ? 'Data could not be loaded.' : 'Veri yüklenemedi.') + '</strong><br>' +
+    '<div style="padding:1.5rem;border:1px solid var(--blood);background:var(--tint-blood);' +
+    'color:var(--parch);font-style:italic;font-size:.86rem;line-height:1.8">' +
+    '<strong style="color:var(--bloodb);font-style:normal">' + (__swEn() ? 'Data could not be loaded.' : 'Veri yüklenemedi.') + '</strong><br>' +
     (file
       ? (__swEn()
           ? 'The page was opened via <code>file://</code>. Browsers do not allow reading JSON in this mode. ' +
@@ -410,7 +410,7 @@ const Theme = (() => {
     if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
     else document.documentElement.removeAttribute('data-theme');
   }
-  apply(current);   /* modül yüklenir yüklenmez uygula — buton beklemeden */
+  try { apply(current); } catch (e) {}   /* modül yüklenir yüklenmez uygula — buton beklemeden */
 
   function get() { return current; }
   function set(t) {
@@ -461,7 +461,7 @@ const FontSize = (() => {
   function apply(v) {
     document.documentElement.style.setProperty('--font-scale', v);
   }
-  apply(current); /* modül yüklenir yüklenmez uygula — buton beklemeden */
+  try { apply(current); } catch (e) {} /* modül yüklenir yüklenmez uygula — buton beklemeden */
 
   function clamp(v) { return Math.min(MAX, Math.max(MIN, Math.round(v * 100) / 100)); }
   function get() { return current; }
@@ -563,10 +563,12 @@ const Loader = (() => {
   }
 
   /* Her sayfada hemen göster (betik gövdenin sonunda çalışır; içerik sw-boot ile zaten gizli). */
-  show(intro ? 'intro' : 'quick');
+  try { show(intro ? 'intro' : 'quick'); } catch (e) {}
 
-  if (!domReady) document.addEventListener('DOMContentLoaded', () => { domReady = true; settle(); }, { once: true });
-  else settle();
+  try {
+    if (!domReady) document.addEventListener('DOMContentLoaded', () => { domReady = true; settle(); }, { once: true });
+    else settle();
+  } catch (e) { domReady = true; }
   setTimeout(() => { pending = 0; domReady = true; finish(); }, MAX_WAIT);
 
   return { track, hide, finish };
@@ -676,9 +678,9 @@ const ParchmentAtmosphere = (() => {
       grad1.addColorStop(0.5, 'rgba(184, 115, 51, 0.014)');
       grad1.addColorStop(1, 'rgba(14, 12, 18, 0)');
     } else {
-      grad1.addColorStop(0, 'rgba(218, 165, 32, 0.024)');
-      grad1.addColorStop(0.6, 'rgba(180, 140, 60, 0.010)');
-      grad1.addColorStop(1, 'rgba(255, 255, 255, 0)');
+      grad1.addColorStop(0, 'rgba(138, 90, 30, 0.028)');
+      grad1.addColorStop(0.6, 'rgba(173, 122, 52, 0.012)');
+      grad1.addColorStop(1, 'rgba(244, 236, 216, 0)');
     }
     ctx.fillStyle = grad1;
     ctx.fillRect(0, 0, width, height);
@@ -693,8 +695,8 @@ const ParchmentAtmosphere = (() => {
       grad2.addColorStop(0.6, 'rgba(94, 26, 26, 0.008)');
       grad2.addColorStop(1, 'rgba(12, 18, 31, 0)');
     } else {
-      grad2.addColorStop(0, 'rgba(180, 100, 40, 0.018)');
-      grad2.addColorStop(1, 'rgba(255, 255, 255, 0)');
+      grad2.addColorStop(0, 'rgba(163, 50, 50, 0.018)');
+      grad2.addColorStop(1, 'rgba(244, 236, 216, 0)');
     }
     ctx.fillStyle = grad2;
     ctx.fillRect(0, 0, width, height);
@@ -752,9 +754,9 @@ const ParchmentAtmosphere = (() => {
             bg.addColorStop(0.4, `rgba(196, 150, 42, ${currentAlpha * 0.45})`);
             bg.addColorStop(1, 'rgba(184, 115, 51, 0)');
           } else {
-            bg.addColorStop(0, `rgba(180, 130, 40, ${currentAlpha * 0.8})`);
-            bg.addColorStop(0.4, `rgba(160, 110, 30, ${currentAlpha * 0.35})`);
-            bg.addColorStop(1, 'rgba(160, 110, 30, 0)');
+            bg.addColorStop(0, `rgba(138, 90, 30, ${currentAlpha * 0.7})`);
+            bg.addColorStop(0.4, `rgba(173, 122, 52, ${currentAlpha * 0.3})`);
+            bg.addColorStop(1, 'rgba(173, 122, 52, 0)');
           }
           ctx.beginPath();
           ctx.arc(p.x, p.y, rad, 0, Math.PI * 2);
@@ -766,7 +768,7 @@ const ParchmentAtmosphere = (() => {
           ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
           ctx.fillStyle = !isLight
             ? `rgba(224, 182, 85, ${currentAlpha})`
-            : `rgba(160, 110, 35, ${currentAlpha * 0.85})`;
+            : `rgba(138, 90, 30, ${currentAlpha * 0.72})`;
           ctx.fill();
         }
       } else {
@@ -930,7 +932,7 @@ const Skeleton = (() => {
   }
   return { mount };
 })();
-Skeleton.mount();
+try { Skeleton.mount(); } catch (e) {}
 
 /* ── 4. DİL ──────────────────────────────────────────────────── */
 const Lang = (() => {
@@ -1363,6 +1365,54 @@ const Search = (() => {
             url: base + 'hiyerarsi.html?office=' + o.id
           })));
         }],
+        ['geography.json', d => (d.provinces || []).forEach(p => push({
+          type: 'eyalet', typeLabel: { tr: 'Eyalet', en: 'Province' },
+          id: 'prov-' + p.id,
+          name: Lang.t(p.name),
+          sub: [Lang.t(p.eyebrow), Lang.t(p.capital)].filter(Boolean).join(' · '),
+          bio: String(Lang.t(p.economy) || Lang.t(p.history) || '').substring(0, 120),
+          url: base + R.href('eyalet', p.id)
+        }))],
+        ['hierarchy.json', d => {
+          if (d && d.institutions) {
+            const instList = [
+              { id: 'kurultay', tr: 'Kurultay (11 Koltuklu İmparatorluk Meclisi)', en: 'The Kurultay (11-Seat Imperial Council)', sub: 'Devlet & Yönetim', url: 'kurumlar.html#kurultay' },
+              { id: 'istihbarat', tr: 'İstihbarat Üçgeni & Başmüfettişlik', en: 'Intelligence Triangle & Overseers', sub: 'Devlet Güvenliği', url: 'kurumlar.html#istihbarat' },
+              { id: 'katipler', tr: 'Kâtipler Odası & Defter Makası', en: "Scribes' Chamber & Ledger Shears", sub: 'İdari Bürokrasi', url: 'kurumlar.html#katipler' },
+              { id: 'ekonomi', tr: 'Stal Ekonomisi, Hesap Fermanı & Vergiler', en: 'Stal Economy, Accounting Edict & Taxes', sub: 'Maliye', url: 'kurumlar.html#ekonomi' },
+              { id: 'hukuk', tr: 'İmparatorluk Hukuku, Kefil & Toprağa Bağ', en: 'Imperial Law, Surety & Serfdom Edict', sub: 'Adalet', url: 'kurumlar.html#hukuk' },
+              { id: 'takvim', tr: '14×26+1 Takvim, Saat & Yas Gelenekleri', en: '14×26+1 Calendar, Time & Mourning', sub: 'Zaman & Töre', url: 'kurumlar.html#takvim' },
+              { id: 'toplum', tr: 'Halklar, Büyü Yasağı & Kadınların Konumu', en: 'Peoples, Magic Ban & Women in Society', sub: 'Toplum', url: 'kurumlar.html#toplum' },
+              { id: 'ozel-kurumlar', tr: 'Kül Cüppeliler & Elit Diriliş Enstitüsü', en: 'Ash-Robes & Elite Revival Institute', sub: 'Özel Kurumlar', url: 'kurumlar.html#ozel-kurumlar' }
+            ];
+            instList.forEach(it => push({
+              type: 'makam', typeLabel: { tr: 'Kurum & Rehber', en: 'Institution & Guide' },
+              id: 'inst-' + it.id,
+              name: Lang.get() === 'en' ? it.en : it.tr,
+              sub: it.sub,
+              bio: Lang.get() === 'en' ? it.en : it.tr,
+              url: base + it.url
+            }));
+          }
+        }],
+        ['language.json', d => {
+          push({
+            type: 'sozluk', typeLabel: { tr: 'Dil Rehberi', en: 'Language Guide' },
+            id: 'lisan-main',
+            name: Lang.get() === 'en' ? 'Common Tongue — Grammar, 36 Colors & Dictionary' : 'Ortak Lisan — Dilbilgisi, 36 Renk & Etimolojik Sözlük',
+            sub: (d && d.dictionary ? d.dictionary.length : 596) + (Lang.get() === 'en' ? ' dictionary entries' : ' sözlük maddesi'),
+            bio: Lang.t(d && d.grammar && d.grammar.phonetics) || '',
+            url: base + 'lisan.html'
+          });
+          (d && d.dictionary || []).slice(0, 160).forEach(w => push({
+            type: 'sozluk', typeLabel: { tr: 'Ortak Lisan', en: 'Common Tongue' },
+            id: 'lisan-' + Book.slug(w.word),
+            name: w.word,
+            sub: w.pos || '',
+            bio: String((Lang.get() === 'en' && w.meaning_en) ? w.meaning_en : (w.meaning || '')).substring(0, 110),
+            url: base + 'lisan.html?q=' + encodeURIComponent(w.word)
+          }));
+        }],
         /* Kurultay Meclis Odaları & Başlıkları */
         ['lore.json', () => {
           const kurultayChambers = [
@@ -1465,12 +1515,12 @@ const Search = (() => {
     const idx = text.toLocaleLowerCase('tr').indexOf(q.toLocaleLowerCase('tr'));
     if (idx < 0) return esc(text);
     return esc(text.slice(0, idx)) +
-      '<mark style="background:rgba(196,150,42,.25);color:var(--parchl)">' +
+      '<mark style="background:var(--tint-copper-md);color:var(--parchl)">' +
       esc(text.slice(idx, idx + q.length)) + '</mark>' +
       esc(text.slice(idx + q.length));
   }
 
-  const TYPE_ICON = { karakter: '👤', bolum: '📖', sozluk: '📜', hane: '🛡️', alinti: '❝', tanri: '⚖️', makam: '👑', kurultay: '⚔️' };
+  const TYPE_ICON = { karakter: '👤', bolum: '📖', sozluk: '📜', hane: '🛡️', alinti: '❝', tanri: '⚖️', makam: '👑', kurultay: '⚔️', eyalet: '🗺️' };
 
   let openFn = null, closeFn = null;
 
@@ -1786,7 +1836,7 @@ function injectScrollUp() {
     '<button class="up" id="scroll-up" type="button" data-tr="Yukarı çık" data-en="Scroll to top" data-i18n-attr="aria-label" aria-label="' +
     (l === 'tr' ? 'Yukarı çık' : 'Scroll to top') + '">' +
     '<svg class="up-svg" viewBox="0 0 44 44" width="42" height="42" aria-hidden="true">' +
-    '<circle class="up-bg-circle" cx="22" cy="22" r="18" fill="none" stroke="rgba(196,150,42,.2)" stroke-width="2.5"/>' +
+    '<circle class="up-bg-circle" cx="22" cy="22" r="18" fill="none" stroke="var(--tint-copper-md)" stroke-width="2.5"/>' +
     '<circle class="up-prog-circle" id="scroll-up-circle" cx="22" cy="22" r="18" fill="none" stroke="var(--gold, #C4962A)" stroke-width="2.5" stroke-dasharray="113.1" stroke-dashoffset="113.1" transform="rotate(-90 22 22)"/>' +
     '<polyline points="15 25 22 18 29 25" fill="none" stroke="var(--parchl, #F4ECD8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>' +
     '</svg></button>');
@@ -1814,12 +1864,12 @@ function injectFooter() {
         '<div class="ft-col">' +
           '<h4 data-tr="Evren Rehberi" data-en="Lore Guide">' + (l === 'tr' ? 'Evren Rehberi' : 'Lore Guide') + '</h4>' +
           '<ul class="ft-links">' +
-            '<li><a href="' + BASE_PATH + 'harita.html" data-tr="🗺️ Evren Haritası" data-en="🗺️ Realm Map">' + (l === 'tr' ? '🗺️ Evren Haritası' : '🗺️ Realm Map') + '</a></li>' +
-            '<li><a href="' + BASE_PATH + 'karakterler.html" data-tr="👤 Karakter Rehberi" data-en="👤 Characters">' + (l === 'tr' ? '👤 Karakter Rehberi' : '👤 Characters') + '</a></li>' +
-            '<li><a href="' + BASE_PATH + 'haneler.html" data-tr="🏰 Haneler & Devletler" data-en="🏰 Houses & States">' + (l === 'tr' ? '🏰 Haneler & Devletler' : '🏰 Houses & States') + '</a></li>' +
-            '<li><a href="' + BASE_PATH + 'tanrilar.html" data-tr="⚡ Denge Konseyi Panteonu" data-en="⚡ Council of the Even">' + (l === 'tr' ? '⚡ Denge Konseyi Panteonu' : '⚡ Council of the Even') + '</a></li>' +
-            '<li><a href="' + BASE_PATH + 'hiyerarsi.html" data-tr="👑 İmparatorluk Hiyerarşisi" data-en="👑 Hierarchy">' + (l === 'tr' ? '👑 İmparatorluk Hiyerarşisi' : '👑 Hierarchy') + '</a></li>' +
-            '<li><a href="' + BASE_PATH + 'lore.html" data-tr="📜 Kadim Tarihçe (Lore)" data-en="📜 Lore Archive">' + (l === 'tr' ? '📜 Kadim Tarihçe (Lore)' : '📜 Lore Archive') + '</a></li>' +
+            '<li><a href="' + BASE_PATH + 'harita.html" data-tr="Evren Haritası" data-en="Realm Map">' + (l === 'tr' ? 'Evren Haritası' : 'Realm Map') + '</a></li>' +
+            '<li><a href="' + BASE_PATH + 'karakterler.html" data-tr="Karakter Rehberi" data-en="Characters">' + (l === 'tr' ? 'Karakter Rehberi' : 'Characters') + '</a></li>' +
+            '<li><a href="' + BASE_PATH + 'haneler.html" data-tr="Haneler & Devletler" data-en="Houses & States">' + (l === 'tr' ? 'Haneler & Devletler' : 'Houses & States') + '</a></li>' +
+            '<li><a href="' + BASE_PATH + 'tanrilar.html" data-tr="Denge Konseyi Panteonu" data-en="Council of the Even">' + (l === 'tr' ? 'Denge Konseyi Panteonu' : 'Council of the Even') + '</a></li>' +
+            '<li><a href="' + BASE_PATH + 'hiyerarsi.html" data-tr="İmparatorluk Hiyerarşisi" data-en="Hierarchy">' + (l === 'tr' ? 'İmparatorluk Hiyerarşisi' : 'Hierarchy') + '</a></li>' +
+            '<li><a href="' + BASE_PATH + 'lore.html" data-tr="Kadim Tarihçe" data-en="Lore Archive">' + (l === 'tr' ? 'Kadim Tarihçe' : 'Lore Archive') + '</a></li>' +
           '</ul>' +
         '</div>' +
 
@@ -1827,10 +1877,10 @@ function injectFooter() {
         '<div class="ft-col">' +
           '<h4 data-tr="Kitap & Platformlar" data-en="Book & Platforms">' + (l === 'tr' ? 'Kitap & Platformlar' : 'Book & Platforms') + '</h4>' +
           '<div class="ft-platform-btns">' +
-            '<a href="' + BASE_PATH + 'bolumler.html" class="ft-pbtn" data-tr="📖 Sitede Oku (Cilt I)" data-en="📖 Read on Site (Vol I)">' + (l === 'tr' ? '📖 Sitede Oku (Cilt I)' : '📖 Read on Site (Vol I)') + '</a>' +
-            '<a href="https://www.wattpad.com/story/414192162-the-stallhart-saga-the-last-emperor-part-i" target="_blank" rel="noopener noreferrer" class="ft-pbtn" data-tr="&lt;span&gt;🟠&lt;/span&gt; Wattpad&#x27;de Oku" data-en="&lt;span&gt;🟠&lt;/span&gt; Read on Wattpad" data-i18n-attr="html">' + (l === 'tr' ? '<span>🟠</span> Wattpad\'de Oku' : '<span>🟠</span> Read on Wattpad') + '</a>' +
-            '<a href="https://substack.com" target="_blank" rel="noopener noreferrer" class="ft-pbtn" data-tr="&lt;span&gt;✉️&lt;/span&gt; Substack Edebi Bülten" data-en="&lt;span&gt;✉️&lt;/span&gt; Substack Literary Newsletter" data-i18n-attr="html">' + (l === 'tr' ? '<span>✉️</span> Substack Edebi Bülten' : '<span>✉️</span> Substack Literary Newsletter') + '</a>' +
-            '<a href="https://www.royalroad.com" target="_blank" rel="noopener noreferrer" class="ft-pbtn" data-tr="&lt;span&gt;⚔️&lt;/span&gt; Royal Road İncele" data-en="&lt;span&gt;⚔️&lt;/span&gt; View on Royal Road" data-i18n-attr="html">' + (l === 'tr' ? '<span>⚔️</span> Royal Road İncele' : '<span>⚔️</span> View on Royal Road') + '</a>' +
+            '<a href="' + BASE_PATH + 'bolumler.html" class="ft-pbtn" data-tr="Sitede Oku (Cilt I)" data-en="Read on Site (Vol I)">' + (l === 'tr' ? 'Sitede Oku (Cilt I)' : 'Read on Site (Vol I)') + '</a>' +
+            '<a href="https://www.wattpad.com/story/414192162-the-stallhart-saga-the-last-emperor-part-i" target="_blank" rel="noopener noreferrer" class="ft-pbtn" data-tr="Wattpad\'de Oku" data-en="Read on Wattpad">' + (l === 'tr' ? 'Wattpad\'de Oku' : 'Read on Wattpad') + '</a>' +
+            '<a href="https://substack.com" target="_blank" rel="noopener noreferrer" class="ft-pbtn" data-tr="Substack Edebi Bülten" data-en="Substack Literary Newsletter">' + (l === 'tr' ? 'Substack Edebi Bülten' : 'Substack Literary Newsletter') + '</a>' +
+            '<a href="https://www.royalroad.com" target="_blank" rel="noopener noreferrer" class="ft-pbtn" data-tr="Royal Road İncele" data-en="View on Royal Road">' + (l === 'tr' ? 'Royal Road İncele' : 'View on Royal Road') + '</a>' +
           '</div>' +
         '</div>' +
 
@@ -1838,42 +1888,48 @@ function injectFooter() {
         '<div class="ft-col">' +
           '<h4 data-tr="Kurumsal & Topluluk" data-en="Info & Community">' + (l === 'tr' ? 'Kurumsal & Topluluk' : 'Info & Community') + '</h4>' +
           '<ul class="ft-links">' +
-            '<li><a href="' + BASE_PATH + 'hakkinda.html" data-tr="✒️ Hakkında & Yazar" data-en="✒️ About & Author">' + (l === 'tr' ? '✒️ Hakkında & Yazar' : '✒️ About & Author') + '</a></li>' +
-            '<li><a href="' + BASE_PATH + 'iletisim.html" data-tr="✉️ İletişim & Geri Bildirim" data-en="✉️ Contact & Feedback">' + (l === 'tr' ? '✉️ İletişim & Geri Bildirim' : '✉️ Contact & Feedback') + '</a></li>' +
-            '<li><a href="' + BASE_PATH + 'gizlilik-politikasi.html" data-tr="⚖️ Gizlilik & AdSense Çerezleri" data-en="⚖️ Privacy & Cookies">' + (l === 'tr' ? '⚖️ Gizlilik & AdSense Çerezleri' : '⚖️ Privacy & Cookies') + '</a></li>' +
-            '<li><a href="' + BASE_PATH + 'forum.html" data-tr="⚔️ Kurultay Meclisi" data-en="⚔️ Kurultay Forum">' + (l === 'tr' ? '⚔️ Kurultay Meclisi' : '⚔️ Kurultay Forum') + '</a></li>' +
+            '<li><a href="' + BASE_PATH + 'hakkinda.html" data-tr="Hakkında & Yazar" data-en="About & Author">' + (l === 'tr' ? 'Hakkında & Yazar' : 'About & Author') + '</a></li>' +
+            '<li><a href="' + BASE_PATH + 'iletisim.html" data-tr="İletişim & Geri Bildirim" data-en="Contact & Feedback">' + (l === 'tr' ? 'İletişim & Geri Bildirim' : 'Contact & Feedback') + '</a></li>' +
+            '<li><a href="' + BASE_PATH + 'gizlilik-politikasi.html" data-tr="Gizlilik & Çerezler" data-en="Privacy & Cookies">' + (l === 'tr' ? 'Gizlilik & Çerezler' : 'Privacy & Cookies') + '</a></li>' +
+            '<li><a href="' + BASE_PATH + 'forum.html" data-tr="Kurultay Meclisi" data-en="Kurultay Forum">' + (l === 'tr' ? 'Kurultay Meclisi' : 'Kurultay Forum') + '</a></li>' +
           '</ul>' +
         '</div>' +
       '</div>' +
 
-      '<!-- Alt Kısım: Telif & SEO Anahtar Kelimeleri -->' +
+      '<!-- Alt Kısım -->' +
       '<div class="ft-bottom">' +
         '<div>' +
           '© ' + year + ' Azad Çelik · The Stallhart Saga — <span data-tr="Tüm hakları saklıdır." data-en="All rights reserved.">' + (l === 'tr' ? 'Tüm hakları saklıdır.' : 'All rights reserved.') + '</span>' +
         '</div>' +
         '<div class="ft-seo-chips">' +
-          '<span class="ft-chip" data-tr="#TürkçeDarkFantasy" data-en="#TurkishDarkFantasy">' + (l === 'tr' ? '#TürkçeDarkFantasy' : '#TurkishDarkFantasy') + '</span>' +
+          '<span class="ft-chip" data-tr="Türkçe Dark Fantasy" data-en="Turkish Dark Fantasy">' + (l === 'tr' ? 'Türkçe Dark Fantasy' : 'Turkish Dark Fantasy') + '</span>' +
           '<span class="ft-chip">·</span>' +
-          '<span class="ft-chip" data-tr="#KaranlıkFanteziHaritası" data-en="#DarkFantasyMap">' + (l === 'tr' ? '#KaranlıkFanteziHaritası' : '#DarkFantasyMap') + '</span>' +
+          '<span class="ft-chip" data-tr="Karanlık Fantezi Ansiklopedisi" data-en="Dark Fantasy Encyclopedia">' + (l === 'tr' ? 'Karanlık Fantezi Ansiklopedisi' : 'Dark Fantasy Encyclopedia') + '</span>' +
           '<span class="ft-chip">·</span>' +
-          '<span class="ft-chip" data-tr="#RPGEvrenTasarımı" data-en="#RPGWorldDesign">' + (l === 'tr' ? '#RPGEvrenTasarımı' : '#RPGWorldDesign') + '</span>' +
+          '<span class="ft-chip" data-tr="Etkileşimli Harita" data-en="Interactive Atlas">' + (l === 'tr' ? 'Etkileşimli Harita' : 'Interactive Atlas') + '</span>' +
         '</div>' +
       '</div>' +
     '</footer>');
 }
 
+const EVREN_SUB_LINKS = [
+  { href: 'lore.html',       tr: 'Tarihçe & Kronik',   en: 'Lore & Chronicle' },
+  { href: 'haneler.html',    tr: 'Haneler & Devletler', en: 'Houses & States' },
+  { href: 'tanrilar.html',   tr: 'Denge Konseyi',      en: 'Council of the Even' },
+  { href: 'hiyerarsi.html',  tr: 'İmparatorluk Düzeni', en: 'Imperial Hierarchy' },
+  { href: 'kurumlar.html',   tr: 'Kurumlar & Loncalar', en: 'Institutions' },
+  { href: 'lisan.html',      tr: 'Ortak Lisan',        en: 'Common Tongue' },
+  { href: 'canavarlar.html', tr: 'Canavarlar & Bestiarium', en: 'Bestiary' },
+  { href: 'sozler.html',     tr: 'Sözler & Epigraflar', en: 'Quotes & Epigraphs' },
+  { href: 'hakkinda.html',   tr: 'Hakkında & Yazar',   en: 'About & Author' }
+];
+
 const NAV_LINKS = [
-  { href: 'index.html',       tr: 'Ana Sayfa',   en: 'Home' },
-  { href: 'karakterler.html', tr: 'Karakterler', en: 'Characters' },
-  { href: 'haneler.html',     tr: 'Haneler',     en: 'Houses' },
-  { href: 'hiyerarsi.html',   tr: 'Hiyerarşi',   en: 'Hierarchy' },
-  { href: 'lore.html',        tr: 'Evren',       en: 'Lore' },
-  { href: 'tanrilar.html',    tr: 'Denge Konseyi', en: 'Council of the Even' },
-  { href: 'harita.html',      tr: 'Harita',      en: 'Map' },
   { href: 'bolumler.html',    tr: 'Bölümler',    en: 'Chapters' },
-  { href: 'forum.html',       tr: 'Kurultay',    en: 'Kurultay' },
-  { href: 'hakkinda.html',    tr: 'Hakkında',    en: 'About' },
-  { href: 'sozler.html',      tr: 'Sözler',      en: 'Quotes' }
+  { href: 'lore.html',        tr: 'Evren',       en: 'Lore', children: EVREN_SUB_LINKS },
+  { href: 'karakterler.html', tr: 'Karakterler', en: 'Characters' },
+  { href: 'harita.html',      tr: 'Harita',      en: 'Map' },
+  { href: 'forum.html',       tr: 'Kurultay',    en: 'Kurultay' }
 ];
 
 /* ── Mobil alt gezinme çubuğu ──────────────────────────────────
@@ -1908,13 +1964,27 @@ function injectBottomNav() {
 function injectNav() {
   if (document.getElementById('site-nav')) return;
   const l = Lang.get();
-  const links = NAV_LINKS.map(x =>
-    '<li><a href="' + BASE_PATH + x.href + '" data-page="' + x.href +
-    '" data-tr="' + x.tr + '" data-en="' + x.en + '">' + (l === 'tr' ? x.tr : x.en) + '</a></li>'
-  ).join('');
+  const links = NAV_LINKS.map(x => {
+    if (x.children && x.children.length) {
+      const sub = x.children.map(c =>
+        '<li><a href="' + BASE_PATH + c.href + '" data-page="' + c.href +
+        '" data-tr="' + c.tr + '" data-en="' + c.en + '">' + (l === 'tr' ? c.tr : c.en) + '</a></li>'
+      ).join('');
+      return '<li class="nav-dropdown-wrap" id="nav-evren-wrap">' +
+        '<button type="button" class="nav-drop-btn" id="nav-evren-btn" data-page="' + x.href + '" aria-haspopup="true" aria-expanded="false">' +
+        '<span data-tr="' + x.tr + '" data-en="' + x.en + '">' + (l === 'tr' ? x.tr : x.en) + '</span>' +
+        '<svg class="nav-drop-caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>' +
+        '</button>' +
+        '<ul class="nav-dropdown" id="nav-evren-menu">' + sub + '</ul>' +
+        '</li>';
+    }
+    return '<li><a href="' + BASE_PATH + x.href + '" data-page="' + x.href +
+      '" data-tr="' + x.tr + '" data-en="' + x.en + '">' + (l === 'tr' ? x.tr : x.en) + '</a></li>';
+  }).join('');
 
   document.body.insertAdjacentHTML('afterbegin',
     '<nav id="site-nav"><div class="nav-in">' +
+    '<a class="nav-brand" href="' + BASE_PATH + 'index.html">Stallhart</a>' +
     '<ul class="nav-links" id="nav-links">' + links + '</ul>' +
     '<div class="nav-r">' +
     '<button class="nav-search-btn" type="button" data-search-btn data-tr="Ara (Ctrl K)" data-en="Search (Ctrl K)" data-i18n-attr="aria-label,title" aria-label="' +
@@ -1937,9 +2007,10 @@ function injectNav() {
     '<div class="ns-row"><span class="ns-l" data-tr="Tema" data-en="Theme">' + (l === 'tr' ? 'Tema' : 'Theme') + '</span>' +
     '<button class="theme-btn" type="button" data-theme-btn data-tr="Tema değiştir" data-en="Toggle theme" data-i18n-attr="aria-label" aria-label="' + (l === 'tr' ? 'Tema değiştir' : 'Toggle theme') + '">' + Theme.icon() + '</button></div>' +
     '<div class="ns-row"><span class="ns-l" data-tr="Kadim Doku" data-en="Atmosphere">' + (l === 'tr' ? 'Kadim Doku' : 'Atmosphere') + '</span>' +
-    '<button class="atmosphere-btn' + (ParchmentAtmosphere.isEnabled() ? ' on' : '') + '" type="button" data-atmosphere-btn data-tr="Parşömen partikülleri: Açık/Kapalı" data-en="Living parchment: On/Off" data-i18n-attr="aria-label,title" aria-label="' + (l === 'tr' ? 'Parşömen partikülleri' : 'Living parchment particles') + '">' + (ParchmentAtmosphere.isEnabled() ? (l === 'tr' ? '✨ Açık' : '✨ On') : (l === 'tr' ? '✨ Kapalı' : '✨ Off')) + '</button></div>' +
+    '<button class="atmosphere-btn' + (ParchmentAtmosphere.isEnabled() ? ' on' : '') + '" type="button" data-atmosphere-btn data-tr="Parşömen partikülleri: Açık/Kapalı" data-en="Living parchment: On/Off" data-i18n-attr="aria-label,title" aria-label="' + (l === 'tr' ? 'Parşömen partikülleri' : 'Living parchment particles') + '">' + (ParchmentAtmosphere.isEnabled() ? (l === 'tr' ? 'Açık' : 'On') : (l === 'tr' ? 'Kapalı' : 'Off')) + '</button></div>' +
     '</div></div>' +
     '<span class="nav-auth-slot" id="sw-auth-slot"></span>' +
+    '<a class="nav-read-cta" href="' + BASE_PATH + 'oku.html" data-tr="Oku" data-en="Read">' + (l === 'tr' ? 'Oku' : 'Read') + '</a>' +
     '<button class="nav-ham" id="nav-ham" type="button" data-tr="Menü" data-en="Menu" data-i18n-attr="aria-label" aria-label="' + (l === 'tr' ? 'Menü' : 'Menu') + '" aria-expanded="false">' +
     '<span></span><span></span><span></span></button>' +
     '</div></div></nav>');
@@ -1986,6 +2057,29 @@ function initNav() {
         closeMenu();
       }
     }, { passive: true });
+  }
+
+  /* Evren arşiv açılır menüsü */
+  const evrenWrap = document.getElementById('nav-evren-wrap');
+  const evrenBtn = document.getElementById('nav-evren-btn');
+  if (evrenWrap && evrenBtn) {
+    const setEvrenOpen = on => {
+      evrenWrap.classList.toggle('open', on);
+      evrenBtn.setAttribute('aria-expanded', String(on));
+    };
+    evrenBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      setEvrenOpen(!evrenWrap.classList.contains('open'));
+    });
+    document.addEventListener('click', e => {
+      if (!evrenWrap.contains(e.target)) setEvrenOpen(false);
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && evrenWrap.classList.contains('open')) {
+        setEvrenOpen(false);
+        evrenBtn.focus();
+      }
+    });
   }
 
   /* Ayarlar (⚙) açılır menüsü: yazı boyutu + dil + tema */
@@ -2040,26 +2134,25 @@ function initNav() {
 
   /* Aktif sayfa — sorgu ve hash'ten arındırılmış dosya adına göre */
   const page = (location.pathname.split('/').pop() || 'index.html');
+  const evrenPages = new Set([
+    'lore.html', 'haneler.html', 'hane-detay.html', 'krallik-detay.html',
+    'tanrilar.html', 'tanri-detay.html', 'hiyerarsi.html', 'kurumlar.html',
+    'lisan.html', 'canavarlar.html', 'canavar-detay.html', 'eyalet-detay.html',
+    'sozler.html', 'hakkinda.html'
+  ]);
+  if (evrenBtn) {
+    evrenBtn.classList.toggle('active', evrenPages.has(page));
+  }
   document.querySelectorAll('.nav-links a[data-page]').forEach(a => {
     const href = a.dataset.page;
     a.classList.toggle('active',
       href === page ||
-      (page === '' && href === 'index.html') ||
       (page.indexOf('karakter') === 0 && href.indexOf('karakter') === 0) ||
-      (page === 'hane-detay.html' && href === 'haneler.html') ||
+      ((page === 'hane-detay.html' || page === 'krallik-detay.html') && href === 'haneler.html') ||
       (page === 'tanri-detay.html' && href === 'tanrilar.html') ||
-      (page === 'canavar-detay.html' && href === 'lore.html') ||
-      (page === 'krallik-detay.html' && href === 'haneler.html'));
+      (page === 'canavar-detay.html' && href === 'canavarlar.html') ||
+      (page === 'eyalet-detay.html' && href === 'lore.html'));
   });
-
-  /* Kurultay (forum) okunmamış içerik noktası — forum.html tarafından
-     localStorage'a yazılan bayrağa göre, her sayfada gösterilir. */
-  try {
-    const forumLink = document.querySelector('.nav-links a[data-page="forum.html"]');
-    if (forumLink && localStorage.getItem('kurultay-unread') === '1' && !forumLink.querySelector('.kurultay-dot')) {
-      forumLink.insertAdjacentHTML('beforeend', '<i class="kurultay-dot" aria-hidden="true"></i>');
-    }
-  } catch (e) {}
 }
 
 function initLang(onChangeCb) {
@@ -2351,20 +2444,22 @@ const Tooltip = (() => {
       /* ── Yerler ── */
       const cityInfo = geo.capitalArava && geo.capitalArava.location ? tt(geo.capitalArava.location) : '';
       (geo.provinces || []).forEach(p => {
-        const pid = Book.slug(p.name);
+        const pNameStr = tt(p.name);
+        const pid = p.id || Book.slug(pNameStr);
         if (!pid) return;
-        const vs = nameVariants(p.name);
-        const short = String(p.name).replace(/\s*\([^)]*\)/g, '').trim();
+        const vs = nameVariants(pNameStr);
+        const short = String(pNameStr).replace(/\s*\([^)]*\)/g, '').trim();
         const rec = {
-          uid: 'yer:' + pid, kind: 'yer', title: vs[0] || p.name, sub: en ? 'Province' : 'Eyalet',
-          body: snip([p.economy, p.neighbors].filter(Boolean).join(' · '), 170), cs: true,
-          url: url(R.href('evren', 'yer-' + pid)),
+          uid: 'yer:' + pid, kind: 'yer', title: vs[0] || pNameStr, sub: en ? 'Province' : 'Eyalet',
+          body: snip([tt(p.economy), tt(p.neighbors)].filter(Boolean).join(' · '), 170), cs: true,
+          url: url(R.href('eyalet', pid)),
           watermark: p.banner ? safeImg(p.banner) : '',
           watermarkGlyph: '🏰',
           accent: p.color || '#c4962a'
         };
         vs.forEach(v => addPrimary(v, rec));
-        String(p.cities || '').split(/[,;]/).forEach(c => {
+        if (short && short !== pNameStr) addAlias(short, rec);
+        String(tt(p.cities) || '').split(/[,;]/).forEach(c => {
           const cn = c.replace(/\s*\([^)]*\)/g, '').replace(/---.*$/, '').trim();
           if (cn.length < 3 || cn.split(/\s+/).length > 3) return;
           addPrimary(cn, {
@@ -2495,10 +2590,10 @@ const Tooltip = (() => {
           uid: 'lisan:' + Book.slug(cleanWord),
           kind: isTitle ? 'unvan' : 'sozluk',
           title: cleanWord,
-          sub: [w.pos, w.origin ? (en ? 'Origin: ' : 'Köken: ') + w.origin : ''].filter(Boolean).join(' · '),
-          body: snip(w.meaning + (w.example ? ' — “' + w.example + '”' : ''), 190),
+          sub: [en && w.pos_en ? w.pos_en : w.pos, (en && w.origin_en ? w.origin_en : w.origin) ? (en ? 'Origin: ' : 'Köken: ') + (en && w.origin_en ? w.origin_en : w.origin) : ''].filter(Boolean).join(' · '),
+          body: snip((en && w.meaning_en ? w.meaning_en : w.meaning) + (w.example ? ' — “' + (en && w.example_en ? w.example_en : w.example) + '”' : ''), 190),
           cs: false,
-          url: url(R.href('evren', 'dil'))
+          url: url('lisan.html')
         };
         vs.forEach(v => addPrimary(v, rec));
       });
@@ -2512,7 +2607,7 @@ const Tooltip = (() => {
           sub: en ? 'Common Tongue Phrase' : 'Ortak Lisan Kalıp İfade',
           body: snip(tt(p.meaning), 170),
           cs: false,
-          url: url(R.href('evren', 'dil'))
+          url: url('lisan.html')
         };
         addPrimary(ph, rec);
       });
@@ -2552,6 +2647,11 @@ const Tooltip = (() => {
     const accent = rec.accent || '#c4962a';
     c.style.setProperty('--wk-accent', accent);
 
+    const stLabel = rec.status === 'alive' ? (l === 'tr' ? 'Hayatta' : 'Alive')
+      : rec.status === 'deceased' ? (l === 'tr' ? 'Vefat' : 'Deceased')
+      : rec.status === 'historical' ? (l === 'tr' ? 'Tarihsel' : 'Historical')
+      : '';
+
     c.innerHTML =
       '<div class="wk-watermark" aria-hidden="true">' +
         (rec.watermark
@@ -2559,8 +2659,8 @@ const Tooltip = (() => {
           : '<span class="wk-watermark-glyph">' + esc(rec.watermarkGlyph || kIcon) + '</span>') +
       '</div>' +
       '<div class="wk-top-bar">' +
-        '<span class="wk-kind">' + kIcon + ' ' + esc(kLabel) +
-        (rec.status ? '<span class="wk-dot ' + esc(rec.status) + '"></span>' : '') + '</span>' +
+        '<span class="wk-kind">' + esc(kLabel) +
+        (stLabel ? ' · ' + esc(stLabel) : '') + '</span>' +
         '<button type="button" class="wk-close-btn" aria-label="' + (l === 'en' ? 'Close' : 'Kapat') + '">✕</button>' +
       '</div>' +
       '<div class="wk-title">' + esc(rec.title) + '</div>' +
@@ -2904,6 +3004,9 @@ const Prefetch = (() => {
     { match: /forum/i, files: ['houses.json', 'lore.json'] },
     { match: /lore|evren/i, files: ['lore.json', 'geography.json'] },
     { match: /tanri/i, files: ['lore.json'] },
+    { match: /eyalet/i, files: ['geography.json', 'houses.json', 'characters.json'] },
+    { match: /kurumlar/i, files: ['hierarchy.json', 'lore.json', 'characters.json'] },
+    { match: /lisan/i, files: ['language.json'] },
     { match: /harita/i, files: ['maps.json', 'geography.json'] },
     { match: /soy-agaci/i, files: ['familytree.json', 'characters.json'] },
     { match: /sozler/i, files: ['quotes.json'] }
@@ -3014,7 +3117,7 @@ const QuoteCard = (() => {
           <button type="button" class="btn-g" id="sw-qc-btn-x" style="padding:.5rem .9rem;font-size:.82rem;background:#1d9bf0;border-color:#1d9bf0;color:#fff">
             𝕏 ${l === 'tr' ? 'X’te Paylaş' : 'Share on X'}
           </button>
-          <button type="button" class="btn-g" id="sw-qc-btn-download" style="padding:.5rem 1.1rem;font-size:.85rem;background:linear-gradient(135deg,#c4962a,#8a671d);color:#fff;border-color:#ffd700;font-weight:700">
+          <button type="button" class="btn-g" id="sw-qc-btn-download" style="padding:.5rem 1.1rem;font-size:.85rem;background:linear-gradient(135deg,var(--gold),var(--goldb));color:var(--on-accent);border-color:var(--gold-line);font-weight:700">
             📥 ${l === 'tr' ? 'Görseli İndir (PNG)' : 'Download Image (PNG)'}
           </button>
         </div>
@@ -3079,16 +3182,37 @@ const QuoteCard = (() => {
     canvas.width = W;
     canvas.height = H;
 
+    const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+    const pal = isLight
+      ? {
+          bg0: '#fbf5e6', bg1: '#f4ecd8', bg2: '#e9dbb8',
+          dust: 'rgba(138, 90, 30, 0.055)',
+          border: '#8a5a1e', innerBorder: 'rgba(138, 90, 30, 0.4)',
+          head: '#7a4f12', quoteMark: 'rgba(138, 90, 30, 0.22)',
+          text: '#1c150e', shadow: 'rgba(90, 60, 20, 0.12)',
+          div: 'rgba(138, 90, 30, 0.45)', speaker: '#7a4f12', cite: '#6b5c45',
+          foot: 'rgba(107, 68, 21, 0.78)'
+        }
+      : {
+          bg0: '#1c1510', bg1: '#0e1118', bg2: '#05070a',
+          dust: 'rgba(196, 150, 42, 0.035)',
+          border: '#c4962a', innerBorder: 'rgba(196, 150, 42, 0.45)',
+          head: '#f7d88b', quoteMark: 'rgba(196, 150, 42, 0.28)',
+          text: '#f5ede0', shadow: 'rgba(0, 0, 0, 0.8)',
+          div: 'rgba(196, 150, 42, 0.5)', speaker: '#f7d88b', cite: '#bfa57a',
+          foot: 'rgba(196, 150, 42, 0.7)'
+        };
+
     // 1. Zemin Degrade
     const bgGrad = ctx.createRadialGradient(W / 2, H / 2, 80, W / 2, H / 2, Math.max(W, H) / 1.1);
-    bgGrad.addColorStop(0, '#1c1510');
-    bgGrad.addColorStop(0.5, '#0e1118');
-    bgGrad.addColorStop(1, '#05070a');
+    bgGrad.addColorStop(0, pal.bg0);
+    bgGrad.addColorStop(0.5, pal.bg1);
+    bgGrad.addColorStop(1, pal.bg2);
     ctx.fillStyle = bgGrad;
     ctx.fillRect(0, 0, W, H);
 
     // 2. Parşömen / Yıldız tozu doku simülasyonu
-    ctx.fillStyle = 'rgba(196, 150, 42, 0.035)';
+    ctx.fillStyle = pal.dust;
     for (let i = 0; i < 90; i++) {
       const rx = (Math.sin(i * 997) * 0.5 + 0.5) * W;
       const ry = (Math.cos(i * 613) * 0.5 + 0.5) * H;
@@ -3098,21 +3222,21 @@ const QuoteCard = (() => {
       ctx.fill();
     }
 
-    // 3. Çift Altın Bordür & Köşe İşlemeleri
+    // 3. Çift Bakır/Altın Bordür & Köşe İşlemeleri
     const pad = isStory ? 48 : 32;
     const innerPad = pad + 14;
 
-    ctx.strokeStyle = '#c4962a';
+    ctx.strokeStyle = pal.border;
     ctx.lineWidth = 2.5;
     ctx.strokeRect(pad, pad, W - pad * 2, H - pad * 2);
 
-    ctx.strokeStyle = 'rgba(196, 150, 42, 0.45)';
+    ctx.strokeStyle = pal.innerBorder;
     ctx.lineWidth = 1;
     ctx.strokeRect(innerPad, innerPad, W - innerPad * 2, H - innerPad * 2);
 
     const drawDiamond = (x, y, r) => {
       ctx.save();
-      ctx.fillStyle = '#c4962a';
+      ctx.fillStyle = pal.border;
       ctx.beginPath();
       ctx.moveTo(x, y - r);
       ctx.lineTo(x + r, y);
@@ -3132,7 +3256,7 @@ const QuoteCard = (() => {
     ctx.save();
     ctx.textAlign = 'center';
     ctx.textBaseline = 'top';
-    ctx.fillStyle = '#f7d88b';
+    ctx.fillStyle = pal.head;
     ctx.font = '600 ' + (isStory ? '28px' : '22px') + ' Georgia, serif';
     try { ctx.letterSpacing = '4px'; } catch (e) {}
     const headY = isStory ? 120 : 64;
@@ -3142,7 +3266,7 @@ const QuoteCard = (() => {
     // 5. Dev Tırnak İşareti
     ctx.save();
     ctx.textAlign = 'center';
-    ctx.fillStyle = 'rgba(196, 150, 42, 0.28)';
+    ctx.fillStyle = pal.quoteMark;
     ctx.font = 'italic ' + (isStory ? '160px' : '100px') + ' Georgia, serif';
     const quoteMarkY = isStory ? 340 : 150;
     ctx.fillText('❝', W / 2, quoteMarkY);
@@ -3152,9 +3276,9 @@ const QuoteCard = (() => {
     ctx.save();
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
-    ctx.fillStyle = '#f5ede0';
-    ctx.shadowColor = 'rgba(0, 0, 0, 0.8)';
-    ctx.shadowBlur = 12;
+    ctx.fillStyle = pal.text;
+    ctx.shadowColor = pal.shadow;
+    ctx.shadowBlur = isLight ? 4 : 12;
 
     const maxTextWidth = isStory ? W - 220 : W - 260;
     const textLength = currentOpts.text.length;
@@ -3176,10 +3300,10 @@ const QuoteCard = (() => {
     });
     ctx.restore();
 
-    // 7. Altın Ayraç Çizgisi ve Elmas
+    // 7. Bakır/Altın Ayraç Çizgisi ve Elmas
     const dividerY = startY + totalBlockHeight + (isStory ? 70 : 35);
     ctx.save();
-    ctx.strokeStyle = 'rgba(196, 150, 42, 0.5)';
+    ctx.strokeStyle = pal.div;
     ctx.lineWidth = 1.5;
     const divWidth = isStory ? 280 : 200;
     ctx.beginPath();
@@ -3194,13 +3318,13 @@ const QuoteCard = (() => {
     // 8. Konuşan / Sahibi
     ctx.save();
     ctx.textAlign = 'center';
-    ctx.fillStyle = '#f7d88b';
+    ctx.fillStyle = pal.speaker;
     ctx.font = 'bold ' + (isStory ? '34px' : '26px') + ' Georgia, serif';
     const speakerY = dividerY + (isStory ? 60 : 38);
     ctx.fillText('— ' + currentOpts.speaker, W / 2, speakerY);
 
     // Kaynak / Bölüm
-    ctx.fillStyle = '#bfa57a';
+    ctx.fillStyle = pal.cite;
     ctx.font = 'italic ' + (isStory ? '24px' : '19px') + ' Georgia, serif';
     ctx.fillText(currentOpts.cite, W / 2, speakerY + (isStory ? 44 : 28));
     ctx.restore();
@@ -3208,7 +3332,7 @@ const QuoteCard = (() => {
     // 9. Alt Bilgi
     ctx.save();
     ctx.textAlign = 'center';
-    ctx.fillStyle = 'rgba(196, 150, 42, 0.7)';
+    ctx.fillStyle = pal.foot;
     ctx.font = '600 ' + (isStory ? '20px' : '16px') + ' Georgia, serif';
     try { ctx.letterSpacing = '3px'; } catch (e) {}
     const footY = H - (isStory ? 90 : 50);
@@ -3634,8 +3758,11 @@ function safeImg(src) {
    { eager: true } → sayfanın en üstündeki görsel için lazy'yi kapatır. */
 const Img = (() => {
   let map = null;
-  const ready = fetchJSON(BASE_PATH + 'assets/images/manifest.json', 6000)
-    .then(m => { map = (m && m.images) || null; }, () => { map = null; });
+  let ready = Promise.resolve();
+  try {
+    ready = fetchJSON(BASE_PATH + 'assets/images/manifest.json', 6000)
+      .then(m => { map = (m && m.images) || null; }, () => { map = null; });
+  } catch (e) {}
 
   function entry(src) {
     if (!map) return null;
@@ -3749,7 +3876,7 @@ const Book = (() => {
     god:       { label: 'Tanrı',    href: id => R.href('tanri', id) },
     house:     { label: 'Hane',     href: id => R.href('hane', id) },
     kingdom:   { label: 'Devlet',   href: id => R.href('devlet', id) },
-    place:     { label: 'Şehir / Eyalet', href: id => R.href('evren', 'yer-' + id) }
+    place:     { label: 'Şehir / Eyalet', href: id => R.href('eyalet', id) }
   };
   const ID_OK = /^[A-Za-z0-9_-]+$/;
   const ESCAPABLE = '*[]\\>#!-';
@@ -4148,15 +4275,163 @@ function renderRichText(text) {
     return "<p class=\"art-p\">" + p.replace(/\n/g, "<br>") + "</p>";
   }).join("\n");
 }
+/* ── 12. HIZLI ÖNİZLEME ÇEKMECESİ (Wiki.Preview) ───────────────── */
+const Preview = (() => {
+  let scrim = null;
+  let drawer = null;
+  let prevFocus = null;
+
+  function ensureDOM() {
+    if (drawer) return;
+    scrim = document.createElement('div');
+    scrim.className = 'sw-preview-scrim';
+    scrim.setAttribute('aria-hidden', 'true');
+    scrim.addEventListener('click', close);
+
+    drawer = document.createElement('aside');
+    drawer.className = 'sw-preview-drawer';
+    drawer.setAttribute('role', 'dialog');
+    drawer.setAttribute('aria-modal', 'true');
+    drawer.setAttribute('aria-labelledby', 'sw-pv-title');
+    drawer.innerHTML =
+      '<div class="sw-pv-head">' +
+        '<div><div class="sw-pv-kicker" id="sw-pv-kicker"></div><h2 class="sw-pv-title" id="sw-pv-title"></h2></div>' +
+        '<button type="button" class="sw-pv-close" id="sw-pv-close" aria-label="Kapat">×</button>' +
+      '</div>' +
+      '<div class="sw-pv-body" id="sw-pv-body"></div>' +
+      '<div class="sw-pv-foot" id="sw-pv-foot"></div>';
+
+    document.body.appendChild(scrim);
+    document.body.appendChild(drawer);
+
+    drawer.querySelector('#sw-pv-close').addEventListener('click', close);
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && drawer.classList.contains('open')) close();
+    });
+  }
+
+  function close() {
+    if (!drawer || !drawer.classList.contains('open')) return;
+    drawer.classList.remove('open');
+    scrim.classList.remove('open');
+    document.body.style.overflow = '';
+    if (prevFocus && typeof prevFocus.focus === 'function') {
+      try { prevFocus.focus(); } catch (e) {}
+    }
+    prevFocus = null;
+  }
+
+  async function open(opts) {
+    opts = opts || {};
+    ensureDOM();
+    prevFocus = document.activeElement;
+
+    const l = Lang.get();
+    const tt = v => (v && typeof v === 'object') ? (v[l] || v.tr || v.en || '') : (v || '');
+    let type = opts.type || 'character';
+    let item = opts.item || null;
+
+    if (!item && opts.id) {
+      if (type === 'character') {
+        const d = await loadData('characters.json').catch(() => null);
+        item = d && d.characters && d.characters.find(x => x.id === opts.id);
+      } else if (type === 'chapter') {
+        const d = await loadData('chapters.json').catch(() => null);
+        item = d && d.chapters && d.chapters.find(x => x.id === opts.id || String(x.num) === String(opts.id));
+      } else if (type === 'house') {
+        const d = await loadData('houses.json').catch(() => null);
+        item = d && d.houses && d.houses.find(x => x.id === opts.id);
+      }
+    }
+
+    if (!item) return;
+
+    const kickerEl = drawer.querySelector('#sw-pv-kicker');
+    const titleEl = drawer.querySelector('#sw-pv-title');
+    const bodyEl = drawer.querySelector('#sw-pv-body');
+    const footEl = drawer.querySelector('#sw-pv-foot');
+
+    let kicker = '';
+    let title = '';
+    let sub = '';
+    let meta = [];
+    let quote = '';
+    let text = '';
+    let pairs = [];
+    let fullUrl = opts.url || '';
+    let ctaText = l === 'tr' ? 'Tam Sayfayı Aç →' : 'Open Full Page →';
+
+    if (type === 'character') {
+      const stMap = {
+        alive: l === 'tr' ? 'Hayatta' : 'Alive',
+        deceased: l === 'tr' ? 'Vefat' : 'Deceased',
+        historical: l === 'tr' ? 'Tarihsel' : 'Historical'
+      };
+      kicker = [tt(item.house) || (l === 'tr' ? 'Karakter Sicili' : 'Character Registry'), stMap[item.status] || ''].filter(Boolean).join(' · ');
+      title = tt(item.name);
+      sub = tt(item.role || item.title);
+      if (item.born) meta.push((l === 'tr' ? 'Doğum: ' : 'Born: ') + tt(item.born));
+      if (item.origin) meta.push(tt(item.origin));
+      quote = tt(item.quote);
+      text = tt(item.bio || item.shortBio);
+      if (item.epitaph) pairs.push([l === 'tr' ? 'Mühürlü Yazıt' : 'Epitaph', tt(item.epitaph)]);
+      if (!fullUrl) fullUrl = BASE_PATH + 'karakter-sablon.html?id=' + encodeURIComponent(item.id);
+      ctaText = l === 'tr' ? 'Ansiklopedi Maddesini Aç →' : 'Open Article →';
+    } else if (type === 'chapter') {
+      const words = item.words || 0;
+      const mins = words ? Math.max(1, Math.round(words / 220)) : null;
+      kicker = (l === 'tr' ? 'Cilt I · ' : 'Vol I · ') + (item.num ? item.num + '. ' + (l === 'tr' ? 'Bölüm' : 'Chapter') : '');
+      title = tt(item.title);
+      sub = tt(item.subtitle);
+      if (item.era) meta.push(tt(item.era));
+      if (mins) meta.push(mins + (l === 'tr' ? ' dk okuma' : ' min read'));
+      if (item.pov) meta.push('POV: ' + tt(item.pov));
+      quote = tt(item.first_line || item.epigraph);
+      text = tt(item.summary || item.desc);
+      if (!fullUrl) fullUrl = BASE_PATH + 'oku.html?ch=' + encodeURIComponent(item.id);
+      ctaText = l === 'tr' ? 'Okuyucuda Aç →' : 'Read Chapter →';
+    } else {
+      kicker = tt(item.kicker || (l === 'tr' ? 'Evren Arşivi' : 'Lore Archive'));
+      title = tt(item.name || item.title);
+      sub = tt(item.motto || item.subtitle);
+      text = tt(item.summary || item.desc || item.history);
+      ctaText = l === 'tr' ? 'Detayları Gör →' : 'View Details →';
+    }
+
+    kickerEl.textContent = kicker;
+    titleEl.textContent = title;
+    bodyEl.innerHTML =
+      (sub ? '<div class="sw-pv-sub">' + esc(sub) + '</div>' : '') +
+      (meta.length ? '<div class="sw-pv-meta tabular-nums">' + meta.map(m => '<span>' + esc(m) + '</span>').join('<span aria-hidden="true">·</span>') + '</div>' : '') +
+      (quote ? '<blockquote class="sw-pv-quote">“' + esc(quote) + '”</blockquote>' : '') +
+      (text ? '<div class="sw-pv-text">' + esc(text) + '</div>' : '') +
+      (pairs.length ? '<dl class="sw-pv-dl">' + pairs.map(p => '<div><dt>' + esc(p[0]) + '</dt><dd>' + esc(p[1]) + '</dd></div>').join('') + '</dl>' : '');
+
+    footEl.innerHTML =
+      '<button type="button" class="btn-o" style="padding:.55rem 1.1rem;font-size:.82rem;" id="sw-pv-dismiss">' + (l === 'tr' ? 'Kapat' : 'Close') + '</button>' +
+      (fullUrl ? '<a class="btn-g" style="padding:.55rem 1.25rem;font-size:.82rem;" href="' + esc(fullUrl) + '">' + esc(ctaText) + '</a>' : '');
+
+    footEl.querySelector('#sw-pv-dismiss').addEventListener('click', close);
+
+    document.body.style.overflow = 'hidden';
+    scrim.classList.add('open');
+    drawer.classList.add('open');
+    drawer.querySelector('#sw-pv-close').focus();
+  }
+
+  return { open, close };
+})();
+
 Object.assign(window.Wiki, {
   renderRichText,
   LivePatches,
   Lang, Theme, FontSize, ParchmentAtmosphere, loadData, Store, Search, Tooltip, Bookmarks, ReadTracker, Book,
   initWiki, injectNav, groupClass, esc, safeImg, godImgHTML, wireGodImgs, godImgSources,
-  getBasePath, BASE_PATH, renderError, showFatal, Tags, Prefetch, SelectionLookup, QuoteCard,
+  getBasePath, BASE_PATH, renderError, showFatal, Tags, Prefetch, SelectionLookup, QuoteCard, Preview,
   Img, imgAttrs: Img.attrs, imgUrl: Img.url, initOfflineIndicator
 });
 window.QuoteCard = QuoteCard;
+window.Preview = Preview;
 window.Bookmarks = Bookmarks;
 window.ParchmentAtmosphere = ParchmentAtmosphere;
 window.Lang = Lang;

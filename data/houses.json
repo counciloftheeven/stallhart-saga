@@ -38,8 +38,10 @@
             "en": "House Stallhart is an imperial dynasty rooted in the Başsancak province. The meaning of its name — \"Steel Heart\" — reflects how the house defines itself."
           },
           "memberIds": [
+            "craes",
             "i-nadima-stallhart",
             "i-garnor-stallhart",
+            "i-lun-aldris-stallhart",
             "i-scifella-stallhart",
             "ii-craes-stallhart",
             "mazurekt-stallhart",
@@ -47,18 +49,22 @@
             "domkha-remal-stallhart",
             "i-merethorn-stallhart",
             "reanloth-stallhart",
+            "ii-lun-aldris-stallhart",
             "i-jega-cal-stallhart",
             "gulon-stallhart",
             "ii-nadima-stallhart",
             "ekdor",
             "lunrye-stallhart",
+            "ii-remal-stallhart",
+            "rones",
+            "elron",
+            "imloth",
+            "selmira",
+            "amadon",
+            "meryen",
             "lunin-stallhart",
-            "creas-stallhart",
-            "zean-stallhart",
-            "kalbhor-stallhart",
-            "hillith",
-            "tyrae",
-            "ii-remal-stallhart"
+            "lun-aldris",
+            "zeandor"
           ],
           "logo": "assets/images/houses/stallhart01.png",
           "motto": {
@@ -385,6 +391,33 @@
             "en": "Minor noble house"
           },
           "memberIds": []
+        },
+        {
+          "id": "vardis",
+          "name": "Vardis",
+          "meaning": {
+            "tr": "Hazinelerin Gözcüsü / Vakıf Koruması",
+            "en": "Keeper of Endowments"
+          },
+          "desc": {
+            "tr": "Mabed vakıflarını ve başkent dini bağışlarını sivil taraftan denetleyen saygın Taç Diyarı bürokrat hanesi.",
+            "en": "Respected Crownlands bureaucratic house overseeing the civil audit of Temple endowments."
+          },
+          "origin": {
+            "tr": "Başsancak / Arava",
+            "en": "Başsancak / Arava"
+          },
+          "colors": [
+            "#1E222A",
+            "#C4962A"
+          ],
+          "bannerDesc": {
+            "tr": "Demir çerçeveli altın kantar ve mühür.",
+            "en": "Iron-framed golden balance and seal."
+          },
+          "memberIds": [
+            "lomeya-vardis"
+          ]
         }
       ],
       "flagDesc": {
@@ -400,8 +433,8 @@
         "en": "Z'ela to the west, Galetsha to the north, Memanth to the northeast, Onneva to the south"
       },
       "cities": {
-        "tr": "Arava (başkent), Harna (Kızılçay), Solinor, Amuseya, Kutna, Xeska, Aksema, Dorma (Darova), Lougat",
-        "en": "Arava (capital), Harna (Kızılçay), Solinor, Amuseya, Kutna, Xeska, Aksema, Dorma (Darova), Lougat"
+        "tr": "Arava (başkent), Harna (Kızılçay), Solinor, Amuseya, Kutna, Xeska, Aksema, Dorma (Darova), Todfa (kale), Kamouras, Hisar, Kaleson Maden Şehri, Dikbıyık, İki Yol Köyü, Çukurtepe",
+        "en": "Arava (capital), Harna (Kızılçay), Solinor, Amuseya, Kutna, Xeska, Aksema, Dorma (Darova), Todfa (keep), Kamouras, Hisar, Kaleson Mining Town, Dikbıyık, İki Yol Village, Çukurtepe"
       }
     },
     {
@@ -735,6 +768,31 @@
             "erthan"
           ],
           "logo": "assets/images/houses/arhan01.jpg"
+        },
+        {
+          "id": "sintash",
+          "name": "Sintash",
+          "meaning": {
+            "tr": "Köz ve Demir Damgası",
+            "en": "Ember & Iron Brand"
+          },
+          "desc": {
+            "tr": "Galetsha maden ocakları ve silah dökümhanelerinde köklü madenci soylu hanesi.",
+            "en": "Noble mining house rooted in Galetsha’s copper shafts and weapons foundries."
+          },
+          "origin": {
+            "tr": "Galetsha",
+            "en": "Galetsha"
+          },
+          "colors": [
+            "#2C2420",
+            "#D97724"
+          ],
+          "bannerDesc": {
+            "tr": "Kömür zemin üzerinde kor renkli maden kazması.",
+            "en": "Charcoal field bearing an ember-colored mining pick."
+          },
+          "memberIds": []
         }
       ],
       "flagDesc": {
@@ -750,8 +808,8 @@
         "en": "Adamen to the southwest, Başsancak and Z'ela to the south, Memanth to the east"
       },
       "cities": {
-        "tr": "Galetsha (merkez), Xora (kuzey), Yirsha (güney), Chebert (en kuzey uç), Exagna",
-        "en": "Galetsha (center), Xora (north), Yirsha (south), Chebert (far northern tip), Exagna"
+        "tr": "Galetsha (merkez), Xora (kuzey), Yirsha (güney), Chebert (en kuzey uç), Eksagna",
+        "en": "Galetsha (center), Xora (north), Yirsha (south), Chebert (far north), Eksagna"
       }
     },
     {
@@ -876,7 +934,8 @@
           },
           "memberIds": [
             "kalrez-brekfa",
-            "vizeho-brekfa"
+            "vizeho-brekfa",
+            "lidren-brekfa"
           ]
         },
         {
@@ -982,7 +1041,111 @@
             "tr": "Küçük soylu hane",
             "en": "Minor noble house"
           },
+          "memberIds": [
+            "serat"
+          ]
+        },
+        {
+          "id": "rhiken",
+          "name": "Rhiken",
+          "meaning": {
+            "tr": "Hudut Kalkanı",
+            "en": "Frontier Shield"
+          },
+          "desc": {
+            "tr": "Memanth’ın doğu geçitlerini koruyan savaşçı sınır hanesi.",
+            "en": "Martial frontier house guarding Memanth’s eastern passes."
+          },
+          "origin": {
+            "tr": "Memanth",
+            "en": "Memanth"
+          },
+          "colors": [
+            "#2B2E36",
+            "#B87333"
+          ],
+          "bannerDesc": {
+            "tr": "Kurşuni zemin üzerinde bronz sınır kalkanı.",
+            "en": "Slate field with a bronze frontier shield."
+          },
           "memberIds": []
+        },
+        {
+          "id": "brilar",
+          "name": "Brilar",
+          "meaning": {
+            "tr": "Kar Zırhı",
+            "en": "Frost-Mail"
+          },
+          "desc": {
+            "tr": "Yüksek dağ garnizonlarında görevli köklü Memanth hanesi.",
+            "en": "Historic Memanth house serving in high mountain garrisons."
+          },
+          "origin": {
+            "tr": "Memanth",
+            "en": "Memanth"
+          },
+          "colors": [
+            "#2B2E36",
+            "#B87333"
+          ],
+          "bannerDesc": {
+            "tr": "Kurşuni zemin üzerinde bronz sınır kalkanı.",
+            "en": "Slate field with a bronze frontier shield."
+          },
+          "memberIds": []
+        },
+        {
+          "id": "riknor",
+          "name": "Riknor",
+          "meaning": {
+            "tr": "Kule Bekçisi",
+            "en": "Tower Watch"
+          },
+          "desc": {
+            "tr": "Deli–Kloga Ateş Kuleleri hattından sorumlu sınır hanesi.",
+            "en": "Border house tasked with the Deli–Kloga Fire Tower chain."
+          },
+          "origin": {
+            "tr": "Memanth",
+            "en": "Memanth"
+          },
+          "colors": [
+            "#2B2E36",
+            "#B87333"
+          ],
+          "bannerDesc": {
+            "tr": "Kurşuni zemin üzerinde bronz sınır kalkanı.",
+            "en": "Slate field with a bronze frontier shield."
+          },
+          "memberIds": []
+        },
+        {
+          "id": "rikler",
+          "name": "Rikler",
+          "meaning": {
+            "tr": "İlim ve Hudut",
+            "en": "Lore & Border"
+          },
+          "desc": {
+            "tr": "Memanth kökenli idareci ve Maarif kademesine bilge yetiştiren hane.",
+            "en": "Memanth-rooted administrative house noted for scholars and Education Viziers."
+          },
+          "origin": {
+            "tr": "Memanth",
+            "en": "Memanth"
+          },
+          "colors": [
+            "#2B2E36",
+            "#B87333"
+          ],
+          "bannerDesc": {
+            "tr": "Kurşuni zemin üzerinde bronz sınır kalkanı.",
+            "en": "Slate field with a bronze frontier shield."
+          },
+          "memberIds": [
+            "idler-rikler"
+          ]
         }
       ],
       "flagDesc": {
@@ -994,12 +1157,12 @@
         "en": "Border-defense economy"
       },
       "neighbors": {
-        "tr": "Batıda Galetsha, güneybatıda Başsancak, güneyde Onneva",
-        "en": "Galetsha to the west, Başsancak to the southwest, Onneva to the south"
+        "tr": "Batıda Galetsha, güneybatıda Başsancak, güneyde Onneva, doğuda Kemik Sırtı üzerinden Arathen ve Örebas. Denize kıyısı yoktur.",
+        "en": "West to Galetsha, southwest to Başsancak, south to Onneva, east across Bone Ridge to Arathen and Örebas. Landlocked province."
       },
       "cities": {
-        "tr": "Covan (kuzey), Eyross/Syross (kuzeydoğu köşe), Alvra, Drolla, Malenia (merkez), Aleron (doğu kıyısı), Aleron Kalesi (Aleron'un kuzeyi, kale), Solgnor (güneybatı), Remwanya (kale --- güney, Onneva sınırı), Arva/Arya (en güney), Eizgar (Arya'nın altı), Navza, Exagna (batı sınırı), Hioya",
-        "en": "Covan (north), Eyross/Syross (northeast corner), Alvra, Drolla, Malenia (center), Aleron (east coast), Aleron Fortress (north of Aleron, fortress), Solgnor (southwest), Remwanya (fortress --- south, Onneva border), Arva/Arya (far south), Eizgar (below Arya), Navza, Exagna (western border), Hioya"
+        "tr": "Malenia (merkez), Covan (kuzey), Eyross (kuzeydoğu), Aeyra, Alvra, Drolla, Hioya, Aleron ve Aleron Kalesi (göl-nehir limanı), Solgnor, Remwanya (kale — güney, Onneva sınırı), Arya, Eizgar, Navza, Eksagar",
+        "en": "Malenia (center), Covan (north), Eyross (northeast), Aeyra, Alvra, Drolla, Hioya, Aleron & Aleron Keep (lake-river port), Solgnor, Remwanya (keep — Onneva border), Arya, Eizgar, Navza, Eksagar"
       }
     },
     {
@@ -1175,8 +1338,8 @@
         "en": "Başsancak and Memanth to the north, Solgar to the west via the Silver Way"
       },
       "cities": {
-        "tr": "Kamtel Şehri, Jihon/Ziron (kuzey), Eromer, Tolea (merkez), Remwanya (Memanth sınırı), Gelia, Seldur (batı delta), Isonwell, Serba, Elgarn, Gomara, Todea, Piekgow (kale), Gom Ara (kale), Ergall, Bora, Eldarn, Las, Yoren",
-        "en": "Kamtel City, Jihon/Ziron (north), Eromer, Tolea (center), Remwanya (Memanth border), Gelia, Seldur (western delta), Isonwell, Serba, Elgarn, Gomara, Todea, Piekgow (fortress), Gom Ara (fortress), Ergall, Bora, Eldarn, Las, Yoren"
+        "tr": "Kamtel, Jihon/Ziron (kuzey), Eromer, Tolea (merkez), Gelia, Seldur (batı delta), Isonwell, Serba, Elgarn, Gomara, Todea, Piekgow (kale), Gom Ara (boğaz kalesi), Ergall, Bora, Eldarn, Las, Yoren",
+        "en": "Kamtel, Jihon/Ziron (north), Eromer, Tolea (center), Gelia, Seldur (west delta), Isonwell, Serba, Elgarn, Gomara, Todea, Piekgow (keep), Gom Ara (strait fortress), Ergall, Bora, Eldarn, Las, Yoren"
       }
     },
     {
@@ -1242,7 +1405,8 @@
             "miran",
             "elian",
             "zylan",
-            "linroth-briktod"
+            "linroth-briktod",
+            "tersane-ustasi-miran"
           ]
         },
         {
@@ -1278,42 +1442,9 @@
             "tr": "Küçük soylu hane",
             "en": "Minor noble house"
           },
-          "memberIds": []
-        },
-        {
-          "id": "saert",
-          "name": "Saert",
-          "meaning": {
-            "tr": "Çöl Zekası",
-            "en": "Desert Wisdom"
-          },
-          "symbol": {
-            "tr": "Altın akrep",
-            "en": "Golden scorpion"
-          },
-          "motto": {
-            "tr": "",
-            "en": ""
-          },
-          "banner": null,
-          "colors": [
-            "#C2B280",
-            "#C4962A"
-          ],
-          "tier": "minor",
-          "desc": {
-            "tr": "Kum sarısı zemin üzerindeki altın akrep, çöl koşullarını temsil eder.",
-            "en": "Golden scorpion on sandy field, representing desert conditions."
-          },
-          "origin": {
-            "tr": "Saert Hanesi, Selya / Shelia Eyaleti eyaletinde kök salmış bir küçük soylu hanedir. Adının anlamı — \"Çöl Zekası\" — hanenin kendini nasıl tanımladığını yansıtır.",
-            "en": "House Saert is a minor noble house rooted in Selya / Shelia Province. The meaning of its name — \"Desert Wit\" — reflects how the house defines itself."
-          },
-          "tierLabel": {
-            "tr": "Küçük soylu hane",
-            "en": "Minor noble house"
-          },
-          "memberIds": []
+          "memberIds": [
+            "ralhe-hedon"
+          ]
         }
       ],
       "flagDesc": {
@@ -1329,8 +1460,8 @@
         "en": "Solgar to the north, Seltanya and Mabed to the west, sea to the east/south"
       },
       "cities": {
-        "tr": "Sayla, Terobi (kuzey nehir havzası), Direniş (batı ormanları), Selya Merkez (güney-orta, kale), Qomar, Sabiryah (güneybatı), Efrork, Kılıçlimanı (Gümüşyol kıyısı, doğu), Shada (merkez), Oıtcestr (Mabed sınırı), Zrustead",
-        "en": "Sayla, Terobi (northern river basin), Direniş (western forests), Selya Center (south-central, fortress), Qomar, Sabiryah (southwest), Efrork, Kılıçlimanı (Silver Way coast, east), Shada (center), Oıtcestr (Mabed border), Zrustead"
+        "tr": "Selya Merkez (kale), Kılıçlimanı (Gümüş Yol doğu ağzı), Efrork, Sayla, Terobi (kuzey nehir havzası), Direniş (batı ormanları), Shada, Oıtcestr (Mabed sınırı), Zrustead, Sabir Limanı, Qomara",
+        "en": "Selya Central (keep), Swordport (Silver Way harbor), Efrork, Sayla, Terobi (northern river basin), Resistance (western woods), Shada, Oıtcestr (Sanctuary border), Zrustead, Port Sabir, Qomara"
       }
     },
     {
@@ -1423,7 +1554,8 @@
             "en": "Minor noble house"
           },
           "memberIds": [
-            "ertler-serbam"
+            "ertler-serbam",
+            "galohe-serbam"
           ]
         },
         {
@@ -1460,6 +1592,33 @@
             "en": "Minor noble house"
           },
           "memberIds": []
+        },
+        {
+          "id": "itema",
+          "name": "Itema",
+          "meaning": {
+            "tr": "Altın Defter ve Kervan Mührü",
+            "en": "Golden Ledger & Caravan Seal"
+          },
+          "desc": {
+            "tr": "Solgar ticaret bloğunun en zengin tüccar hanesi; Lougat kredi defterleri ve İmparatorluk Ticaret Vezirliği’nde söz sahibidir.",
+            "en": "Wealthiest merchant house of the Solgar bloc, holding sway over Lougat credit ledgers and the Ministry of Commerce."
+          },
+          "origin": {
+            "tr": "Solgar (Velemdal)",
+            "en": "Solgar (Velemdal)"
+          },
+          "colors": [
+            "#16263A",
+            "#D4A843"
+          ],
+          "bannerDesc": {
+            "tr": "Gece mavisi zeminde altın terazi ve mühür halkası.",
+            "en": "Midnight blue field with golden scales and signet ring."
+          },
+          "memberIds": [
+            "vashir-itema"
+          ]
         }
       ],
       "flagDesc": {
@@ -1475,8 +1634,8 @@
         "en": "Adamen to the north, Z'ela to the northeast, Seltanya to the west, Selya to the south, Onneva to the east via the Silver Way"
       },
       "cities": {
-        "tr": "Plarji (batı kıyısı), Sador, Artien (güneybatı), Velemdal (merkez), Orduların Sığınağı (güneydoğu boğaz kalesi), Faqlar, Albit (kuzey), Liwanhel (Z'ela sınırı), Pearit (kıyı, kale), Sagoe (Seltanya kuzey sınırı), Orhen/Altınpınar (Gümüşyol kıyısı), Garall (kale --- Gümüş Yol, Niron ağzı), Wyrmkal, Arden, Anga/Uluçayır (batı)",
-        "en": "Plarji (west coast), Sador, Artien (southwest), Velemdal (center), Armies' Refuge (southeast strait fortress), Faqlar, Albit (north), Liwanhel (Z'ela border), Pearit (coast, fortress), Sagoe (Seltanya northern border), Orhen/Altınpınar (Silver Way coast), Garall (fortress --- Silver Way, mouth of the Niron), Wyrmkal, Arden, Anga/Uluçayır (west)"
+        "tr": "Plarji (batı kıyısı), Sador, Artien (güneybatı), Velemdal (merkez), Orduların Sığınağı (güneydoğu boğaz kalesi), Faqlar, Albit (kuzey), Liwanhel (Z'ela sınırı), Pearit (kıyı, kale), Sagoe (Seltanya kuzey sınırı), Orhen/Altınpınar (Gümüşyol kıyısı), Garall (kale — Gümüş Yol, Niron ağzı), Wyrmkal, Arden, Anga/Uluçayır (batı)",
+        "en": "Plarji (west coast), Sador, Artien (southwest), Velemdal (center), Armies' Refuge (southeast strait fortress), Faqlar, Albit (north), Liwanhel (Z'ela border), Pearit (coast, fortress), Sagoe (Seltanya northern border), Orhen/Altınpınar (Silver Way coast), Garall (fortress — Silver Way, mouth of the Niron), Wyrmkal, Arden, Anga/Uluçayır (west)"
       }
     },
     {
@@ -1564,7 +1723,9 @@
             "tr": "Küçük soylu hane",
             "en": "Minor noble house"
           },
-          "memberIds": []
+          "memberIds": [
+            "qyser-sersen"
+          ]
         },
         {
           "id": "vizelar-h",
@@ -1599,7 +1760,9 @@
             "tr": "Büyük soylu hane",
             "en": "Major noble house"
           },
-          "memberIds": []
+          "memberIds": [
+            "hiles-vizelar"
+          ]
         },
         {
           "id": "yunner",
@@ -1635,6 +1798,83 @@
             "en": "Minor noble house"
           },
           "memberIds": []
+        },
+        {
+          "id": "haler",
+          "name": "Haler",
+          "meaning": {
+            "tr": "Açık Deniz Pusulası",
+            "en": "High-Seas Compass"
+          },
+          "desc": {
+            "tr": "Khasinya donanma akademisinden Büyük Amiraller yetiştiren köklü denizci hane.",
+            "en": "Historic maritime house producing Grand Admirals from the Khasinia academy."
+          },
+          "origin": {
+            "tr": "Khasinya",
+            "en": "Khasinia"
+          },
+          "colors": [
+            "#154B52",
+            "#E5E7EB"
+          ],
+          "bannerDesc": {
+            "tr": "Deniz yeşili zemin üzerinde gümüş fener ışığı.",
+            "en": "Sea-teal field bearing a silver lighthouse beacon."
+          },
+          "memberIds": []
+        },
+        {
+          "id": "kaher",
+          "name": "Kaher",
+          "meaning": {
+            "tr": "Kaya ve Kanun",
+            "en": "Stone & Law"
+          },
+          "desc": {
+            "tr": "Deniz feneri muhafızlığı ve imparatorluk adalet kademesiyle tanınan hane.",
+            "en": "House noted for lighthouse wardens and imperial judiciary jurists."
+          },
+          "origin": {
+            "tr": "Khasinya",
+            "en": "Khasinia"
+          },
+          "colors": [
+            "#154B52",
+            "#E5E7EB"
+          ],
+          "bannerDesc": {
+            "tr": "Deniz yeşili zemin üzerinde gümüş fener ışığı.",
+            "en": "Sea-teal field bearing a silver lighthouse beacon."
+          },
+          "memberIds": [
+            "harvez-kaher"
+          ]
+        },
+        {
+          "id": "eldora",
+          "name": "Eldora",
+          "meaning": {
+            "tr": "Yıldız Işığı",
+            "en": "Starlight"
+          },
+          "desc": {
+            "tr": "Khasinya kıyılarının gece seyrüsefer fenerlerinden sorumlu soylu hane.",
+            "en": "Noble coastal house responsible for Khasinia’s night navigation beacons."
+          },
+          "origin": {
+            "tr": "Khasinya",
+            "en": "Khasinia"
+          },
+          "colors": [
+            "#154B52",
+            "#E5E7EB"
+          ],
+          "bannerDesc": {
+            "tr": "Deniz yeşili zemin üzerinde gümüş fener ışığı.",
+            "en": "Sea-teal field bearing a silver lighthouse beacon."
+          },
+          "memberIds": []
         }
       ],
       "flagDesc": {
@@ -1653,8 +1893,8 @@
     {
       "id": "pilkkard-p",
       "name": {
-        "tr": "Pilkkard Eyaleti",
-        "en": "Province of Pilkkard"
+        "tr": "Pilkard (Pilkkard)",
+        "en": "Pilkard (Pilkkard)"
       },
       "theme": {
         "tr": "Fırtına · Okyanus · Antik Harabeler · Denizciler",
@@ -1663,6 +1903,31 @@
       "color": "#5A7A95",
       "mapId": "pilkkard",
       "houses": [
+        {
+          "id": "merathar",
+          "name": "Merathar",
+          "meaning": {
+            "tr": "Deniz Kılıcı (Mera + Athor)",
+            "en": "Sea-Sword (Mera + Athor)"
+          },
+          "desc": {
+            "tr": "Lunrye’nin başarısız kuşatmasına direnen hanenin torunları. Gümüş Yol güney girişindeki gümrüğü ve adanın yerel savunma filosunu yönetirler.",
+            "en": "Descendants of the defenders who repelled Lunrye’s siege. Govern Pilkard’s southern sea customs and local defense flotilla."
+          },
+          "origin": {
+            "tr": "Pilkard (Xoma)",
+            "en": "Pilkard (Xoma)"
+          },
+          "colors": [
+            "#2C3E50",
+            "#CBD5E1"
+          ],
+          "bannerDesc": {
+            "tr": "Fırtına laciverti zemin üzerinde sarp kayaya saplı gümüş kılıç.",
+            "en": "Storm-navy field with a silver sword driven into a sea cliff."
+          },
+          "memberIds": []
+        },
         {
           "id": "triala",
           "name": "Triala",
@@ -1772,8 +2037,8 @@
         }
       ],
       "flagDesc": {
-        "tr": "Belirtilmemiş",
-        "en": "Unspecified"
+        "tr": "Kayıtlı resmî sancak tasviri bulunmamaktadır (kuzey burnundaki Xoma kalesi donanma flaması kullanır).",
+        "en": "No formal provincial banner recorded (uses the naval pennant of Xoma fortress on the northern cape)."
       },
       "economy": {
         "tr": "Doğal savunma konumu, ticaret yolları, donanma üssü",
@@ -1927,9 +2192,227 @@
         "en": "Adamen to the west, Başsancak to the east, Solgar to the south, Galetsha to the northeast"
       },
       "cities": {
-        "tr": "Kralya, Ulara, Fesmag, Kutsal Kütüphane (Niron Nehri kıyısı), Vekra, Kragva, Cebra, Bamo, Zela, Hema, Liwanhel (kale), Pearit (kale), Yukmar, Garall (kale --- Gümüş Yol ağzında), Ürga (en kuzey)",
-        "en": "Kralya, Ulara, Fesmag, Holy Library (Niron River bank), Vekra, Kragva, Cebra, Bamo, Zela, Hema, Liwanhel (fortress), Pearit (fortress), Yukmar, Garall (fortress --- at the mouth of the Silver Way), Ürga (far north)"
+        "tr": "Ürga (en kuzey), Kralya, Ulara, Fesmag, Kragva, Cebra, Bamara, Zela, Hema, Büyük Kütüphane (Niron güneybatı yakası), Vekra, Liwanhel, Pearit, Yukmar, Garall (Niron ağzı), Lougat (kervan düğümü)",
+        "en": "Ürga (far north), Kralya, Ulara, Fesmag, Kragva, Cebra, Bamara, Zela, Hema, Great Library (southwest Niron bank), Vekra, Liwanhel, Pearit, Yukmar, Garall (Niron mouth), Lougat (caravan hub)"
       }
+    },
+    {
+      "id": "adamen-p",
+      "name": {
+        "tr": "Adamen (Cüce Eyaleti)",
+        "en": "Adamen (Dwarf Province)"
+      },
+      "theme": "steel",
+      "color": "#2E4B78",
+      "mapId": "adamen",
+      "flagDesc": {
+        "tr": "Lacivert gökyüzü, beyaz sıradağlar, altın güneş ve kızıl yakutlu çekiç.",
+        "en": "Navy sky, white peaks, golden sun, ruby-studded hammer."
+      },
+      "economy": {
+        "tr": "Altın, çelik döküm, taş işçiliği ve cüce silah zanaatı; Ojalo üzerinden deniz ticareti.",
+        "en": "Gold, steel smelting, stonework, dwarven arms craft, and maritime trade via Ojalo."
+      },
+      "neighbors": {
+        "tr": "Doğuda Z’ela, güneyde Solgar, batıda Gamhuyha Dev Denizi.",
+        "en": "East to Z’ela, south to Solgar, west to the Great Sea of Gamhuyha."
+      },
+      "cities": {
+        "tr": "Adamen (iç merkez), Ojalo (batı limanı), Fallar (liman kalesi), Fihka/Alevkent, Bamo, Razva, Olmai, Fallak",
+        "en": "Adamen (inland center), Ojalo (western port), Fallar (harbor keep), Fihka/Flamehold, Bamo, Razva, Olmai, Fallak"
+      },
+      "houses": [
+        {
+          "id": "saert",
+          "name": "Saert",
+          "meaning": {
+            "tr": "Örsün Sarsılmaz Valiliği",
+            "en": "Steadfast Governorship of the Anvil"
+          },
+          "desc": {
+            "tr": "Razva Paktı gereği cüce halkının seçtiği vali Gulwar Saert’in hanesi; Adamen’in maden ve çelik hukukunu temsil eder.",
+            "en": "House of elected Dwarf Governor Gulwar Saert under the Razva Pact; upholds Adamen’s mining and steel laws."
+          },
+          "origin": {
+            "tr": "Adamen",
+            "en": "Adamen"
+          },
+          "colors": [
+            "#1E3A5F",
+            "#D4A843"
+          ],
+          "bannerDesc": {
+            "tr": "Lacivert zeminde yakut gözlü altın çekiç.",
+            "en": "Navy field bearing a ruby-inlaid golden hammer."
+          },
+          "memberIds": [
+            "gulwar-saert"
+          ]
+        },
+        {
+          "id": "lithrez",
+          "name": "Lithrez",
+          "meaning": {
+            "tr": "Taş ve Ölümsüz Ocak",
+            "en": "Stone & Undying Forge"
+          },
+          "desc": {
+            "tr": "Irunlith ve Craeknor köklerine dayanan, Kragva madenlerini ve Ojalo çelik ihracatını yöneten cüce soylu hanesi.",
+            "en": "Dwarven noble house rooted in Irunlith and Craeknor, overseeing Kragva shafts and Ojalo steel exports."
+          },
+          "origin": {
+            "tr": "Adamen (Kragva)",
+            "en": "Adamen (Kragva)"
+          },
+          "colors": [
+            "#334155",
+            "#E2E8F0"
+          ],
+          "bannerDesc": {
+            "tr": "Bazalt gri zeminde çift başlı gümüş kazma.",
+            "en": "Basalt-gray field with a double-headed silver pickaxe."
+          },
+          "memberIds": []
+        },
+        {
+          "id": "rongema",
+          "name": "Rongema",
+          "meaning": {
+            "tr": "Demir Toprak",
+            "en": "Iron Earth"
+          },
+          "desc": {
+            "tr": "Adamen’in 4.000 kişilik taş savaşçısı birliğini eğiten kadim cüce muhafız hanesi.",
+            "en": "Ancient dwarven warden house training Adamen’s 4,000 stone-warriors."
+          },
+          "origin": {
+            "tr": "Adamen (Razva)",
+            "en": "Adamen (Razva)"
+          },
+          "colors": [
+            "#475569",
+            "#B91C1C"
+          ],
+          "bannerDesc": {
+            "tr": "Çelik zeminde yakut kalkanlı demir kule.",
+            "en": "Steel field bearing a ruby-shielded iron tower."
+          },
+          "memberIds": []
+        }
+      ]
+    },
+    {
+      "id": "mabed-p",
+      "name": {
+        "tr": "Mabed (The Sanctuary)",
+        "en": "Sanctuary (The Mabed)"
+      },
+      "theme": "sacred",
+      "color": "#8A1A55",
+      "mapId": "sanctuary",
+      "flagDesc": {
+        "tr": "Bordo-mor zemin üzerinde Denge Konseyi’nin altın terazisi ve ikili güneş-ay mührü.",
+        "en": "Plum-crimson field with the golden scales and sun-moon seal of the Council."
+      },
+      "economy": {
+        "tr": "Hac mevsimi gelirleri, adaklar ve vakıf mülkleri; Evkaf Vezirliği denetimine tabidir.",
+        "en": "Pilgrimage economy, votive offerings, and temple endowments overseen by the Ministry of Endowments."
+      },
+      "neighbors": {
+        "tr": "Kuzeyde Seltanya, doğuda Selya, batıda Gamhuyha. Sarp dağ geçitleri kışın kapanır.",
+        "en": "North to Seltanya, east to Selya, west to Gamhuyha. Mountain gates seal in winter."
+      },
+      "cities": {
+        "tr": "Ulu Mabed (batı denize nazır dinî başkent), Güney Kapısı (kale), Khor Mmar, Shebet (kale), Qomar, Sabiryar",
+        "en": "Great Temple (coastal sacred capital), South Gate (keep), Khor Mmar, Shebet (keep), Qomar, Sabiryar"
+      },
+      "houses": [
+        {
+          "id": "ulu-mabed-tarikati",
+          "name": "Ulu Mabed Rahipliği",
+          "meaning": {
+            "tr": "Denge Konseyi’nin Resmî Rahipliği",
+            "en": "Official Priesthood of the Council"
+          },
+          "desc": {
+            "tr": "Ulu Mabed ve Arava Centruion Tapınağı’nda görevli İki Yüce Rahip makamı ve 2.000 Tapınak Muhafızı düzenini temsil eder.",
+            "en": "Represents the Dual High Priesthood at the Great Temple and Centruion Temple, plus the 2,000 Temple Guard."
+          },
+          "origin": {
+            "tr": "Mabed (Ulu Mabed)",
+            "en": "Sanctuary (Great Temple)"
+          },
+          "colors": [
+            "#581C3C",
+            "#EAB308"
+          ],
+          "bannerDesc": {
+            "tr": "Erguvan zemin üzerinde altın güneş terazisi.",
+            "en": "Tyrian plum field with golden scales of balance."
+          },
+          "memberIds": [
+            "irin-onneva",
+            "ertler-serbam",
+            "serme-onneva"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seltanya-p",
+      "name": {
+        "tr": "Seltanya (Seltania)",
+        "en": "Seltanya (Seltania)"
+      },
+      "theme": "forest",
+      "color": "#158A8A",
+      "mapId": "seltania",
+      "flagDesc": {
+        "tr": "Dikey yeşil-krem zeminde kabartma altın koç.",
+        "en": "Vertically divided green-and-cream field bearing an embossed gold ram."
+      },
+      "economy": {
+        "tr": "İmparatorluk donanmasının ana tersaneleri, kadim orman kerestesi ve yüksek tersane vergisi.",
+        "en": "Primary western shipyards of the Imperial Navy, ancient timber, and doubled shipyard tax."
+      },
+      "neighbors": {
+        "tr": "Doğuda Solgar ve Z’ela, güneyde Mabed ve Selya, batıda Gamhuyha okyanusu.",
+        "en": "East to Solgar and Z’ela, south to Sanctuary and Selya, west to the Gamhuyha ocean."
+      },
+      "cities": {
+        "tr": "Seltanya (yüksek kayalıkta hisar), Jilan/İlan, Sado, Gado, Aleksanya, Mabed Kapısı",
+        "en": "Seltanya (cliffside citadel), Jilan/İlan, Sado, Gado, Aleksanya, Sanctuary Gate"
+      },
+      "houses": [
+        {
+          "id": "haldeth",
+          "name": "Haldeth",
+          "meaning": {
+            "tr": "Kadim Yarımada Ocağı",
+            "en": "Ancient Peninsula Hearth"
+          },
+          "desc": {
+            "tr": "Jilan çevresinde köklü yerel Seltan soylu hanesi; İmparatoriçe Meryen Stallhart bu hanenin kızıdır.",
+            "en": "Deep-rooted local Seltan noble house around Jilan; Empress Meryen Stallhart is a daughter of House Haldeth."
+          },
+          "origin": {
+            "tr": "Seltanya (Jilan)",
+            "en": "Seltanya (Jilan)"
+          },
+          "colors": [
+            "#14532D",
+            "#F5E6C8"
+          ],
+          "bannerDesc": {
+            "tr": "Orman yeşili ve krem zeminde altın koç boynuzu.",
+            "en": "Forest green and cream field with a golden ram horn."
+          },
+          "memberIds": [
+            "orrin-haldeth",
+            "meryen"
+          ]
+        }
+      ]
     }
   ]
 }

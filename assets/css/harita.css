@@ -1277,3 +1277,150 @@ html.mp-fixed.mp-info-open .sw-fab { right: calc(min(22rem, 100vw) + .8rem); }
 .map-overlay.lbl-on .mo-label,
 .map-overlay.lbl-on .mo-river-label { display: inline; }
 .mo-point:hover .mo-label { display: inline; }
+
+/* ── LIGHT MODE HARMONİZASYONU (Sıcak Parşömen + Koyu Bakır/Kan) ── */
+html[data-theme="light"] .map-popover {
+  background: rgba(251, 245, 230, .97);
+  border-color: var(--gold-line);
+  box-shadow: var(--shadow-elevated);
+  color: var(--parchl);
+}
+html[data-theme="light"] .pop-title { color: var(--parchl); }
+html[data-theme="light"] .pop-desc { color: var(--parch); }
+html[data-theme="light"] .pop-prov { color: var(--gold-ink); }
+html[data-theme="light"] .pop-close { color: var(--parchd); }
+html[data-theme="light"] .pop-close:hover { color: var(--gold); }
+
+html[data-theme="light"] .pop-wiki-btn {
+  background: linear-gradient(135deg, #8a5a1e, #6b4415);
+  border-color: var(--goldb);
+  color: var(--on-accent);
+  box-shadow: 0 2px 8px rgba(74, 52, 24, .22);
+}
+html[data-theme="light"] .pop-wiki-btn:hover {
+  background: linear-gradient(135deg, #6b4415, #52320e);
+  border-color: var(--gold-ink);
+  box-shadow: 0 4px 14px rgba(138, 90, 30, .28);
+}
+html[data-theme="light"] .pop-detail-btn {
+  color: var(--parchl);
+  background: var(--deep);
+  border-color: var(--border);
+}
+html[data-theme="light"] .pop-detail-btn:hover {
+  color: var(--gold-ink);
+  border-color: var(--gold-line);
+  background: var(--tint-copper);
+}
+html[data-theme="light"] .ip-wiki-btn {
+  background: linear-gradient(135deg, #8a5a1e, #6b4415) !important;
+  border-color: var(--goldb) !important;
+  color: var(--on-accent) !important;
+  box-shadow: 0 2px 8px rgba(74, 52, 24, .2);
+}
+html[data-theme="light"] .ip-wiki-btn:hover {
+  background: linear-gradient(135deg, #6b4415, #52320e) !important;
+  border-color: var(--gold-ink) !important;
+}
+html[data-theme="light"] .ip-prov-badge { color: var(--gold-ink); }
+
+html[data-theme="light"] .map-vignette {
+  background: radial-gradient(ellipse at 50% 50%, transparent 52%, rgba(120, 92, 48, 0.22) 78%, rgba(74, 54, 24, 0.56) 100%);
+  box-shadow: inset 0 0 84px rgba(74, 54, 24, 0.42);
+}
+
+html[data-theme="light"] .map-search-box {
+  background: rgba(251, 245, 230, .96);
+  border-color: var(--borderl);
+  box-shadow: var(--shadow-elevated);
+}
+html[data-theme="light"] .map-search-box:focus-within {
+  border-color: var(--gold);
+  box-shadow: var(--shadow-elevated), 0 0 0 3px var(--tint-copper);
+}
+html[data-theme="light"] .map-search-icon { color: var(--gold); }
+html[data-theme="light"] .map-search-input { color: var(--parchl); }
+html[data-theme="light"] .map-search-input::placeholder { color: var(--parchd); }
+html[data-theme="light"] .map-search-clear { color: var(--parchd); }
+html[data-theme="light"] .map-search-clear:hover { color: var(--parchl); }
+html[data-theme="light"] .map-search-results {
+  background: rgba(251, 245, 230, .98);
+  border-color: var(--borderl);
+  box-shadow: var(--shadow-elevated);
+}
+html[data-theme="light"] .map-search-item { color: var(--parchl); }
+html[data-theme="light"] .map-search-item:hover,
+html[data-theme="light"] .map-search-item.is-selected {
+  background: var(--tint-copper-md);
+  color: var(--gold-ink);
+}
+html[data-theme="light"] .search-item-type {
+  color: var(--gold-ink);
+  background: var(--tint-copper);
+  border: 1px solid var(--border);
+}
+html[data-theme="light"] .search-empty-text { color: var(--parchd); }
+
+html[data-theme="light"] .map-compass {
+  filter: drop-shadow(0 3px 8px rgba(74, 52, 24, 0.32));
+}
+html[data-theme="light"] .cp-ring-out {
+  fill: rgba(251, 245, 230, 0.94);
+  stroke: var(--gold);
+}
+html[data-theme="light"] .cp-ring-in { stroke: rgba(138, 90, 30, 0.45); }
+html[data-theme="light"] .cp-point-n { fill: var(--blood); stroke: var(--bloodb); }
+html[data-theme="light"] .cp-point-n-shade { fill: var(--bloodb); }
+html[data-theme="light"] .cp-point-s,
+html[data-theme="light"] .cp-point-e,
+html[data-theme="light"] .cp-point-w { fill: var(--gold); stroke: var(--goldb); }
+html[data-theme="light"] .cp-point-s-shade,
+html[data-theme="light"] .cp-point-e-shade,
+html[data-theme="light"] .cp-point-w-shade { fill: var(--goldb); }
+html[data-theme="light"] .cp-center { fill: var(--gold); stroke: var(--parchl); }
+html[data-theme="light"] .cp-center-core { fill: var(--surface); }
+html[data-theme="light"] .cp-label { fill: var(--gold-ink); }
+html[data-theme="light"] .cp-label-n { fill: var(--bloodb); }
+
+html[data-theme="light"] .map-scale-box {
+  background: rgba(251, 245, 230, 0.95);
+  border-color: var(--borderl);
+  box-shadow: var(--shadow-soft);
+}
+html[data-theme="light"] .map-scale-bar {
+  background: var(--gold);
+  box-shadow: none;
+}
+html[data-theme="light"] .scale-tick { background: var(--gold-ink); }
+html[data-theme="light"] .scale-val { color: var(--gold-ink); }
+html[data-theme="light"] .scale-sub { color: var(--parchd); }
+
+html[data-theme="light"] .ruler-hud {
+  background: rgba(251, 245, 230, .97);
+  border-color: var(--gold);
+  box-shadow: var(--shadow-elevated);
+}
+html[data-theme="light"] .ruler-hud-title { color: var(--gold-ink); }
+html[data-theme="light"] .ruler-dist { color: var(--parchl); }
+html[data-theme="light"] .ruler-times { color: var(--parchd); }
+html[data-theme="light"] .ruler-btn {
+  background: var(--deep);
+  border-color: var(--border);
+  color: var(--parchl);
+}
+html[data-theme="light"] .ruler-btn:hover {
+  background: var(--tint-copper-md);
+  border-color: var(--gold);
+  color: var(--gold-ink);
+}
+html[data-theme="light"] .ruler-tag-bg {
+  fill: rgba(251, 245, 230, 0.96);
+  stroke: var(--gold);
+}
+html[data-theme="light"] .ruler-tag-text { fill: var(--gold-ink); }
+html[data-theme="light"] .ruler-pin-circle {
+  fill: var(--surface);
+  stroke: var(--goldb);
+}
+html[data-theme="light"] .ruler-pin-text { fill: var(--parchl); }
+

@@ -17,7 +17,6 @@
 <meta name="twitter:title" content="Hane Detayı &amp; Arması · Feodal Hanedanlar | The Stallhart Saga">
 <meta name="twitter:description" content="Stallhart Destanı hanedan rehberi: Tarihçe, sancak arması, hane üyeleri, bağlı eyaletler ve askeri garnizon. RPG evren tasarımları ve Türkçe dark fantasy.">
 <meta name="twitter:image" content="assets/images/logo-stallhart.png">
-<!-- Favicon / Sekme Logosu -->
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
@@ -30,6 +29,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Modern+Antiqua&amp;family=IM+Fell+English:ital@0;1&amp;family=Merriweather:ital,wght@0,400;0,700;1,400&amp;display=swap">
 <link rel="stylesheet" href="assets/css/styles.css?v=3.2">
+<link rel="stylesheet" href="assets/css/wiki-article.css?v=1.0">
+<link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -40,296 +41,152 @@
 </script>
 <style>
 body{background:var(--bg)}
-.wiki-layout{max-width:1100px;margin:0 auto;padding:6rem 2rem 4rem;display:grid;grid-template-columns:1fr 300px;gap:2.5rem;align-items:start}
-@media(max-width:800px){.wiki-layout{grid-template-columns:1fr;padding:5rem 1.25rem 3rem}}
-@media(max-width:480px){.wiki-layout{padding:4.5rem .85rem 2.5rem}.cc-grid, .house-history-grid, .house-vassals-grid, .house-holdings-grid{grid-template-columns:1fr !important;}}
 
-.breadcrumb{display:flex;align-items:center;gap:.5rem;font-size:.78rem;color:var(--parchd);margin-bottom:1.5rem;font-family:var(--font-display);font-style:italic;flex-wrap:wrap}
-.breadcrumb a{color:var(--goldd);text-decoration:none;transition:color .15s}
-.breadcrumb a:hover{color:var(--gold)}
-.breadcrumb span{color:var(--border)}
-
-.art-eyebrow{font-family:var(--font-display);font-style:italic;font-size:.7rem;letter-spacing:.15em;color:var(--goldd);margin-bottom:.4rem;text-transform:uppercase}
-.art-title{font-family:var(--font-display);font-size:clamp(1.8rem,3vw,2.6rem);color:var(--parchl);line-height:1.15;margin-bottom:.25rem}
-.art-subtitle{font-size:.9rem;color:var(--gold);font-style:italic;margin-bottom:.85rem}
-.art-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:1.25rem}
-.art-tag{font-family:var(--font-display);font-size:.68rem;padding:.18rem .55rem;border:1px solid var(--border);color:var(--parchd);font-style:italic;text-decoration:none;transition:.15s}
-.art-tag:hover{border-color:var(--gold-line);color:var(--parchl)}
-.art-tag.major{border-color:var(--gold-line);color:var(--goldd)}
-
-.toc{background:var(--surface);border:1px solid var(--border);padding:.9rem 1.1rem;margin-bottom:1.5rem}
-.toc-title{font-family:var(--font-display);font-size:.75rem;color:var(--goldd);margin-bottom:.5rem;font-style:italic;letter-spacing:.06em}
-.toc-list{list-style:none;display:flex;flex-direction:column;gap:.25rem}
-.toc-list a{font-family:var(--font-display);font-size:.78rem;color:var(--goldd);text-decoration:none;transition:color .15s}
-.toc-list a:hover{color:var(--gold)}
-
-.art-h2{font-family:var(--font-display);font-size:1.3rem;color:var(--parchl);margin:2.5rem 0 .8rem;padding-top:.5rem;border-top:1px solid var(--border);scroll-margin-top:70px}
-.art-h2:first-of-type{border-top:none;margin-top:0}
-.art-p{font-size:.94rem;line-height:1.9;color:var(--parch);margin-bottom:1rem}
-
-/* Hane amblemi (Gotik Şövalye Kalkanı) */
 .sigil{
-  width:140px;height:165px;margin:0 auto 1.25rem;position:relative;
+  width:132px;height:156px;margin:0 auto .85rem;position:relative;
   clip-path:polygon(0% 0%, 100% 0%, 100% 55%, 96% 68%, 86% 80%, 70% 91%, 50% 100%, 30% 91%, 14% 80%, 4% 68%, 0% 55%);
   display:flex;align-items:center;justify-content:center;text-align:center;
   background:linear-gradient(180deg, rgba(32,24,14,.92) 0%, rgba(12,8,4,.96) 100%);
   border:2px solid var(--house-accent,var(--gold-line));
-  filter:drop-shadow(0 4px 12px rgba(0,0,0,.6)) drop-shadow(0 0 1px rgba(196,150,42,.45));
-  transition:transform .35s ease, filter .35s ease;
+  filter:drop-shadow(0 4px 12px rgba(0,0,0,.5));
+  transition:transform .3s ease;
 }
-.sigil:hover{
-  transform:translateY(-2px) scale(1.02);
-  filter:drop-shadow(0 6px 18px rgba(0,0,0,.7)) drop-shadow(0 0 10px var(--house-accent,var(--gold))) drop-shadow(0 0 22px rgba(196,150,42,.35));
-}
-.sigil-inner{padding:1rem;font-family:var(--font-display);font-size:.8rem;color:var(--parchl);line-height:1.4}
+.sigil:hover{transform:translateY(-2px) scale(1.02)}
+.sigil-inner{padding:.85rem;font-family:var(--font-display);font-size:.78rem;color:var(--parchl);line-height:1.4}
 
-.color-swatches{display:flex;gap:.5rem;margin:.75rem 0 1.5rem}
-.swatch{width:32px;height:32px;border:1px solid var(--border);flex-shrink:0}
+.color-swatches{display:flex;gap:.5rem;margin:.6rem 0 1.25rem;align-items:center}
+.swatch{width:28px;height:28px;border:1px solid var(--border);flex-shrink:0}
 
-/* Sağ panel */
-.hib{background:var(--surface);border:1px solid var(--border);overflow:hidden;position:sticky;top:70px}
-.hib-head{padding:1.5rem 1.25rem;text-align:center;border-bottom:1px solid var(--border);background:var(--deep)}
-.hib-tier{font-family:var(--font-display);font-style:italic;font-size:.72rem;color:var(--house-accent,var(--goldd));letter-spacing:.06em}
-.hib-rows{padding:1rem 1.25rem}
-.hib-row{display:flex;justify-content:space-between;gap:.75rem;padding:.55rem 0;border-bottom:1px solid rgba(58,47,36,.35);font-size:.82rem}
-.hib-row:last-child{border-bottom:none}
-.hib-k{color:var(--parchd);font-style:italic}
-.hib-v{color:var(--parch);text-align:right}
-.hib-v a{color:var(--goldd);text-decoration:none}
-.hib-v a:hover{color:var(--gold)}
-
-/* ── KİLİT FİGÜRLER .cc GRID YAPISI ────────────────── */
 .cc-grid{
   display:grid;
-  grid-template-columns:repeat(auto-fill, minmax(260px, 1fr));
-  gap:1.25rem;
-  margin-top:1rem;
+  grid-template-columns:repeat(auto-fill, minmax(245px, 1fr));
+  gap:1rem;
+  margin-top:.75rem;
 }
 .cc-grid .cc{
   margin:0;
   text-decoration:none;
-  padding:1.35rem;
-  transition:all .2s ease;
+  padding:1.15rem;
+  transition:border-color .18s ease, transform .18s ease;
 }
 .cc-grid .cc:hover{
   transform:translateY(-2px);
-  border-color:var(--house-accent,var(--gold));
-  box-shadow:0 8px 20px rgba(0,0,0,.4);
+  border-color:var(--house-accent,var(--gold-line));
 }
 
-/* ── TARİHÇE & KRONİKLER GRID YAPISI ───────────────── */
 .house-history-grid{
   display:grid;
-  grid-template-columns:repeat(auto-fill, minmax(280px, 1fr));
-  gap:1.25rem;
-  margin-top:1rem;
+  grid-template-columns:repeat(auto-fill, minmax(265px, 1fr));
+  gap:1rem;
+  margin-top:.75rem;
 }
 .house-history-card{
-  background:var(--card);
+  background:var(--surface);
   border:1px solid var(--border);
-  border-radius:4px;
-  padding:1.25rem;
+  padding:1.1rem;
   display:flex;
   flex-direction:column;
   justify-content:space-between;
-  transition:all .2s ease;
-  position:relative;
+  transition:border-color .18s ease, transform .18s ease;
 }
 .house-history-card:hover{
   border-color:var(--house-accent,var(--gold-line));
   transform:translateY(-2px);
-  box-shadow:0 8px 20px rgba(0,0,0,.35);
 }
-.hh-head{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:.5rem;
-  margin-bottom:.45rem;
-}
-.hh-ks{
-  font-family:var(--font-display);
-  font-size:.88rem;
-  color:var(--gold);
-  font-weight:bold;
-}
-.hh-type{
-  font-family:var(--font-display);
-  font-size:.68rem;
-  padding:.15rem .45rem;
-  border:1px solid var(--border);
-  border-radius:3px;
-  color:var(--parchd);
-}
-.hh-title{
-  font-family:var(--font-display);
-  font-size:1.05rem;
-  color:var(--parchl);
-  margin-bottom:.25rem;
-  line-height:1.25;
-}
-.hh-ruler{
-  font-size:.76rem;
-  color:var(--goldd);
-  font-style:italic;
-  margin-bottom:.5rem;
-}
-.hh-desc{
-  font-size:.84rem;
-  line-height:1.65;
-  color:var(--parch);
-  margin-bottom:.85rem;
-}
-.hh-link{
-  font-family:var(--font-display);
-  font-size:.75rem;
-  color:var(--gold);
-  text-decoration:none;
-  display:inline-flex;
-  align-items:center;
-  gap:.3rem;
-  transition:color .15s ease;
-  margin-top:auto;
-}
-.hh-link:hover{
-  color:var(--goldb);
-}
+.hh-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.4rem}
+.hh-ks{font-family:var(--font-display);font-size:.86rem;color:var(--gold-ink);font-weight:700;font-variant-numeric:tabular-nums}
+.hh-type{font-family:var(--font-display);font-size:.68rem;color:var(--parchd);font-style:italic}
+.hh-title{font-family:var(--font-display);font-size:1rem;color:var(--parchl);margin-bottom:.25rem;line-height:1.25}
+.hh-ruler{font-size:.76rem;color:var(--gold-ink);font-style:italic;margin-bottom:.45rem}
+.hh-desc{font-size:.83rem;line-height:1.6;color:var(--parch);margin-bottom:.75rem}
+.hh-link{font-family:var(--font-display);font-size:.76rem;color:var(--gold-ink);text-decoration:none;display:inline-flex;align-items:center;gap:.3rem;margin-top:auto}
+.hh-link:hover{color:var(--parchl);text-decoration:underline}
 
-/* ── İLGİLİ BÖLÜMLER GRID YAPISI ───────────────────── */
 .house-chapters-grid{
   display:grid;
-  grid-template-columns:repeat(auto-fill, minmax(280px, 1fr));
-  gap:1.25rem;
-  margin-top:1rem;
+  grid-template-columns:repeat(auto-fill, minmax(265px, 1fr));
+  gap:1rem;
+  margin-top:.75rem;
 }
 .house-chapter-card{
-  background:var(--card);
+  background:var(--surface);
   border:1px solid var(--border);
-  border-radius:4px;
-  padding:1.25rem;
+  padding:1.1rem;
   display:flex;
   flex-direction:column;
   justify-content:space-between;
   text-decoration:none;
-  transition:all .2s ease;
+  transition:border-color .18s ease, transform .18s ease;
 }
 .house-chapter-card:hover{
-  border-color:var(--house-accent,var(--gold));
+  border-color:var(--house-accent,var(--gold-line));
   transform:translateY(-2px);
-  box-shadow:0 8px 22px rgba(0,0,0,.4);
 }
-.hch-head{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:.5rem;
-  margin-bottom:.4rem;
-}
-.hch-num{
-  font-family:var(--font-display);
-  font-size:.78rem;
-  color:var(--goldb);
-  letter-spacing:.05em;
-}
-.hch-ks{
-  font-size:.72rem;
-  color:var(--parchd);
-  font-style:italic;
-}
-.hch-title{
-  font-family:var(--font-display);
-  font-size:1.15rem;
-  color:var(--parchl);
-  margin-bottom:.35rem;
-}
-.hch-pov{
-  font-size:.78rem;
-  color:var(--goldd);
-  margin-bottom:.5rem;
-  font-style:italic;
-}
-.hch-synopsis{
-  font-size:.82rem;
-  line-height:1.6;
-  color:var(--parchd);
-  margin-bottom:.85rem;
-}
-.hch-cta{
-  font-family:var(--font-display);
-  font-size:.76rem;
-  color:var(--gold);
-  display:inline-flex;
-  align-items:center;
-  gap:.3rem;
-  margin-top:auto;
-}
-.house-chapter-card:hover .hch-cta{
-  color:var(--goldb);
-}
+.hch-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.35rem}
+.hch-num{font-family:var(--font-display);font-size:.78rem;color:var(--gold-ink);letter-spacing:.04em}
+.hch-ks{font-size:.72rem;color:var(--parchd);font-style:italic;font-variant-numeric:tabular-nums}
+.hch-title{font-family:var(--font-display);font-size:1.06rem;color:var(--parchl);margin-bottom:.3rem}
+.hch-pov{font-size:.76rem;color:var(--gold-ink);margin-bottom:.45rem;font-style:italic}
+.hch-synopsis{font-size:.82rem;line-height:1.58;color:var(--parchd);margin-bottom:.75rem}
+.hch-cta{font-family:var(--font-display);font-size:.76rem;color:var(--gold-ink);display:inline-flex;align-items:center;gap:.3rem;margin-top:auto}
 
-/* ── EVREN ANSİKLOPEDİSİ KÖPRÜLERİ ─────────────────── */
 .house-lore-links{
   display:grid;
-  grid-template-columns:repeat(auto-fill, minmax(240px, 1fr));
-  gap:1rem;
-  margin-top:1rem;
+  grid-template-columns:repeat(auto-fill, minmax(230px, 1fr));
+  gap:.85rem;
+  margin-top:.75rem;
 }
 .house-lore-link-card{
   background:var(--surface);
   border:1px solid var(--border);
-  padding:1rem 1.15rem;
-  border-radius:4px;
+  padding:.9rem 1.05rem;
   text-decoration:none;
   display:flex;
   align-items:center;
-  gap:.75rem;
-  transition:all .2s ease;
+  gap:.7rem;
+  transition:border-color .18s ease, transform .18s ease;
 }
-.house-lore-link-card:hover{
-  border-color:var(--gold-line);
-  background:rgba(184,115,51,.08);
-  transform:translateY(-2px);
-}
-.hl-icon{font-size:1.3rem;flex-shrink:0}
+.house-lore-link-card:hover{border-color:var(--gold-line);transform:translateY(-2px)}
+.hl-icon{font-size:1.25rem;flex-shrink:0}
 .hl-title{font-family:var(--font-display);font-size:.88rem;color:var(--parchl);line-height:1.2}
-.hl-sub{font-size:.74rem;color:var(--parchd);font-style:italic;margin-top:.15rem}
+.hl-sub{font-size:.74rem;color:var(--parchd);font-style:italic;margin-top:.12rem}
 
-.not-found{padding:4rem 1rem;text-align:center}
+.not-found{padding:4.5rem 1.5rem;text-align:center}
 .not-found h2{font-family:var(--font-display);font-size:1.6rem;color:var(--parchl);margin-bottom:.75rem}
-.not-found a{color:var(--goldd);text-decoration:none;font-family:var(--font-display);font-style:italic}
+.not-found a{color:var(--gold-ink);text-decoration:none;font-family:var(--font-display);font-style:italic}
 
-.skel{background:linear-gradient(90deg,var(--surface) 25%,var(--deep) 50%,var(--surface) 75%);background-size:200% 100%;animation:skelShine 1.4s ease-in-out infinite}
-@keyframes skelShine{0%{background-position:200% 0}100%{background-position:-200% 0}}
-.skel-line{height:14px;border-radius:2px;margin-bottom:.6rem}
+html[data-theme="light"] .sigil{
+  background:linear-gradient(180deg, var(--card-grad-a) 0%, var(--card-grad-b) 100%);
+  filter:drop-shadow(0 4px 10px rgba(70,50,25,.16));
+}
 </style>
 <script src="assets/js/router.js?v=3.2"></script>
-<link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
 <script src="assets/js/icons.js?v=1.0" defer></script>
 </head>
 <body>
 
-<div class="wiki-layout" id="wiki-root">
-  <div id="content-main">
-    <div class="skel skel-line" style="width:40%"></div>
-    <div class="skel skel-line" style="width:70%;height:32px;margin-bottom:1rem"></div>
-    <div class="skel skel-line" style="width:100%"></div>
-    <div class="skel skel-line" style="width:95%"></div>
-    <div class="skel skel-line" style="width:88%"></div>
-  </div>
-  <div id="content-side">
-    <div class="skel" style="height:280px"></div>
+<div id="wiki-root" class="wp-page">
+  <div id="content">
+    <div style="color:var(--parchd);font-style:italic;padding:2rem 0">Yükleniyor…</div>
   </div>
 </div>
 
+<section class="wp-divan-wrap">
+  <div id="divan-mount"></div>
+</section>
+
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.3"></script>
 <script src="assets/js/community.js?v=3.2"></script>
+<script src="assets/js/wiki-article.js?v=1.0"></script>
 <script>
 'use strict';
-const { Lang, loadData, initWiki, esc } = Wiki;
+const { Lang, loadData, initWiki, Bookmarks, esc } = Wiki;
+const WP = window.SWWikiArticle;
 
 let allHouses = {};   // id -> {house, province}
+let allProvinces = [];
 let allChars  = {};
 let loreEvents= [];
 let allChapters = [];
@@ -360,7 +217,8 @@ async function init() {
       loadData('chapters.json').catch(() => ({ chapters: [] }))
     ]);
 
-    (housesData?.provinces || []).forEach(prov => {
+    allProvinces = housesData?.provinces || [];
+    allProvinces.forEach(prov => {
       (prov.houses || []).forEach(h => { allHouses[h.id] = { house: h, province: prov }; });
     });
     (charsData?.characters || []).forEach(c => { allChars[c.id] = c; });
@@ -370,9 +228,7 @@ async function init() {
     render();
   } catch (err) {
     console.error('Hane verisi yüklenemedi:', err);
-    Wiki.renderError('content-main', err);
-    const side = document.getElementById('content-side');
-    if (side) side.innerHTML = '';
+    Wiki.renderError('content', err);
   }
 }
 
@@ -380,23 +236,22 @@ function render() {
   const l = Lang.get(), t = o => Lang.t(o);
   const id = getHouseId();
   const entry = allHouses[id];
+  const container = document.getElementById('content');
 
   if (!id || !entry) {
-    document.getElementById('content-main').innerHTML = `
+    container.innerHTML = `
       <div class="not-found">
         <h2>${l === 'tr' ? 'Hane Bulunamadı' : 'House Not Found'}</h2>
         <p style="color:var(--parchd);font-style:italic">${l === 'tr' ? 'Aradığın hane mevcut değil.' : 'The house you are looking for does not exist.'}</p>
         <br><a href="haneler.html">← ${l === 'tr' ? 'Tüm Haneler' : 'All Houses'}</a>
       </div>`;
-    document.getElementById('content-side').innerHTML = '';
     document.title = '404 · Stallhart Wiki';
+    if (Wiki.Community) Wiki.Community.unmountComments('divan-mount');
     return;
   }
 
   const h = entry.house, prov = entry.province;
-  document.title = `${h.name} · Stallhart Wiki`;
-  document.documentElement.lang = l;
-
+  const provName = t(prov.name);
   const accent = (h.colors && h.colors[1]) || (h.colors && h.colors[0]) || '#b87333';
   const wrap = document.getElementById('wiki-root');
   if (wrap) wrap.style.setProperty('--house-accent', accent);
@@ -407,7 +262,6 @@ function render() {
   (h.memberIds || []).forEach(mid => {
     if (allChars[mid]) members.push(allChars[mid]);
   });
-  // Grup veya hane adı eşleşen diğer karakterleri de ekle
   Object.values(allChars).forEach(c => {
     if (memberIdSet.has(c.id)) return;
     const hNameMatch = c.house && (t(c.house).toLowerCase().includes(h.name.toLowerCase()));
@@ -420,22 +274,25 @@ function render() {
 
   const bannerSrc = Wiki.safeImg(h.banner);
   const motto = t(h.motto) || (h.motto && typeof h.motto === 'object' ? (h.motto.tr || h.motto.en || '') : '');
+  const tierText = (TIER_LABEL[h.tier] || TIER_LABEL.minor)[l];
+  const houseDisplayTitle = l === 'tr' ? `${h.name} Hanesi` : `House ${h.name}`;
 
-  /* Sayfa Üstveri Senkronizasyonu (Page Metadata Sync) */
-  const houseTitle = `${h.name} ${l === 'tr' ? 'Hanesi' : 'House'} · Stallhart Wiki`;
-  document.title = houseTitle;
+  /* Meta senkronizasyonu */
+  const pageTitle = `${houseDisplayTitle} · Stallhart Wiki`;
+  document.title = pageTitle;
+  document.documentElement.lang = l;
   const houseDesc = motto
-    ? `${h.name} ${l === 'tr' ? 'Hanesi' : 'House'} — “${motto}”. ${t(h.meaning) || t(h.origin) || t(h.desc) || ''}`.trim()
-    : `${h.name} ${l === 'tr' ? 'Hanesi' : 'House'}. ${t(h.meaning) || t(h.origin) || t(h.desc) || ''}`.trim();
+    ? `${houseDisplayTitle} — “${motto}”. ${t(h.meaning) || t(h.origin) || t(h.desc) || ''}`.trim()
+    : `${houseDisplayTitle}. ${t(h.meaning) || t(h.origin) || t(h.desc) || ''}`.trim();
 
   const metaDesc = document.querySelector('meta[name="description"]');
   if (metaDesc) metaDesc.setAttribute('content', houseDesc);
   const ogTitle = document.querySelector('meta[property="og:title"]');
-  if (ogTitle) ogTitle.setAttribute('content', houseTitle);
+  if (ogTitle) ogTitle.setAttribute('content', pageTitle);
   const ogDesc = document.querySelector('meta[property="og:description"]');
   if (ogDesc) ogDesc.setAttribute('content', houseDesc);
   const twTitle = document.querySelector('meta[name="twitter:title"]');
-  if (twTitle) twTitle.setAttribute('content', houseTitle);
+  if (twTitle) twTitle.setAttribute('content', pageTitle);
   const twDesc = document.querySelector('meta[name="twitter:description"]');
   if (twDesc) twDesc.setAttribute('content', houseDesc);
 
@@ -449,7 +306,6 @@ function render() {
 
     if (r.includes(hLow) || nameTr.includes(hLow) || descTr.includes(hLow)) return true;
     if (hIdLow === 'stallhart' && (e.type === 'ruler' || r.includes('stallhart'))) return true;
-    // Hane üyelerinden biri geçiyorsa
     return members.some(m => {
       const mName = t(m.name).toLowerCase();
       return mName.length > 3 && (nameTr.includes(mName) || descTr.includes(mName) || r.includes(mName));
@@ -475,80 +331,160 @@ function render() {
   });
 
   const typeLabels = {
-    ruler:    l === 'tr' ? '👑 Hükümdar'  : '👑 Ruler',
-    war:      l === 'tr' ? '⚔️ Savaş'     : '⚔️ War',
-    crisis:   l === 'tr' ? '🔥 Kriz'      : '🔥 Crisis',
-    religious:l === 'tr' ? '⚖️ Dinî Olay' : '⚖️ Religious'
+    ruler:     l === 'tr' ? 'Hükümdar' : 'Ruler',
+    war:       l === 'tr' ? 'Savaş' : 'War',
+    crisis:    l === 'tr' ? 'Kriz' : 'Crisis',
+    religious: l === 'tr' ? 'Dinî Olay' : 'Religious'
   };
 
+  /* Dipnotlar */
+  const refs = WP.createRefManager();
+  const provHref = SWRoute.href('eyalet', prov.id || yerSlug(provName));
+  const rProv = refs.add(
+    l === 'tr' ? `Eyalet Coğrafya Kaydı: ${provName}` : `Provincial Geography Registry: ${provName}`,
+    provHref
+  );
+  const rChron = houseEvents.length
+    ? refs.add(
+        l === 'tr' ? `Divan Kronikleri — ${houseDisplayTitle} kayıtları (${houseEvents.length} hadise)` : `Divan Chronicles — ${houseDisplayTitle} (${houseEvents.length} records)`,
+        'lore.html#/evren/tarih'
+      )
+    : '';
+  const rBook = relatedChapters.length
+    ? refs.add(
+        l === 'tr' ? `Edebi Arşiv: ${relatedChapters.slice(0, 3).map(ch => t(ch.title)).join(', ')}` : `Literary Archive: ${relatedChapters.slice(0, 3).map(ch => t(ch.title)).join(', ')}`,
+        SWRoute.href('bolum', relatedChapters[0].id)
+      )
+    : '';
+
+  /* Üst Vikipedi Başlık & Sekmeler */
+  const bmId = `house_${h.id}`;
+  const headerHTML = WP.renderHeader({
+    title: houseDisplayTitle,
+    tagline: l === 'tr' ? 'Stallhart Ansiklopedisi, özgür evren arşivi' : 'Stallhart Encyclopedia, the open world archive',
+    verifiedText: tierText,
+    bookmarkId: bmId,
+    bookmarked: Bookmarks.has(bmId),
+    breadcrumbs: [
+      { label: l === 'tr' ? 'Ana Sayfa' : 'Home', href: 'index.html' },
+      { label: l === 'tr' ? 'Haneler' : 'Houses', href: 'haneler.html' },
+      { label: provName, href: provHref },
+      { label: h.name }
+    ]
+  });
+
+  /* Infobox Verileri (Sağ Bilgi Kutusu + İki Sütunlu Mensup / Eyalet Haneleri) */
+  const peerHouses = (prov.houses || []).filter(oh => oh.id !== h.id);
+  const colorSwatchesInline = (h.colors || []).length
+    ? `<span style="display:inline-flex;gap:4px;vertical-align:middle">${h.colors.map(c => `<span title="${esc(c)}" style="display:inline-block;width:13px;height:13px;border:1px solid var(--border);background:${esc(c)}"></span>`).join('')}</span>`
+    : '—';
+
+  const leftCol = members.length
+    ? members.slice(0, 6).map(m => ({
+        label: t(m.name),
+        href: SWRoute.href('karakter', m.id),
+        color: accent,
+        note: t(m.title) ? t(m.title).split('·')[0].trim() : ''
+      }))
+    : [{ label: l === 'tr' ? 'Kayıtlı kilit mensup yok' : 'No key figures recorded', color: accent }];
+
+  const rightCol = peerHouses.length
+    ? peerHouses.slice(0, 6).map(oh => ({
+        label: l === 'tr' ? `${oh.name} Hanesi` : `House ${oh.name}`,
+        href: SWRoute.href('hane', oh.id),
+        color: (oh.colors && (oh.colors[1] || oh.colors[0])) || '#7d4e22'
+      }))
+    : [{ label: provName, href: provHref, color: accent }];
+
+  const infoboxHTML = WP.renderInfobox({
+    title: houseDisplayTitle,
+    subhead: tierText,
+    media: {
+      src: bannerSrc,
+      alt: `${houseDisplayTitle} — ${l === 'tr' ? 'Sancak Arması' : 'Heraldic Banner'}`,
+      contain: true,
+      placeholder: (h.name || '?').trim()[0] || '🛡',
+      caption: t(h.symbol) || (l === 'tr' ? 'Hane sancağı ve arması' : 'House banner and heraldry')
+    },
+    sections: [
+      {
+        title: l === 'tr' ? 'Hanedan Sicili' : 'Dynastic Registry',
+        rows: [
+          { k: l === 'tr' ? 'Eyalet' : 'Province', v: `<a href="${provHref}">${esc(provName)}</a>` },
+          { k: l === 'tr' ? 'Statü' : 'Rank', v: esc(tierText) },
+          { k: l === 'tr' ? 'Anlam' : 'Meaning', v: esc(t(h.meaning) || '—') },
+          { k: l === 'tr' ? 'Sembol' : 'Symbol', v: esc(t(h.symbol) || '—') },
+          motto ? { k: l === 'tr' ? 'Motto' : 'Motto', v: `<em>“${esc(motto)}”</em>` } : null,
+          { k: l === 'tr' ? 'Armadaki Renkler' : 'Colors', v: colorSwatchesInline },
+          { k: l === 'tr' ? 'Kilit Figürler' : 'Key Figures', v: `<span style="font-variant-numeric:tabular-nums">${members.length}</span>` },
+          { k: l === 'tr' ? 'Kronik Olayı' : 'Chronicles', v: `<span style="font-variant-numeric:tabular-nums">${houseEvents.length}</span>` },
+          { k: l === 'tr' ? 'Geçtiği Bölüm' : 'Chapters', v: `<span style="font-variant-numeric:tabular-nums">${relatedChapters.length}</span>` }
+        ]
+      },
+      {
+        type: 'split',
+        title: l === 'tr' ? 'Hane Mensupları ve Eyalet Komşuları' : 'Members & Provincial Peers',
+        left: leftCol,
+        right: rightCol
+      }
+    ],
+    actions: [
+      { label: l === 'tr' ? '🗺 Bölgeyi Haritada Gör' : '🗺 View on Political Map', href: `harita.html#/harita/imparatorluk/${yerSlug(provName)}` },
+      { label: l === 'tr' ? '← Tüm Haneler' : '← All Houses', href: 'haneler.html' }
+    ]
+  });
+
+  /* İçindekiler */
+  const tocItems = [
+    { id: 'koken', num: '1', label: l === 'tr' ? 'Köken & Tarihçe' : 'Origin & History' },
+    { id: 'semboller', num: '2', label: l === 'tr' ? 'Semboller & Renkler' : 'Symbols & Colors' },
+    { id: 'kilit-figurler', num: '3', label: l === 'tr' ? `Kilit Figürler (${members.length})` : `Key Figures (${members.length})` },
+    { id: 'tarihce', num: '4', label: l === 'tr' ? `Hane Tarihçesi & Kronikler (${houseEvents.length})` : `House Chronicles (${houseEvents.length})` },
+    { id: 'bolumler', num: '5', label: l === 'tr' ? `İlgili Bölümler & Kayıtlar (${relatedChapters.length})` : `Related Chapters (${relatedChapters.length})` },
+    { id: 'ansiklopedi', num: '6', label: l === 'tr' ? 'Evren Ansiklopedisi Bağlantısı' : 'World Encyclopedia Links' },
+    { id: 'kaynakca-baslik', num: '7', label: l === 'tr' ? 'Kaynakça & Notlar' : 'References & Notes' }
+  ];
+
+  /* Navbox: Tüm Haneler Eyaletlere Göre Gruplanmış Açılır Kutu */
+  const navboxHTML = WP.renderNavbox({
+    title: l === 'tr' ? 'Stallhart Evreni Soylu Haneleri Dizini' : 'Index of Noble Houses of Stallhart',
+    listHref: 'haneler.html',
+    wide: true,
+    groups: allProvinces.map(p => ({
+      label: t(p.name),
+      items: (p.houses || []).map(oh => ({
+        label: oh.name,
+        href: SWRoute.href('hane', oh.id),
+        current: oh.id === h.id
+      }))
+    }))
+  });
+
+  const leadParagraph = l === 'tr'
+    ? `<strong>${esc(houseDisplayTitle)}</strong>, <a href="${provHref}">${esc(provName)}</a> eyaletinde kök salmış bir ${esc(tierText.toLowerCase())}dir.${t(h.meaning) ? ` Hane adının anlamı <em>“${esc(t(h.meaning))}”</em> olarak kayda geçmiştir.` : ''}${motto ? ` Resmî şiarları <em>“${esc(motto)}”</em> sözüdür.` : ''}${rProv}${rBook}`
+    : `<strong>${esc(houseDisplayTitle)}</strong> is a ${esc(tierText.toLowerCase())} rooted in the province of <a href="${provHref}">${esc(provName)}</a>.${t(h.meaning) ? ` Its house name signifies <em>“${esc(t(h.meaning))}”</em>.` : ''}${motto ? ` Their house motto is <em>“${esc(motto)}”</em>.` : ''}${rProv}${rBook}`;
+
   const mainHTML = `
-    <div>
-      <nav class="breadcrumb">
-        <a href="index.html">${l === 'tr' ? 'Ana Sayfa' : 'Home'}</a><span>›</span>
-        <a href="haneler.html">${l === 'tr' ? 'Haneler' : 'Houses'}</a><span>›</span>
-        <strong style="color:var(--house-accent,var(--goldb))">${esc(h.name)}</strong>
-      </nav>
+    <article class="wp-article">
+      <p class="art-p">${leadParagraph}</p>
 
-      <div class="house-crest-wrap">
-        <div class="hcb-flag house-crest-banner" style="--banner-c2:${esc(accent)}">
-          ${bannerSrc
-            ? `<div class="hcb-flag-frame"><img class="hc-banner-img" data-zoom ${Wiki.imgAttrs(bannerSrc,'(max-width:700px) 60vw, 260px',{eager:true})} alt="${esc(h.name)} — ${l === 'tr' ? 'bayrak' : 'banner'}"></div>`
-            : bannerPlaceholder(l, h.name)}
-          <button type="button" class="hcb-share-btn" id="hcb-share-btn" aria-label="${l === 'tr' ? 'Haneyi Paylaş' : 'Share House'}" title="${l === 'tr' ? 'Sayfayı Paylaş' : 'Share'}">
-            <svg class="hcb-share-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="18" cy="5" r="3"></circle>
-              <circle cx="6" cy="12" r="3"></circle>
-              <circle cx="18" cy="19" r="3"></circle>
-              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
-              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
-            </svg>
-            <span class="hcb-share-text">${l === 'tr' ? 'Paylaş' : 'Share'}</span>
-          </button>
-        </div>
-        <div>
-          <div class="art-eyebrow">${l === 'tr' ? 'Hane Maddesi' : 'House Article'}</div>
-          <h1 class="art-title">${esc(h.name)} ${l === 'tr' ? 'Hanesi' : 'House'}</h1>
-          <p class="art-subtitle">"${esc(t(h.meaning))}"</p>
-          <p class="house-crest-motto${motto ? '' : ' hcm-empty'}">${esc(motto)}</p>
-        </div>
-      </div>
+      ${WP.renderToc(tocItems)}
 
-      <div class="art-tags">
-        <a href="haneler.html" class="art-tag major">${esc(t(prov.name))}</a>
-        <span class="art-tag">${esc((TIER_LABEL[h.tier] || TIER_LABEL.minor)[l])}</span>
-        ${(h.tags || []).map(tg => `<span class="art-tag">#${esc(tg)}</span>`).join('')}
-      </div>
-
-      <div class="toc">
-        <div class="toc-title">📜 ${l === 'tr' ? 'İçindekiler' : 'Contents'}</div>
-        <ul class="toc-list">
-          <li><a href="#koken">1. ${l === 'tr' ? 'Köken & Tarihçe' : 'Origin & History'}</a></li>
-          <li><a href="#semboller">2. ${l === 'tr' ? 'Semboller & Renkler' : 'Symbols & Colors'}</a></li>
-          <li><a href="#kilit-figurler">3. ${l === 'tr' ? 'Kilit Figürler' : 'Key Figures'} (${members.length})</a></li>
-          <li><a href="#tarihce">4. ${l === 'tr' ? 'Hane Tarihçesi & Kronikler' : 'House Chronicles'} (${houseEvents.length})</a></li>
-          <li><a href="#bolumler">5. ${l === 'tr' ? 'İlgili Bölümler & Kayıtlar' : 'Related Chapters'} (${relatedChapters.length})</a></li>
-          <li><a href="#ansiklopedi">6. ${l === 'tr' ? 'Evren Ansiklopedisi Bağlantısı' : 'World Encyclopedia'}</a></li>
-        </ul>
-      </div>
-
-      <!-- 1. KÖKEN -->
-      <h2 class="art-h2" id="koken">${l === 'tr' ? 'Köken & Tarihçe' : 'Origin & History'}</h2>
+      ${WP.renderHeading('koken', l === 'tr' ? 'Köken & Tarihçe' : 'Origin & History', 2)}
       ${SWRich.para(Lang.html(h.origin) || Lang.html(h.desc), 'art-p') || `<p class="art-p">${l === 'tr' ? 'Bu hane hakkında ayrıntılı kayıt bulunmuyor.' : 'No detailed record exists for this house.'}</p>`}
 
-      <!-- 2. SEMBOLLER -->
-      <h2 class="art-h2" id="semboller">${l === 'tr' ? 'Semboller & Renkler' : 'Symbols & Colors'}</h2>
+      ${WP.renderHeading('semboller', l === 'tr' ? 'Semboller & Renkler' : 'Symbols & Colors', 2)}
       <div class="sigil">
         <div class="sigil-inner">${esc(t(h.symbol) || h.name)}</div>
       </div>
-      <p class="art-p" style="text-align:center;font-style:italic;color:var(--parchd);font-size:.82rem;margin-top:-.5rem">${esc(t(h.symbol))}</p>
+      <p class="art-p" style="text-align:center;font-style:italic;color:var(--parchd);font-size:.84rem;margin-top:-.35rem">${esc(t(h.symbol))}</p>
       ${SWRich.para(Lang.html(h.desc), 'art-p')}
       <div class="color-swatches">
         ${(h.colors || []).map(c => `<div class="swatch" style="background:${esc(c)}" title="${esc(c)}"></div>`).join('')}
       </div>
 
-      <!-- 3. KİLİT FİGÜRLER (.cc GRID YAPISI) -->
-      <h2 class="art-h2" id="kilit-figurler">${l === 'tr' ? 'Kilit Figürler' : 'Key Figures'} (${members.length})</h2>
-      <p class="art-p" style="font-size:.86rem;color:var(--parchd);margin-bottom:.5rem">
+      ${WP.renderHeading('kilit-figurler', l === 'tr' ? `Kilit Figürler (${members.length})` : `Key Figures (${members.length})`, 2)}
+      <p class="art-p" style="font-size:.88rem;color:var(--parchd)">
         ${l === 'tr'
           ? `${esc(h.name)} hanedanının kaderini tayin eden, savaşlarda ve saray meclislerinde öne çıkan şahsiyetler:`
           : `Prominent figures determining the destiny of House ${esc(h.name)} across wars and imperial councils:`}
@@ -569,16 +505,15 @@ function render() {
             </a>`;
         }).join('')}
       </div>` : `
-        <div style="background:var(--surface);border:1px dashed var(--border);padding:1.5rem;text-align:center;color:var(--parchd);font-style:italic;margin-top:1rem">
+        <div class="wp-callout" style="text-align:center;font-style:italic;color:var(--parchd)">
           ${l === 'tr' ? 'Bu haneye bağlı doğrudan kayıtlı bir karakter bulunmuyor.' : 'No named characters recorded directly for this house.'}
         </div>`}
 
-      <!-- 4. TARİHÇE & KRONİKLER -->
-      <h2 class="art-h2" id="tarihce">${l === 'tr' ? 'Hane Tarihçesi & Kronikler' : 'House Chronicles & Milestones'}</h2>
-      <p class="art-p" style="font-size:.86rem;color:var(--parchd);margin-bottom:.5rem">
+      ${WP.renderHeading('tarihce', l === 'tr' ? `Hane Tarihçesi & Kronikler (${houseEvents.length})` : `House Chronicles (${houseEvents.length})`, 2)}
+      <p class="art-p" style="font-size:.88rem;color:var(--parchd)">
         ${l === 'tr'
-          ? 'Evren Ansiklopedisi kayıtlarında hanenin adı geçen dönüm noktaları, fetihler ve krizler:'
-          : 'Milestones, conquests and historical crises of this house recorded in the World Encyclopedia:'}
+          ? `Evren Ansiklopedisi kayıtlarında hanenin adı geçen dönüm noktaları, fetihler ve krizler:${rChron}`
+          : `Milestones, conquests and historical crises of this house recorded in the World Encyclopedia:${rChron}`}
       </p>
 
       <div class="house-history-grid">
@@ -593,8 +528,8 @@ function render() {
               ${e.ruler ? `<div class="hh-ruler">${l === 'tr' ? 'Lider / Hükümdar: ' : 'Ruler / Leader: '} ${esc(e.ruler)}</div>` : ''}
               ${SWRich.para(Lang.html(e.desc), 'hh-desc')}
             </div>
-            <a href="lore.html#/evren/${esc(e.id || '')}" class="hh-link">
-              <span>${l === 'tr' ? 'Kronikte Gör' : 'View in Chronicle'}</span>
+            <a href="${SWRoute.href('olay', e.id)}" class="hh-link">
+              <span>${l === 'tr' ? 'Olay Maddesini Gör' : 'View Event Article'}</span>
               <span>→</span>
             </a>
           </div>
@@ -614,9 +549,8 @@ function render() {
         `}
       </div>
 
-      <!-- 5. İLGİLİ BÖLÜMLER -->
-      <h2 class="art-h2" id="bolumler">${l === 'tr' ? 'İlgili Bölümler & Edebi Kayıtlar' : 'Related Chapters & Literary Records'}</h2>
-      <p class="art-p" style="font-size:.86rem;color:var(--parchd);margin-bottom:.5rem">
+      ${WP.renderHeading('bolumler', l === 'tr' ? `İlgili Bölümler & Edebi Kayıtlar (${relatedChapters.length})` : `Related Chapters (${relatedChapters.length})`, 2)}
+      <p class="art-p" style="font-size:.88rem;color:var(--parchd)">
         ${l === 'tr'
           ? 'Bu hanenin üyelerinin doğrudan bakış açısı (POV) sunduğu veya olayların merkezinde yer aldığı kitap bölümleri:'
           : 'Novel chapters where members of this house feature as POV characters or central actors:'}
@@ -640,20 +574,19 @@ function render() {
             </div>
           </a>
         `).join('') : `
-          <div style="background:var(--surface);border:1px dashed var(--border);padding:1.5rem;text-align:center;color:var(--parchd);font-style:italic;grid-column:1/-1">
+          <div class="wp-callout" style="grid-column:1/-1;text-align:center;font-style:italic;color:var(--parchd)">
             ${l === 'tr' ? 'Bu hanenin şahsiyetleri henüz açılan ilk cilt bölümlerinde doğrudan odak noktası olmamıştır; gelecek fasıllarda yer alacaktır.' : 'Figures from this house have not yet been the primary POV focus in the first published volume.'}
           </div>
         `}
       </div>
 
-      <!-- 6. EVREN ANSİKLOPEDİSİ KÖPRÜLERİ -->
-      <h2 class="art-h2" id="ansiklopedi">${l === 'tr' ? 'Evren Ansiklopedisi Bağlantısı' : 'World Encyclopedia Links'}</h2>
+      ${WP.renderHeading('ansiklopedi', l === 'tr' ? 'Evren Ansiklopedisi Bağlantısı' : 'World Encyclopedia Links', 2)}
       <div class="house-lore-links">
-        <a href="lore.html#/evren/yer-${yerSlug(t(prov.name))}" class="house-lore-link-card">
+        <a href="${provHref}" class="house-lore-link-card">
           <span class="hl-icon">🗺️</span>
           <div>
-            <div class="hl-title">${esc(t(prov.name))}</div>
-            <div class="hl-sub">${l === 'tr' ? 'Coğrafya & Eyalet Rehberi' : 'Geography & Province Guide'}</div>
+            <div class="hl-title">${esc(provName)}</div>
+            <div class="hl-sub">${l === 'tr' ? 'Eyalet & Kültür Rehberi' : 'Province & Culture Guide'}</div>
           </div>
         </a>
         <a href="lore.html#/evren/dunya" class="house-lore-link-card">
@@ -670,142 +603,57 @@ function render() {
             <div class="hl-sub">${l === 'tr' ? 'İmparatorluk Teolojisi' : 'Imperial Theology'}</div>
           </div>
         </a>
-        <a href="harita.html#/harita/imparatorluk/${yerSlug(t(prov.name))}" class="house-lore-link-card">
+        <a href="harita.html#/harita/imparatorluk/${yerSlug(provName)}" class="house-lore-link-card">
           <span class="hl-icon">🧭</span>
           <div>
             <div class="hl-title">${l === 'tr' ? 'Siyasi Harita' : 'Political Map'}</div>
-            <div class="hl-sub">${esc(t(prov.name))} ${l === 'tr' ? 'Konumu' : 'Location'}</div>
+            <div class="hl-sub">${esc(provName)} ${l === 'tr' ? 'Konumu' : 'Location'}</div>
           </div>
         </a>
       </div>
+
+      ${refs.renderSection()}
+      ${navboxHTML}
+
+      <div class="wp-cat-box">
+        <strong>${l === 'tr' ? 'Kategoriler:' : 'Categories:'}</strong>
+        <a href="haneler.html">${l === 'tr' ? 'Soylu Haneler' : 'Noble Houses'}</a>
+        · <a href="${provHref}">${esc(provName)}</a>
+        · <span>${esc(tierText)}</span>
+        ${(h.tags || []).map(tg => ` · <span>${esc(tg)}</span>`).join('')}
+      </div>
+    </article>`;
+
+  container.innerHTML = `
+    ${headerHTML}
+    <div class="wp-body-grid">
+      <div class="wp-main-col">${mainHTML}</div>
+      <div class="wp-side-col">${infoboxHTML}</div>
     </div>`;
 
-  const sideHTML = `
-    <div class="hib">
-      <div class="hib-head">
-        <div class="hib-tier">${esc((TIER_LABEL[h.tier] || TIER_LABEL.minor)[l])}</div>
-      </div>
-      <div class="hib-rows">
-        <div class="hib-row"><span class="hib-k">${l === 'tr' ? 'Eyalet' : 'Province'}</span><span class="hib-v"><a href="haneler.html">${esc(t(prov.name))}</a></span></div>
-        <div class="hib-row"><span class="hib-k">${l === 'tr' ? 'Anlam' : 'Meaning'}</span><span class="hib-v">${esc(t(h.meaning))}</span></div>
-        <div class="hib-row"><span class="hib-k">${l === 'tr' ? 'Sembol' : 'Symbol'}</span><span class="hib-v">${esc(t(h.symbol))}</span></div>
-        ${t(h.motto) ? `<div class="hib-row"><span class="hib-k">${l === 'tr' ? 'Motto' : 'Motto'}</span><span class="hib-v">"${esc(t(h.motto))}"</span></div>` : ''}
-        <div class="hib-row"><span class="hib-k">${l === 'tr' ? 'Kilit Figürler' : 'Key Figures'}</span><span class="hib-v">${members.length}</span></div>
-        <div class="hib-row"><span class="hib-k">${l === 'tr' ? 'Kronik Olayı' : 'Events'}</span><span class="hib-v">${houseEvents.length}</span></div>
-        <div class="hib-row"><span class="hib-k">${l === 'tr' ? 'Geçtiği Bölüm' : 'Chapters'}</span><span class="hib-v">${relatedChapters.length}</span></div>
-      </div>
-    </div>`;
+  WP.setContext({
+    type: 'house',
+    suggestType: 'house',
+    id: h.id,
+    title: houseDisplayTitle,
+    bookmarkId: bmId,
+    sourceFile: 'houses.json',
+    historyEntries: [
+      { label: l === 'tr' ? 'Hane Kimliği' : 'House ID', detail: `houses.json › ${prov.id || provName} › ${h.id}` },
+      { label: l === 'tr' ? 'Statü & Eyalet' : 'Rank & Province', detail: `${tierText} · ${provName}` },
+      { label: l === 'tr' ? 'Kayıtlı Şahsiyetler' : 'Recorded Figures', detail: members.length ? members.map(m => t(m.name)).join(' · ') : (l === 'tr' ? 'Yok' : 'None') }
+    ]
+  });
 
-  document.getElementById('content-main').innerHTML = mainHTML;
-  document.getElementById('content-side').innerHTML = sideHTML;
-  Wiki.Tooltip.scan(document.getElementById('content-main'));
-
-  /* Bayrak yüklendiğinde parıltı (glow), yolu bozuksa kırık ikon yerine yer tutucu */
-  const bi = document.querySelector('#content-main img.hc-banner-img');
-  if (bi) {
-    const frame = bi.closest('.hcb-flag-frame');
-    const onImgReady = () => {
-      if (frame) frame.classList.add('hcb-loaded');
-    };
-    if (bi.complete && bi.naturalHeight !== 0) {
-      onImgReady();
-    } else {
-      bi.addEventListener('load', onImgReady, { once: true });
-    }
-    bi.addEventListener('error', () => {
-      const holder = document.createElement('div');
-      holder.innerHTML = bannerPlaceholder(l, h.name, true);
-      if (frame) frame.replaceWith(holder.firstChild);
-    }, { once: true });
-  }
+  Wiki.Tooltip.scan(container);
+  if (Wiki.Community) Wiki.Community.mountComments('divan-mount', { type: 'house', id: h.id, title: houseDisplayTitle });
 }
-
-function bannerPlaceholder(l, name, failed) {
-  const msg = failed
-    ? (l === 'tr' ? 'Bayrak görseli yüklenemedi' : 'Banner image failed to load')
-    : (l === 'tr' ? 'Bayrak henüz yüklenmemiş' : 'Flag not yet uploaded');
-  return `<div class="hcb-ph"><span class="hcb-ph-glyph">${esc((name || '?').trim()[0] || '?')}</span><span>${msg}</span></div>`;
-}
-
-/* Sancak Paylaşımı (Native Share API) */
-async function triggerHouseShare(btn) {
-  const metaTitle = document.querySelector('meta[property="og:title"]')?.getAttribute('content')
-    || document.querySelector('meta[name="twitter:title"]')?.getAttribute('content')
-    || document.title;
-  const metaText = document.querySelector('meta[name="description"]')?.getAttribute('content')
-    || document.querySelector('meta[property="og:description"]')?.getAttribute('content')
-    || '';
-  const metaUrl = window.location.href;
-
-  const shareData = {
-    title: metaTitle,
-    text: metaText,
-    url: metaUrl
-  };
-
-  const l = Lang.get();
-
-  if (navigator.share && (!navigator.canShare || navigator.canShare(shareData))) {
-    try {
-      await navigator.share(shareData);
-      return;
-    } catch (err) {
-      if (err && err.name === 'AbortError') return;
-      console.warn('Native share error, falling back:', err);
-    }
-  }
-
-  // Fallback: Linki panoya kopyala
-  if (navigator.clipboard && navigator.clipboard.writeText) {
-    try {
-      await navigator.clipboard.writeText(metaUrl);
-      if (btn) {
-        const orig = btn.innerHTML;
-        btn.classList.add('hcb-copied');
-        btn.innerHTML = `
-          <svg class="hcb-share-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-          <span class="hcb-share-text">${l === 'tr' ? 'Kopyalandı' : 'Copied'}</span>
-        `;
-        setTimeout(() => {
-          btn.innerHTML = orig;
-          btn.classList.remove('hcb-copied');
-        }, 2200);
-      }
-    } catch (clipErr) {
-      console.warn('Clipboard write error:', clipErr);
-    }
-  }
-}
-
-/* Bayrağa tıklayınca tam ekran ve Paylaş buton kontrolü */
-document.addEventListener('click', e => {
-  const shareBtn = e.target.closest && e.target.closest('.hcb-share-btn');
-  if (shareBtn) {
-    e.preventDefault();
-    e.stopPropagation();
-    triggerHouseShare(shareBtn);
-    return;
-  }
-  const im = e.target.closest && e.target.closest('img[data-zoom]');
-  if (!im) return;
-  const lb = document.createElement('div');
-  lb.style.cssText = 'position:fixed;inset:0;z-index:900;background:rgba(0,0,0,.9);display:flex;align-items:center;justify-content:center;padding:2rem;cursor:zoom-out';
-  const big = document.createElement('img');
-  big.src = im.src; big.alt = im.alt || '';
-  big.style.cssText = 'max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 10px 40px rgba(0,0,0,.6)';
-  lb.appendChild(big);
-  const close = () => { lb.remove(); document.removeEventListener('keydown', onKey); };
-  const onKey = ev => { if (ev.key === 'Escape') close(); };
-  lb.addEventListener('click', close);
-  document.addEventListener('keydown', onKey);
-  document.body.appendChild(lb);
-});
 
 SWRoute.canonicalize();
 SWRoute.watch();
 initWiki({ onLangChange: render });
 init();
 </script>
+<script src="assets/js/page-editor.js?v=1.0" defer></script>
 </body>
 </html>
-<script src="assets/js/page-editor.js?v=1.0" defer></script>

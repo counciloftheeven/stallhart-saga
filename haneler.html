@@ -150,6 +150,18 @@
   .tag-filter-row { overflow-x: auto; flex-wrap: nowrap; padding-bottom: .4rem; -webkit-overflow-scrolling: touch; }
   .tag-chip { flex-shrink: 0; }
 }
+
+/* Light mode harmony */
+html[data-theme="light"] .prov-header:hover{background:var(--deep)}
+html[data-theme="light"] .prov-body{background:var(--panel-soft)}
+html[data-theme="light"] .hc:hover{background:var(--surface)}
+html[data-theme="light"] .hc-tier.minor{color:var(--parchd);border-color:var(--borderl)}
+html[data-theme="light"] .kc-status.active{color:#26613e;border-color:#26613e}
+html[data-theme="light"] .kc-status.contested{color:var(--goldb);border-color:var(--gold-line)}
+html[data-theme="light"] .prov-geo{background:var(--tint-copper)}
+html[data-theme="light"] .wp-table td{border-bottom-color:var(--border)}
+html[data-theme="light"] .wp-table tr:hover td{background:var(--tint-copper)}
+html[data-theme="light"] .tag-chip.on{background:var(--tint-copper)}
 </style>
 <script src="assets/js/router.js?v=3.2"></script>
 <link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
@@ -200,7 +212,7 @@
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.3"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script>
 const{Lang,loadData,initWiki,esc}=Wiki;
@@ -279,7 +291,8 @@ async function renderHouses(){
           ${prov.economy ? `<p><strong>${l==='tr'?'Geçim':'Economy'}:</strong> ${esc(t(prov.economy))}</p>` : ''}
           ${prov.neighbors ? `<p><strong>${l==='tr'?'Komşular':'Neighbors'}:</strong> ${esc(t(prov.neighbors))}</p>` : ''}
           ${prov.cities ? `<p><strong>${l==='tr'?'Şehirler':'Cities'}:</strong> ${esc(t(prov.cities))}</p>` : ''}
-        </div>` : ''}
+          <p><a class="hc-more-link" href="${SWRoute.href('eyalet', prov.id)}">${l==='tr'?'Eyalet Rehberine Git →':'Open Province Guide →'}</a></p>
+        </div>` : `<div class="prov-geo"><p><a class="hc-more-link" href="${SWRoute.href('eyalet', prov.id)}">${l==='tr'?'Eyalet Rehberine Git →':'Open Province Guide →'}</a></p></div>`}
         <div class="hg">${cards}</div>
       </div>
     </div>`;
@@ -309,7 +322,10 @@ async function renderKingdoms(){
     renderKingdoms, ()=>{kTagListenerBound=true}, kTagListenerBound);
 
   document.getElementById('kingdoms-grid').innerHTML=(kingdomsData.kingdoms||[]).filter(k=>Wiki.Tags.matches(k.tags,kActiveTags)).map(k=>{
-    const relEntries=Object.entries(t(k.relations)||{});
+    const relVal=t(k.relations);
+    const relEntries=(relVal&&typeof relVal==='object'&&!Array.isArray(relVal))?Object.entries(relVal):[];
+    const rawStr=t(k.strengths);
+    const strList=Array.isArray(rawStr)?rawStr:(typeof rawStr==='string'&&rawStr.trim()?rawStr.split(',').map(s=>s.trim()).filter(Boolean):[]);
     return`<div class="kc">
       <div class="kc-head">
         <div class="kc-bar" style="background:${k.color}"></div>
@@ -321,8 +337,8 @@ async function renderKingdoms(){
       <div class="kc-body">
         <p class="kc-desc">${esc(t(k.desc))}</p>
         ${k.founded?`<div class="kc-sl">${l==='tr'?'KURULUŞ':'FOUNDED'}</div><p style="font-size:.78rem;color:var(--parch);margin-bottom:.75rem">${k.founded}</p>`:''}
-        ${t(k.strengths)?.length?`<div class="kc-sl">${l==='tr'?'GÜÇLÜ YÖNLER':'STRENGTHS'}</div><ul class="kc-str">${t(k.strengths).map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}
-        ${relEntries.length?`<div class="kc-sl">${l==='tr'?'DIŞ İLİŞKİLER':'RELATIONS'}</div><div class="kc-rels">${relEntries.map(([k2,v])=>`<div class="kc-rel"><span class="kc-rel-name">${esc(k2.replace(/-/g,' '))}:</span><span>${esc(v)}</span></div>`).join('')}</div>`:''}
+        ${strList.length?`<div class="kc-sl">${l==='tr'?'GÜÇLÜ YÖNLER':'STRENGTHS'}</div><ul class="kc-str">${strList.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}
+        ${relEntries.length?`<div class="kc-sl">${l==='tr'?'DIŞ İLİŞKİLER':'RELATIONS'}</div><div class="kc-rels">${relEntries.map(([k2,v])=>`<div class="kc-rel"><span class="kc-rel-name">${esc(k2.replace(/-/g,' '))}:</span><span>${esc(v)}</span></div>`).join('')}</div>`:(typeof relVal==='string'&&relVal.trim()?`<div class="kc-sl">${l==='tr'?'DIŞ İLİŞKİLER':'RELATIONS'}</div><p class="kc-desc" style="margin-bottom:.6rem">${esc(relVal)}</p>`:'')}
         <a class="kc-more-link" href="${SWRoute.href('devlet', k.id)}">${l==='tr'?'Devlet sayfasına git →':'Go to state page →'}</a>
       </div>
     </div>`;
@@ -430,6 +446,6 @@ applyLang(Lang.get());
 syncTabFromUrl();
 renderKingdoms();   /* gizli sekme de baştan dolsun; bayat "Yükleniyor…" kalmasın */
 </script>
+<script src="assets/js/page-editor.js?v=1.0" defer></script>
 </body>
-</<script src="assets/js/page-editor.js?v=1.0" defer></script>
-html>
+</html>

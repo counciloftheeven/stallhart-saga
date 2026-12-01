@@ -106,10 +106,13 @@ var TYPES = {
   bolum: 'oku.html',
   olay: 'olay-detay.html',
   canavar: 'canavar-detay.html',
+  eyalet: 'eyalet-detay.html',
   /* bölümlü sayfalar: #/tür[/parça[/parça]] */
   harita: 'harita.html',
   evren: 'lore.html',
   'soy-agaci': 'soy-agaci.html',
+  kurumlar: 'kurumlar.html',
+  lisan: 'lisan.html',
   /* liste sayfaları: #/tür (yalnızca paylaşılan kök adreslerin çözülmesi için) */
   karakterler: 'karakterler.html',
   haneler: 'haneler.html',
@@ -123,8 +126,8 @@ var TYPES = {
   hiyerarsi: 'hiyerarsi.html',
   ana: 'index.html'
 };
-var HAS_PARTS = { canavar: 1, karakter: 1, devlet: 1, hane: 1, tanri: 1, bolum: 1, olay: 1, harita: 1, evren: 1, 'soy-agaci': 1, 'forum-kategori': 1, 'forum-konu': 1, hiyerarsi: 1 };
-var ENTITY = { canavar: 1, karakter: 1, devlet: 1, hane: 1, tanri: 1, bolum: 1, olay: 1 };
+var HAS_PARTS = { canavar: 1, karakter: 1, devlet: 1, hane: 1, tanri: 1, bolum: 1, olay: 1, eyalet: 1, harita: 1, evren: 1, 'soy-agaci': 1, 'forum-kategori': 1, 'forum-konu': 1, hiyerarsi: 1, kurumlar: 1, lisan: 1 };
+var ENTITY = { canavar: 1, karakter: 1, devlet: 1, hane: 1, tanri: 1, bolum: 1, olay: 1, eyalet: 1 };
 /* Yönlendirme yapılmayan sayfalar: yönetim paneli kendi #görünüm hash'lerini kullanır */
 var NO_REDIRECT = { 'admin.html': 1, '404.html': 1 };
 
@@ -191,6 +194,9 @@ function fromLegacy(page, search, h) {
     case 'hane-detay.html':      id = qs(search, 'id') || hs; return id ? { type: 'hane', parts: [id], legacy: true } : null;
     case 'tanri-detay.html':     id = qs(search, 'id') || hs; return id ? { type: 'tanri', parts: [id], legacy: true } : null;
     case 'olay-detay.html':      id = qs(search, 'id') || hs; return id ? { type: 'olay', parts: [id], legacy: true } : null;
+    case 'eyalet-detay.html':    id = qs(search, 'id') || hs; return id ? { type: 'eyalet', parts: [id], legacy: true } : null;
+    case 'kurumlar.html':        id = qs(search, 'sec') || hs; return id ? { type: 'kurumlar', parts: [id], legacy: true } : null;
+    case 'lisan.html':           id = qs(search, 'sec') || qs(search, 'q') || hs; return id ? { type: 'lisan', parts: [id], legacy: true } : null;
     case 'oku.html':
       id = qs(search, 'b') || ((/^bolum-(\d+)$/.exec(hs) || [])[1] || '');
       return id ? { type: 'bolum', parts: [id], legacy: true } : null;

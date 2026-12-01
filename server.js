@@ -45,8 +45,9 @@ const ALLOWED_HTML_FILES = new Set([
   'index.html', 'bolumler.html', 'oku.html', 'karakterler.html',
   'karakter-sablon.html', 'haneler.html', 'hane-detay.html', 'krallik-detay.html',
   'tanrilar.html', 'tanri-detay.html', 'harita.html', 'hiyerarsi.html',
-  'soy-agaci.html', 'lore.html', 'olay-detay.html', 'sozler.html',
-  'forum.html', 'forum-kategori.html', 'forum-konu.html', '404.html',
+  'soy-agaci.html', 'lore.html', 'olay-detay.html', 'eyalet-detay.html',
+  'kurumlar.html', 'lisan.html', 'canavarlar.html', 'canavar-detay.html',
+  'sozler.html', 'forum.html', 'forum-kategori.html', 'forum-konu.html', '404.html',
   'admin.html', 'hakkinda.html', 'iletisim.html', 'gizlilik-politikasi.html'
 ]);
 

@@ -1,75 +1,83 @@
 {
   "overview": {
     "founding": {
-      "tr": "KS 1144 — I. Craes Stallhart tarafından; ilk statü Stallhart Krallığı, KS 1161 Eretay fethiyle imparatorluğa yükseltildi.",
-      "en": "KS 1144 — by Craes Stallhart I; initially the Stallhart Kingdom, raised to an empire with the conquest of Eretay in KS 1161."
+      "tr": "KS 1144 — I. Craes Stallhart tarafından kurulan Stallhart Krallığı, KS 1161 Eretay fethiyle I. Nadima döneminde imparatorluğa yükseltildi.",
+      "en": "KS 1144 — The Kingdom of Stallhart founded by Craes Stallhart I; elevated to an empire in KS 1161 under Nadima I after the fall of Eretay."
     },
     "capital": {
-      "tr": "Arava (Başsancak eyaleti; Niron Nehri ve Gümüş Yol Denizi kıyısında)",
-      "en": "Arava (Başsancak province; on the banks of the Niron River and the Silver Way Sea)"
+      "tr": "Arava (Başsancak eyaleti; Niron Nehri doğu yakası ve Gümüş Yol Denizi kuzey kıyısı)",
+      "en": "Arava (Başsancak province; eastern bank of the Niron River and northern coast of the Silver Way Sea)"
     },
     "population": {
-      "tr": "~14.000.000",
-      "en": "~14,000,000"
+      "tr": "~13.000.000 (12 eyalet, Burria hariç; Büyük Salgın öncesi ~14.400.000, ~%10 kayıp; Rones çağında Burria ile ~17.000.000)",
+      "en": "~13,000,000 (12 provinces, excluding Burria; ~14,400,000 pre-plague, ~10% loss; ~17,000,000 under Rones including Burria)"
     },
     "area": {
-      "tr": "7.000.000–8.500.000 km²",
-      "en": "7,000,000–8,500,000 km²"
+      "tr": "~7.800.000 km² (12 eyaletin toplamı; Burria hariç)",
+      "en": "~7,800,000 km² (total of 12 provinces; excluding Burria)"
+    },
+    "scale": {
+      "tr": "Yürüyüş temposu (~40 km/gün) ile kuzeyden güneye ~80 gün, doğudan batıya ~60 gün (Arava–Galetsha atlı 6 gün, Arava–Seltanya kafile ~16 gün / menzil 12–14 gün)",
+      "en": "At marching pace (~40 km/day), ~80 days north–south and ~60 days east–west (Arava–Galetsha 6 days by horse, Arava–Seltanya ~16 days by caravan / 12–14 days by courier)"
     },
     "army": {
-      "tr": "~120.000–140.000 kara ordusu",
-      "en": "~120,000–140,000 land army"
+      "tr": "Kâğıt üstünde ~140.000 (33.000 Başsancak + 107.000 eyalet); fiilî saha mevcudu ~101.500 (~95.000–105.000); donanma ~120–150 savaş gemisi",
+      "en": "~140,000 on paper (33,000 Başsancak + 107,000 provincial); ~101,500 actual field strength (~95,000–105,000); navy ~120–150 warships"
+    },
+    "currency": {
+      "tr": "Stal (bakır günlük, gümüş ticaret, altın hazine kademeleri; büyük ticarette Lougat defter-kredisi)",
+      "en": "Stal (copper daily, silver trade, gold treasury tiers; Lougat ledger-credit for major commerce)"
     },
     "worldRank": {
-      "tr": "2. sıra (9,95 puan) — dünya güç sıralamasında",
-      "en": "2nd place (9.95 points) — in the world power ranking"
+      "tr": "2. sıra (9,95 puan) — Zelaina Elf İmparatorluğu’nun (10,00) hemen ardından",
+      "en": "2nd rank (9.95 points) — right behind the Elven Empire of Zelaina (10.00)"
     },
     "government": {
-      "tr": "İmparator → Kurultay (11 vezir) → Vezirlikler → Eyalet Valileri",
-      "en": "Emperor → Kurultay (11 viziers) → Viziers' offices → Provincial Governors"
+      "tr": "Kağan (Xes) → Yüce Kurultay (Veron: 10 daimî sivil vezir + Yagbu koltuğu) → Eyalet Valileri & Melikler",
+      "en": "Khagan (Xes) → High Kurultay (Veron: 10 permanent civil viziers + Yagbu seat) → Provincial Governors & Meliks"
     },
     "succession": {
-      "tr": "16 yaş üstü en büyük evlat; Garnor'un Veraset Fermanı'yla düzenlenir.",
-      "en": "The eldest child over 16; regulated by Garnor's Edict of Succession."
+      "tr": "Garnor Veraset Fermanı: 16 yaş üstü, eyalet valiliği/yöneticiliği tecrübeli en büyük evlat (Şad). Çocuk varis tahta oturtulmaz.",
+      "en": "Garnor's Edict of Succession: eldest child over 16 with provincial governance experience (Shad). Minor heirs may not sit the throne."
     },
     "doctrine": {
-      "tr": "Kutsal Kan Doktrini",
-      "en": "Holy Blood Doctrine"
+      "tr": "Kutsal Kan Doktrini & Denge Konseyi (Evkaf Vezirliği denetimli ikili Yüce Rahiplik)",
+      "en": "Holy Blood Doctrine & Council of the Even (dual High Priesthood overseen by the Vizier of Endowments)"
     }
   },
   "continent": {
     "silverRoad": {
-      "tr": "Gümüş Yol — kıtayı orta-güneyden dikey olarak ikiye bölen ana su yolu.",
-      "en": "Silver Way — the main waterway dividing the continent vertically through the center-south."
+      "tr": "Gümüş Yol Denizi (The Silver Way) — Güneyde Selya doğu kıyısı, Solgar doğu ucu, Onneva güney kıyısı, Pilkard ve Burria arasında uzanan geniş açık deniz. Batıdaki Gamhuyha okyanusuna geçiş Selya güneyinden sağlanır.",
+      "en": "The Silver Way Sea — A wide southern open sea bordered by eastern Selya, eastern Solgar, southern Onneva, Pilkard, and Burria, connecting westward to Gamhuyha around southern Selya."
     },
     "westOcean": {
-      "tr": "Gamhuyha Dev Denizi — batı okyanusu.",
-      "en": "Gamhuyha Great Sea — the western ocean."
+      "tr": "Gamhuyha Dev Denizi (The Great Sea of Gamhuyha) — Kıtanın batı ve kuzeybatısını yıkayan açık okyanus; Adamen, Solgar batı körfezi, Seltanya, Mabed ve Khasinya adası buradadır.",
+      "en": "The Great Sea of Gamhuyha — Open western and northwestern ocean washing Adamen, the western gulf of Solgar, Seltanya, Sanctuary, and Khasinia Island."
     },
     "narrowestStrait": {
-      "tr": "Garall (batı) ile Todfa/Gom Ara (doğu) hizası — kıtanın en dar geçidi.",
-      "en": "Aligned with Garall (west) and Todfa/Gom Ara (east) — the narrowest crossing of the continent."
+      "tr": "Garall–Todfa–Gom Ara Kavşağı — Niron Nehri’nin güney ucunda Z’ela (Garall), Başsancak (Todfa) ve Onneva (Gom Ara) üçgeninde daralan boğaz geçidi; Arava’nın deniz kapısı.",
+      "en": "Garall–Todfa–Gom Ara Junction — The narrowing estuary chokepoint at the southern tip of Niron between Z’ela (Garall), Başsancak (Todfa), and Onneva (Gom Ara); Arava’s maritime gate."
     }
   },
   "rivers": [
     {
       "name": {
-        "tr": "Niron Nehri",
-        "en": "Niron River"
+        "tr": "Niron Nehri ve Çatalı",
+        "en": "Niron River & Fork"
       },
       "desc": {
-        "tr": "Z'ela'nın kuzeyinden doğar, Başsancak'ın batı sınırı boyunca güneye akar, Garall'da Gümüş Yol'a dökülür; Arava şehrinin batısından geçer.",
-        "en": "Rises in the north of Z'ela, flows south along the western border of Başsancak and empties into the Silver Way at Garall; passes west of the city of Arava."
+        "tr": "Galetsha güneyinden başlayıp Z’ela (güneybatı yaka) ile Başsancak/Arava (kuzeydoğu yaka) arasından güneye akan ana su ekseni. Başsancak’ın güney ucunda ikiye ayrılır: kuzeydoğu kolu Başsancak ile Onneva’yı ayırarak Beryazz/Behazz Gölü’ne dökülür; ana gövde ise Garall–Todfa boğazından Gümüş Yol Denizi’ne kavuşur.",
+        "en": "Major waterway flowing south from southern Galetsha between Z’ela (southwest bank) and Başsancak/Arava (northeast bank). At Başsancak’s southern tip it forks: the northeast arm separates Başsancak from Onneva into Lake Beryazz/Behazz, while the main stem descends through Garall–Todfa to the Silver Way Sea."
       }
     },
     {
       "name": {
         "tr": "Kızılçay Nehri",
-        "en": "Kizilchay River"
+        "en": "Kızılçay River"
       },
       "desc": {
-        "tr": "Başsancak'ın kuzey dağlarından başlar, Harna şehrinden geçer, Niron Nehri'ne dökülür.",
-        "en": "Begins in the northern mountains of Başsancak, passes through the city of Harna and empties into the Niron River."
+        "tr": "Başsancak’ın kuzey dağlarından doğarak Harna üzerinden Niron’a dökülen nehir; KS 1275 Kızılçay Muharebesi burada yaşanmıştır.",
+        "en": "Rises in northern Başsancak’s mountains and joins the Niron via Harna; site of the KS 1275 Battle of Kızılçay."
       }
     },
     {
@@ -78,8 +86,8 @@
         "en": "Yevrass River"
       },
       "desc": {
-        "tr": "Solgar'ın güneyinde doğar, Selya'ya akar, Gümüş Yol'a dökülür.",
-        "en": "Rises south of Solgar, flows to Selya and empties into the Silver Way."
+        "tr": "Solgar’ın güneyinden Selya kıyı kuşağına akarak Selya’nın tarım ve kervan hattını besleyen hayati nehir.",
+        "en": "Flows south from Solgar into Selya’s coastal belt, nourishing Selya’s agricultural and caravan heartland."
       }
     },
     {
@@ -88,50 +96,100 @@
         "en": "Kamtel River"
       },
       "desc": {
-        "tr": "Onneva'nın kuzeyinden (Ziron civarı) doğar, güneydoğuya akar.",
-        "en": "Rises in the north of Onneva (around Ziron) and flows southeast."
+        "tr": "Memanth–Onneva sınırındaki Remwanya’dan başlayıp Onneva’nın geniş sulak ovalarını sulayarak Gümüş Yol’a açılır.",
+        "en": "Originates near Remwanya on the Memanth–Onneva border and waters Onneva’s lush plains to the Silver Way."
       }
     },
     {
       "name": {
-        "tr": "Cebra Nehri",
-        "en": "Cebra River"
+        "tr": "Cebra ve Belkeba Nehirleri",
+        "en": "Cebra & Belkeba Rivers"
       },
       "desc": {
-        "tr": "Kragva şehrinden başlar, Niron Nehri'ne dökülür.",
-        "en": "Begins at the city of Kragva and empties into the Niron River."
+        "tr": "Z’ela ormanlarının iç kesimlerinden doğup kereste ve tahıl taşımacılığını Niron eksenine bağlayan nehirler.",
+        "en": "Rivers rising inside Z’ela’s dense forests that carry timber and grain into the Niron waterway."
+      }
+    },
+    {
+      "name": {
+        "tr": "Wenyra Nehri",
+        "en": "Wenyra River"
+      },
+      "desc": {
+        "tr": "Adamen’in kuzeybatı dağlık bölgesini ve cüce döküm merkezlerini Gamhuyha limanlarına bağlayan nehir.",
+        "en": "Connects Adamen’s northwestern highlands and dwarf foundries to the Gamhuyha ports."
       }
     }
   ],
   "mountains": [
     {
       "name": {
-        "tr": "Deli Dağı, Kloga Dağı",
-        "en": "Mount Deli, Mount Kloga"
+        "tr": "Thundar Sıradağları",
+        "en": "Thundar Mountains"
       },
       "desc": {
-        "tr": "Memanth sınır dağ silsilesi.",
-        "en": "The Memanth border mountain range."
+        "tr": "Galetsha’daki bakır, kömür, demir ve kükürt madenlerinin kalbi; Fısıltı Vadisi ve Bakırsu Vadisi’ni barındırır.",
+        "en": "Heart of Galetsha’s copper, coal, iron, and sulfur mines; shelters Whisper Valley and Bakırsu Valley."
       }
     },
     {
       "name": {
-        "tr": "Ergall (\"Demir Geçit\") & Bora Dağları",
-        "en": "Ergall (\"Iron Pass\") & Bora Mountains"
+        "tr": "Deli ve Kloga Dağları (Kemik Sırtı)",
+        "en": "Deli & Kloga Mountains (Bone Ridge)"
       },
       "desc": {
-        "tr": "Onneva bölgesinde yer alır.",
-        "en": "Located in the Onneva region."
+        "tr": "Memanth’ın Arathen/Örebas sınırındaki sarp hudut silsilesi. Arathen tarafında Kemik Sırtı adını alır; atlı için 10 günlük geçiş mesafesi vardır ve Ateş Kuleleri buradadır.",
+        "en": "Memanth’s rugged eastern frontier bordering Arathen and Örebas. Known in Arathen as Bone Ridge—a 10-day ride across, lined with Imperial Fire Towers."
       }
     },
     {
       "name": {
-        "tr": "Solgar-Selya sınır dağ silsilesi",
-        "en": "Solgar-Selya Border Mountain Range"
+        "tr": "Kaleson, Mhadley ve Erkno Dağları",
+        "en": "Kaleson, Mhadley & Erkno Mountains"
       },
       "desc": {
-        "tr": "Güney-merkez; haritanın en yoğun dağlık alanlarından biri.",
-        "en": "South-central; one of the most densely mountainous areas on the map."
+        "tr": "Başsancak’ın kuzey/kuzeydoğusundaki sönmüş yanardağ Kaleson ve Mhadley silsilesi ile merkezdeki Erkno Dağı.",
+        "en": "Extinct volcano Kaleson and the Mhadley range in northern Başsancak, plus Mount Erkno in the heartland."
+      }
+    },
+    {
+      "name": {
+        "tr": "Solgar–Selya Sınır Silsilesi",
+        "en": "Solgar–Selya Border Range"
+      },
+      "desc": {
+        "tr": "Haritanın en yoğun dağ kuşağı; Selya’yı iç bölgeden ayırır. Rones Alvro’nun yükseldiği dağ garnizonları bu kuşaktadır.",
+        "en": "Densest mountain belt on the map, separating Selya from Solgar. Site of the frontier garrisons where Rones Alvro rose."
+      }
+    },
+    {
+      "name": {
+        "tr": "Mabed Dağ Kuşağı (Mabed & Güney Kapıları)",
+        "en": "Sanctuary Mountain Ring"
+      },
+      "desc": {
+        "tr": "Mabed eyaletinin kuzey ve doğusunu çevreleyen kapalı havza; kışın kapanan Mabed Kapısı ve Güney Kapısı hac geçitleridir.",
+        "en": "Closed basin framing Sanctuary to the north and east; crossed via the Sanctuary Gate and South Gate, both closed in winter."
+      }
+    },
+    {
+      "name": {
+        "tr": "Kragva ve Bamo Dağları",
+        "en": "Kragva & Bamo Mountains"
+      },
+      "desc": {
+        "tr": "Adamen–Z’ela sınırındaki kuzeybatı dağlığı.",
+        "en": "Northwestern highlands dividing Adamen and Z’ela."
+      }
+    },
+    {
+      "name": {
+        "tr": "Fısıltı Geçidi",
+        "en": "Whisper Pass"
+      },
+      "desc": {
+        "tr": "Seltanya–Arava yolu üzerindeki stratejik dağ geçidi (Galetsha’daki Fısıltı Vadisi’nden ayrıdır).",
+        "en": "Strategic mountain pass on the Seltanya–Arava road (distinct from Galetsha’s Whisper Valley)."
       }
     }
   ],
@@ -189,400 +247,1200 @@
   ],
   "provinces": [
     {
+      "id": "bassancak",
+      "mapId": "highsanjak",
+      "houseProvinceId": "tac-diyari",
+      "color": "#C4962A",
       "name": {
         "tr": "Başsancak (Taç Diyarı)",
-        "en": "Highsanjak (Crown Land)"
+        "en": "Başsancak (High Sanjak)"
+      },
+      "eyebrow": {
+        "tr": "Taç Diyarı · Merkez Eyalet",
+        "en": "Crownlands · Central Province"
+      },
+      "capital": {
+        "tr": "Arava (İmparatorluk Başkenti)",
+        "en": "Arava (Imperial Capital)"
+      },
+      "area": "700.000 km²",
+      "areaNum": 700000,
+      "population": "~2.500.000",
+      "populationNum": 2500000,
+      "troopsPaper": "33.000",
+      "troopsPaperNum": 33000,
+      "troopsReal": "~26.000",
+      "troopsRealNum": 26000,
+      "taxExemption": {
+        "tr": "Taç Diyarı — Başsancak Kâhyası, Darphane ve Başkent Aşarı",
+        "en": "Crownlands — High Sanjak Steward, Imperial Mint & Capital Tithe"
       },
       "neighbors": {
-        "tr": "Batıda Z'ela, kuzeyde Galetsha, kuzeydoğuda Memanth, güneyde Onneva",
-        "en": "Z'ela to the west, Galetsha to the north, Memanth to the northeast, Onneva to the south"
+        "tr": "Batıda Niron Nehri ile Z’ela, kuzeyde Galetsha, kuzeydoğuda Memanth, güneydoğuda Niron çatalı ile Onneva, güney ucunda Todfa ve Gümüş Yol Denizi.",
+        "en": "West across the Niron to Z’ela, north to Galetsha, northeast to Memanth, southeast across the Niron fork to Onneva, south to Todfa and the Silver Way Sea."
       },
       "cities": {
-        "tr": "Arava (başkent), Harna (Kızılçay), Solinor, Amuseya, Kutna, Xeska, Aksema, Dorma (Darova), Lougat",
-        "en": "Arava (capital), Harna (Kızılçay), Solinor, Amuseya, Kutna, Xeska, Aksema, Dorma (Darova), Lougat"
-      },
-      "rivers": "",
-      "lake": "",
-      "mountains": "",
-      "governor": "",
-      "houses": "",
-      "flag": {
-        "tr": "Dama tahtası desenli siyah-beyaz zemin, altın çerçeveli",
-        "en": "Black-and-white checkerboard field with a gold border"
-      },
-      "economy": {
-        "tr": "Tarım ve ticaret; imparatorluk yönetim merkezi",
-        "en": "Agriculture and trade; the empire's administrative center"
-      }
-    },
-    {
-      "name": {
-        "tr": "Z'ela",
-        "en": "Z'ela"
-      },
-      "neighbors": {
-        "tr": "Batıda Adamen, doğuda Başsancak, güneyde Solgar, kuzeydoğuda Galetsha",
-        "en": "Adamen to the west, Başsancak to the east, Solgar to the south, Galetsha to the northeast"
-      },
-      "cities": {
-        "tr": "Kralya, Ulara, Fesmag, Kutsal Kütüphane (Niron Nehri kıyısı), Vekra, Kragva, Cebra, Bamo, Zela, Hema, Liwanhel (kale), Pearit (kale), Yukmar, Garall (kale --- Gümüş Yol ağzında), Ürga (en kuzey)",
-        "en": "Kralya, Ulara, Fesmag, Holy Library (Niron River bank), Vekra, Kragva, Cebra, Bamo, Zela, Hema, Liwanhel (fortress), Pearit (fortress), Yukmar, Garall (fortress — at the mouth of the Silver Way), Ürga (far north)"
+        "tr": "Arava (başkent), Harna/Kızılçay, Solinor, Amuseya, Kutna, Xeska, Aksema, Dorma/Darova, Todfa (boğaz kalesi), Kamouras, Hisar, Kaleson Maden Şehri, Dikbıyık, İki Yol Köyü, Çukurtepe.",
+        "en": "Arava (capital), Harna/Kızılçay, Solinor, Amuseya, Kutna, Xeska, Aksema, Dorma/Darova, Todfa (strait fortress), Kamouras, Hisar, Kaleson Mining Town, Dikbıyık, İki Yol Village, Çukurtepe."
       },
       "rivers": {
-        "tr": "Niron Nehri (ortadan kuzeyden güneye), Cebra Nehri (Kragva'dan Niron'a), Belkeba Nehri",
-        "en": "Niron River (through the middle, north to south), Cebra River (from Kragva to the Niron), Belkeba River"
+        "tr": "Niron Nehri (doğu yaka), Kızılçay Nehri",
+        "en": "Niron River (east bank), Kızılçay River"
       },
-      "lake": "",
-      "mountains": "",
-      "governor": {
-        "tr": "Eraldris Yonja (babasını öldürerek valiliği aldı)",
-        "en": "Eraldris Yonja (took the governorship by killing his father)"
-      },
-      "houses": "",
-      "flag": {
-        "tr": "Küf yeşili zeminde kenetli yılan dişi/hilal motifleri",
-        "en": "Mold-green field with interlocked serpent-fang/crescent motifs"
-      },
-      "economy": {
-        "tr": "Kereste, maden, tarım/gıda merkezi",
-        "en": "Timber, mining, agriculture/food center"
-      }
-    },
-    {
-      "name": {
-        "tr": "Galetsha",
-        "en": "Galetsha"
-      },
-      "neighbors": {
-        "tr": "Güneybatıda Adamen, güneyde Başsancak ve Z'ela, doğuda Memanth",
-        "en": "Adamen to the southwest, Başsancak and Z'ela to the south, Memanth to the east"
-      },
-      "cities": {
-        "tr": "Galetsha (merkez), Xora (kuzey), Yirsha (güney), Chebert (en kuzey uç), Exagna",
-        "en": "Galetsha (center), Xora (north), Yirsha (south), Chebert (far north), Exagna"
-      },
-      "rivers": "",
-      "lake": "",
-      "mountains": "",
-      "governor": {
-        "tr": "Wolrez Galet (babası Metron Galet'ten sonra)",
-        "en": "Wolrez Galet (after his father Metron Galet)"
-      },
-      "houses": {
-        "tr": "Galet, Galron, Ohevon, Singlew, Sintash",
-        "en": "Galet, Galron, Ohevon, Singlew, Sintash"
-      },
-      "flag": {
-        "tr": "Zifiri siyah zeminde sarı anahtar, dişlerinde gizli dağ-kale silüeti",
-        "en": "Jet-black field with a yellow key, a hidden mountain-fortress silhouette in its teeth"
-      },
-      "economy": {
-        "tr": "Maden, kömür, kükürt, bakır",
-        "en": "Mining, coal, sulfur, copper"
-      }
-    },
-    {
-      "name": {
-        "tr": "Adamen",
-        "en": "Adamen"
-      },
-      "neighbors": {
-        "tr": "Doğuda Z'ela, güneyde Solgar",
-        "en": "Z'ela to the east, Solgar to the south"
-      },
-      "cities": {
-        "tr": "Adamen (merkez), Ojalo (batı kıyısı/liman), Fallar (güneybatı kıyısı, kale), Bamo, Razva, Fihka (Alevkent --- kuzeyde)",
-        "en": "Adamen (center), Ojalo (west coast/port), Fallar (southwest coast, fortress), Bamo, Razva, Fihka (Alevkent — in the north)"
-      },
-      "rivers": "",
-      "lake": "",
-      "mountains": "",
-      "governor": {
-        "tr": "Gulwar Saert",
-        "en": "Gulwar Saert"
-      },
-      "houses": {
-        "tr": "Lithrez, Rongema, Saert (kaya lordları)",
-        "en": "Lithrez, Rongema, Saert (rock lords)"
-      },
-      "flag": {
-        "tr": "Lacivert gökyüzü, beyaz sıradağlar, altın güneş, kızıl yakutlu haç",
-        "en": "Navy-blue sky, white mountain ranges, a golden sun, a red ruby-studded cross"
-      },
-      "economy": {
-        "tr": "Cüce (İrun) madenciliği, çelik işçiliği, taş ustalığı, bakır ticareti",
-        "en": "Dwarven (Irun) mining, steelworking, stonemasonry, copper trade"
-      }
-    },
-    {
-      "name": {
-        "tr": "Memanth",
-        "en": "Memanth"
-      },
-      "neighbors": {
-        "tr": "Batıda Galetsha, güneybatıda Başsancak, güneyde Onneva",
-        "en": "Galetsha to the west, Başsancak to the southwest, Onneva to the south"
-      },
-      "cities": {
-        "tr": "Covan (kuzey), Eyross/Syross (kuzeydoğu köşe), Alvra, Drolla, Malenia (merkez), Aleron (doğu kıyısı), Aleron Kalesi (Aleron'un kuzeyi, kale), Solgnor (güneybatı), Remwanya (kale --- güney, Onneva sınırı), Arva/Arya (en güney), Eizgar (Arya'nın altı), Navza, Exagna (batı sınırı), Hioya",
-        "en": "Covan (north), Eyross/Syross (northeast corner), Alvra, Drolla, Malenia (center), Aleron (east coast), Aleron Fortress (north of Aleron, fortress), Solgnor (southwest), Remwanya (fortress — south, Onneva border), Arva/Arya (far south), Eizgar (below Arya), Navza, Exagna (western border), Hioya"
-      },
-      "rivers": "",
       "lake": {
-        "tr": "Emeralda Gölü (güney)",
-        "en": "Emeralda Lake (south)"
+        "tr": "Beryazz/Behazz Gölü (güney-doğu sınırı)",
+        "en": "Lake Beryazz/Behazz (southeast border)"
       },
       "mountains": {
-        "tr": "Halka, Tarma, Edlith, Kroga, Deli, Kloga",
-        "en": "Halka, Tarma, Edlith, Kroga, Deli, Kloga"
+        "tr": "Kaleson (sönmüş yanardağ), Mhadley, Erkno Dağı",
+        "en": "Kaleson (extinct volcano), Mhadley, Mount Erkno"
       },
       "governor": {
-        "tr": "Vizeho Brekfa",
-        "en": "Vizeho Brekfa"
+        "tr": "Valisiz — Kağan doğrudan yönetir; Başvezir ve Başsancak Kâhyası sık sık vekâlet eder.",
+        "en": "No Governor — Ruled directly by the Khagan; frequently delegated to the Grand Vizier and High Sanjak Steward."
       },
       "houses": {
-        "tr": "Berkov, Brekfa, Briktod, Rhiken, Rhoven; Brilar, Riknor, Kalpear, Rikler",
-        "en": "Berkov, Brekfa, Briktod, Rhiken, Rhoven; Brilar, Riknor, Kalpear, Rikler"
+        "tr": "Stallhart, Ablew, Albarth, Albea, Aralis, Oneda, Onnard, Untova, Sertfa, Dirde, Vardis",
+        "en": "Stallhart, Ablew, Albarth, Albea, Aralis, Oneda, Onnard, Untova, Sertfa, Dirde, Vardis"
       },
       "flag": {
-        "tr": "Zifiri siyah zeminde kor ateşinden sarıya dönen geometrik kuzgun",
-        "en": "Jet-black field with a geometric raven shifting from glowing ember to yellow"
+        "tr": "Siyah-beyaz dama tahtası zeminde altın çerçeveli kalkan ve sağa bakan yırtıcı kuşlu altın taç.",
+        "en": "Black-and-white checkered field with a gold-rimmed shield crowned by a right-facing raptor gold crown."
       },
       "economy": {
-        "tr": "Sınır savunma ekonomisi",
-        "en": "Border-defense economy"
+        "tr": "İmparatorluk darphanesi, merkez tahıl ambarı (Solgar ile birlikte), iç ticaret ve yönetim merkezi. Askerî olarak 30.000 Merkez Ordusu + 2.000 Elit Stall Birliği + 1.000 Saray Muhafızı (Arava garnizonu 10.000).",
+        "en": "Imperial mint, central grain granary (alongside Solgar), internal commerce, and seat of government. Houses 30,000 Central Army + 2,000 Elite Stall Guard + 1,000 Palace Guard (10,000 in Arava)."
+      },
+      "history": {
+        "tr": "İmparatorluğun doğduğu çekirdek toprak. KS 1136’da I. Craes Stallhart’ın Amuseya’yı devralmasıyla hanedanın ilk mülkü oldu; KS 1161 sonrası başkent Arava burada yükseldi.",
+        "en": "Birthplace of the Empire. Acquired by Craes Stallhart I via marriage at Amuseya in KS 1136; after KS 1161 Arava rose here as the imperial capital."
+      },
+      "culture": {
+        "language": {
+          "tr": "Ortak Lisan (Saray lehçesi)",
+          "en": "Common Tongue (Court dialect)"
+        },
+        "greeting": {
+          "tr": "El göğse, baş hafif eğik",
+          "en": "Hand over chest, slight bow of the head"
+        },
+        "marriageLaw": {
+          "tr": "Tek eşlilik; hane onayı zorunlu",
+          "en": "Monogamy; house consent required"
+        },
+        "foodDrink": {
+          "tr": "Kuru ekmek, koyun eti, bal şarabı",
+          "en": "Dry bread, mutton, honey wine"
+        },
+        "faithFocus": {
+          "tr": "Kağan’ın tanrısal temsili & Centruion Tapınağı",
+          "en": "Divine representation of the Khagan & Centruion Temple"
+        }
       }
     },
     {
+      "id": "onneva",
+      "mapId": "onneva",
+      "houseProvinceId": "onneva",
+      "color": "#5A8010",
       "name": {
         "tr": "Onneva",
         "en": "Onneva"
       },
+      "eyebrow": {
+        "tr": "Güneydoğu Eyaleti · Doğu Ambarı",
+        "en": "Southeastern Province · Eastern Granary"
+      },
+      "capital": {
+        "tr": "Kamtel / Tolea",
+        "en": "Kamtel / Tolea"
+      },
+      "area": "1.330.000 km²",
+      "areaNum": 1330000,
+      "population": "~2.000.000",
+      "populationNum": 2000000,
+      "troopsPaper": "14.000",
+      "troopsPaperNum": 14000,
+      "troopsReal": "~7.000",
+      "troopsRealNum": 7000,
+      "taxExemption": {
+        "tr": "Standart vergi — Doğu ordularının tahıl ambarı ve Drak Kervanları ikmal üssü",
+        "en": "Standard taxation — Grain granary of eastern armies & Drak Caravan supply base"
+      },
       "neighbors": {
-        "tr": "Kuzeyde Başsancak ve Memanth, batıda Gümüş Yol üzerinden Solgar",
-        "en": "Başsancak and Memanth to the north, Solgar to the west across the Silver Way"
+        "tr": "Kuzeybatıda Niron çatalıyla Başsancak, kuzeyde Memanth, doğuda/güneydoğuda bağımsız Burria, güneyde Gümüş Yol Denizi.",
+        "en": "Northwest across the Niron fork to Başsancak, north to Memanth, east/southeast to independent Burria, south to the Silver Way Sea."
       },
       "cities": {
-        "tr": "Kamtel Şehri, Jihon/Ziron (kuzey), Eromer, Tolea (merkez), Remwanya (Memanth sınırı), Gelia, Seldur (batı delta), Isonwell, Serba, Elgarn, Gomara, Todea, Piekgow (kale), Gom Ara (kale), Ergall, Bora, Eldarn, Las, Yoren",
-        "en": "Kamtel City, Jihon/Ziron (north), Eromer, Tolea (center), Remwanya (Memanth border), Gelia, Seldur (western delta), Isonwell, Serba, Elgarn, Gomara, Todea, Piekgow (fortress), Gom Ara (fortress), Ergall, Bora, Eldarn, Las, Yoren"
+        "tr": "Kamtel, Jihon/Ziron, Eromer, Tolea (merkez), Gelia, Seldur, Isonwell, Serba, Elgarn, Gomara, Todea, Piekgow (kale), Gom Ara (boğaz kalesi), Ergall, Bora, Eldarn, Las, Yoren.",
+        "en": "Kamtel, Jihon/Ziron, Eromer, Tolea (center), Gelia, Seldur, Isonwell, Serba, Elgarn, Gomara, Todea, Piekgow (fortress), Gom Ara (strait fortress), Ergall, Bora, Eldarn, Las, Yoren."
       },
       "rivers": {
-        "tr": "Kamtel Nehri (kuzeyden doğar)",
-        "en": "Kamtel River (rises in the north)"
+        "tr": "Kamtel Nehri, Niron kuzeydoğu kolu",
+        "en": "Kamtel River, northeastern arm of the Niron"
       },
       "lake": {
-        "tr": "Beryazz Gölü (güneydoğu)",
-        "en": "Beryazz Lake (southeast)"
+        "tr": "Beryazz / Behazz Gölü",
+        "en": "Lake Beryazz / Behazz"
       },
-      "mountains": "",
+      "mountains": {
+        "tr": "Ergall (\"Demir Geçit\"), Bora Dağ Grubu",
+        "en": "Ergall (\"Iron Pass\"), Bora Mountain Group"
+      },
       "governor": {
-        "tr": "Elglew Onneva",
-        "en": "Elglew Onneva"
+        "tr": "Elglew Onneva (Cerert Onneva’nın oğlu); Kurultay’da kuzeni Alfwen temsil eder.",
+        "en": "Elglew Onneva (son of Cerert Onneva); represented on the Kurultay by his cousin Alfwen."
       },
-      "houses": "",
+      "houses": {
+        "tr": "Onneva, Certfa, Dray, Sarem",
+        "en": "Onneva, Certfa, Dray, Sarem"
+      },
       "flag": {
-        "tr": "Kömür karası zeminde kırmızı anka kuşu, gövdesi kılıç ucuna dönüşüyor",
-        "en": "Coal-black field with a red phoenix whose body turns into a sword tip"
+        "tr": "Kömür karası zeminde kılıç ucuna dönen kızıl anka.",
+        "en": "Charcoal black field with a crimson phoenix tapering into a sword tip."
       },
       "economy": {
-        "tr": "Tahıl/tarım ambarı; imparatorluğun ekonomik can damarı",
-        "en": "Grain/agriculture granary; the empire's economic lifeline"
+        "tr": "En geniş yüzölçümlü eyalet; geniş sulak ovalarda tahıl üretimi (doğu eyaletlerini besler), küçükbaş hayvancılık ve Gümüş Yol doğu liman ticareti.",
+        "en": "Largest province by area; expansive watered plains feeding the eastern provinces, livestock herding, and Silver Way port commerce."
+      },
+      "history": {
+        "tr": "Eski Eretay hafızasının son kalesi olarak I. Garnor’a 20 yıl direndi; KS ~1240’ta Behazz Gölü kıyısında teslim oldu. I. Scifella buradan yürüyerek tahtı almıştır.",
+        "en": "Held out 20 years against Garnor as the last heir of Eretay; surrendered near Lake Behazz c. KS 1240. Scifella I launched her march to the throne from Onneva."
+      },
+      "culture": {
+        "language": {
+          "tr": "Geniş vurgulu ova lehçesi",
+          "en": "Broad-accented plains dialect"
+        },
+        "greeting": {
+          "tr": "Avuç açık selam",
+          "en": "Open-palm salute"
+        },
+        "marriageLaw": {
+          "tr": "Tek eşlilik; kız çeyizi esaslı",
+          "en": "Monogamy; bride-dowry custom"
+        },
+        "foodDrink": {
+          "tr": "Pirinç, göl/deniz balığı, tahıl birası",
+          "en": "Rice, lake/sea fish, grain ale"
+        },
+        "faithFocus": {
+          "tr": "Toprak ve su tanrıları; Mabed rahipliğinde Onneva ağırlığı",
+          "en": "Earth & water deities; strong Onneva influence in Temple priesthood"
+        }
       }
     },
     {
+      "id": "memanth",
+      "mapId": "memanth",
+      "houseProvinceId": "memanth",
+      "color": "#4A4E58",
+      "name": {
+        "tr": "Memanth",
+        "en": "Memanth"
+      },
+      "eyebrow": {
+        "tr": "Doğu Hududu · Dağ Eyaleti",
+        "en": "Eastern Frontier · Mountain Province"
+      },
+      "capital": {
+        "tr": "Malenia",
+        "en": "Malenia"
+      },
+      "area": "1.260.000 km²",
+      "areaNum": 1260000,
+      "population": "~800.000",
+      "populationNum": 800000,
+      "troopsPaper": "30.000",
+      "troopsPaperNum": 30000,
+      "troopsReal": "~26.000",
+      "troopsRealNum": 26000,
+      "taxExemption": {
+        "tr": "Para vergisi muafiyeti — karşılığında hane başına 1 Hudut Askeri mükellefiyeti",
+        "en": "Exempt from coin tax — compensated by one frontier soldier levy per household"
+      },
+      "neighbors": {
+        "tr": "Batıda Galetsha, güneybatıda Başsancak, güneyde Onneva, doğuda Kemik Sırtı üzerinden Arathen ve Örebas. Denize kıyısı olmayan kara eyaletidir.",
+        "en": "West to Galetsha, southwest to Başsancak, south to Onneva, east across Bone Ridge to Arathen and Örebas. Landlocked frontier province."
+      },
+      "cities": {
+        "tr": "Malenia (merkez), Covan, Eyross, Aeyra, Alvra, Drolla, Hioya, Aleron ve Aleron Kalesi (göl-nehir ticaret limanı), Solgnor, Remwanya (kale, Kamtel ağzı), Arya, Eizgar, Navza, Eksagar.",
+        "en": "Malenia (capital), Covan, Eyross, Aeyra, Alvra, Drolla, Hioya, Aleron & Aleron Keep (lake-river trade port), Solgnor, Remwanya (fortress), Arya, Eizgar, Navza, Eksagar."
+      },
+      "rivers": {
+        "tr": "Kamtel başlangıç kolları ve Aleron göl-nehir havzası",
+        "en": "Upper Kamtel streams and the Aleron lake-river basin"
+      },
+      "lake": {
+        "tr": "Emeralda Gölü, Aleron Göl-Limanı",
+        "en": "Lake Emeralda, Aleron Lake-Port"
+      },
+      "mountains": {
+        "tr": "Deli, Kloga (Arathen’de Kemik Sırtı), Halka, Tarma, Edlith, Kroga",
+        "en": "Deli, Kloga (Bone Ridge), Halka, Tarma, Edlith, Kroga"
+      },
+      "governor": {
+        "tr": "Shelrho Rhoven (Imloth dönemi) → Kalrez Brekfa (Büyük Salgın’da öldü) → Vizeho Brekfa. Hudut Başkomutanı Aertas Sınglew.",
+        "en": "Shelrho Rhoven (Imloth’s reign) → Kalrez Brekfa (died in Great Plague) → Vizeho Brekfa. Frontier Commander Aertas Sınglew."
+      },
+      "houses": {
+        "tr": "Brekfa, Berkov, Briktod, Kalpear, Rhoven, Rhiken, Brilar, Sınglew, Riknor, Rikler",
+        "en": "Brekfa, Berkov, Briktod, Kalpear, Rhoven, Rhiken, Brilar, Sınglew, Riknor, Rikler"
+      },
+      "flag": {
+        "tr": "Zifiri zeminde kor ateşinden sarıya geçen geometrik kuzgun.",
+        "en": "Pitch-black field bearing a geometric raven fading from ember red to yellow."
+      },
+      "economy": {
+        "tr": "Sınır savunma ekonomisi, yayla hayvancılığı, tahkimat ve Aleron üzerinden Örebas transit ticareti. Kışın geçitler kapandığından kalelerde 5 aylık stok tutulur.",
+        "en": "Frontier defense economy, highland herding, fortification works, and Örebas transit trade via Aleron. Passes close in winter, requiring 5-month garrison stockpiles."
+      },
+      "history": {
+        "tr": "Reanloth KS 1356 Kızılköprü zaferi sonrası KS 1365’te ilhak edildi. Rones (1421–1431) sınırı genişletti. 30.000 daimî Hudut Garnizonu imparatorluğun doğu kalkanıdır.",
+        "en": "Annexed in KS 1365 after Reanloth’s KS 1356 Red Bridge victory. Rones expanded the frontier (1421–1431). Its 30,000 Frontier Garrison is the empire’s eastern shield."
+      },
+      "culture": {
+        "language": {
+          "tr": "Kısa, sert hudut lehçesi",
+          "en": "Terse, clipped frontier dialect"
+        },
+        "greeting": {
+          "tr": "Yumruk göğse vurma",
+          "en": "Clenched fist to chest"
+        },
+        "marriageLaw": {
+          "tr": "Hane başına asker şartlı evlilik tescili",
+          "en": "Marriage registration tied to household levy duty"
+        },
+        "foodDrink": {
+          "tr": "Tuzlu kurutulmuş et, süt ürünleri",
+          "en": "Salted cured meats, mountain dairy"
+        },
+        "faithFocus": {
+          "tr": "Savaş ve koruyucu tanrılar; Ateş Kuleleri nöbet geleneği",
+          "en": "War & guardian deities; Fire Tower vigil traditions"
+        }
+      }
+    },
+    {
+      "id": "solgar",
+      "mapId": "solgar",
+      "houseProvinceId": "solgar-p",
+      "color": "#9A4A10",
       "name": {
         "tr": "Solgar",
         "en": "Solgar"
       },
-      "neighbors": {
-        "tr": "Kuzeyde Adamen, kuzeydoğuda Z'ela, batıda Seltanya, güneyde Selya, doğuda Gümüş Yol üzerinden Onneva",
-        "en": "Adamen to the north, Z'ela to the northeast, Seltanya to the west, Selya to the south, Onneva to the east across the Silver Way"
+      "eyebrow": {
+        "tr": "Merkez-Batı Eyaleti · Finans & Tahıl",
+        "en": "West-Central Province · Finance & Grain"
       },
-      "cities": {
-        "tr": "Plarji (batı kıyısı), Sador, Artien (güneybatı), Velemdal (merkez), Orduların Sığınağı (güneydoğu boğaz kalesi), Faqlar, Albit (kuzey), Liwanhel (Z'ela sınırı), Pearit (kıyı, kale), Sagoe (Seltanya kuzey sınırı), Orhen/Altınpınar (Gümüşyol kıyısı), Garall (kale --- Gümüş Yol, Niron ağzı), Wyrmkal, Arden, Anga/Uluçayır (batı)",
-        "en": "Plarji (west coast), Sador, Artien (southwest), Velemdal (center), Refuge of the Armies (southeastern strait fortress), Faqlar, Albit (north), Liwanhel (Z'ela border), Pearit (coast, fortress), Sagoe (northern border of Seltanya), Orhen/Altınpınar (Silver Way coast), Garall (fortress — Silver Way, mouth of the Niron), Wyrmkal, Arden, Anga/Uluçayır (west)"
+      "capital": {
+        "tr": "Velemdal",
+        "en": "Velemdal"
       },
-      "rivers": "",
-      "lake": "",
-      "mountains": "",
-      "governor": "",
-      "houses": {
-        "tr": "Solgar (ticaret/endüstri), Iden, Serbam, Itema",
-        "en": "Solgar (trade/industry), Iden, Serbam, Itema"
-      },
-      "flag": {
-        "tr": "Gece mavisi zeminde gövdesi hançere dönüşen yusufçuk",
-        "en": "Midnight-blue field with a dragonfly whose body turns into a dagger"
-      },
-      "economy": {
-        "tr": "Ticaret, endüstri zenginliği",
-        "en": "Trade, industrial wealth"
-      }
-    },
-    {
-      "name": {
-        "tr": "Seltanya",
-        "en": "Seltanya"
+      "area": "1.040.000 km²",
+      "areaNum": 1040000,
+      "population": "~1.500.000",
+      "populationNum": 1500000,
+      "troopsPaper": "18.000",
+      "troopsPaperNum": 18000,
+      "troopsReal": "~10.000",
+      "troopsRealNum": 10000,
+      "taxExemption": {
+        "tr": "Standart vergi — Başkentin ekmek ambarı; siyasi defterlerde fazla asker/gelir beyanı gerilimi",
+        "en": "Standard taxation — Capital’s breadbasket; tension over inflated paper troop registers"
       },
       "neighbors": {
-        "tr": "Doğuda Solgar, kuzeydoğuda Z'ela, güneyde Mabed",
-        "en": "Solgar to the east, Z'ela to the northeast, Mabed to the south"
+        "tr": "Kuzeyde Adamen, kuzeydoğuda Z’ela, batıda Seltanya, güneyde Selya dağ kuşağı, doğuda Gümüş Yol Denizi ve batı kıyısında Gamhuyha körfezi.",
+        "en": "North to Adamen, northeast to Z’ela, west to Seltanya, south to the Selya mountain belt, east to the Silver Way Sea and west to the Gamhuyha gulf."
       },
       "cities": {
-        "tr": "Seltanya (merkez, kale), Jilan, Sado (güneydoğu), Gado (güney), Mabed Kapısı (güney dağ geçidi), Aleksanya (batı ormanları), Anga/Uluçayır (kuzey)",
-        "en": "Seltanya (center, fortress), Jilan, Sado (southeast), Gado (south), Mabed Gate (southern mountain pass), Aleksanya (western forests), Anga/Uluçayır (north)"
+        "tr": "Velemdal (merkez), Orduların Sığınağı (boğaz kalesi), Plarji, Sador, Artien, Wyrmkal, Albit, Sagoe, Orhen/Altınpınar, Anga/Uluçayır, Faqlar, Arden.",
+        "en": "Velemdal (capital), Sanctuary of Armies (pass fortress), Plarji, Sador, Artien, Wyrmkal, Albit, Sagoe, Orhen/Altınpınar, Anga/Uluçayır, Faqlar, Arden."
       },
-      "rivers": "",
-      "lake": "",
-      "mountains": "",
+      "rivers": {
+        "tr": "Yevrass Nehri (güneye Selya’ya akar)",
+        "en": "Yevrass River (flows south into Selya)"
+      },
+      "lake": {
+        "tr": "Yok",
+        "en": "None"
+      },
+      "mountains": {
+        "tr": "Solgar–Selya Sınır Silsilesi (Rones’un dağ garnizonları), Arden Dağlığı",
+        "en": "Solgar–Selya Border Range (Rones’s mountain garrisons), Arden Highlands"
+      },
       "governor": {
-        "tr": "Ekash Triala (sonradan Dahiliye Veziri oldu; güncel vali belirsiz)",
-        "en": "Ekash Triala (later became Interior Vizier; current governor unclear)"
-      },
-      "houses": "",
-      "flag": {
-        "tr": "Dikey yeşil-krem zeminde altın koç arması",
-        "en": "Golden ram crest on a vertical green-and-cream field"
-      },
-      "economy": {
-        "tr": "Deniz ticareti, tersaneler",
-        "en": "Maritime trade, shipyards"
-      }
-    },
-    {
-      "name": {
-        "tr": "Mabed",
-        "en": "Mabed"
-      },
-      "neighbors": {
-        "tr": "Kuzeyde Seltanya, doğuda Selya",
-        "en": "Seltanya to the north, Selya to the east"
-      },
-      "cities": {
-        "tr": "Ulu Mabed (batı ucu, denize nazır, kale), Güney Kapısı (iç kesim dağ yamacı, kale), Khor Mmar, Shebet (kale --- güney), Qomar (en güney), Sabiryar (güneydoğu)",
-        "en": "Great Mabed (western tip, facing the sea, fortress), South Gate (inland mountain slope, fortress), Khor Mmar, Shebet (fortress — south), Qomar (far south), Sabiryar (southeast)"
-      },
-      "rivers": "",
-      "lake": "",
-      "mountains": "",
-      "governor": "",
-      "houses": "",
-      "flag": {
-        "tr": "Belirtilmemiş",
-        "en": "Unspecified"
-      },
-      "economy": {
-        "tr": "Dini hac ekonomisi; siyasi ve ruhani özerklik",
-        "en": "Religious pilgrimage economy; political and spiritual autonomy"
-      }
-    },
-    {
-      "name": {
-        "tr": "Selya",
-        "en": "Selya"
-      },
-      "neighbors": {
-        "tr": "Kuzeyde Solgar, batıda Seltanya ve Mabed, doğuda/güneyde deniz",
-        "en": "Solgar to the north, Seltanya and Mabed to the west, sea to the east and south"
-      },
-      "cities": {
-        "tr": "Sayla, Terobi (kuzey nehir havzası), Direniş (batı ormanları), Selya Merkez (güney-orta, kale), Qomar, Sabiryah (güneybatı), Efrork, Kılıçlimanı (Gümüşyol kıyısı, doğu), Shada (merkez), Oıtcestr (Mabed sınırı), Zrustead",
-        "en": "Sayla, Terobi (northern river basin), Direniş (western forests), Selya Center (south-central, fortress), Qomar, Sabiryah (southwest), Efrork, Kılıçlimanı (Silver Way coast, east), Shada (center), Oıtcestr (Mabed border), Zrustead"
-      },
-      "rivers": "",
-      "lake": "",
-      "mountains": "",
-      "governor": {
-        "tr": "Darios Selya (fiili); önceki Melik Vali: Zeandor Stallhart",
-        "en": "Darios Selya (de facto); previous Melik-Governor: Zeandor Stallhart"
+        "tr": "Vali Zellan (Edun Solgar’ın kuzeni); Hane Reisi ve Başvezir Edun Solgar; ordu komutanı Reun Solgar.",
+        "en": "Governor Zellan (cousin of Edun Solgar); House Head & Grand Vizier Edun Solgar; army commander Reun Solgar."
       },
       "houses": {
-        "tr": "Celios, Darios, Liaher, Elyndra, Enidres Selya; Baron Linroth Briktod",
-        "en": "Celios, Darios, Liaher, Elyndra, Enidres Selya; Baron Linroth Briktod"
+        "tr": "Solgar, Serbam, Gekhor, Iden, Itema",
+        "en": "Solgar, Serbam, Gekhor, Iden, Itema"
       },
       "flag": {
-        "tr": "Bordo zeminde altın çerçeveli 12 ışınlı güneş, merkezde siyah boşluk",
-        "en": "Burgundy field with a gold-bordered 12-rayed sun, a black void at its center"
+        "tr": "Gece mavisi zeminde hançere dönen yusufçuk.",
+        "en": "Midnight blue field featuring a dragonfly tapering into a dagger."
       },
       "economy": {
-        "tr": "Deniz ticareti, tersaneler, liman ekonomisi",
-        "en": "Maritime trade, shipyards, port economy"
+        "tr": "Ticaret, imalat, finans ve verimli ovalarda tahıl tarımı. Kurultay’da Başvezirlik, Ticaret, Maarif ve Mabed koltuklarını birbirine bağlayan en güçlü hanedan bloğudur.",
+        "en": "Commerce, manufacturing, finance, and fertile grain plains. Anchors the most powerful court bloc linking Grand Vizier, Commerce, Education, and Temple seats."
+      },
+      "history": {
+        "tr": "KS 1254’te I. Scifella’nın siyasi evliliğiyle kansız ilhak edildi. III. Elron tahta çıkmadan önce Solgar valiliği yapmıştır; hanenin saray ağırlığı bu geçmişe dayanır.",
+        "en": "Peacefully annexed in KS 1254 via Scifella I’s marriage alliance. Elron III served as Governor of Solgar prior to his accession."
+      },
+      "culture": {
+        "language": {
+          "tr": "Tüccar Lisanı (kıvrak müzakere ağızlı Ortak Lisan)",
+          "en": "Merchant Tongue (Common dialect suited to commerce)"
+        },
+        "greeting": {
+          "tr": "Mühür selamı",
+          "en": "Signet seal salute"
+        },
+        "marriageLaw": {
+          "tr": "Yazılı sözleşmeli evlilik hukuku",
+          "en": "Contractual marriage law"
+        },
+        "foodDrink": {
+          "tr": "Zeytinyağlılar ve ithal baharatlı yemekler",
+          "en": "Olive-oil dishes and spiced cuisine"
+        },
+        "faithFocus": {
+          "tr": "Ticaret, mühür ve denge tanrıları",
+          "en": "Deities of trade, oaths, and balance"
+        }
       }
     },
     {
+      "id": "zela",
+      "mapId": "zela",
+      "houseProvinceId": "zela-p",
+      "color": "#2F6F4E",
       "name": {
-        "tr": "Khasinya",
-        "en": "Khasinya"
+        "tr": "Z'ela",
+        "en": "Z'ela"
       },
-      "neighbors": "",
+      "eyebrow": {
+        "tr": "Kuzeybatı Ormanları · Kervan Düğümü",
+        "en": "Northwestern Forests · Caravan Hub"
+      },
+      "capital": {
+        "tr": "Kralya / Zela",
+        "en": "Kralya / Zela"
+      },
+      "area": "910.000 km²",
+      "areaNum": 910000,
+      "population": "~700.000",
+      "populationNum": 700000,
+      "troopsPaper": "7.000",
+      "troopsPaperNum": 7000,
+      "troopsReal": "~3.500",
+      "troopsRealNum": 3500,
+      "taxExemption": {
+        "tr": "Standart vergi — Lougat Defter-Kredi Merkezi ve Niron su yolu kontrolü",
+        "en": "Standard taxation — Lougat Ledger-Credit Center & Niron waterway control"
+      },
+      "neighbors": {
+        "tr": "Doğuda Niron boyunca Başsancak, batıda Adamen, kuzeydoğuda Galetsha, güneyde Solgar.",
+        "en": "East across the Niron to Başsancak, west to Adamen, northeast to Galetsha, south to Solgar."
+      },
       "cities": {
-        "tr": "Qei (kuzeybatı kıyısı), Crosdar (güney kıyısı)",
-        "en": "Qei (northwest coast), Crosdar (south coast)"
+        "tr": "Ürga, Kralya, Ulara, Fesmag, Kragva, Cebra, Bamara, Zela, Hema, Vekra, Büyük Kütüphane (Niron güneybatı yakası), Liwanhel, Pearit, Yukmar, Garall (Niron ağzı), Lougat (kervan geçidi).",
+        "en": "Ürga, Kralya, Ulara, Fesmag, Kragva, Cebra, Bamara, Zela, Hema, Vekra, The Great Library (southwest Niron bank), Liwanhel, Pearit, Yukmar, Garall (Niron estuary), Lougat (caravan hub)."
       },
-      "rivers": "",
-      "lake": "",
-      "mountains": "",
+      "rivers": {
+        "tr": "Niron Nehri (batı yaka), Cebra Nehri, Belkeba Nehri",
+        "en": "Niron River (west bank), Cebra River, Belkeba River"
+      },
+      "lake": {
+        "tr": "Yok",
+        "en": "None"
+      },
+      "mountains": {
+        "tr": "Kragva ve Bamo (Adamen sınırı)",
+        "en": "Kragva and Bamo (Adamen border)"
+      },
       "governor": {
-        "tr": "Yunghar Khasin",
-        "en": "Yunghar Khasin"
+        "tr": "Heongea Yonja → Eraldris Yonja. Lougat Beyi Sertan ve yardımcısı Aran Lethor doğrudan Z’ela Valisi’ne bağlıdır.",
+        "en": "Heongea Yonja → Eraldris Yonja. Lord Sertan of Lougat and deputy Aran Lethor report to Z’ela’s Governor."
       },
       "houses": {
-        "tr": "Khasin, Haler, Kaher, Sersen, Eldora",
-        "en": "Khasin, Haler, Kaher, Sersen, Eldora"
+        "tr": "Yonja, Valer, İtrez",
+        "en": "Yonja, Valer, İtrez"
       },
       "flag": {
-        "tr": "Teal zeminde köpekbalığı çenesini andıran beyaz üçgen dizilimi",
-        "en": "Teal field with a white triangular arrangement resembling a shark's jaw"
+        "tr": "Küf yeşili zeminde kenetlenmiş yılan dişleri ve hilaller.",
+        "en": "Moss-green field displaying interlocking serpent fangs and crescents."
       },
       "economy": {
-        "tr": "Stratejik kale-ada; donanma denetimi altında",
-        "en": "Strategic fortress-island; under naval control"
+        "tr": "İmparatorluğun en yoğun orman örtüsü; kereste, ahşap sanayi ve iç gıda sevkiyatı. Galetsha bakırı ve Adamen demiri Lougat defter-kredisi üzerinden başkente akar.",
+        "en": "Empire’s densest forest belt; timber, woodworking, and domestic grain shipments. Galetsha copper and Adamen iron clear through Lougat’s credit ledgers."
+      },
+      "history": {
+        "tr": "I. Nadima döneminde Garnor tarafından fethedildi. İki kez yanıp yeniden kurulan Büyük Kütüphane Arava’nın karşısındaki Z’ela yakasındadır.",
+        "en": "Conquered by Garnor under Nadima I. The twice-rebuilt Great Library stands on the Z’ela bank facing Arava across the Niron."
+      },
+      "culture": {
+        "language": {
+          "tr": "Ağaçlı, ağır ve akıcı lehçe",
+          "en": "Deliberate, wooded riverland dialect"
+        },
+        "greeting": {
+          "tr": "El ağaca veya mühre dokunur",
+          "en": "Hand pressed to wood or seal"
+        },
+        "marriageLaw": {
+          "tr": "Tek eşlilik; orman/toprak hukuku",
+          "en": "Monogamy; forest-custom law"
+        },
+        "foodDrink": {
+          "tr": "Yabani mantar, av eti, kök sebzeler",
+          "en": "Forest mushrooms, game, root vegetables"
+        },
+        "faithFocus": {
+          "tr": "Orman, bereket ve yaşam döngüsü",
+          "en": "Woodland, growth, and life-cycle reverence"
+        }
       }
     },
     {
+      "id": "selya",
+      "mapId": "shelia",
+      "houseProvinceId": "selya",
+      "color": "#7A5828",
       "name": {
-        "tr": "Pilkard",
-        "en": "Pilkard"
+        "tr": "Selya (Shelia)",
+        "en": "Selya (Shelia)"
       },
-      "neighbors": "",
+      "eyebrow": {
+        "tr": "Güney Eyaleti · Deniz & Ticaret",
+        "en": "Southern Province · Sea & Trade"
+      },
+      "capital": {
+        "tr": "Selya Merkez / Kılıçlimanı",
+        "en": "Selya Central / Swordport"
+      },
+      "area": "630.000 km²",
+      "areaNum": 630000,
+      "population": "~1.500.000",
+      "populationNum": 1500000,
+      "troopsPaper": "14.000",
+      "troopsPaperNum": 14000,
+      "troopsReal": "~9.000",
+      "troopsRealNum": 9000,
+      "taxExemption": {
+        "tr": "Standart vergi + donanma ikmali (Selya aşarı + Hazine donanma payı)",
+        "en": "Standard tax + naval upkeep (Selya tithe + Treasury fleet share)"
+      },
+      "neighbors": {
+        "tr": "Kuzeyde Solgar dağ silsilesi, batıda Seltanya ve Mabed, güneyde ve doğuda Gümüş Yol Denizi.",
+        "en": "North to the Solgar mountain range, west to Seltanya and Sanctuary, south and east to the Silver Way Sea."
+      },
       "cities": {
-        "tr": "Xoma (yalnızca kuzey burnunda)",
-        "en": "Xoma (northern cape only)"
+        "tr": "Selya Merkez (kale), Kılıçlimanı (Gümüş Yol ağzı), Efrork, Sayla, Terobi, Direniş, Zrustead, Shada, Oıtcestr, Sabir Limanı, Qomara.",
+        "en": "Selya Central (keep), Swordport (Silver Way harbor), Efrork, Sayla, Terobi, Resistance, Zrustead, Shada, Oıtcestr, Port Sabir, Qomara."
       },
-      "rivers": "",
-      "lake": "",
-      "mountains": "",
+      "rivers": {
+        "tr": "Yevrass Nehri (kıyı tarım kuşağı)",
+        "en": "Yevrass River (coastal farming belt)"
+      },
+      "lake": {
+        "tr": "Yok",
+        "en": "None"
+      },
+      "mountains": {
+        "tr": "Solgar–Selya Sınır Silsilesi",
+        "en": "Solgar–Selya Border Range"
+      },
       "governor": {
-        "tr": "Belirtilmemiş",
-        "en": "Unspecified"
+        "tr": "Darios Selya (fiilî vali); KS 1467–1480 arası Melik Zeandor Stallhart; liman ve tersane sorumlusu Baron Linroth Briktod.",
+        "en": "Darios Selya (de facto governor); Melik Zeandor Stallhart (KS 1467–1480); shipyard master Baron Linroth Briktod."
       },
-      "houses": "",
+      "houses": {
+        "tr": "Selya, Hedon, Briktod (Selya kolu)",
+        "en": "Selya, Hedon, Briktod (Selya branch)"
+      },
       "flag": {
-        "tr": "Belirtilmemiş",
-        "en": "Unspecified"
+        "tr": "Bordo zeminde altın çerçeveli 12 ışınlı güneş ve merkezinde siyah boşluk.",
+        "en": "Burgundy field with a 12-rayed gold-bordered sun enclosing a black void."
       },
       "economy": {
-        "tr": "Doğal savunma konumu, ticaret yolları, donanma üssü",
-        "en": "Natural defensive position, trade routes, naval base"
+        "tr": "Gümüş Yol ile Gamhuyha arasındaki güney deniz ticareti, tersaneler, liman vinç teknolojisi ve Yevrass kıyı tarımı. İç kesimi çöldür.",
+        "en": "Southern maritime trade linking the Silver Way and Gamhuyha, shipyards, harbor crane engineering, and coastal agriculture along the Yevrass. Interior is arid desert."
+      },
+      "history": {
+        "tr": "I. Scifella’nın KS 1253 Deniz Seferi’yle fethedildi. Selya Hanesi Başvezirlik ve Hariciye koltuklarıyla merkezde Solgar’ın baş rakibidir; Zeandor sürgün yıllarını burada geçirdi.",
+        "en": "Conquered by Scifella I in the KS 1253 Maritime Campaign. House Selya rivals Solgar for control of the Kurultay; Zeandor spent his exile here."
+      },
+      "culture": {
+        "language": {
+          "tr": "Hızlı, limanlı denizci lehçesi",
+          "en": "Brisk coastal harbor dialect"
+        },
+        "greeting": {
+          "tr": "İki elin kaldırıldığı liman selamı",
+          "en": "Two-handed harbor greeting"
+        },
+        "marriageLaw": {
+          "tr": "Çok eşlilik serbest; hanedan ittifakı esaslı",
+          "en": "Polygamy permitted; structured around political alliances"
+        },
+        "foodDrink": {
+          "tr": "Deniz ürünleri, narenciye, baharatlı şarap",
+          "en": "Seafood, citrus, spiced wine"
+        },
+        "faithFocus": {
+          "tr": "Deniz, talih ve açık ufuk tanrıları",
+          "en": "Sea, fortune, and open-horizon deities"
+        }
       }
     },
     {
+      "id": "seltanya",
+      "mapId": "seltania",
+      "houseProvinceId": "seltanya-p",
+      "color": "#158A8A",
       "name": {
-        "tr": "Burria (Bağımsız)",
-        "en": "Burria (Independent)"
+        "tr": "Seltanya (Seltania)",
+        "en": "Seltanya (Seltania)"
       },
-      "neighbors": "",
+      "eyebrow": {
+        "tr": "Batı Yarımadası · Tersane Eyaleti",
+        "en": "Western Peninsula · Shipyard Province"
+      },
+      "capital": {
+        "tr": "Seltanya Hisarı",
+        "en": "Seltanya Citadel"
+      },
+      "area": "560.000 km²",
+      "areaNum": 560000,
+      "population": "~1.300.000",
+      "populationNum": 1300000,
+      "troopsPaper": "7.000",
+      "troopsPaperNum": 7000,
+      "troopsReal": "~5.000",
+      "troopsRealNum": 5000,
+      "taxExemption": {
+        "tr": "Anadil ve eski tanrılara adak serbest; tersane vergisi standart oranın iki katıdır.",
+        "en": "Native language and offerings to old gods permitted; shipyard tax is double the imperial standard."
+      },
+      "neighbors": {
+        "tr": "Doğuda Solgar ve Z’ela, güneyde Mabed ve Selya, batıda Gamhuyha Dev Denizi.",
+        "en": "East to Solgar and Z’ela, south to Sanctuary and Selya, west to the Great Sea of Gamhuyha."
+      },
       "cities": {
-        "tr": "Belirtilmemiş",
-        "en": "Unspecified"
+        "tr": "Seltanya (yüksek kayalıkta müstahkem merkez), Jilan/İlan, Sado, Gado, Aleksanya, Mabed Kapısı (dağ geçidi).",
+        "en": "Seltanya (fortified cliffside capital), Jilan/İlan, Sado, Gado, Aleksanya, Sanctuary Gate (mountain pass)."
       },
-      "rivers": "",
-      "lake": "",
-      "mountains": "",
-      "governor": "",
-      "houses": "",
-      "flag": "",
-      "economy": ""
+      "rivers": {
+        "tr": "Batı yarımadası kıyı çayları",
+        "en": "Western peninsula coastal streams"
+      },
+      "lake": {
+        "tr": "Yok",
+        "en": "None"
+      },
+      "mountains": {
+        "tr": "Fısıltı Geçidi (Arava yolu) ve Mabed kuzey sınırı dağları",
+        "en": "Whisper Pass (Arava road) and northern Sanctuary range"
+      },
+      "governor": {
+        "tr": "Melik Amadon Stallhart (~KS 1453–1466) → Ekash Triala (sonradan Dahiliye Veziri). Yerel soylulardan Haldeth Hanesi (Orrin Haldeth).",
+        "en": "Melik Amadon Stallhart (c. KS 1453–1466) → Ekash Triala (later Interior Vizier). Prominent local house: Haldeth (Orrin Haldeth)."
+      },
+      "houses": {
+        "tr": "Haldeth, Triala (yönetici kadro)",
+        "en": "Haldeth, Triala (administrative line)"
+      },
+      "flag": {
+        "tr": "Dikey yeşil-krem zeminde kabartma altın koç.",
+        "en": "Vertically divided green-and-cream field with an embossed golden ram."
+      },
+      "economy": {
+        "tr": "İmparatorluk donanmasının batı tersane omurgası, kadim orman kerestesi, dağ hayvancılığı ve yüksek denizcilik vergisi.",
+        "en": "Western shipbuilding backbone of the Imperial Navy, ancient forest timber, highland herding, and doubled naval taxation."
+      },
+      "history": {
+        "tr": "KS 1248–1249’da I. Scifella tarafından 86 günlük kuşatma sonrası fethedildi. Bağımsızlık ateşini diri tutan eyalet III. Elron devrinde (~KS 1446) ayaklandı; Amadon Melik olarak demirle yatıştırdı.",
+        "en": "Conquered by Scifella I after an 86-day siege (KS 1248–1249). Fiercely proud of its identity; rebelled under Elron III (~KS 1446) before Amadon restored order as Melik."
+      },
+      "culture": {
+        "language": {
+          "tr": "Yerel Seltan dili ve Ortak Lisan",
+          "en": "Native Seltan tongue and Common Tongue"
+        },
+        "greeting": {
+          "tr": "Alın selamı (baş parmak alına)",
+          "en": "Forehead salute"
+        },
+        "marriageLaw": {
+          "tr": "Seltan âdeti; ana soyu vurgusu",
+          "en": "Seltan custom; matrilineal emphasis"
+        },
+        "foodDrink": {
+          "tr": "Koyun eti, dağ sütü, deniz yosunu",
+          "en": "Mutton, highland milk, coastal kelp"
+        },
+        "faithFocus": {
+          "tr": "Eski yerel tanrılara özgür adak geleneği",
+          "en": "Permitted offerings to ancestral local deities"
+        }
+      }
+    },
+    {
+      "id": "galetsha",
+      "mapId": "galetsha",
+      "houseProvinceId": "galetsha",
+      "color": "#243B55",
+      "name": {
+        "tr": "Galetsha",
+        "en": "Galetsha"
+      },
+      "eyebrow": {
+        "tr": "Kuzey Maden Havzası · Bakır Tekeli",
+        "en": "Northern Mining Basin · Copper Monopoly"
+      },
+      "capital": {
+        "tr": "Galetsha Şehri",
+        "en": "Galetsha City"
+      },
+      "area": "420.000 km²",
+      "areaNum": 420000,
+      "population": "~1.200.000",
+      "populationNum": 1200000,
+      "troopsPaper": "5.000",
+      "troopsPaperNum": 5000,
+      "troopsReal": "~4.000",
+      "troopsRealNum": 4000,
+      "taxExemption": {
+        "tr": "Standart vergi + %20–30 maden imtiyaz payı; Mazurekt ihaneti sonrası bilinçli olarak silahsızlandırılmıştır.",
+        "en": "Standard tax + 20–30% mining royalty; deliberately disarmed following the Kızılçay betrayal."
+      },
+      "neighbors": {
+        "tr": "Başkentin kuzeyinde (atlıyla 6 gün); güneybatıda Z’ela, kuzeydoğuda Memanth, güneyde ve doğuda Başsancak.",
+        "en": "North of the capital (6 days’ ride); southwest to Z’ela, northeast to Memanth, south and east to Başsancak."
+      },
+      "cities": {
+        "tr": "Galetsha (merkez), Xora, Yirsha, Chebert, Eksagna.",
+        "en": "Galetsha (center), Xora, Yirsha, Chebert, Eksagna."
+      },
+      "rivers": {
+        "tr": "Niron yukarı kaynakları ve Bakırsu akarsuları",
+        "en": "Upper Niron headwaters and Bakırsu streams"
+      },
+      "lake": {
+        "tr": "Karagöl (haydut/çete bölgesi)",
+        "en": "Black Lake (outlaw basin)"
+      },
+      "mountains": {
+        "tr": "Thundar Sıradağları, Fısıltı Vadisi, Bakırsu Vadisi",
+        "en": "Thundar Range, Whisper Valley, Bakırsu Valley"
+      },
+      "governor": {
+        "tr": "Metron Galet (386 yıllık Galet Hanedanı) → Wolrez Galet. Arhan Hanesi buranın bakır yollarını ve askerî istihbaratını elinde tutar.",
+        "en": "Metron Galet (386-year Galet Dynasty) → Wolrez Galet. House Arhan controls Galetsha’s copper corridors and military intelligence."
+      },
+      "houses": {
+        "tr": "Galet, Arhan, Galron, Wolde, Sintash, Ohevon, Voven, Wolm, Tadeon",
+        "en": "Galet, Arhan, Galron, Wolde, Sintash, Ohevon, Voven, Wolm, Tadeon"
+      },
+      "flag": {
+        "tr": "Zifiri zeminde dişlerinde gizli dağ-kale silüeti taşıyan parlak sarı anahtar.",
+        "en": "Pitch-black field bearing a bright yellow key whose teeth outline a mountain fortress."
+      },
+      "economy": {
+        "tr": "Bakır (bronz top namluları, gemi zırhı, heliograf aynaları), demir, kömür, kükürt, darphane ham maddesi ve silah dökümhaneleri.",
+        "en": "Copper (bronze cannon barrels, hull plating, heliograph mirrors), iron, coal, sulfur, mint bullion, and heavy foundries."
+      },
+      "history": {
+        "tr": "KS 1197–1204 arasında I. Garnor tarafından Xora ve Eksagna beylikleri bastırılarak fethedildi. KS 1275’te Mazurekt’in yanında Kızılçay’a yürüyüp saf değiştirdiğinden o tarihten beri merkez ordusunca dengelenir.",
+        "en": "Subdued by Garnor (KS 1197–1204). Switched sides against Usurper Mazurekt at Kızılçay (KS 1275) and was henceforth kept militarily restrained by the Crown."
+      },
+      "culture": {
+        "language": {
+          "tr": "Kısa, sert demirci ağzı",
+          "en": "Terse, resonant smithy dialect"
+        },
+        "greeting": {
+          "tr": "Çekiç veya yumruk selamı",
+          "en": "Hammer or fist salute"
+        },
+        "marriageLaw": {
+          "tr": "Tek eşlilik; ocak ve lonca tescili",
+          "en": "Monogamy; guild & foundry registry"
+        },
+        "foodDrink": {
+          "tr": "Kömür közü ekmeği, tuzlu ayran",
+          "en": "Coal-ember flatbread, salted ayran"
+        },
+        "faithFocus": {
+          "tr": "Ocak, cevher ve bakır kutsallığı (yasak İlk Anne yeraltı izleri)",
+          "en": "Hearth, ore, and copper craft (secret underground First Mother traces)"
+        }
+      }
+    },
+    {
+      "id": "adamen",
+      "mapId": "adamen",
+      "houseProvinceId": "adamen-p",
+      "color": "#2E4B78",
+      "name": {
+        "tr": "Adamen",
+        "en": "Adamen"
+      },
+      "eyebrow": {
+        "tr": "En Kuzeybatı · Özerk Cüce Eyaleti",
+        "en": "Far Northwest · Autonomous Dwarf Province"
+      },
+      "capital": {
+        "tr": "Adamen (iç merkez) · Ojalo (liman)",
+        "en": "Adamen (inland center) · Ojalo (port)"
+      },
+      "area": "280.000 km²",
+      "areaNum": 280000,
+      "population": "~400.000",
+      "populationNum": 400000,
+      "troopsPaper": "4.000",
+      "troopsPaperNum": 4000,
+      "troopsReal": "~4.000",
+      "troopsRealNum": 4000,
+      "taxExemption": {
+        "tr": "Razva Paktı Özerkliği — vergisini doğrudan altın ve çelik madenle öder; iç hukuk ve vali seçimi cücelere aittir.",
+        "en": "Razva Pact Autonomy — pays taxes in gold and forged steel; retains own laws and elected dwarf governor."
+      },
+      "neighbors": {
+        "tr": "Doğuda Z’ela, güneyde Solgar, batıda Gamhuyha Dev Denizi.",
+        "en": "East to Z’ela, south to Solgar, west to the Great Sea of Gamhuyha."
+      },
+      "cities": {
+        "tr": "Adamen (iç merkez), Ojalo (batı limanı), Fallar (liman kalesi), Fihka/Alevkent, Bamo, Razva, Olmai, Fallak.",
+        "en": "Adamen (inland center), Ojalo (western port), Fallar (harbor fortress), Fihka/Flamehold, Bamo, Razva, Olmai, Fallak."
+      },
+      "rivers": {
+        "tr": "Wenyra Nehri",
+        "en": "Wenyra River"
+      },
+      "lake": {
+        "tr": "Yok",
+        "en": "None"
+      },
+      "mountains": {
+        "tr": "Kragva ve Bamo Dağları",
+        "en": "Kragva and Bamo Mountains"
+      },
+      "governor": {
+        "tr": "Cüce Valisi Gulwar Saert. Kurallara sadakat nedeniyle 4.000 taş savaşçısı sahada birebir eksiksizdir.",
+        "en": "Dwarf Governor Gulwar Saert. All 4,000 stone-warriors are strictly accounted for in the field."
+      },
+      "houses": {
+        "tr": "Saert, Lithrez, Rongema (Irunlith ve Craeknor köklü)",
+        "en": "Saert, Lithrez, Rongema (rooted in Irunlith and Craeknor)"
+      },
+      "flag": {
+        "tr": "Lacivert gökyüzü, beyaz sıradağlar, altın güneş ve kızıl yakutlu çekiç.",
+        "en": "Navy sky, white mountain peaks, golden sun, and a ruby-inlaid hammer."
+      },
+      "economy": {
+        "tr": "Altın, yüksek kalite çelik döküm, taş işçiliği, cüce silah zanaatı ve Ojalo üzerinden Galantha/Otbeind deniz ticareti.",
+        "en": "Gold, high-grade steel smelting, masonry, dwarven arms craft, and maritime trade via Ojalo with Galantha and Otbeind."
+      },
+      "history": {
+        "tr": "I. Lun Aldris’in Razva Paktı ile tek damla kan dökülmeden imparatorluğa katıldı. Imloth döneminde Aralis hafiyeleri \"diplomatik misafir\" statüsüyle sokulmuştur.",
+        "en": "Joined the empire bloodlessly via Lun Aldris I’s Razva Pact. Under Imloth, Aralis watchers entered under diplomatic guest status."
+      },
+      "culture": {
+        "language": {
+          "tr": "Cüce dili ve Ortak Lisan",
+          "en": "Dwarven tongue and Common Tongue"
+        },
+        "greeting": {
+          "tr": "Başı eğme ve altın/demire dokunuş",
+          "en": "Head bow and touch of gold or iron"
+        },
+        "marriageLaw": {
+          "tr": "Cüce örf yasası ve ocak sözleşmesi",
+          "en": "Dwarven clan law and hearth pact"
+        },
+        "foodDrink": {
+          "tr": "Mantar birası, çelik tabakta tuzlu et",
+          "en": "Mushroom ale, salted meat on steel platters"
+        },
+        "faithFocus": {
+          "tr": "Dağ, örs ve çekiç kutsiyeti",
+          "en": "Sanctity of Mountain, Anvil, and Hammer"
+        }
+      }
+    },
+    {
+      "id": "mabed",
+      "mapId": "sanctuary",
+      "houseProvinceId": "mabed-p",
+      "color": "#8A1A55",
+      "name": {
+        "tr": "Mabed (The Sanctuary)",
+        "en": "Sanctuary (The Mabed)"
+      },
+      "eyebrow": {
+        "tr": "Güneybatı · Dini Merkez & Kapalı Havza",
+        "en": "Southwest · Sacred Basin & Temple State"
+      },
+      "capital": {
+        "tr": "Ulu Mabed",
+        "en": "The Great Temple"
+      },
+      "area": "330.000 km²",
+      "areaNum": 330000,
+      "population": "~500.000 (hacılar dahil)",
+      "populationNum": 500000,
+      "troopsPaper": "2.000",
+      "troopsPaperNum": 2000,
+      "troopsReal": "~2.000",
+      "troopsRealNum": 2000,
+      "taxExemption": {
+        "tr": "Hacı vergisi ve vakıf sistemi — Evkaf Veziri (Lomeya Vardis) mali denetimi; imparatorluk onayı olmadan dua kutsanamaz.",
+        "en": "Pilgrim tithe & endowment — audited by the Vizier of Endowments (Lomeya Vardis); prayers require imperial sanction."
+      },
+      "neighbors": {
+        "tr": "Kuzeyde Seltanya, doğuda Selya, batıda Gamhuyha okyanusu. Kuzey ve doğusu kışın kapanan sarp dağlarla kapalı havzadır.",
+        "en": "North to Seltanya, east to Selya, west to Gamhuyha. Land borders sealed by high mountains whose gates close in winter."
+      },
+      "cities": {
+        "tr": "Ulu Mabed (batı kıyısı), Güney Kapısı (kale), Khor Mmar, Shebet (kale), Qomar, Sabiryar.",
+        "en": "Great Temple (west coast), South Gate (keep), Khor Mmar, Shebet (keep), Qomar, Sabiryar."
+      },
+      "rivers": {
+        "tr": "Kutsal havza kaynakları",
+        "en": "Sacred basin springs"
+      },
+      "lake": {
+        "tr": "Tapınak havzaları",
+        "en": "Temple reservoirs"
+      },
+      "mountains": {
+        "tr": "Mabed Dağ Kuşağı (Mabed Kapısı ve Güney Kapısı)",
+        "en": "Sanctuary Mountain Ring (Sanctuary Gate & South Gate)"
+      },
+      "governor": {
+        "tr": "Sivil vali yok — İki Yüce Rahip ikili oturur: Kadın Yüce Rahibe Arava’daki Centruion Tapınağı’nda (Irin Onneva → Serme Onneva), Erkek Yüce Rahip Ulu Mabed’de (Ertler Serbam).",
+        "en": "No civil governor — Dual High Priesthood: Female High Priestess sits at Centruion Temple in Arava (Irin Onneva → Serme Onneva); Male High Priest sits at the Great Temple (Ertler Serbam)."
+      },
+      "houses": {
+        "tr": "Mabed Rahipliği, Onneva Dini Kolu, Serbam Rahipleri, Vardis (Evkaf)",
+        "en": "Temple Priesthood, Onneva Clerical Line, Serbam Clergy, Vardis (Endowments)"
+      },
+      "flag": {
+        "tr": "Bordo-mor zeminde Denge Konseyi’nin altın terazisi ve güneş-ay mührü.",
+        "en": "Crimson-plum field displaying the golden scales and sun-moon seal of the Council of the Even."
+      },
+      "economy": {
+        "tr": "Hac mevsimi ekonomisi, adaklar, vakıf mülkleri ve tapınaklara özgü sınırlı güvercin haberleşme hattı.",
+        "en": "Pilgrimage economy, votive offerings, temple endowments, and exclusive temple-route carrier pigeons."
+      },
+      "history": {
+        "tr": "Domkha Remal’in Büyük Tasfiye’sinden beri teokratik özerkliği kâğıt üzerindedir; Büyük Salgın sonrası Kül Cüppeliler (Engizisyon) Adliye ile yetki çatışması içindedir.",
+        "en": "Theocratic autonomy has been nominal since Domkha Remal’s Great Purge; post-Plague Ash-Robed Inquisitors rival the Imperial Judiciary."
+      },
+      "culture": {
+        "language": {
+          "tr": "Ritüel lisanı ve kadim ilahi kalıplar",
+          "en": "Ritual tongue and sacred liturgical chants"
+        },
+        "greeting": {
+          "tr": "İki elin göğüs önünde kavuşması",
+          "en": "Clasped hands before the chest"
+        },
+        "marriageLaw": {
+          "tr": "Rahip onaylı kutsama",
+          "en": "Priestly consecration required"
+        },
+        "foodDrink": {
+          "tr": "Oruç ekmekleri, su ve sade sebzeler",
+          "en": "Fasting bread, pure water, simple greens"
+        },
+        "faithFocus": {
+          "tr": "Denge Konseyi Panteonu ve Era ışığı",
+          "en": "Council of the Even Pantheon & Light of Era"
+        }
+      }
+    },
+    {
+      "id": "khasinia",
+      "mapId": "khasinia",
+      "houseProvinceId": "khasinia-p",
+      "color": "#1F6A73",
+      "name": {
+        "tr": "Khasinya (Khasinia)",
+        "en": "Khasinia (Khasinya)"
+      },
+      "eyebrow": {
+        "tr": "Gamhuyha Adası · Açık Deniz Akademisi",
+        "en": "Gamhuyha Island · High Seas Academy"
+      },
+      "capital": {
+        "tr": "Crosdar · Qei",
+        "en": "Crosdar · Qei"
+      },
+      "area": "210.000 km²",
+      "areaNum": 210000,
+      "population": "~300.000",
+      "populationNum": 300000,
+      "troopsPaper": "4.000",
+      "troopsPaperNum": 4000,
+      "troopsReal": "~3.500",
+      "troopsRealNum": 3500,
+      "taxExemption": {
+        "tr": "Vergi yerine Fener ve Açık Deniz Gözlem Bakımı mükellefiyeti; sınırlı özerklik.",
+        "en": "Maintains maritime lighthouses & ocean watch in lieu of standard coin tax; limited autonomy."
+      },
+      "neighbors": {
+        "tr": "Gamhuyha Dev Denizi’nde anakaradan uzak büyük batı adası.",
+        "en": "Large isolated western island in the Great Sea of Gamhuyha."
+      },
+      "cities": {
+        "tr": "Crosdar (güney ana limanı), Qei (kuzeybatı balıkçı limanı); iç kesimde kadim Yüce İlipon İmparatorluğu harabeleri.",
+        "en": "Crosdar (main southern port), Qei (northwestern fishing port); ancient ruins of the High Ilipon Empire inland."
+      },
+      "rivers": {
+        "tr": "Ada akarsuları",
+        "en": "Island streams"
+      },
+      "lake": {
+        "tr": "Yok",
+        "en": "None"
+      },
+      "mountains": {
+        "tr": "Yoğun ormanlı iç yükseltiler ve fener kayalıkları",
+        "en": "Dense forested highlands and lighthouse cliffs"
+      },
+      "governor": {
+        "tr": "Yunghar Khasin; Büyük Amiralleri yetiştiren Sersen, Haler, Kaher ve Eldora haneleri.",
+        "en": "Yunghar Khasin; Houses Sersen, Haler, Kaher, and Eldora supply the Empire’s Grand Admirals."
+      },
+      "houses": {
+        "tr": "Khasin, Sersen, Haler, Kaher, Eldora, Yunner, Vizelar",
+        "en": "Khasin, Sersen, Haler, Kaher, Eldora, Yunner, Vizelar"
+      },
+      "flag": {
+        "tr": "Teal zeminde köpekbalığı çenesini andıran keskin beyaz üçgenler.",
+        "en": "Teal field lined with sharp white triangles like a shark’s jaw."
+      },
+      "economy": {
+        "tr": "İmparatorluk donanmasının açık deniz subay akademisi, fener ağı, balıkçılık ve kadim okült/İlipon mirası.",
+        "en": "Imperial Navy’s open-ocean academy, lighthouse network, fisheries, and ancient Ilipon relics."
+      },
+      "history": {
+        "tr": "KS 1224’te I. Lun Aldris korsan filosunu yok etti; Domkha Remal adayı ablukayla kesin itaate aldı. Başkomutan Olinder Albea ada soylularının 3 yıllık isyanını Crosdar’ı kapatarak bastırdı.",
+        "en": "I. Lun Aldris crushed its pirate fleet in KS 1224; Domkha Remal enforced submission via blockade; Commander Olinder Albea suppressed a 3-year noble revolt by closing Crosdar."
+      },
+      "culture": {
+        "language": {
+          "tr": "Okült kökenli kıyı lehçesi",
+          "en": "Coastal dialect with ancient occult roots"
+        },
+        "greeting": {
+          "tr": "Fener el işareti",
+          "en": "Lantern hand-signal"
+        },
+        "marriageLaw": {
+          "tr": "Deniz hukuku ve sefer mirası",
+          "en": "Maritime law & voyage inheritance"
+        },
+        "foodDrink": {
+          "tr": "Taze balık ve deniz tuzu ürünleri",
+          "en": "Fresh fish and sea-salt provisions"
+        },
+        "faithFocus": {
+          "tr": "Fener, yıldız seyrüseferi ve kehanet",
+          "en": "Lighthouses, star navigation, and augury"
+        }
+      }
+    },
+    {
+      "id": "pilkard",
+      "mapId": "pilkkard",
+      "houseProvinceId": "pilkkard-p",
+      "color": "#5A7A95",
+      "name": {
+        "tr": "Pilkard (Pilkkard)",
+        "en": "Pilkard (Pilkkard)"
+      },
+      "eyebrow": {
+        "tr": "Gümüş Yol Güney Ağzı · Kale Ada",
+        "en": "Silver Way Mouth · Citadel Island"
+      },
+      "capital": {
+        "tr": "Xoma (kuzey burnu)",
+        "en": "Xoma (northern cape)"
+      },
+      "area": "116.000 km²",
+      "areaNum": 116000,
+      "population": "~300.000",
+      "populationNum": 300000,
+      "troopsPaper": "2.000",
+      "troopsPaperNum": 2000,
+      "troopsReal": "~1.500",
+      "troopsRealNum": 1500,
+      "taxExemption": {
+        "tr": "Deniz gümrüğü ve kendi yerel filo hakkı (gümrük paylaşımı merkez, hane ve donanma arasında tartışmalıdır).",
+        "en": "Maritime customs and local flotilla right (customs revenue disputed between Crown, local house, and Navy)."
+      },
+      "neighbors": {
+        "tr": "Gümüş Yol Denizi’nin güney-orta ağzında, Selya ile Burria arasında sarp kayalıklı kale-ada.",
+        "en": "Precipitous fortress-island in the south-central Silver Way Sea between Selya and Burria."
+      },
+      "cities": {
+        "tr": "Xoma (tüm 300.000 nüfusun toplandığı kuzey burnu kalesi ve limanı).",
+        "en": "Xoma (northern cape fortress-port holding virtually the entire 300,000 population)."
+      },
+      "rivers": {
+        "tr": "Yok (sarp kayalık ada)",
+        "en": "None (steep rocky island)"
+      },
+      "lake": {
+        "tr": "Yok",
+        "en": "None"
+      },
+      "mountains": {
+        "tr": "Issız dik kayalık yaylalar",
+        "en": "Barren sheer sea cliffs"
+      },
+      "governor": {
+        "tr": "Merathar Hanesi (\"Deniz Kılıcı\"; Lunrye kuşatmasına direnen soyun torunları); Triala, Gemen ve Lufela haneleri.",
+        "en": "House Merathar (\"Sea-Sword\", heirs to the defenders who repelled Lunrye); Houses Triala, Gemen, and Lufela."
+      },
+      "houses": {
+        "tr": "Merathar, Triala, Gemen, Lufela",
+        "en": "Merathar, Triala, Gemen, Lufela"
+      },
+      "flag": {
+        "tr": "Fırtına grisi ve mavi zeminde dalgakıran burun ve fırtına amblemi.",
+        "en": "Storm-gray and slate-blue field bearing a cliff-cape breakwater emblem."
+      },
+      "economy": {
+        "tr": "Güney deniz gümrüğü, boğaz giriş denetimi ve donanma ikmal iskelesi.",
+        "en": "Southern sea customs, strait approach control, and naval resupply quay."
+      },
+      "history": {
+        "tr": "KS 1258’de I. Scifella tarafından fethedildi. İmparator Lunrye’nin tahta çıktıktan sonra kuşatıp alamadığı ve askerî kariyerinin tek büyük yenilgisini tattığı kaledir.",
+        "en": "Conquered by Scifella I in KS 1258. Later defied Emperor Lunrye’s siege, inflicting the sole major military defeat of his reign."
+      },
+      "culture": {
+        "language": {
+          "tr": "Gümrük ve liman lehçesi",
+          "en": "Customs & harbor vernacular"
+        },
+        "greeting": {
+          "tr": "Gemi bayrak ve mendil selamı",
+          "en": "Signal-flag salute"
+        },
+        "marriageLaw": {
+          "tr": "Hane hukuku; kale burç mirası",
+          "en": "House law; keep-ward inheritance"
+        },
+        "foodDrink": {
+          "tr": "Tuzlanmış balık ve peksimet",
+          "en": "Salt-cured fish and ship’s biscuit"
+        },
+        "faithFocus": {
+          "tr": "Deniz geçidi ve koruyucu rüzgârlar",
+          "en": "Strait guardianship and sheltering winds"
+        }
+      }
+    },
+    {
+      "id": "burria",
+      "mapId": "burria",
+      "houseProvinceId": "",
+      "color": "#6E7278",
+      "name": {
+        "tr": "Burria (Eski 13. Eyalet · Bağımsız Krallık)",
+        "en": "Burria (Former 13th Province · Independent Kingdom)"
+      },
+      "eyebrow": {
+        "tr": "Uç Güneydoğu · İkili Taht Paktı",
+        "en": "Far Southeast · Dual-Throne Pact"
+      },
+      "capital": {
+        "tr": "İkiz Tepe / Burria Sarayı",
+        "en": "Twin Peaks / Burria Court"
+      },
+      "area": "~1.000.000 km²",
+      "areaNum": 1000000,
+      "population": "~4.800.000",
+      "populationNum": 4800000,
+      "troopsPaper": "55.000",
+      "troopsPaperNum": 55000,
+      "troopsReal": "~55.000",
+      "troopsRealNum": 55000,
+      "taxExemption": {
+        "tr": "Bağımsız Krallık — Stallhart ile dönemsel yıllık haraç anlaşması.",
+        "en": "Independent Kingdom — periodic annual tribute treaty with Stallhart."
+      },
+      "neighbors": {
+        "tr": "Kuzeybatıda Onneva, güneybatıda Gümüş Yol Denizi, güney karşı kıyısında Melerya.",
+        "en": "Northwest to Onneva, southwest to the Silver Way Sea, south across the sea to Melerya."
+      },
+      "cities": {
+        "tr": "İkiz Tepe Geçidi bölgesi, tuz ocakları ve liman yerleşimleri.",
+        "en": "Twin Peaks Pass district, salt flats, and coastal ports."
+      },
+      "rivers": {
+        "tr": "Güneydoğu tarım nehirleri",
+        "en": "Southeastern agricultural rivers"
+      },
+      "lake": {
+        "tr": "Tuz gölleri",
+        "en": "Salt lagoons"
+      },
+      "mountains": {
+        "tr": "İkiz Tepe Geçidi",
+        "en": "Twin Peaks Pass"
+      },
+      "governor": {
+        "tr": "İkili Taht Paktı (Kral ve Prens ortak yönetimi); 23 dünya gücü içinde 13. sıra (5,76 puan).",
+        "en": "Dual-Throne Pact (co-rule of King and Prince); ranked 13th among world powers (5.76 points)."
+      },
+      "houses": {
+        "tr": "Burria İkili Kraliyet Hanedanı",
+        "en": "Burria Dual Royal Houses"
+      },
+      "flag": {
+        "tr": "Gümüş-gri ve altın zemin üzerinde yan yana iki taç.",
+        "en": "Silver-gray and gold field displaying twin crowns side by side."
+      },
+      "economy": {
+        "tr": "Geniş ölçekli tarım, tuz madenciliği ve güney deniz ticareti. Büyük Salgın Burria’yı da etkilemiştir.",
+        "en": "Large-scale agriculture, salt mining, and southern maritime trade; also struck by the Great Plague."
+      },
+      "history": {
+        "tr": "KS 1373’te II. Lun Aldris tarafından İkiz Tepe Geçidi’nde fethedildi; Kırık Taç Çağı’nda koptu; KS 1419’da Rones Alvro yeniden vergiye bağladı; III. Elron devrinde (KS ~1447) \"sessiz kopuş\" ile kalıcı olarak bağımsızlığını geri kazandı.",
+        "en": "Conquered at Twin Peaks Pass by Lun Aldris II (KS 1373); broke away in the Broken Crown Era; forced back to tribute by Rones Alvro (KS 1419); permanently regained independence via the \"silent secession\" under Elron III (~KS 1447)."
+      },
+      "culture": {
+        "language": {
+          "tr": "Burria yerel dili ve güney ticaret ağzı",
+          "en": "Burrian tongue and southern trade pidgin"
+        },
+        "greeting": {
+          "tr": "Çift el omuza (İkili Taht hürmeti)",
+          "en": "Both hands to shoulders (Dual-Throne salute)"
+        },
+        "marriageLaw": {
+          "tr": "Kraliyet ve eyalet ikili sözleşmesi",
+          "en": "Dual royal & provincial compacts"
+        },
+        "foodDrink": {
+          "tr": "Tuzlanmış et, tahıl ekmeği, tuzlu zeytin",
+          "en": "Salt-cured meat, grain loaves, brined olives"
+        },
+        "faithFocus": {
+          "tr": "İkili taht dengesi ve yerel bereket ritüelleri",
+          "en": "Dual-throne balance and local harvest rites"
+        }
+      }
     }
   ],
   "worldPowers": [
@@ -592,7 +1450,7 @@
         "tr": "Zelaina (Elf İmparatorluğu)",
         "en": "Zelaina (Elven Empire)"
       },
-      "score": 10.0,
+      "score": 10,
       "population": 10500000,
       "military": 150000
     },
@@ -603,8 +1461,8 @@
         "en": "Stallhart Empire"
       },
       "score": 9.95,
-      "population": 14000000,
-      "military": 140000
+      "population": 13000000,
+      "military": 101500
     },
     {
       "rank": 3,
@@ -613,8 +1471,8 @@
         "en": "Kingdom of Rei (Otbeind)"
       },
       "score": 7.77,
-      "population": 8500000,
-      "military": 95000
+      "population": 8800000,
+      "military": 85000
     },
     {
       "rank": 4,
@@ -623,8 +1481,8 @@
         "en": "Kingdom of Arathen"
       },
       "score": 7.5,
-      "population": 9000000,
-      "military": 100000
+      "population": 9200000,
+      "military": 110000
     },
     {
       "rank": 5,
@@ -633,8 +1491,8 @@
         "en": "Gastenia"
       },
       "score": 7.22,
-      "population": 9500000,
-      "military": 105000
+      "population": 7900000,
+      "military": 72000
     },
     {
       "rank": 6,
@@ -643,8 +1501,8 @@
         "en": "Selanharla"
       },
       "score": 6.57,
-      "population": 6500000,
-      "military": 82000
+      "population": 6400000,
+      "military": 60000
     },
     {
       "rank": 7,
@@ -653,8 +1511,8 @@
         "en": "Esma Yatta"
       },
       "score": 6.5,
-      "population": 7000000,
-      "military": 80000
+      "population": 6100000,
+      "military": 58000
     },
     {
       "rank": 8,
@@ -663,8 +1521,8 @@
         "en": "Grathen"
       },
       "score": 6.5,
-      "population": 7200000,
-      "military": 78000
+      "population": 6000000,
+      "military": 56000
     },
     {
       "rank": 9,
@@ -673,8 +1531,8 @@
         "en": "Oushalux"
       },
       "score": 6.5,
-      "population": 7000000,
-      "military": 80000
+      "population": 5900000,
+      "military": 55000
     },
     {
       "rank": 10,
@@ -683,8 +1541,8 @@
         "en": "Assigrat"
       },
       "score": 6.44,
-      "population": 6800000,
-      "military": 75000
+      "population": 5600000,
+      "military": 52000
     },
     {
       "rank": 11,
@@ -693,8 +1551,8 @@
         "en": "Galantha Island States"
       },
       "score": 6.23,
-      "population": 5500000,
-      "military": 70000
+      "population": 4900000,
+      "military": 64000
     },
     {
       "rank": 12,
@@ -702,15 +1560,15 @@
         "tr": "Vox Miysa",
         "en": "Vox Miysa"
       },
-      "score": 6.0,
-      "population": 8000000,
-      "military": 65000
+      "score": 6,
+      "population": 4500000,
+      "military": 44000
     },
     {
       "rank": 13,
       "name": {
-        "tr": "Burria (Bağımsız)",
-        "en": "Burria (Independent)"
+        "tr": "Burria Krallığı",
+        "en": "Kingdom of Burria"
       },
       "score": 5.76,
       "population": 4800000,
@@ -724,7 +1582,7 @@
       },
       "score": 5.5,
       "population": 4200000,
-      "military": 52000
+      "military": 41000
     },
     {
       "rank": 15,
@@ -733,28 +1591,28 @@
         "en": "Kingdom of Örebas"
       },
       "score": 5.45,
-      "population": 4000000,
-      "military": 50000
+      "population": 4100000,
+      "military": 40000
     },
     {
       "rank": 16,
       "name": {
-        "tr": "Melerya",
-        "en": "Melerya"
+        "tr": "Melerya Devleti",
+        "en": "State of Melerya"
       },
       "score": 5.24,
-      "population": 3800000,
-      "military": 45000
+      "population": 3600000,
+      "military": 35000
     },
     {
       "rank": 17,
       "name": {
-        "tr": "Selmakh Prensliği",
-        "en": "Principality of Selmakh"
+        "tr": "Selmakh",
+        "en": "Selmakh"
       },
       "score": 5.2,
-      "population": 3500000,
-      "military": 42000
+      "population": 3400000,
+      "military": 33000
     },
     {
       "rank": 18,
@@ -763,28 +1621,28 @@
         "en": "Principality of Burria"
       },
       "score": 5.13,
-      "population": 3200000,
-      "military": 40000
+      "population": 2100000,
+      "military": 22000
     },
     {
       "rank": 19,
       "name": {
         "tr": "Lehm İna",
-        "en": "Lehm İna"
+        "en": "Lehm Ina"
       },
-      "score": 5.11,
-      "population": 3000000,
-      "military": 38000
+      "score": 4.85,
+      "population": 2800000,
+      "military": 25000
     },
     {
       "rank": 20,
       "name": {
-        "tr": "Quizei Seha Şehir Devletleri",
-        "en": "Quizei Seha City-States"
+        "tr": "Quizei Seha",
+        "en": "Quizei Seha"
       },
-      "score": 5.1,
-      "population": 2800000,
-      "military": 37000
+      "score": 4.6,
+      "population": 2500000,
+      "military": 22000
     },
     {
       "rank": 21,
@@ -792,9 +1650,9 @@
         "tr": "Tgronyz",
         "en": "Tgronyz"
       },
-      "score": 5.03,
-      "population": 2500000,
-      "military": 35000
+      "score": 4.4,
+      "population": 2200000,
+      "military": 20000
     },
     {
       "rank": 22,
@@ -802,9 +1660,9 @@
         "tr": "Shonya",
         "en": "Shonya"
       },
-      "score": 4.9,
-      "population": 2000000,
-      "military": 30000
+      "score": 4.15,
+      "population": 1900000,
+      "military": 18000
     },
     {
       "rank": 23,
@@ -812,9 +1670,9 @@
         "tr": "Kalasess",
         "en": "Kalasess"
       },
-      "score": 4.34,
-      "population": 1500000,
-      "military": 20000
+      "score": 3.9,
+      "population": 1600000,
+      "military": 15000
     }
   ],
   "capitalArava": {

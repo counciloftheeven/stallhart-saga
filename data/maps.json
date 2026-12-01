@@ -134,19 +134,19 @@
             "en": "Various Houses (Carvhen, Itrez…)"
           },
           "desc": {
-            "tr": "Gümüş Yol Boğazı'nın kuzey yakasında Garall limanıyla kıtalar arası ticaretin merkezi. Eyaletin karmaşık haneler yapısı, merkezi otoritenin zayıfladığı dönemlerde ciddi baskı noktasına dönüşür.",
-            "en": "On the north bank of the Silver Way Strait, Port Garall is the center of intercontinental trade. The province's complex house structure becomes a major pressure point when central authority weakens."
+            "tr": "Niron Nehri’nin güneybatı yakasında yoğun ormanlık eyalet. Kuzeydeki Lougat kervan/defter-kredi düğümü, Büyük Kütüphane ve Garall boğaz kalesi burada yer alır.",
+            "en": "Densest forest province on Niron’s southwest bank, home to the Lougat ledger-credit hub, the Great Library, and the Garall estuary fortress."
           },
           "tags": {
             "tr": [
-              "Garall Limanı",
-              "Deniz Ticareti",
-              "Boğaz Kontrolü"
+              "Lougat Geçidi",
+              "Büyük Kütüphane",
+              "Garall"
             ],
             "en": [
-              "Port of Garall",
-              "Maritime Trade",
-              "Strait Control"
+              "Lougat Pass",
+              "Great Library",
+              "Garall"
             ]
           },
           "chars": [
@@ -302,27 +302,27 @@
             "en": "Northern Province"
           },
           "capital": {
-            "tr": "Craber Kalesi 🏰",
-            "en": "Craber Fortress 🏰"
+            "tr": "Malenia (merkez) · Aleron ⚓",
+            "en": "Malenia (center) · Aleron ⚓"
           },
           "ruler": {
             "tr": "Sınglew Hanesi (önde gelen)",
             "en": "House Sınglew (prominent)"
           },
           "desc": {
-            "tr": "Kuzey sınır hattının kritik dayanak noktası. Craber Kalesi ve Arava Garnizonu bölgenin askerî omurgasını oluşturur. Reanloth'un sabırlı seferlerle ilhak ettiği eyalet, Erthan isyanında kritik savaş alanlarına ev sahipliği yaptı.",
-            "en": "Critical anchor of the northern frontier. Craber Fortress and Arava Garrison form the military backbone. Annexed by Reanloth through patient campaigns; hosted critical battlegrounds during Erthan's rebellion."
+            "tr": "Deli ve Kloga (Kemik Sırtı) dağlarıyla Arathen’e bakan denize kıyısız doğu hududu eyaleti. 30.000 daimî hudut garnizonuyla korunur; Örebas ticareti Aleron göl-nehir limanı üzerinden işler.",
+            "en": "Landlocked eastern mountain march facing Arathen across the Deli and Kloga (Bone Ridge) peaks. Guarded by 30,000 permanent frontier troops; Örebas trade flows through the Aleron lake-river port."
           },
           "tags": {
             "tr": [
-              "Craber Kalesi",
-              "Arava Garnizonu",
-              "Kuzey Sınırı"
+              "Malenia",
+              "Kemik Sırtı",
+              "30.000 Hudut Ordusu"
             ],
             "en": [
-              "Craber Fortress",
-              "Arava Garrison",
-              "Northern Border"
+              "Malenia",
+              "Bone Ridge",
+              "30,000 Frontier Host"
             ]
           },
           "chars": [
@@ -350,27 +350,27 @@
             "en": "Eastern Province"
           },
           "capital": {
-            "tr": "Onneva Limanı ⚓",
-            "en": "Port of Onneva ⚓"
+            "tr": "Kamtel / Tolea",
+            "en": "Kamtel / Tolea"
           },
           "ruler": {
             "tr": "Onneva Hanesi",
             "en": "House Onneva"
           },
           "desc": {
-            "tr": "Gümüş Yol Boğazı'nın güneydoğu yakasında Todfa ve Gom Ara geçiş noktalarıyla stratejik değer taşır. İmparatorluk Donanması'nın kritik güney üssüdür.",
-            "en": "On the southeastern bank of the Silver Way Strait with the crossing points Todfa and Gom Ara. Critical southern base of the Imperial Navy."
+            "tr": "Gümüş Yol Denizi’nin doğu kıyısında, 1.330.000 km² ile en geniş yüzölçümlü eyalet. Beryazz Gölü, Todfa ve Gom Ara boğaz kavşaklarıyla doğu ordularının tahıl ambarıdır.",
+            "en": "Largest province (1,330,000 km²) along the eastern Silver Way Sea. Anchors Lake Beryazz, Todfa, and Gom Ara while provisioning the eastern armies."
           },
           "tags": {
             "tr": [
-              "Todfa Geçidi",
+              "Beryazz Gölü",
               "Gom Ara",
-              "Deniz Üssü"
+              "Tahıl Ambarı"
             ],
             "en": [
-              "Todfa Crossing",
+              "Lake Beryazz",
               "Gom Ara",
-              "Naval Base"
+              "Grain Granary"
             ]
           },
           "chars": [
@@ -398,27 +398,27 @@
             "en": "Central Province"
           },
           "capital": {
-            "tr": "Solgar Sarayı",
-            "en": "Solgar Palace"
+            "tr": "Velemdal",
+            "en": "Velemdal"
           },
           "ruler": {
             "tr": "Solgar Hanesi",
             "en": "House Solgar"
           },
           "desc": {
-            "tr": "Edun Solgar'ın Zeandor tarafından sürgün edildiği eyalet. Bakırsu Vadisi bu topraklarda yer alır — Reun Solgar ordusunun imparatorluk tarihinin en ağır bozgunlarından birini yaşadığı yer.",
-            "en": "The province to which Edun Solgar was exiled by Zeandor. Bakırsu Valley lies in these lands — where Reun Solgar's army suffered one of the empire's most catastrophic defeats."
+            "tr": "Merkez-batıda yer alan finans, imalat ve tahıl merkezi. Hane reisi Edun Solgar Başvezir iken eyalet valiliğini kuzeni Zellan yürütür; Serbam ve Itema haneleriyle Kurultay’ın en güçlü bloğunu oluşturur.",
+            "en": "West-central powerhouse of finance, trade, and grain. While house head Edun Solgar serves as Grand Vizier, cousin Zellan governs the province."
           },
           "tags": {
             "tr": [
-              "Edun Solgar'ın Sürgünü",
-              "Bakırsu Vadisi",
-              "Bataklık Zenginlikleri"
+              "Velemdal",
+              "Solgar Bloğu",
+              "Başkentin Ambarı"
             ],
             "en": [
-              "Edun Solgar's Exile",
-              "Bakırsu Valley",
-              "Marsh Riches"
+              "Velemdal",
+              "Solgar Bloc",
+              "Capital Granary"
             ]
           },
           "chars": [
@@ -446,35 +446,35 @@
           "id": "seltania",
           "color": "#158A8A",
           "name": {
-            "tr": "Seltania / Seltanya",
-            "en": "Seltania / Seltanya"
+            "tr": "Seltanya (Seltania)",
+            "en": "Seltanya (Seltania)"
           },
           "eyebrow": {
-            "tr": "Güney Eyaleti",
-            "en": "Southern Province"
+            "tr": "Batı Yarımadası",
+            "en": "Western Peninsula"
           },
           "capital": {
-            "tr": "Seltanya Şehri",
-            "en": "City of Seltanya"
+            "tr": "Seltanya Hisarı",
+            "en": "Seltanya Citadel"
           },
           "ruler": {
-            "tr": "Vizelar Hanesi (önde gelen)",
-            "en": "House Vizelar (prominent)"
+            "tr": "Melik Amadon → Ekash Triala (Haldeth Hanesi)",
+            "en": "Melik Amadon → Ekash Triala (House Haldeth)"
           },
           "desc": {
-            "tr": "Amadon'un iktidar üssünü inşa ettiği eyalet. Seltanya Meliki sıfatıyla Karabıçaklar'ı burada kurdu; buradan imparatorluk tahtına uzandı. Scifella'nın KS 1248–49 seferinde fethedilmişti.",
-            "en": "The province where Amadon built his power base. As Melik of Seltanya he founded the Black Claws here; from here he reached for the throne. Conquered by Scifella in KS 1248–49."
+            "tr": "İmparatorluk donanmasının batı tersane omurgası. Amadon KS 1453’ten itibaren Seltanya Meliki olarak burada hüküm sürmüş ve Karabıçaklar’ı kurmuştur. Kendi diline ve eski tanrılarına adak hakkına sahiptir.",
+            "en": "Western shipbuilding backbone of the Imperial Navy. Amadon served here as Melik from ~KS 1453 and forged the Black Claws; retains its native tongue and ancestral offerings."
           },
           "tags": {
             "tr": [
-              "Amadon'un Üssü",
-              "Karabıçaklar Kuruluşu",
-              "Güney Sınırı"
+              "Tersaneler",
+              "Melik Amadon",
+              "Haldeth Hanesi"
             ],
             "en": [
-              "Amadon's Base",
-              "Black Claws Founded",
-              "Southern Border"
+              "Shipyards",
+              "Melik Amadon",
+              "House Haldeth"
             ]
           },
           "chars": [
@@ -494,24 +494,24 @@
           "id": "sanctuary",
           "color": "#8A1A55",
           "name": {
-            "tr": "The Sanctuary / Sığınak",
-            "en": "The Sanctuary"
+            "tr": "Mabed (The Sanctuary)",
+            "en": "Sanctuary (The Mabed)"
           },
           "eyebrow": {
-            "tr": "Kutsal Topraklar",
-            "en": "Sacred Lands"
+            "tr": "Kutsal Kapalı Havza",
+            "en": "Sacred Closed Basin"
           },
           "capital": {
-            "tr": "Sığınak Şehri",
-            "en": "Sanctuary City"
+            "tr": "Ulu Mabed",
+            "en": "Great Temple"
           },
           "ruler": {
-            "tr": "Denge Konseyi",
-            "en": "Council of the Even"
+            "tr": "Yüce Rahipler (Serme Onneva & Ertler Serbam)",
+            "en": "Dual High Priests (Serme Onneva & Ertler Serbam)"
           },
           "desc": {
-            "tr": "İmparatorluğun en kutsal toprakları. Denge Konseyi'nin ruhani otoritesinin merkezi; tapınak kompleksleri ve kutsal törenleriyle imparatorluk üzerinde güçlü bir manevi etki kurar.",
-            "en": "The most sacred lands of the empire. Spiritual authority center of the Council of the Even; exercises powerful influence through its temple complexes and holy ceremonies."
+            "tr": "Mabed Kapısı ve Güney Kapısı ile korunan dinî havza. Erkek Yüce Rahip Ulu Mabed’de, Kadın Yüce Rahibe Arava’daki Centruion Tapınağı’nda oturur; maliyesi Evkaf Vezirliği denetimindedir.",
+            "en": "Sacred basin entered via Sanctuary Gate and South Gate. The High Priest sits at the Great Temple and the High Priestess at Arava’s Centruion Temple, audited by the Ministry of Endowments."
           },
           "tags": {
             "tr": [
@@ -529,10 +529,18 @@
             {
               "name": "Ertler Serbam",
               "role": {
-                "tr": "Yüksek Rahip",
-                "en": "High Priest"
+                "tr": "Ulu Mabed Yüce Rahibi",
+                "en": "High Priest at Great Temple"
               },
-              "id": ""
+              "id": "ertler-serbam"
+            },
+            {
+              "name": "Serme Onneva",
+              "role": {
+                "tr": "Centruion Yüce Rahibesi",
+                "en": "High Priestess at Centruion"
+              },
+              "id": "serme-onneva"
             }
           ],
           "loreId": "denge-konseyi",
@@ -542,20 +550,20 @@
           "id": "shelia",
           "color": "#7A5828",
           "name": {
-            "tr": "Shelia / Selya",
-            "en": "Shelia / Selya"
+            "tr": "Selya (Shelia)",
+            "en": "Selya (Shelia)"
           },
           "eyebrow": {
-            "tr": "Güney Adası",
-            "en": "Southern Island"
+            "tr": "Güney Kıyı Eyaleti",
+            "en": "Southern Coastal Province"
           },
           "capital": {
-            "tr": "Selya Limanı ⚓",
-            "en": "Selya Harbor ⚓"
+            "tr": "Selya Merkez · Kılıçlimanı ⚓",
+            "en": "Selya Central · Swordport ⚓"
           },
           "ruler": {
-            "tr": "Selya Hanesi (Celios Selya)",
-            "en": "House Selya (Celios Selya)"
+            "tr": "Darios Selya · Melik Zeandor (KS 1467–1480)",
+            "en": "Darios Selya · Melik Zeandor (KS 1467–1480)"
           },
           "desc": {
             "tr": "Zeandor'un 9 yaşından itibaren büyüdüğü ada. Bilge eski Başvezir Celios Selya liderliğinde yarı özerk yapısını korur. Liman vinci icadı, Kör Yengeç Tavernası ve Zeandor'un olgunluk yılları bu adaya aittir.",
@@ -606,24 +614,24 @@
           "id": "pilkkard",
           "color": "#5A7A95",
           "name": {
-            "tr": "Pilkkard",
-            "en": "Pilkkard"
+            "tr": "Pilkard (Pilkkard)",
+            "en": "Pilkard (Pilkkard)"
           },
           "eyebrow": {
-            "tr": "Güneydoğu Eyaleti",
-            "en": "Southeastern Province"
+            "tr": "Gümüş Yol Güney Adası",
+            "en": "Silver Way Southern Island"
           },
           "capital": {
-            "tr": "Pilkkard Kalesi",
-            "en": "Pilkkard Fortress"
+            "tr": "Xoma ⚓",
+            "en": "Xoma ⚓"
           },
           "ruler": {
-            "tr": "Fendrel Hanesi (önde gelen)",
-            "en": "House Fendrel (prominent)"
+            "tr": "Merathar Hanesi (\"Deniz Kılıcı\")",
+            "en": "House Merathar (\"Sea-Sword\")"
           },
           "desc": {
-            "tr": "Scifella'nın KS 1258'de fethettiği güney eyaleti. Lunrye döneminde başarısız bir kuşatmaya direnen Pilkkard, imparatorluk tarihindeki en büyük askerî yenilginin sembolü olarak kalır.",
-            "en": "The southern province conquered by Scifella in KS 1258. Pilkkard resisted a failed siege in Lunrye's reign, remaining the symbol of the greatest military defeat in imperial history."
+            "tr": "Gümüş Yol Denizi’nin güney ağzındaki dik kayalıklı kale-ada. 300.000 nüfusunun tamamı kuzey burnundaki Xoma çevresindedir; KS 1258’de Scifella fethetmiş, Lunrye ise kuşatmada yenilmiştir.",
+            "en": "Steep fortress-island guarding the Silver Way’s southern mouth. All 300,000 residents cluster around northern Xoma; conquered by Scifella in KS 1258 and later withstood Lunrye’s siege."
           },
           "tags": {
             "tr": [
@@ -698,7 +706,7 @@
           },
           {
             "id": "exagna",
-            "name": "Exagna",
+            "name": "Eksagna",
             "x": 3057,
             "y": 183
           },
@@ -714,7 +722,7 @@
           },
           {
             "id": "exagna-2",
-            "name": "Exagna",
+            "name": "Eksagna",
             "x": 3744,
             "y": 132
           },
@@ -12352,19 +12360,19 @@
             "en": "Emperor Zeandor Stallhart"
           },
           "desc": {
-            "tr": "I. Craes Stallhart tarafından KS 1144'te kurulan bu imparatorluk, kıtanın büyük bölümünü on üç eyalet aracılığıyla yönetir. Stallhart Hanedanı Kutsal Kan Doktrini'ne dayanarak ilahi yönetme hakkını savunur.",
-            "en": "Founded by Craes Stallhart I in KS 1144, this empire governs most of the continent through thirteen provinces. The Stallhart Dynasty defends its divine right to rule based on the Holy Blood Doctrine."
+            "tr": "I. Craes Stallhart tarafından KS 1144’te kurulan, 12 eyaletten oluşan kıta imparatorluğu (~7,8 milyon km², ~13 milyon nüfus).",
+            "en": "Continental empire of 12 provinces (~7.8M km², ~13M population) founded by Craes Stallhart I in KS 1144."
           },
           "tags": {
             "tr": [
-              "On üç eyalet",
+              "On iki eyalet",
               "Karabıçaklar istihbarat örgütü",
-              "Gümüş Yol Boğazı kontrolü"
+              "Gümüş Yol Denizi kontrolü"
             ],
             "en": [
-              "Thirteen provinces",
+              "Twelve provinces",
               "Black Claws intelligence organization",
-              "Control of Silver Way Strait"
+              "Control of Silver Way Sea"
             ]
           },
           "chars": [

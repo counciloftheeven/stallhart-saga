@@ -81,37 +81,37 @@
 
   /* ───────────────────────── DENGE KONSEYİ ───────────────────────── */
   S.push(T('x-denge-1', 'denge-konseyi', 'TaslarinFisildayani', 30,
-    'Muhafız (Galdra) neden hiç cevap vermiyor? “Sonsuz Kalkan” aslında bir hapishane duvarı olabilir mi?',
-    'Why does the Guardian (Galdra) never answer? Could the “Eternal Shield” actually be a prison wall?',
-    'Dinler arşivinde Muhafız için şöyle yazıyor: “yalvarılan ama cevap alınamayan” tanrı. Yasak Parşömenler’de ise Konsey’in “denge meclisi değil, iki aşırı uca bölünmüş bir hapishane” olduğu söyleniyor.\n\nBence “tarafsız bekçi” rolü tam da bu yüzden var: Galdra korumuyor, **tutuyor**. İlk Koruyucu’nun “gardiyan” olması da buna uyuyor. Sizce?',
-    'The religious archive describes the Guardian as the god “who is begged, yet never answers”. The Forbidden Scrolls, meanwhile, claim the Council was “not a council of balance, but a prison split between two extremes”.\n\nI think that is exactly why the “neutral watchman” role exists: Galdra does not protect, it **holds**. The First Protector being a “warden” fits that. Thoughts?',
+    'Muhafız (Galdra) neden sessiz? “Sonsuz Kalkan” doktrini ve Mabed’in üç çanı',
+    'Why is the Guardian (Galdra) silent? The “Eternal Shield” doctrine and the three bells of the Mabed',
+    'Dinler arşivinde Muhafız için şöyle yazıyor: “yalvarılan ama cevap alınamayan” tanrı. Denge Konseyi’nin iki büyük kutbu Düzen (Ordo) ve Kaos arasında tarafsız duran tek varlık olarak anılıyor.\n\nBence “tarafsız bekçi” rolü tam da bu yüzden var: Galdra bir taraf tutsaydı Konsey terazisi sonsuza dek devrilirdi. Sizce?',
+    'The religious archive describes the Guardian as the god “who is begged, yet never answers”. He is recorded as the sole figure standing neutral between Order (Ordo) and Chaos.\n\nI think that is why the “neutral watchman” role exists: if Galdra ever took a side, the Council’s scales would tip forever. Thoughts?',
     2140, { steel: 41, blood: 12, seal: 77, balance: 63 }, [
-      R('LoreAvcisi_Tuna', 28, 'Güzel yakalama ama bir itirazım var: Resmî dinde Muhafız “zırh kuşanmadan önce yeminin konusu”. Askerler ona yemin ediyor, yani halk onu hapishane bekçisi değil siper olarak görüyor. Fark tam da burada: **halkın gördüğü ile gerçek** ayrı.',
-        'Nice catch, but one objection: in the official faith the Guardian is the subject of the oath before donning armor. Soldiers swear by him, so people see him as a shield, not a jailer. That is the gap: **what people see vs. what is real**.', 33, [
-          R('TaslarinFisildayani', 27, 'Haklısın, o yüzden “Büyük Yalan” kavramı bu kadar önemli. Rahipler Gerçek VI’da yalanı yazanlar zaten. Halk siper sanıyor çünkü öyle öğretildi.',
-            'Fair, which is why the “Great Lie” matters so much. The priests who wrote it down are in Truth VI. People think it is a shield because that is what they were taught.', 18)
+      R('LoreAvcisi_Tuna', 28, 'Güzel yakalama: Resmî dinde Muhafız “zırh kuşanmadan önce yeminin konusu”. Askerler ona yemin ediyor, yani halk onu müdahale etmeyen ama sınırı tutan kutsal siper olarak görüyor.',
+        'Nice catch: in the official faith the Guardian is the subject of the oath before donning armor. Soldiers swear by him, seeing him as a sacred bulwark that holds the line without interfering.', 33, [
+          R('TaslarinFisildayani', 27, 'Kesinlikle. Bu yüzden Mabed rahipleri bile Galdra’nın sunağında yüksek sesle dilek dilemez, yalnızca nöbet duası okur.',
+            'Agreed. That is why even Mabed priests do not speak loud petitions at Galdra’s altar, only the watchman’s vigil.', 18)
         ]),
-      R('DengeHakimi', 25, 'Ben tam tersini düşünüyorum: Galdra tarafsız çünkü tanrılar arası savaşı **evrene sıçramadan** durdurmakla görevli. Hapishane değil, yangın duvarı.',
-        'I think the opposite: Galdra is neutral because he is tasked with stopping the war between gods before it spills into the universe. Not a prison, a firewall.', 27),
-      R('SessizTanik', 20, 'Yasak Parşömenler’e göre tanrılar zaten Mahşer Anahtarları’yla yok edilmiş. Yani Galdra cevap vermiyor çünkü **ortada cevap verecek biri yok**. En acı teori bu bence.',
-        'According to the Forbidden Scrolls the gods were already destroyed with the Doom Keys. So Galdra does not answer because **there is nobody left to answer**. The saddest theory, in my opinion.', 52, [
-          R('GezginBatu', 19, 'Bunu okuyunca Mabed’deki sabah çanları bir anda tüyler ürpertici geldi. Üç çan da boşluğa çalıyor demek.',
-            'Reading this makes the morning bells at the Mabed suddenly chilling. Three bells ringing into the void.', 22),
-          R('KahinAlper', 17, 'Ama dua edilmezse tanrılar zayıflar demiştik; çanlar çalmaya devam ediyorsa en azından “şekil” korunuyor. Mabed bir **ritüel kabuğu** artık.',
-            'But we said gods weaken without prayer; if the bells keep ringing at least the “form” survives. The Mabed is a **ritual shell** now.', 14)
+      R('DengeHakimi', 25, 'Ben de aynı kanıdayım: Galdra tarafsız çünkü tanrılar arası gerilimi ölümlü diyara sıçramadan dengeleyen **kozmik yangın duvarı**.',
+        'I agree: Galdra is neutral because he serves as the **cosmic firewall** keeping divine rivalry from spilling into the mortal realm.', 27),
+      R('SessizTanik', 20, 'Kanon metinlerinde “ne Ordo’ya ne Kaos’a boyun eğen bekçi” denmesi boşuna değil. Sessizliği zayıflık değil, **tarafsızlık yemini**.',
+        'Canon texts call him “the watchman bowing neither to Ordo nor to Chaos” for a reason. His silence is not weakness, it is an **oath of neutrality**.', 52, [
+          R('GezginBatu', 19, 'Bunu okuyunca Mabed’deki sabah çanları bambaşka anlam kazanıyor. Üç çan da dengeyi hatırlatmak için çalıyor.',
+            'Reading this gives the morning bells at the Mabed a whole new meaning. All three bells ring to remind the faithful of balance.', 22),
+          R('KahinAlper', 17, 'Ve İmparatorluk askerleri sefere çıkarken hâlâ Galdra’nın taşını göğsünde taşıyor; sarsılmazlık onun simgesi.',
+            'And Imperial soldiers still wear Galdra’s stone upon their chest when marching to war; steadfastness is his emblem.', 14)
         ])
     ]));
 
   S.push(T('x-denge-2', 'denge-konseyi', 'LoreAvcisi_Tuna', 52,
-    'On Beş Tanrı çift sistemi: Tufan–Mimar, Maraz–Hekim… Peki Saatçi’nin eşi Zeval neden bu kadar yalnız hissettiriyor?',
-    'The Fifteen Gods and their pairs: Flood–Architect, Malady–Healer… Why does Zeval, the Clockmaker’s counterpart, feel so lonely?',
+    'On İki Tanrı çift sistemi: Tufan–Mimar, Maraz–Hekim… Peki Saatçi’nin eşi Zeval neden bu kadar yalnız hissettiriyor?',
+    'The Twelve Gods and their pairs: Flood–Architect, Malady–Healer… Why does Zeval, the Clockmaker’s counterpart, feel so lonely?',
     'Çiftler: Zeval–Saatçi, İsyan–Hakim, Harp–Sükun, Desise–Bilge, Tufan–Mimar, Maraz–Hekim, İhtiras–Avcı; Muhafız tek başına.\n\nOrdo fraksiyonunda Hakim, Mimar ve Saatçi var; Kaos’ta Harp, İhtiras ve Desise. Ama **İsyan** ve **Zeval** ikisinin de dışında kalıyor. Bu iki tanrı kimin tarafında sizce?',
     'The pairs: Zeval–Clockmaker, Rebellion–Judge, War–Serenity, Guile–Sage, Flood–Architect, Malady–Healer, Lust–Hunter; the Guardian stands alone.\n\nThe Ordo faction has the Judge, the Architect and the Clockmaker; Chaos has War, Lust and Guile. But **Rebellion** and **Zeval** sit outside both. Whose side are those two on?',
     1650, { steel: 22, blood: 9, seal: 58, balance: 71 }, [
       R('DengeHakimi', 50, 'İsyan’ın resmî teolojide “gerekli ama tehlikeli” sayılması dikkat çekici. Bence İsyan Kaos’un değil, **Ordo’nun gölgesi**: her otorite kendi isyanını doğurur.',
         'Rebellion being deemed “necessary but dangerous” in official theology is telling. I think Rebellion is not Chaos’s but **Ordo’s shadow**: every authority breeds its own revolt.', 31),
-      R('IlkAnneCocugu', 47, 'Zeval’i ben “sonu hatırlatan” olarak görüyorum. Saatçi hafızaya çeviriyor, Zeval ise **anlamsız son**un tanrısı. İntihar edenlerin onun lanetine uğradığına inanılması bile onu dışlanmış yapıyor.',
-        'I see Zeval as the one who reminds of the end. The Clockmaker turns it into memory, but Zeval is the god of the **meaningless end**. Even the belief that suicides fall under his curse makes him an outcast.', 36, [
+      R('IlkAnneCocugu', 47, 'Zeval’i ben “sonu hatırlatan” olarak görüyorum. Saatçi hafızaya çeviriyor, Zeval ise **kaçınılmaz son**un tanrısı. Ölüm ve veda törenlerinin gölgesinde anılması bile onu ağır yapıyor.',
+        'I see Zeval as the one who reminds of the end. The Clockmaker turns it into memory, while Zeval is the god of the **inevitable end**. Even being invoked in rites of passing makes his presence heavy.', 36, [
           R('MaviKalemYildiz', 46, 'Adını yazmadan önce kalemi kaldırıp beklemek detayı muazzam. Vakanüvislerin ritüeli dini kadar edebi de.',
             'The detail of chroniclers lifting the quill before writing his name is superb. The ritual is as literary as it is religious.', 19)
         ]),
@@ -120,17 +120,17 @@
     ]));
 
   S.push(T('x-denge-3', 'denge-konseyi', 'SessizTanik', 76,
-    'Mahşer Mekanizması: İki anahtar gerçekten “aynı anda” mı çevrildi? Atlas ve Kum Saati üzerine kronoloji denemesi',
-    'The Doom Mechanism: were the two keys truly turned “at the same time”? A chronology attempt on the Atlas and the Hourglass',
-    '- Evren Atlası → zaman/mekân/bilgi anahtarı\n- Kozmik Kum Saati → denge/güç/inanç anahtarı\n\nResmî versiyon: tanrılar son çare olarak yarattı. Yasak versiyon: iki kardeş ele geçirip **tüm evrenin gözü önünde** çevirdi.\n\nSoru şu: Atlas’ı çalan Yok Edici’ydi, Kum Saati ise Yeni Koruyucu’nun elindeydi diye düşünüyorum. Yani iki kardeş “aynı ritüelde” buluşmak zorundaydı. Kaynaklarda dayanak var mı?',
-    '- Universe Atlas → the time/space/knowledge key\n- Cosmic Hourglass → the balance/power/faith key\n\nOfficial version: the gods created it as a last resort. Forbidden version: the two brothers seized and turned it **before the eyes of the entire universe**.\n\nMy question: I think the Destroyer stole the Atlas while the Hourglass was with the New Protector, so the brothers had to meet in the “same ritual”. Is there any support in the sources?',
+    'Denge Konseyi’nin Kutsal Emanetleri: Evren Atlası ve Kozmik Kum Saati üzerine kronoloji denemesi',
+    'Sacred Relics of the Council: A chronological look at the Universe Atlas and Cosmic Hourglass',
+    '- Evren Atlası → zaman, mekân ve bilgi düzeninin simgesi\n- Kozmik Kum Saati → denge, güç ve inanç akışının terazisi\n\nMabed öğretisine göre Konsey, iki kutup arasındaki ölçüyü korumak için zaman ve denge ilkelerini bu iki sembolle anlatır.\n\nSoru şu: İnsanın Son Savaşı döneminde bu emanetlere yapılan atıflar gerçek bir takvim kırılmasına mı, yoksa KS 0 öncesi karanlık çağların çöküşüne mi işaret ediyor?',
+    '- Universe Atlas → emblem of time, space, and knowledge\n- Cosmic Hourglass → balance scale of power and faith\n\nAccording to Mabed teaching, the Council illustrates the measure between its two poles through these two symbols.\n\nQuestion: do mentions of these relics around the Last War of Man point to an actual calendar rupture, or to the collapse of the pre-KS 0 dark ages?',
     1980, { steel: 30, blood: 14, seal: 89, balance: 45 }, [
-      R('RunikDilbilimci', 70, 'Dilsel katkı: “Mahşer” kökünü Ortak Lisan’da arayınca doğrudan karşılık yok, ama **Gyan** (geri dönmek) ve **Zeth** (ölüm) birleşimi “geri dönen ölüm” gibi okunabilir. İsim muhtemelen Konsey tarafından değil sonradan konmuş.',
-        'Linguistic note: searching for the root of “Doom” in the Common Tongue yields no direct match, but **Gyan** (to return) plus **Zeth** (death) reads like “returning death”. The name was probably coined later, not by the Council.', 44),
-      R('VakanuvisCemre', 66, 'Kum Saati’nin üst haznesi Kaos’un siyah kumu, alt hazne Ordo’nun sarı kristalleri. Anahtar “denge tam ortadayken ya da tamamen bozulduğunda” ortaya çıkıyor. İkisi aynı anda çevrilmeden önce **denge bozulmuş olmalı** → İnsanın Son Savaşı.',
-        'The upper chamber holds Chaos’s black sand, the lower Ordo’s yellow crystals. The key appears “when balance is exactly central or fully broken”. Before both turned, **balance must have shattered**, hence the Last War of Man.', 38),
-      R('SessizTanik', 60, 'Cemre, bu çok iyi. Yani anahtar yalnızca bir kozmik hizalanmada belirebiliyor; savaş o hizalanmayı **zorla** üretmiş.',
-        'Cemre, that is very good. So the key can only appear in one cosmic alignment; the war **forced** that alignment.', 21)
+      R('RunikDilbilimci', 70, 'Dilsel katkı: Ortak Lisan’da “Zaman” ve “Yasa” kökleri hep aynı harf ailesinden geliyor (**Ver** / **Vor**); yani Stallhart düşüncesinde düzen doğrudan saat gibi işleyen bir yasa.',
+        'Linguistic note: in the Common Tongue, roots for “Time” and “Law” belong to the same family, meaning order in Stallhart thought is literally a clockwork law.', 44),
+      R('VakanuvisCemre', 66, 'Kum Saati’nin üst haznesi Kaos’un siyah kumu, alt hazne Ordo’nun sarı kristalleri. İki kum eşit aktığı sürece yıl takvimi de 14×26+1 düzeninde şaşmıyor.',
+        'The upper chamber holds Chaos’s black sand and the lower Ordo’s yellow crystals. As long as both flow evenly, the 14×26+1 calendar holds steady.', 38),
+      R('SessizTanik', 60, 'Cemre, bu çok iyi. Zaten 365. günün “Kayıp Gün” sayılması da Konsey terazisinin nefes aldığı o tek duraklama anı.',
+        'Cemre, that is sharp. And the 365th day being counted as the “Lost Day” marks that single pause where the Council’s scales catch breath.', 21)
     ]));
 
   S.push(T('x-denge-4', 'denge-konseyi', 'ArathenCasusu_Ece', 120,
@@ -242,28 +242,28 @@
     ]));
 
   S.push(T('x-teori-5', 'teori', 'DengeHakimi', 260,
-    'ANKET: Gerçek Craes hikâyesinde en çok hangi karakter trajik? (Zean–Rion–Creas üçgeni)',
-    'POLL: Which character is the most tragic in the True Craes story? (the Zean–Rion–Creas triangle)',
-    'Yasak Parşömenler’deki hikâye: Kalbhor’un iki oğlu Creas ve Zean, Nýrdal’ın kayıp prensi Velmor (Rion) ile “üç kardeş” oluyor. Rion, Creas’ı sırtından bıçaklıyor: “Çünkü o benim kardeşim.” Zean uçurumdan düşüp tek gözünü kaybediyor, beş yıl sonra ağabeyinin kimliğiyle geri dönüyor.\n\nBen Rion’u seçtim çünkü ikinci kez bir aile kaybetmeyi göze alamayacak kadar yalnızdı. Siz?',
-    'The story in the Forbidden Scrolls: Kalbhor’s two sons Creas and Zean become “three brothers” with Nýrdal’s lost prince Velmor (Rion). Rion stabs Creas in the back: “Because he is my brother.” Zean falls from a cliff, loses an eye, and returns five years later in his brother’s identity.\n\nI chose Rion because he was too lonely to risk losing a family a second time. You?',
+    'ANKET: Kuruluş Destanı’nda en belirleyici hane hangisi? (Craes Stallhart ve Üç Büyük Müttefik)',
+    'POLL: Which house proved most decisive in the Founding Saga? (Craes Stallhart and the Three Great Allies)',
+    'Resmî İmparatorluk kroniklerinde KS 0 yılındaki Kuruluş Savaşı’nda Kurucu İmparator Craes Stallhart’ın zaferini mümkün kılan dört büyük güç anılır: Stallhart sancağı, güneyi birleştiren Selya, batı hududunu tutan Arhan ve demir ocaklarıyla Solgar.\n\nBen Selya’nın lojistik ve diplomatik ağırlığını seçtim çünkü başkent Arava’ya giden yol güneyden açıldı. Sizce en belirleyici hane hangisiydi?',
+    'Official Imperial chronicles credit four great powers for the victory of Founder Emperor Craes Stallhart in KS 0: Banner Stallhart, House Selya unifying the south, House Arhan holding the western marches, and House Solgar with its iron foundries.\n\nI chose Selya’s logistical and diplomatic weight because the road to Arava opened from the south. Which house do you think was most decisive?',
     3560, { steel: 44, blood: 79, seal: 110, balance: 52 }, [
-      R('NazliHanim_Okur', 258, 'Tyrae’yi hiç kimse konuşmuyor! İki adama aşık, birini seçip diğerini reddediyor, sonra kraliçeyle bir ittifak kuruyor ve sonunda hamile kalıyor. Bence en iyi yazılmış karakter o.',
-        'Nobody talks about Tyrae! She loves two men, chooses one and rejects the other, forges an alliance with the queen, and ends up pregnant. I think she is the best-written character.', 56, [
-          R('MaviKalemYildiz', 255, 'Hillith de aynı şekilde. İlk saniyede Zean’ın Creas olmadığını anlayan tek kişi. “Güç sende, otorite bende” pazarlığı olağanüstü.',
-            'Hillith too. The only one who knows Zean is not Creas in the first second. The “power with you, authority with me” bargain is outstanding.', 42)
+      R('NazliHanim_Okur', 258, 'Arhan’ın hakkı yeniyor! Aethelred kıskacına karşı batı geçitlerini tutmasalardı Stallhart süvarileri asla merkezden taarruza geçemezdi.',
+        'House Arhan is underrated! Had they not held the western passes against Aethelred’s pincer, Stallhart cavalry could never have struck from the center.', 56, [
+          R('MaviKalemYildiz', 255, 'Solgar’ın çelik ve kuşatma desteği de aynı ölçüde kritik; savaş yalnızca süvariyle kazanılmadı.',
+            'Solgar’s steel and siege support were equally critical; the war was not won by cavalry alone.', 42)
         ]),
-      R('KaganDemir', 250, 'Seranth! Tek kolunu kaybetti, hayalet ağrılarla delirdi, kendini astı. Kardeşi tarafından kurtarılıp kardeşi yüzünden öldü.',
-        'Seranth! He lost an arm, went mad from phantom pains, and hanged himself. Saved by his brother and ruined by his brother.', 30)
+      R('KaganDemir', 250, 'Yine de hepsini tek sancak altında toplayan Craes Stallhart’ın demir iradesiydi. Taht şehri Arava boşuna o yıl kurulmadı.',
+        'Still, it was Craes Stallhart’s iron will that bound them under one banner. Arava was not founded that year by chance.', 30)
     ],
     { id: 'poll-teori-1',
-      question: 'Gerçek Craes hikâyesinde en trajik karakter kim?',
-      question_en: 'Who is the most tragic character in the True Craes story?',
+      question: 'KS 0 Kuruluş Savaşı’nda zaferi en çok hangi güç belirledi?',
+      question_en: 'Which power proved most decisive in the KS 0 Founding War?',
       options: [
-        O('o1', 'Rion / Velmor (iki ailesini de kaybeden)', 'Rion / Velmor (lost both his families)', 142),
-        O('o2', 'Zean (kardeşinin gölgesinde)', 'Zean (in his brother’s shadow)', 97),
-        O('o3', 'Creas (en güvendiği adam tarafından öldürülen)', 'Creas (killed by the man he trusted most)', 118),
-        O('o4', 'Tyrae', 'Tyrae', 61),
-        O('o5', 'Kral Seranth', 'King Seranth', 44)
+        O('o1', 'Stallhart Hanedanı (Kurucu Craes)', 'House Stallhart (Founder Craes)', 142),
+        O('o2', 'Selya Hanedanı (Güney İttifakı)', 'House Selya (Southern Alliance)', 97),
+        O('o3', 'Arhan Hanedanı (Batı Kalkanı)', 'House Arhan (Western Shield)', 118),
+        O('o4', 'Solgar Hanedanı (Çelik & Kuşatma)', 'House Solgar (Steel & Siege)', 61),
+        O('o5', 'Mabed & Denge Rahipleri', 'Mabed & Balance Priesthood', 44)
       ] }));
 
   S.push(T('x-teori-6', 'teori', 'KahinAlper', 320,
@@ -521,8 +521,8 @@
   S.push(T('x-sohbet-4', 'sohbet', 'KizilCayLejyoneri', 240,
     'Okuma sırası tavsiyesi: Evrene yeni giren biri önce nereden başlamalı? (Yeni okur rehberi)',
     'Reading order advice: where should a newcomer to the universe start? (New reader guide)',
-    'Arkadaşım evreni merak ediyor ama sitede kaybolmuş. Benim önerim:\n1. Hanedan kronolojisi (21 hükümdar)\n2. Imloth–Amadon–Zeandor üçlüsü\n3. Haneler ve karakter rehberi\n4. Din ve Konsey\n5. Gizli tarih (Yasak Parşömenler) — **en sona**, spoiler gibi çünkü.\n\nSizin önerdiğiniz sıra nedir?',
-    'My friend is curious about the universe but got lost on the site. My suggestion:\n1. Dynasty chronology (21 rulers)\n2. The Imloth–Amadon–Zeandor trio\n3. Houses and character guide\n4. Faith and the Council\n5. Hidden history (Forbidden Scrolls) — **last**, since it is a kind of spoiler.\n\nWhat order do you recommend?',
+    'Arkadaşım evreni merak ediyor ama sitede kaybolmuş. Benim önerim:\n1. Hanedan kronolojisi (21 hükümdar)\n2. Imloth–Amadon–Zeandor üçlüsü\n3. 12 Eyalet ve Devlet Kurumları rehberi\n4. Haneler ve karakter rehberi\n5. Din, Denge Konseyi ve Ortak Lisan sözlüğü\n\nSizin önerdiğiniz sıra nedir?',
+    'My friend is curious about the universe but got lost on the site. My suggestion:\n1. Dynasty chronology (21 rulers)\n2. The Imloth–Amadon–Zeandor trio\n3. 12 Provinces and State Institutions guide\n4. Houses and character guide\n5. Faith, Council of the Even, and Common Tongue lexicon\n\nWhat order do you recommend?',
     2480, { steel: 52, blood: 7, seal: 44, balance: 60 }, [
       R('AtlasKesfi', 238, 'Haritayla başlardım. Gümüş Yol’un ortadan ikiye ayrılması, batı/doğu bloğu… Coğrafya anlaşılınca kronoloji **sahneye oturuyor**.',
         'I would start with the map. The Silver Way splitting the land, the west/east blocks… once geography is clear the chronology **falls into place**.', 43),

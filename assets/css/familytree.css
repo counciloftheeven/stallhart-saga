@@ -59,3 +59,35 @@
 .ft-view { position: relative; overflow: hidden; touch-action: none; cursor: grab; }
 .ft-view.dragging { cursor: grabbing; }
 .ft-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
+
+/* IŞIK TEMASI (Light Mode — Sıcak Parşömen & Koyu Bakır Uyumu) */
+html[data-theme="light"] .ft-svg .fn:hover rect,
+html[data-theme="light"] .ft-svg .fn.active rect { filter: brightness(0.95) drop-shadow(0 2px 6px rgba(138, 90, 30, .28)); }
+
+html[data-theme="light"] .fn-hist    rect { fill: rgba(244,236,216,.94); stroke: rgba(168,137,79,.75); }
+html[data-theme="light"] .fn-dec     rect { fill: rgba(247,228,224,.94); stroke: rgba(163,50,50,.75); }
+html[data-theme="light"] .fn-alive   rect { fill: rgba(251,245,230,.96); stroke: #8a5a1e; }
+html[data-theme="light"] .fn-star    rect { fill: rgba(253,246,227,.98); stroke: #7a4f12; stroke-width: 2; }
+html[data-theme="light"] .fn-spouse  rect { fill: rgba(249,241,222,.88); stroke: rgba(168,137,79,.65); }
+html[data-theme="light"] .fn-related rect { fill: rgba(246,238,218,.86); stroke: rgba(168,137,79,.58); }
+
+html[data-theme="light"] .node-name { fill: #1c150e; }
+html[data-theme="light"] .node-sub  { fill: #6b5c45; }
+html[data-theme="light"] .node-ks   { fill: #7a4f12; }
+html[data-theme="light"] .fn-star .node-name { fill: #6b4415; font-weight: 700; }
+html[data-theme="light"] .fn-star .node-sub  { fill: #8a5a1e; }
+
+html[data-theme="light"] .fl         { stroke: #8a6c45; }
+html[data-theme="light"] .fl-dash    { stroke: #8a6c45; opacity: .72; }
+html[data-theme="light"] .fl-selya   { stroke: #3a5f85; opacity: .82; }
+html[data-theme="light"] .fl-selya-dash { stroke: #3a5f85; opacity: .55; }
+html[data-theme="light"] .fl-special { stroke: #8a5a1e; opacity: .65; }
+html[data-theme="light"] .msym       { fill: var(--bg, #f4ecd8); stroke: #7a4f12; }
+html[data-theme="light"] .msym-selya { fill: var(--bg, #f4ecd8); stroke: #2a4a6c; }
+html[data-theme="light"] .msym-t     { fill: var(--bg, #f4ecd8); stroke: var(--t-msym); }
+html[data-theme="light"] .anno       { fill: #6b5c45; }
+html[data-theme="light"] .anno-selya { fill: #2a4a6c; }
+
+html[data-theme="light"] .fl-legit   { stroke: #8a5a1e; stroke-width: 1.4; }
+html[data-theme="light"] .fl-illegit { stroke: #7a1010; }
+

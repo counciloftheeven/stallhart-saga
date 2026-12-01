@@ -1165,23 +1165,25 @@ function openAvatarCropper(imgSource, onDone) {
       ctx.drawImage(activeImg, -activeImg.width / 2, -activeImg.height / 2);
       ctx.restore();
 
+      var isLightCrop = document.documentElement.getAttribute('data-theme') === 'light';
+
       // Maske
       ctx.save();
-      ctx.fillStyle = 'rgba(6, 8, 14, 0.78)';
+      ctx.fillStyle = isLightCrop ? 'rgba(42, 31, 18, 0.72)' : 'rgba(6, 8, 14, 0.78)';
       ctx.beginPath();
       ctx.rect(0, 0, cw, ch);
       ctx.arc(cx, cy, R, 0, Math.PI * 2, true);
       ctx.fill();
 
-      // Altın halka çerçeve
-      ctx.strokeStyle = '#c4962a';
+      // Altın / bakır halka çerçeve
+      ctx.strokeStyle = isLightCrop ? '#8a5a1e' : '#c4962a';
       ctx.lineWidth = 2.5;
       ctx.beginPath();
       ctx.arc(cx, cy, R, 0, Math.PI * 2);
       ctx.stroke();
 
       // Kılavuz çizgileri
-      ctx.strokeStyle = 'rgba(196, 150, 42, 0.26)';
+      ctx.strokeStyle = isLightCrop ? 'rgba(138, 90, 30, 0.32)' : 'rgba(196, 150, 42, 0.26)';
       ctx.lineWidth = 1;
       ctx.setLineDash([4, 4]);
       ctx.beginPath();

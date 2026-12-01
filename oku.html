@@ -36,20 +36,32 @@
    Site menüsü gizlenir; okumaya odaklı ince bir üst çubuk kullanılır.
    Renkler site temasından gelir ("Site teması"); Açık / Sepya / Koyu
    seçenekleri aynı değişkenleri yalnızca bu sayfada geçersiz kılar. */
-body.reader { font-size: 16px; --rd-bar-h: 52px; --rd-width: 40rem; }
+body.reader { font-size: 16px; --rd-bar-h: 54px; --rd-width: 42rem; }
 body.reader #site-nav, body.reader nav.site-nav { display: none !important; }
 body.reader.rt-light, body.reader.rt-sepia, body.reader.rt-dark { background-image: none; }
 body.reader.rt-light {
-  --bg:#f7f1e1; --deep:#ece0c3; --surface:#fbf6e9; --border:#d5c69f; --borderl:#b79f68;
-  --gold:#8a5a1e; --goldb:#6b4415; --goldd:#ad7a34; --parch:#2f2519; --parchl:#160f08; --parchd:#6a5a43; --bloodb:#7a1010;
+  --bg:#f7f1e1; --deep:#ece0c3; --surface:#fbf6e9; --card:rgba(255,252,244,.88); --border:#d5c69f; --borderl:#b79f68;
+  --gold:#8a5a1e; --goldb:#6b4415; --goldd:#7a4f12; --gold-ink:#7a4f12; --gold-line:#ad7a34;
+  --parch:#2f2519; --parchl:#160f08; --parchd:#6a5a43; --blood:#a33232; --bloodb:#7a1010;
+  --panel-glass:rgba(251,246,233,.96); --panel-soft:rgba(236,224,195,.58); --overlay-bg:rgba(28,21,14,.46);
+  --tint-copper:rgba(138,90,30,.10); --tint-copper-md:rgba(138,90,30,.18); --on-accent:#fbf6e9; --on-gold:#fbf6e9;
+  --shadow-soft:0 4px 16px rgba(70,50,25,.10); --shadow-elevated:0 14px 38px rgba(70,50,25,.18);
 }
 body.reader.rt-sepia {
-  --bg:#efe1c0; --deep:#e3d2a9; --surface:#f5e9cd; --border:#d0bb8a; --borderl:#b09562;
-  --gold:#8b5a1c; --goldb:#6d4512; --goldd:#a87a34; --parch:#43331f; --parchl:#241a0d; --parchd:#75613f; --bloodb:#7a1010;
+  --bg:#efe1c0; --deep:#e3d2a9; --surface:#f5e9cd; --card:rgba(245,233,205,.90); --border:#d0bb8a; --borderl:#b09562;
+  --gold:#8b5a1c; --goldb:#6d4512; --goldd:#7a4f12; --gold-ink:#7a4f12; --gold-line:#a87a34;
+  --parch:#43331f; --parchl:#241a0d; --parchd:#75613f; --blood:#a33232; --bloodb:#7a1010;
+  --panel-glass:rgba(245,233,205,.96); --panel-soft:rgba(227,210,169,.62); --overlay-bg:rgba(36,26,13,.46);
+  --tint-copper:rgba(139,90,28,.11); --tint-copper-md:rgba(139,90,28,.19); --on-accent:#f5e9cd; --on-gold:#f5e9cd;
+  --shadow-soft:0 4px 16px rgba(70,50,25,.12); --shadow-elevated:0 14px 38px rgba(70,50,25,.20);
 }
 body.reader.rt-dark {
-  --bg:#0f0d0b; --deep:#0a0908; --surface:#171412; --border:#3a2f24; --borderl:#5a4632;
-  --gold:#b87333; --goldb:#d89455; --goldd:#7d4e22; --parch:#d9cdb4; --parchl:#f4ecd8; --parchd:#9c9081; --bloodb:#8b0000;
+  --bg:#0f0d0b; --deep:#0a0908; --surface:#171412; --card:rgba(23,20,18,.88); --border:#3a2f24; --borderl:#5a4632;
+  --gold:#b87333; --goldb:#d89455; --goldd:#7d4e22; --gold-ink:#d89455; --gold-line:#7d4e22;
+  --parch:#d9cdb4; --parchl:#f4ecd8; --parchd:#9c9081; --blood:#5e0000; --bloodb:#8b0000;
+  --panel-glass:rgba(23,20,18,.94); --panel-soft:rgba(15,13,11,.78); --overlay-bg:rgba(4,4,4,.75);
+  --tint-copper:rgba(184,115,51,.12); --tint-copper-md:rgba(184,115,51,.22); --on-accent:#faf3e2; --on-gold:#0f0d0b;
+  --shadow-soft:0 6px 20px rgba(0,0,0,.42); --shadow-elevated:0 18px 48px rgba(0,0,0,.72);
 }
 
 .rd-skip { position: absolute; left: -9999px; top: 0; background: var(--surface); color: var(--parchl); padding: .5rem .8rem; z-index: 999; }
@@ -60,8 +72,11 @@ body.reader.rt-dark {
   position: fixed; top: 0; left: 0; right: 0; z-index: 60; height: calc(var(--rd-bar-h) + env(safe-area-inset-top, 0px));
   padding: env(safe-area-inset-top, 0px) max(.6rem, env(safe-area-inset-right, 0px)) 0 max(.6rem, env(safe-area-inset-left, 0px));
   display: flex; align-items: center; gap: .35rem;
-  background: var(--bg); border-bottom: 1px solid var(--border);
-  transition: transform .25s ease;
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  transition: transform .22s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .rd-bar.hide { transform: translateY(-100%); }
 .rd-bar-title {
@@ -80,18 +95,27 @@ body.reader.rt-dark {
 .rd-btn svg { width: 18px; height: 18px; flex-shrink: 0; }
 .rd-aa { font-family: var(--font-display); font-size: 1.25rem; line-height: 1; }
 .rd-aa small { font-size: .8rem; }
-.rd-progress { position: fixed; left: 0; right: 0; top: calc(var(--rd-bar-h) + env(safe-area-inset-top, 0px)); height: 2px; z-index: 61; background: transparent; transition: transform .25s ease; }
+.rd-progress { position: fixed; left: 0; right: 0; top: calc(var(--rd-bar-h) + env(safe-area-inset-top, 0px)); height: 2px; z-index: 61; background: transparent; transition: transform .22s cubic-bezier(0.16, 1, 0.3, 1); }
 .rd-progress i { display: block; height: 100%; width: 100%; background: var(--gold); transform: scaleX(0); transform-origin: left; }
 .rd-bar.hide + .rd-progress { transform: translateY(calc(-1 * (var(--rd-bar-h) + env(safe-area-inset-top, 0px)))); }
 
-/* Makale */
-.rd-main { padding: calc(var(--rd-bar-h) + env(safe-area-inset-top, 0px) + 2.2rem) 1.25rem 5rem; }
+/* Makale (Broadsheet editoryal ölçü + açılış büyük harfi) */
+.rd-main { padding: calc(var(--rd-bar-h) + env(safe-area-inset-top, 0px) + 2.6rem) 1.25rem 5.5rem; }
 .rd-article { max-width: var(--rd-width); margin: 0 auto; }
-.rd-head { margin-bottom: 2.2rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--border); }
-.rd-eyebrow { font-family: var(--font-display); font-style: italic; font-size: .92rem; color: var(--goldd); margin-bottom: .6rem; }
-.rd-h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.9rem, 6vw, 2.6rem); line-height: 1.15; color: var(--parchl); }
-.rd-num { color: var(--gold); margin-right: .15em; }
-.rd-meta { margin-top: .8rem; font-size: .86rem; line-height: 1.6; color: var(--parchd); }
+.rd-head { margin-bottom: 2.5rem; padding-bottom: 1.65rem; border-bottom: 1px solid var(--border); }
+.rd-eyebrow { font-family: var(--font-display); font-style: italic; font-size: .86rem; letter-spacing: .06em; color: var(--gold-ink); margin-bottom: .65rem; font-variant-numeric: tabular-nums; }
+.rd-h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.95rem, 5.5vw, 2.75rem); line-height: 1.14; color: var(--parchl); text-wrap: balance; }
+.rd-num { color: var(--gold-ink); margin-right: .15em; font-variant-numeric: tabular-nums; }
+.rd-meta { margin-top: .85rem; font-size: .86rem; line-height: 1.6; color: var(--parchd); font-variant-numeric: tabular-nums; }
+.book-body > p:first-of-type::first-letter {
+  font-family: var(--font-display);
+  float: left;
+  font-size: 3.3rem;
+  line-height: 0.84;
+  padding-right: 0.55rem;
+  padding-top: 0.14rem;
+  color: var(--gold-ink);
+}
 .rd-notice { margin: 0 0 1.6rem; padding: .7rem .9rem; font-size: .84rem; line-height: 1.6; color: var(--parchd); border: 1px dashed var(--borderl); }
 .rd-state { text-align: center; padding: 3rem 0 2rem; }
 .rd-state h1 { font-family: var(--font-display); font-weight: 400; font-size: 1.6rem; color: var(--parchl); margin-bottom: .8rem; }
@@ -128,7 +152,7 @@ body.reader.rt-dark {
 .rd-resume .rd-pill { padding: .4rem .8rem; font-size: .85rem; }
 
 /* Paneller (masaüstünde yan kart, mobilde alt sayfa) */
-.rd-scrim { position: fixed; inset: 0; z-index: 70; background: rgba(0,0,0,.45); }
+.rd-scrim { position: fixed; inset: 0; z-index: 70; background: var(--overlay-bg); }
 .rd-scrim[hidden], .rd-sheet[hidden] { display: none; }
 .rd-sheet {
   position: fixed; z-index: 71; top: calc(var(--rd-bar-h) + env(safe-area-inset-top, 0px) + 6px); right: max(.6rem, env(safe-area-inset-right, 0px));
@@ -166,7 +190,7 @@ body.reader.rt-dark {
 .rd-toc-list { list-style: none; }
 .rd-toc-item { display: flex; align-items: baseline; gap: .6rem; padding: .6rem .5rem; text-decoration: none; color: var(--parch); border-bottom: 1px solid var(--border); font-size: .92rem; line-height: 1.4; }
 .rd-toc-item:hover { background: rgba(184,115,51,.1); }
-.rd-toc-item .n { font-family: var(--font-display); color: var(--gold); min-width: 2.6rem; }
+.rd-toc-item .n { font-family: var(--font-display); color: var(--gold-ink); min-width: 2.6rem; font-variant-numeric: tabular-nums; }
 .rd-toc-item .st { margin-left: auto; font-size: .76rem; color: var(--parchd); white-space: nowrap; }
 .rd-toc-item[aria-current="true"] { background: rgba(184,115,51,.14); }
 .rd-toc-item.off { color: var(--parchd); font-style: italic; pointer-events: none; }
@@ -320,16 +344,16 @@ body.reader.rt-dark {
 
 <!-- Divan Defterim & Ayraçlar Çekmecesi -->
 <section class="rd-sheet rd-sheet-l" id="rd-defter" role="dialog" aria-modal="true" aria-labelledby="rd-defter-h" hidden>
-  <h2 id="rd-defter-h"><span id="l-defter-title">📖 Divan Defteri &amp; Ayraçlar</span><button class="rd-x" type="button" data-close aria-label="Kapat">×</button></h2>
+  <h2 id="rd-defter-h"><span id="l-defter-title">Divan Defteri &amp; Ayraçlar</span><button class="rd-x" type="button" data-close aria-label="Kapat">×</button></h2>
   <div class="rd-defter-tabs">
-    <button type="button" class="rd-defter-tab-btn active" id="tab-btn-bookmarks">🔖 <span id="l-tab-bm">Kayıtlı Ayraçlar</span> <span class="badge" id="bm-count" style="font-size:.74rem;background:rgba(196,150,42,.2);padding:1px 6px;border-radius:10px;color:var(--gold);">0</span></button>
-    <button type="button" class="rd-defter-tab-btn" id="tab-btn-quotes">✒️ <span id="l-tab-quotes">Alıntılar &amp; Notlar</span> <span class="badge" id="quotes-count" style="font-size:.74rem;background:rgba(196,150,42,.2);padding:1px 6px;border-radius:10px;color:var(--gold);">0</span></button>
+    <button type="button" class="rd-defter-tab-btn active" id="tab-btn-bookmarks"><span id="l-tab-bm">Kayıtlı Ayraçlar</span> <span id="bm-count" class="tabular-nums" style="font-size:.76rem;color:var(--gold-ink);margin-left:3px;">0</span></button>
+    <button type="button" class="rd-defter-tab-btn" id="tab-btn-quotes"><span id="l-tab-quotes">Alıntılar &amp; Notlar</span> <span id="quotes-count" class="tabular-nums" style="font-size:.76rem;color:var(--gold-ink);margin-left:3px;">0</span></button>
   </div>
   <!-- Ayraçlar Sekmesi -->
   <div id="rd-bookmarks-view">
     <p style="font-size:.8rem;color:var(--parchd);margin-bottom:.8rem;font-style:italic;" id="l-bm-sub">Bölümlerde kaldığınız paragraflar ve işaretlediğiniz sahneler.</p>
     <div id="rd-bookmarks-content" class="rd-defter-list"></div>
-    <div style="margin-top:1.2rem;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(196,150,42,.2);padding-top:.8rem;">
+    <div style="margin-top:1.2rem;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--border);padding-top:.8rem;">
       <button type="button" id="rd-bm-add-current" class="btn-g" style="padding:.35rem .8rem;font-size:.8rem;">🔖 Şu Anki Yere Ayraç Koy</button>
       <button type="button" id="rd-bm-clear" class="rd-reset" style="color:var(--bloodb);font-size:.78rem;">Ayraçları Temizle</button>
     </div>
@@ -338,7 +362,7 @@ body.reader.rt-dark {
   <div id="rd-quotes-view" style="display:none;">
     <p style="font-size:.8rem;color:var(--parchd);margin-bottom:.8rem;font-style:italic;" id="l-defter-sub">Metin üzerinde işaretlediğiniz aforizmalar, kanon kelamları ve notlarınız.</p>
     <div id="rd-defter-content" class="rd-defter-list"></div>
-    <div style="margin-top:1.2rem;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(196,150,42,.2);padding-top:.8rem;">
+    <div style="margin-top:1.2rem;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--border);padding-top:.8rem;">
       <button type="button" id="rd-defter-export" class="rd-pill" style="font-size:.78rem;padding:.3rem .6rem;">📜 Dışa Aktar (JSON)</button>
       <button type="button" id="rd-defter-clear" class="rd-reset" style="color:var(--bloodb);">Defteri Temizle</button>
     </div>
@@ -387,12 +411,12 @@ body.reader.rt-dark {
       </p>
       <div style="margin-bottom:1rem;">
         <label style="display:block;font-size:.78rem;color:var(--gold);margin-bottom:.3rem;text-transform:uppercase;">Bu Cihazın Eşitleme Kodu (Dışa Aktar):</label>
-        <textarea id="rd-sync-export-code" readonly style="width:100%;height:70px;background:#090d14;border:1px solid var(--border);color:var(--goldd);font-family:monospace;font-size:.76rem;padding:.5rem;border-radius:3px;resize:none;"></textarea>
+        <textarea id="rd-sync-export-code" readonly style="width:100%;height:70px;background:var(--deep);border:1px solid var(--border);color:var(--goldd);font-family:monospace;font-size:.76rem;padding:.5rem;border-radius:3px;resize:none;"></textarea>
         <button type="button" id="rd-sync-copy-btn" class="rd-pill" style="margin-top:.4rem;padding:.3rem .7rem;font-size:.8rem;">📋 Kodu Kopyala</button>
       </div>
       <div>
         <label style="display:block;font-size:.78rem;color:var(--gold);margin-bottom:.3rem;text-transform:uppercase;">Başka Cihazdan Gelen Kod (İçe Aktar):</label>
-        <textarea id="rd-sync-import-code" placeholder="Diğer cihazdan kopyaladığınız kodu buraya yapıştırın..." style="width:100%;height:65px;background:#090d14;border:1px solid var(--border);color:var(--parchl);font-family:monospace;font-size:.76rem;padding:.5rem;border-radius:3px;resize:none;"></textarea>
+        <textarea id="rd-sync-import-code" placeholder="Diğer cihazdan kopyaladığınız kodu buraya yapıştırın..." style="width:100%;height:65px;background:var(--deep);border:1px solid var(--border);color:var(--parchl);font-family:monospace;font-size:.76rem;padding:.5rem;border-radius:3px;resize:none;"></textarea>
         <button type="button" id="rd-sync-apply-btn" class="btn-g" style="margin-top:.4rem;padding:.35rem .8rem;font-size:.8rem;">✓ Eşitlemeyi Uygula &amp; Kaldığım Yere Git</button>
       </div>
     </div>
@@ -430,7 +454,7 @@ body.reader.rt-dark {
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.3"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script src="assets/js/kurultay.js?v=3.2"></script>
 <script>
@@ -598,7 +622,7 @@ const T = k => (I18N[Lang.get()] || I18N.tr)[k] || I18N.tr[k] || k;
 /* ── Tercihler (bozuk/eksik değerlerde sessizce varsayılana döner) ── */
 const PREF_KEY = 'sw-reader-prefs', POS_KEY = 'sw-reader-pos';
 const DEFAULTS = { size: 18, font: 'serif', lh: 1.85, width: 'normal', align: 'left', theme: 'auto' };
-const WIDTHS = { narrow: '33rem', normal: '40rem', wide: '50rem' };
+const WIDTHS = { narrow: '33rem', normal: '42rem', wide: '52rem' };
 const FONTS = {
   serif: { css: 'var(--font-body)', scale: 1 },
   book:  { css: "'IM Fell English', Georgia, 'Times New Roman', serif", scale: 1.13 },
@@ -783,46 +807,38 @@ function render(keepPct) {
       (() => {
         const chapCanon = (window.Kurultay && Kurultay.getCanonizedProphecies ? Kurultay.getCanonizedProphecies() : []).filter(p => (p.canonized_chapter || '').indexOf(String(cur.num)) >= 0);
         const canonCallout = chapCanon.length > 0
-          ? '<div class="rd-kb-verified-prophecy" style="margin-top:.6rem;padding:.5rem .75rem;background:rgba(142,68,173,.18);border:1px solid rgba(142,68,173,.45);border-radius:3px;font-size:.8rem;color:var(--parchl);">' +
-              '🔮 <b>' + (l === 'tr' ? 'Bu Bölümde Doğrulanan Kehanet:' : 'Prophecy Fulfilled in this Chapter:') + '</b> “' + esc(chapCanon[0].title) + '” ' +
-              '<span style="color:var(--gold);font-weight:700;">(+100 Şan)</span>' +
+          ? '<div class="rd-kb-verified-prophecy" style="margin-top:.6rem;padding:.55rem .8rem;background:var(--deep);border:1px solid var(--borderl);font-size:.8rem;color:var(--parchl);">' +
+              '<b>' + (l === 'tr' ? 'Bu Bölümde Doğrulanan Kehanet:' : 'Prophecy Fulfilled in this Chapter:') + '</b> “' + esc(chapCanon[0].title) + '” ' +
+              '<span class="tabular-nums" style="color:var(--gold-ink);font-weight:700;">(+100 Şan)</span>' +
             '</div>'
           : '';
         return '<div class="rd-kurultay-bridge">' +
-          '<div class="rd-kb-crest">⚔️</div>' +
           '<div class="rd-kb-info">' +
             '<h4>' + (l === 'tr' ? 'Bu Bölümü Kurultay’da Tartış & Teori Paylaş' : 'Discuss This Chapter & Share Theories') + '</h4>' +
             '<p>' + (l === 'tr' ? cur.num + '. Bölümün gizemlerini, repliklerini ve teorilerini diğer okurlarla müzakere edin. Bölüm sonu teorinizi hemen aşağıya mühürleyebilirsiniz.' : 'Debate mysteries, lore clues and quotes from Chapter ' + cur.num + ' with fellow bannermen. Seal your post-chapter theory below.') + '</p>' +
             canonCallout +
           '</div>' +
-          '<div class="rd-kb-actions" style="display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;">' +
-            '<button type="button" class="rd-kb-btn rd-kb-theory-btn" id="btn-rd-quick-theory" style="background:rgba(196,150,42,.22);border-color:var(--gold);color:var(--goldb);cursor:pointer;font-weight:600;">' +
-              '<span>🔮 ' + (l === 'tr' ? 'Bölüm Teorisi Yaz' : 'Post Chapter Theory') + '</span>' +
+          '<div class="rd-kb-actions" style="display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;">' +
+            '<button type="button" class="rd-kb-btn rd-kb-theory-btn" id="btn-rd-quick-theory" style="background:var(--tint-copper);border-color:var(--gold-line);color:var(--gold-ink);cursor:pointer;font-weight:600;">' +
+              '<span>' + (l === 'tr' ? 'Bölüm Teorisi Yaz' : 'Post Chapter Theory') + '</span>' +
             '</button>' +
             '<a class="rd-kb-btn" href="forum-kategori.html?kat=bolum&ch=' + encodeURIComponent(cur.num) + '">' +
               '<span>' + (l === 'tr' ? 'Bölüm Odası →' : 'Chapter Chamber →') + '</span>' +
             '</a>' +
-            '<button type="button" class="rd-kb-btn rd-kb-ledger-btn" id="btn-rd-prophecy-ledger" style="background:rgba(142,68,173,.25);border-color:#8e44ad;cursor:pointer;">' +
-              '<span>📜 ' + (l === 'tr' ? 'Kehanet Kütüğü' : 'Prophecy Ledger') + '</span>' +
+            '<button type="button" class="rd-kb-btn rd-kb-ledger-btn" id="btn-rd-prophecy-ledger" style="cursor:pointer;">' +
+              '<span>' + (l === 'tr' ? 'Kehanet Kütüğü' : 'Prophecy Ledger') + '</span>' +
             '</button>' +
           '</div>' +
         '</div>';
       })() +
       '<div class="platform-action-bar" style="margin:1.4rem 0;">' +
         '<div class="pab-label">' +
-          '<span>📖</span>' +
-          '<strong>' + (l === 'tr' ? 'Bu Hikayeyi Takip Et & Oyla:' : 'Follow & Vote Story:') + '</strong>' +
+          '<strong>' + (l === 'tr' ? 'Dış Platformlar:' : 'External Editions:') + '</strong>' +
         '</div>' +
         '<div class="pab-btns">' +
-          '<a href="https://www.wattpad.com/story/414192162-the-stallhart-saga-the-last-emperor-part-i" target="_blank" rel="noopener noreferrer" class="pab-btn wattpad">' +
-            '<span>🟠</span> Wattpad\'de Oku' +
-          '</a>' +
-          '<a href="https://substack.com" target="_blank" rel="noopener noreferrer" class="pab-btn substack">' +
-            '<span>✉️</span> Substack\'e Abone Ol' +
-          '</a>' +
-          '<a href="https://www.royalroad.com" target="_blank" rel="noopener noreferrer" class="pab-btn royalroad">' +
-            '<span>⚔️</span> Royal Road\'da İncele' +
-          '</a>' +
+          '<a href="https://www.wattpad.com/story/414192162-the-stallhart-saga-the-last-emperor-part-i" target="_blank" rel="noopener noreferrer" class="pab-btn wattpad">Wattpad\'de Oku</a>' +
+          '<a href="https://substack.com" target="_blank" rel="noopener noreferrer" class="pab-btn substack">Substack\'e Abone Ol</a>' +
+          '<a href="https://www.royalroad.com" target="_blank" rel="noopener noreferrer" class="pab-btn royalroad">Royal Road\'da İncele</a>' +
         '</div>' +
       '</div>' +
       (gap ? '<p class="rd-soon">' + esc(gap.num + '. ' + Lang.t(gap.title) + ' — ' + T('pending')) + '</p>' : '') +
@@ -2040,7 +2056,7 @@ function showToast(msg) {
     if (!toast) {
       toast = document.createElement('div');
       toast.id = 'rd-floating-toast';
-      toast.style.cssText = 'position:fixed;bottom:2rem;left:50%;transform:translateX(-50%);z-index:900;background:rgba(14,18,28,0.96);border:1px solid var(--gold);color:var(--parchl);padding:.6rem 1.2rem;border-radius:4px;box-shadow:0 8px 24px rgba(0,0,0,.7);font-family:var(--font-display);font-size:.85rem;pointer-events:none;transition:opacity .3s;';
+      toast.style.cssText = 'position:fixed;bottom:2rem;left:50%;transform:translateX(-50%);z-index:900;background:var(--panel-glass);border:1px solid var(--gold);color:var(--parchl);padding:.6rem 1.2rem;border-radius:4px;box-shadow:var(--shadow-elevated);font-family:var(--font-display);font-size:.85rem;pointer-events:none;transition:opacity .3s;';
       document.body.appendChild(toast);
     }
     toast.textContent = msg;
@@ -2225,7 +2241,7 @@ function renderBookmarksDrawer() {
       <div class="rd-bm-item" id="bm-item-${esc(item.id)}">
         <div class="rd-bm-title">
           <span>${item.chapterNum ? `${item.chapterNum}. ` : ''}${esc(item.chapterTitle || '')}</span>
-          ${isHere ? `<span style="font-size:.68rem;padding:1px 6px;background:rgba(196,150,42,.2);border:1px solid rgba(196,150,42,.4);border-radius:3px;color:var(--gold);">${l === 'tr' ? 'Şu Anki Bölüm' : 'Current'}</span>` : ''}
+          ${isHere ? `<span style="font-size:.68rem;padding:1px 6px;background:var(--tint-copper-md);border:1px solid var(--gold-line);border-radius:3px;color:var(--gold);">${l === 'tr' ? 'Şu Anki Bölüm' : 'Current'}</span>` : ''}
         </div>
         <div class="rd-bm-sub">${esc(subParts)}</div>
         ${item.snippet ? `<div class="rd-bm-snippet">“${esc(item.snippet)}”</div>` : ''}
@@ -2279,26 +2295,39 @@ function renderQuoteCanvas(quote, chapterTitle, chapterNum) {
   canvas.width = w;
   canvas.height = h;
 
-  // 1. Eskitilmiş Koyu Parşömen Arka Plan
+  const isLight = (document.body.classList.contains('rt-light') || document.body.classList.contains('rt-sepia') ||
+    (!document.body.classList.contains('rt-dark') && document.documentElement.getAttribute('data-theme') === 'light'));
+  const accent = isLight ? '#8a5a1e' : '#c4962a';
+  const accentMuted = isLight ? 'rgba(138, 90, 30, 0.35)' : 'rgba(196, 150, 42, 0.35)';
+  const accentSub = isLight ? '#6b4415' : '#ad7a34';
+  const ink = isLight ? '#1c150e' : '#f4ecd8';
+
+  // 1. Parşömen Arka Plan
   const bgGrad = ctx.createRadialGradient(w/2, h/2, 40, w/2, h/2, 460);
-  bgGrad.addColorStop(0, '#211812');
-  bgGrad.addColorStop(0.65, '#15100c');
-  bgGrad.addColorStop(1, '#0c0907');
+  if (isLight) {
+    bgGrad.addColorStop(0, '#fbf5e6');
+    bgGrad.addColorStop(0.65, '#f4ecd8');
+    bgGrad.addColorStop(1, '#e9dbb8');
+  } else {
+    bgGrad.addColorStop(0, '#211812');
+    bgGrad.addColorStop(0.65, '#15100c');
+    bgGrad.addColorStop(1, '#0c0907');
+  }
   ctx.fillStyle = bgGrad;
   ctx.fillRect(0, 0, w, h);
 
   // Parşömen Doku Benekleri
-  ctx.fillStyle = 'rgba(196, 150, 42, 0.035)';
+  ctx.fillStyle = isLight ? 'rgba(138, 90, 30, 0.04)' : 'rgba(196, 150, 42, 0.035)';
   for (let i = 0; i < 70; i++) {
     ctx.fillRect((i * 137) % w, (i * 189) % h, ((i * 17) % 35) + 8, ((i * 23) % 25) + 4);
   }
 
-  // 2. Çift Altın Varaklı Kenarlık
-  ctx.strokeStyle = '#c4962a';
+  // 2. Çift Bakır/Altın Kenarlık
+  ctx.strokeStyle = accent;
   ctx.lineWidth = 2.5;
   ctx.strokeRect(24, 24, w - 48, h - 48);
 
-  ctx.strokeStyle = 'rgba(196, 150, 42, 0.35)';
+  ctx.strokeStyle = accentMuted;
   ctx.lineWidth = 1;
   ctx.strokeRect(32, 32, w - 64, h - 64);
 
@@ -2307,14 +2336,14 @@ function renderQuoteCanvas(quote, chapterTitle, chapterNum) {
     ctx.save();
     ctx.translate(x, y);
     ctx.scale(flipX ? -1 : 1, flipY ? -1 : 1);
-    ctx.strokeStyle = '#c4962a';
+    ctx.strokeStyle = accent;
     ctx.lineWidth = 2;
     ctx.beginPath();
     ctx.moveTo(0, 22);
     ctx.lineTo(0, 0);
     ctx.lineTo(22, 0);
     ctx.stroke();
-    ctx.fillStyle = '#c4962a';
+    ctx.fillStyle = accent;
     ctx.fillRect(5, 5, 3.5, 3.5);
     ctx.restore();
   };
@@ -2325,23 +2354,23 @@ function renderQuoteCanvas(quote, chapterTitle, chapterNum) {
 
   // 3. Başlık & Arma
   ctx.textAlign = 'center';
-  ctx.fillStyle = '#c4962a';
+  ctx.fillStyle = accent;
   ctx.font = '600 13px system-ui, sans-serif';
   ctx.fillText('⚔️  STALLHART DESTANI · SON İMPARATOR  ⚔️', w / 2, 68);
 
-  ctx.strokeStyle = 'rgba(196, 150, 42, 0.4)';
+  ctx.strokeStyle = accentMuted;
   ctx.beginPath();
   ctx.moveTo(w / 2 - 140, 84);
   ctx.lineTo(w / 2 + 140, 84);
   ctx.stroke();
 
   // 4. Büyük Vurgulu Tırnak İşareti
-  ctx.fillStyle = 'rgba(196, 150, 42, 0.22)';
+  ctx.fillStyle = isLight ? 'rgba(138, 90, 30, 0.18)' : 'rgba(196, 150, 42, 0.22)';
   ctx.font = 'italic 74px Georgia, serif';
   ctx.fillText('“', w / 2 - 260, 165);
 
   // 5. Alıntı Metnini Satırlara Böl & Çiz
-  ctx.fillStyle = '#f4ecd8';
+  ctx.fillStyle = ink;
   ctx.font = 'italic 25px "IM Fell English", Georgia, serif';
   const maxTextWidth = w - 160;
   const words = (quote || '').split(' ');
@@ -2375,18 +2404,18 @@ function renderQuoteCanvas(quote, chapterTitle, chapterNum) {
 
   // 6. Alt Bölücü & Referans
   const bottomDividerY = h - 95;
-  ctx.strokeStyle = 'rgba(196, 150, 42, 0.35)';
+  ctx.strokeStyle = accentMuted;
   ctx.beginPath();
   ctx.moveTo(w / 2 - 110, bottomDividerY);
   ctx.lineTo(w / 2 + 110, bottomDividerY);
   ctx.stroke();
 
-  ctx.fillStyle = '#c4962a';
+  ctx.fillStyle = accent;
   ctx.beginPath();
   ctx.arc(w / 2, bottomDividerY, 3, 0, Math.PI * 2);
   ctx.fill();
 
-  ctx.fillStyle = '#ad7a34';
+  ctx.fillStyle = accentSub;
   ctx.font = '14px "Modern Antiqua", Georgia, serif';
   const citation = '— ' + (chapterNum ? chapterNum + '. Bölüm: ' : '') + (chapterTitle || '') + ' · Vakanüvis Divan Kaydı';
   ctx.fillText(citation, w / 2, h - 62);
@@ -2826,6 +2855,6 @@ initWiki({ injectFooter: false, tooltipOpts: { newTab: true, once: true }, onLan
 })();
 })();
 </script>
+<script src="assets/js/page-editor.js?v=1.0" defer></script>
 </body>
 </html>
-<script src="assets/js/page-editor.js?v=1.0" defer></script>

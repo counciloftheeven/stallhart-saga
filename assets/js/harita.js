@@ -672,15 +672,20 @@ function getFeatureDesc(f, kind, prov) {
 
 function getEntityWikiUrl(entity, kind, prov) {
   if (kind === 'eyalet') {
-    if (entity.loreId) return window.SWRoute.href('evren', entity.loreId);
-    const slug = slugify(L(entity.name) || entity.id);
-    return window.SWRoute.href('evren', 'yer-' + slug);
+    const pid = entity.geoId || entity.id || slugify(L(entity.name));
+    if (window.SWRoute && window.SWRoute.TYPES && window.SWRoute.TYPES.eyalet) {
+      return window.SWRoute.href('eyalet', pid);
+    }
+    return 'eyalet-detay.html#/eyalet/' + encodeURIComponent(pid);
   }
   const f = entity;
   const name = f.name;
   if (kind === 'sehir' && prov) {
-    const provSlug = slugify(L(prov.name) || prov.id);
-    return 'lore.html?q=' + encodeURIComponent(name) + '#/evren/yer-' + provSlug;
+    const provId = prov.geoId || prov.id || slugify(L(prov.name));
+    if (window.SWRoute && window.SWRoute.TYPES && window.SWRoute.TYPES.eyalet) {
+      return window.SWRoute.href('eyalet', provId);
+    }
+    return 'eyalet-detay.html#/eyalet/' + encodeURIComponent(provId);
   }
   return 'lore.html?q=' + encodeURIComponent(name) + '#/evren/cog';
 }

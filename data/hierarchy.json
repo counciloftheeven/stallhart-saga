@@ -13,23 +13,23 @@
       "en": "Holy Blood Doctrine & Supreme Sovereign"
     },
     "description": {
-      "tr": "Stallhart Hanedanı'nın başındaki mutlak hükümdardır. Siyasi Divan (Veron), 140.000 kişilik ordu nizamı ve Mabed teşkilatı doğrudan İmparator'un iki dudağı arasındaki fermana bağlıdır. KS 1144'te I. Craes Stallhart tarafından kurulan Kutsal Kan Doktrini uyarınca, Era'nın yeryüzündeki gölgesi ve iradesi sayılır.",
-      "en": "Supreme sovereign of House Stallhart. The civil council (Veron), the 140,000-strong imperial army, and the Mabed priesthood answer directly to his decree. By the Holy Blood Doctrine established in KS 1144 by Craes I, he embodies Era's divine will."
+      "tr": "Stallhart Hanedanı'nın başındaki mutlak hükümdardır. 10 daimî sivil vezirlik ile Yagbu koltuğundan oluşan Yüce Kurultay (Veron), kâğıt üzerinde ~140.000 (fiilen sahada ~101.500) kişilik ordu nizamı ve Mabed teşkilatı doğrudan İmparator'un fermanına bağlıdır. KS 1144'te I. Craes Stallhart tarafından kurulan Kutsal Kan Doktrini uyarınca, Era'nın yeryüzündeki iradesi sayılır.",
+      "en": "Supreme sovereign of House Stallhart. The High Kurultay (Veron)—comprising 10 permanent civil viziers plus the Yagbu seat—the military structure (~140,000 on paper, ~101,500 active), and the Mabed priesthood answer directly to his decree. Under the Holy Blood Doctrine of KS 1144, he embodies Era's will on earth."
     },
     "powers": {
       "tr": [
-        "Ferman çıkarma ve kanun koyma mutlak yetkisi (Xes ovas)",
-        "Yüce Divan'ı (Kurultay / Veron) toplama, azletme ve feshetme",
-        "140.000 kişilik orduya Başkomutan atama ve savaş ilan etme",
-        "Eyalet valilerini atama, denetleme ve mülk tasarruflarını belirleme",
-        "Kutsal Kan Doktrini uyarınca taht verasetini belirleme"
+        "Ferman çıkarma ve kanun koyma mutlak yetkisi (Edor Xesed)",
+        "11 makamlı Yüce Kurultay'ı (Veron) toplama, azletme ve feshetme",
+        "Seferberlik Fermanı ile Harbiye Başkomutanı'na 12 eyalet ordusunu devretme",
+        "Eyalet valilerini ve Melikleri atama, denetleme ve mülk tasarruflarını belirleme",
+        "Kutsal Kan Doktrini uyarınca taht verasetini belirleme (Garnor Fermanı: 16+ yaş ve eyalet tecrübesi)"
       ],
       "en": [
-        "Absolute decree-making and legislative authority (Xes ovas)",
-        "Convening, dismissing, and dissolving the High Council (Veron)",
-        "Appointing the Supreme Commander and declaring war",
-        "Appointing provincial governors and dictating fief dispensations",
-        "Designating imperial succession under the Holy Blood Doctrine"
+        "Absolute decree-making and legislative authority (Edor Xesed)",
+        "Convening, dismissing, and dissolving the 11-seat High Council (Veron)",
+        "Transferring command of provincial armies to the Supreme Marshal via Mobilization Decree",
+        "Appointing provincial governors and Meliks and dictating fief dispensations",
+        "Designating imperial succession under the Holy Blood Doctrine (Garnor's Edict: 16+ years and provincial governance)"
       ]
     },
     "insignia": {
@@ -142,8 +142,8 @@
       "motto": "Veron ovas. Lido va.",
       "color": "#d97706",
       "description": {
-        "tr": "İmparatorluğun sivil bürokrasisi, hazinesi, hariciye diplomasisi, iç asayişi ve eyalet valiliklerini sevk ve idare eden Yüce Divan (Kurultay) organıdır. Başvezir başkanlığında toplanır ve imparatorluk fermanlarını mülki hayata geçirir.",
-        "en": "The High Council (Kurultay) governing civil bureaucracy, the imperial treasury, external diplomacy, internal order, and provincial governors. Presided over by the Grand Vizier."
+        "tr": "İmparatorluğun 10 daimî sivil veziri ve hanedan Yagbu'su olmak üzere toplam 11 makamdan oluşan Yüce Kurultay (Veron) organıdır. Askerî komutanlar yalnız savaş zamanı, Mabed Yüce Rahipleri ise yalnız dinî meseleler görüşülürken divana çağrılır.",
+        "en": "The High Kurultay (Veron) consisting of 10 permanent civil ministries plus the dynasty's Yagbu seat (11 total seats). Military commanders are summoned only during war, and High Priests only for religious counsel."
       },
       "offices": [
         {
@@ -212,6 +212,69 @@
             }
           ],
           "termEn": "Veron Lar / Grand Vizier"
+        },
+        {
+          "id": "yagbu_makami",
+          "title": {
+            "tr": "Yagbu Koltuğu (Hanedan Temsilcisi)",
+            "en": "Seat of the Yagbu (Dynastic Deputy)"
+          },
+          "term": "Yagbu",
+          "rank": {
+            "tr": "1. Kademe Hanedan Koltuğu",
+            "en": "1st Tier Dynastic Seat"
+          },
+          "level": 1,
+          "description": {
+            "tr": "Kurultay'daki 11. koltuktur; 10 daimî sivil vezirin yanında doğrudan Stallhart kanından gelen görevli hanedan üyesine aittir. İmparatorlukta görevli bir Yagbu atanmamışsa bu koltuk boş kalır.",
+            "en": "The 11th seat of the High Council alongside the 10 civil ministries, reserved exclusively for the reigning dynastic Yagbu. Remains vacant when no Yagbu holds office."
+          },
+          "powers": {
+            "tr": [
+              "Kağan adına Kurultay oturumlarına nezaret etme",
+              "Taht veraseti krizlerinde hanedan mührünü temsil etme",
+              "Melik ve Sancak beylikleri arasında hanedan hakemliği yapma"
+            ],
+            "en": [
+              "Supervising Kurultay sessions in the Sovereign's name",
+              "Representing the dynastic seal during succession transitions",
+              "Arbitrating disputes among royal governors and Meliks"
+            ]
+          },
+          "current": {
+            "name": {
+              "tr": "Makam Boş (Zeandor Tahtta)",
+              "en": "Seat Vacant (Zeandor Enthroned)"
+            },
+            "epithet": {
+              "tr": "Hanedan Koltuğu",
+              "en": "Dynastic Council Seat"
+            },
+            "house": "stallhart",
+            "charId": "zeandor",
+            "bio": {
+              "tr": "Imloth'un saltanatının son döneminde Amadon Stallhart bu sıfatla Kurultay'ı yönetmiştir. Zeandor tahta oturduktan sonra yeni bir Yagbu atanana dek makam boştur.",
+              "en": "Amadon Stallhart previously governed the Kurultay from this seat under Imloth. The seat stands vacant until Zeandor appoints a new Yagbu."
+            }
+          },
+          "predecessors": [
+            {
+              "name": {
+                "tr": "Prens Amadon Stallhart",
+                "en": "Prince Amadon Stallhart"
+              },
+              "epithet": {
+                "tr": "Kurultay Yagbu'su",
+                "en": "Yagbu of the Kurultay"
+              },
+              "era": "KS 1460 — 1466",
+              "charId": "amadon",
+              "reason": {
+                "tr": "Seltanya Melikliği sonrası ağabeyi Imloth tarafından Kurultay'a davet edilmiş, KS 1466'da imparator olmuştur.",
+                "en": "Summoned from Seltanya by Imloth to preside over the council before ascending in KS 1466."
+              }
+            }
+          ]
         },
         {
           "id": "dahiliye_veziri",
@@ -561,38 +624,162 @@
           },
           "current": {
             "name": {
-              "tr": "Alim Elara",
-              "en": "Scholar Elara"
+              "tr": "Senishe Hezin (Maarif Veziri) & Alim Elara",
+              "en": "Senishe Hezin (Minister of Lore) & Scholar Elara"
             },
             "epithet": {
-              "tr": "Tarihçi Bilge · Vakanüvis",
-              "en": "The Wise Chronicler"
+              "tr": "Zehirli Güneş · Baş Vakanüvis",
+              "en": "Poisoned Sun · Chief Chronicler"
             },
             "house": "kutuphane",
             "charId": "alim-elara",
             "bio": {
-              "tr": "İmparatorluk Ortak Lisanı Ansiklopedisi ve Mutlak Sükûn felsefi metinlerini derleyen ak sakallı usta vakanüvis. Sarayın hafızasını tarafsız mürekkeple korumasıyla hürmet görür.",
-              "en": "Revered elder chronicler who compiled the Encyclopedia of the Common Tongue and philosophical treatises on Absolute Calm."
+              "tr": "Zeandor döneminde Maarif Vezirliği görevini üstlenen Senishe Hezin ile Ortak Lisan Ansiklopedisi'ni derleyen Büyük Kütüphane Baş Vakanüvisi Alim Elara.",
+              "en": "Senishe Hezin, appointed Minister of Lore under Zeandor, alongside Chief Chronicler Alim Elara of the Grand Library."
             }
           },
           "predecessors": [
             {
               "name": {
-                "tr": "Hilnor Wolde",
-                "en": "Hilnor Wolde"
+                "tr": "Galohe Serbam",
+                "en": "Galohe Serbam"
               },
               "epithet": {
-                "tr": "Saray Başdanışmanı · Yürüyen Kütüphane",
-                "en": "Chief Court Advisor · The Living Library"
+                "tr": "Söz Kalkanı",
+                "en": "Shield of Words"
               },
-              "era": "KS 1450 — 1475",
+              "era": "KS 1471 — 1480",
               "charId": "hilnor-wolde",
               "reason": {
-                "tr": "Sabık İmparator Imloth döneminden beri sarayın mermer koridorlarında dönen her fısıltıyı ve soy kütüğünü ezbere bilen efsanevi saray arşivcisi.",
-                "en": "Court advisor since Imloth's reign, renowned for memorizing every royal lineage and treaty."
+                "tr": "Idler Rikler'in Salgın'daki vefatının ardından Zeandor tahta çıkana dek görev yaptı.",
+                "en": "Served after Idler Rikler succumbed to the Great Plague until Zeandor's accession."
+              }
+            },
+            {
+              "name": {
+                "tr": "Idler Rikler",
+                "en": "Idler Rikler"
+              },
+              "epithet": {
+                "tr": "Geçmişin Bilgesi",
+                "en": "Sage of the Past"
+              },
+              "era": "KS 1466 — 1471",
+              "charId": "hilnor-wolde",
+              "reason": {
+                "tr": "Ziung Yunghar sonrası göreve geldi; Büyük Salgın'da (KS 1470–1471) hayatını kaybetti.",
+                "en": "Succeeded Ziung Yunghar; perished during the Great Plague (KS 1470–1471)."
+              }
+            },
+            {
+              "name": {
+                "tr": "Ziung Yunghar & Hilnor Wolde",
+                "en": "Ziung Yunghar & Hilnor Wolde"
+              },
+              "epithet": {
+                "tr": "Lanetli Gençlik · Yürüyen Kütüphane",
+                "en": "Cursed Youth · Living Library"
+              },
+              "era": "KS 1450 — 1466",
+              "charId": "hilnor-wolde",
+              "reason": {
+                "tr": "Imloth döneminde arşiv ve danışmanlık hizmetlerini yürüttüler.",
+                "en": "Directed imperial archives and senior court counsel during Imloth's reign."
               }
             }
           ]
+        },
+        {
+          "id": "ticaret_veziri",
+          "title": {
+            "tr": "Ticaret Veziri (Gümrük & Loncalar)",
+            "en": "Minister of Commerce & Guilds"
+          },
+          "term": "Aronda Vash",
+          "rank": {
+            "tr": "2. Kademe Mülki Makam",
+            "en": "2nd Tier Civil Office"
+          },
+          "level": 2,
+          "description": {
+            "tr": "İmparatorluk kervan ağlarını, liman gümrüklerini (Rüsum), lonca beratlarını ve deniz aşırı ticaret paktlarını yönetir. Kurultay'daki Solgar–Itema ticaret bloğunun temsilcisidir.",
+            "en": "Administers overland trade caravans, maritime port duties (Rüsum), guild charters, and foreign trade pacts."
+          },
+          "powers": {
+            "tr": [
+              "Liman ve boğaz gümrük tarifelerini düzenleme",
+              "Zanaatkâr loncalarına mühür ve imtiyaz verme",
+              "Lougat ve Arava ticaret kredilerini denetleme"
+            ],
+            "en": [
+              "Setting maritime and strait customs tariffs",
+              "Granting charters to merchant and artisan guilds",
+              "Auditing overland trade credit ledgers"
+            ]
+          },
+          "current": {
+            "name": {
+              "tr": "Vashir Itema",
+              "en": "Vashir Itema"
+            },
+            "epithet": {
+              "tr": "Ticaretin Kefili",
+              "en": "Guarantor of Commerce"
+            },
+            "house": "solgar",
+            "charId": "edun-solgar",
+            "bio": {
+              "tr": "Solgar kökenli Itema Hanesi'nden atanan sivil Ticaret Veziri; gümrük defterleri ve kervan yolları üzerinde Edun Solgar bloğu ile eşgüdüm içinde çalışır.",
+              "en": "Civil Minister of Commerce from Solgar's House Itema, coordinating trade ledgers and caravan customs alongside the Solgar bloc."
+            }
+          },
+          "predecessors": []
+        },
+        {
+          "id": "evkaf_veziri",
+          "title": {
+            "tr": "Evkaf Veziri (Mabed Mali Denetimi)",
+            "en": "Minister of Endowments (Evkaf)"
+          },
+          "term": "Evkaf Veron",
+          "rank": {
+            "tr": "2. Kademe Mülki Makam",
+            "en": "2nd Tier Civil Office"
+          },
+          "level": 2,
+          "description": {
+            "tr": "Mabed'in kâğıt üzerindeki özerkliğini sivil cepheden dengeleyen koltuktur. Yüce Rahipler dinî otoriteyi elinde tutarken, Evkaf Veziri (geleneksel olarak kadın sivil memur) tapınak vakıflarını, adak gelirlerini ve hac ekonomisini Hazine adına teftiş eder.",
+            "en": "The civilian check on the Mabed's autonomy. While High Priests govern theology, the Minister of Endowments—traditionally a high-ranking civil woman—audits temple estates, tithes, and pilgrimage revenues for the Crown."
+          },
+          "powers": {
+            "tr": [
+              "Centruion ve Ulu Mabed vakıf mülklerini denetleme",
+              "Tapınak bağış ve kurban gelirlerinden Taç Payı ayırma",
+              "Mabed imar ve hayır harcamalarını tasdik etme"
+            ],
+            "en": [
+              "Auditing temple lands at Centruion and the Grand Sanctuary",
+              "Separating Crown revenue shares from temple endowments",
+              "Ratifying temple construction and charity expenditures"
+            ]
+          },
+          "current": {
+            "name": {
+              "tr": "Lomeya Vardis",
+              "en": "Lomeya Vardis"
+            },
+            "epithet": {
+              "tr": "Vakıfların Sivil Gözü",
+              "en": "Civil Warden of Endowments"
+            },
+            "house": "mabed",
+            "charId": "serme-onneva",
+            "bio": {
+              "tr": "Mabed, Hazine ve Maarif gibi kadınlara açık sivil yönetim alanlarının Kurultay'daki en kritik temsilcisi; kutsal hazinenin sivil müfettişidir.",
+              "en": "Prominent female statesman in the Kurultay overseeing the temple treasury audits on behalf of the imperial throne."
+            }
+          },
+          "predecessors": []
         },
         {
           "id": "eyalet_valileri",
@@ -656,6 +843,52 @@
               }
             }
           ]
+        },
+        {
+          "id": "protokol_veziri",
+          "title": {
+            "tr": "Protokol Veziri (Saray Makamı)",
+            "en": "Minister of Court Protocol (Palace Office)"
+          },
+          "term": "Serat / Aldris Usulü",
+          "rank": {
+            "tr": "Saray Makamı (Kurultay Dışı)",
+            "en": "Palace Office (Non-Council)"
+          },
+          "level": 3,
+          "description": {
+            "tr": "Kurultay'ın oy sahibi 11 makamı içinde yer almaz; doğrudan Arava Sarayı'nın teşrifat, elçi kabul usulü, resmi yas (14 gün) ve 40. gün anma törenlerini düzenleyen yüksek saray görevlisidir.",
+            "en": "A non-voting palace office outside the 11-seat Kurultay; oversees royal ceremonies, envoy etiquette, official 14-day mourning, and 40th-day memorial rites in Arava."
+          },
+          "powers": {
+            "tr": [
+              "Taht salonu giriş ve huzura çıkma teşrifatını yönetme",
+              "Yabancı elçilerin tören protokolünü düzenleme",
+              "Yas ve taç giyme merasimlerini icra etme"
+            ],
+            "en": [
+              "Governing throne room audience protocol",
+              "Managing ceremonial reception of foreign embassies",
+              "Directing state mourning and coronation rituals"
+            ]
+          },
+          "current": {
+            "name": {
+              "tr": "Serat Rhoven",
+              "en": "Serat Rhoven"
+            },
+            "epithet": {
+              "tr": "Saray Teşrifatçısı",
+              "en": "Master of Court Protocol"
+            },
+            "house": "rhoven",
+            "charId": "vezir-serat",
+            "bio": {
+              "tr": "Saray usulünü aksatmadan yürüten, protokol defterlerinin ve hanedan törenlerinin baş sorumlusu.",
+              "en": "Master of imperial ceremonies safeguarding court etiquette and protocol books."
+            }
+          },
+          "predecessors": []
         }
       ]
     },
@@ -670,8 +903,8 @@
       "motto": "Aron hanar, Edron rion! Tod dor!",
       "color": "#dc2626",
       "description": {
-        "tr": "140.000 kişilik muazzam imparatorluk ordusunu, donanmasını, sınır tahkimatlarını ve saray muhafız alaylarını sevk ve idare eden askeri piramittir. Harbiye Başkomutanı emir ve komutasında hareket eder.",
-        "en": "The military pyramid directing the 140,000-strong imperial army, imperial navy, border fortifications, and palace guard legions. Commanded by the Supreme Marshal."
+        "tr": "Kâğıt üzerinde ~140.000 (Başsancak 33.000 + Eyaletler 107.000), sahadaki fiilî mevcudu ise ~101.500 asker olan imparatorluk ordusunu, ~120–150 gemilik donanmayı ve hudut garnizonlarını yöneten askerî hiyerarşidir.",
+        "en": "Military hierarchy commanding the ~140,000 paper strength (~101,500 active) land forces, the ~120–150 warship fleet, and frontier garrisons."
       },
       "offices": [
         {
@@ -687,8 +920,8 @@
           },
           "level": 1,
           "description": {
-            "tr": "140.000 kişilik imparatorluk ordusunun tek askeri hakimidir. Politika ve saray entrikalarından nefret eder; sefer nizamı, lejyon konuşlanmaları, harp stratejisi ve genel seferberlikten doğrudan İmparator'a karşı sorumludur.",
-            "en": "Sole supreme commander of the 140,000-man imperial army. Detests political intrigue, answering directly to the Emperor for war planning and legion deployments."
+            "tr": "Barış zamanında yalnızca Merkez Ordusu'nu (33.000 kâğıt / ~26.000 fiilî) komuta eder; savaş zamanı Kağan'ın Seferberlik Fermanı ile eyalet ordularının komutasını valilerden devralır. Kurultay'ın daimî üyesi değildir, yalnız savaşta çağrılır.",
+            "en": "Commands the Central Army in peacetime and assumes unified command of provincial armies under imperial Mobilization Decree during war. Summoned to the Kurultay only in wartime."
           },
           "powers": {
             "tr": [
@@ -706,36 +939,36 @@
           },
           "current": {
             "name": {
-              "tr": "Aertas Sınglew",
-              "en": "Aertas Sınglew"
+              "tr": "Rean Certfa",
+              "en": "Rean Certfa"
             },
             "epithet": {
-              "tr": "Doğu Hudutlarının Gazisi · Yeni Başkomutan",
-              "en": "Veteran of the East · Supreme Commander"
+              "tr": "Zeandor Dönemi Başkomutanı · Eski Saray Muhafızı",
+              "en": "Marshal under Zeandor · Former Palace Guard"
             },
-            "house": "singlew",
-            "charId": "aertas-singlew",
-            "image": "assets/images/characters/AERTAS_SINGLEW-240w.webp",
+            "house": "certfa",
+            "charId": "rean-certfa",
             "bio": {
-              "tr": "Doğu sınırının ayazında pişmiş heybetli bir asker. Tıraşlı kafası, yara izleriyle bezeli sert çehresi ve derin kurşuni gözleriyle saray ipeklilerinden nefret eden, çelik disiplinli gazi mareşal.",
-              "en": "A commanding warrior steeled by northern border frosts. Shaven-headed, scarred, and grim-eyed, he despises court flattery and enforces ironclad discipline."
+              "tr": "Imloth çağında Saray Muhafızları Komutanı olarak görev yapmış, Zeandor'un tahta çıkışıyla Harbiye Başkomutanlığı görevini üstlenen siyah zırhlı mareşal.",
+              "en": "Black-armored commander who previously led the Palace Guard under Imloth before ascending to Supreme Marshal under Zeandor."
             }
           },
           "predecessors": [
             {
               "name": {
-                "tr": "Rean Certfa",
-                "en": "Rean Certfa"
+                "tr": "Aertas Sınglew",
+                "en": "Aertas Sınglew"
               },
               "epithet": {
-                "tr": "Kara Zırhlı Başkomutan",
-                "en": "The Black-Armored Commander"
+                "tr": "Doğu Hudutlarının Gazisi",
+                "en": "Veteran of the Eastern Frontier"
               },
-              "era": "KS 1475 — 1480",
-              "charId": "rean-certfa",
+              "era": "KS 1476 — 1480",
+              "charId": "aertas-singlew",
+              "image": "assets/images/characters/AERTAS_SINGLEW-240w.webp",
               "reason": {
-                "tr": "Olinder Albea'nın suikastından sonra Başkomutan olmuş, Zeandor'un cülusuyla yerini Aertas Sınglew'e bırakmıştır.",
-                "en": "Appointed following Olinder Albea's assassination, superseded by Aertas Sınglew upon Zeandor's ascension."
+                "tr": "Olinder Albea'nın şehadetinin ardından Amadon döneminde Doğu Sınırından çağrılarak Başkomutan atandı.",
+                "en": "Summoned from the Eastern March by Emperor Amadon following Olinder Albea's assassination."
               }
             },
             {
@@ -747,11 +980,11 @@
                 "tr": "Efsanevi Başkomutan",
                 "en": "The Legendary Marshal"
               },
-              "era": "KS 1450 — 1475",
+              "era": "KS 1450 — 1476",
               "charId": "baskomutan-olinder-albea",
               "reason": {
-                "tr": "58 yaşında, stratejik sabır doktrininin mimarı iken Kılıç Geçidi töreninde Sessiz Avcı kod adlı suikastçı tarafından şehit edildi.",
-                "en": "Martyred at age 58 during the Sword Pass ceremony by the assassin known as the Silent Hunter."
+                "tr": "58 yaşında, stratejik sabır doktrininin mimarı iken Kılıç Geçidi töreninde suikasta kurban gitti.",
+                "en": "Assassinated at age 58 during the Sword Pass ceremony."
               }
             }
           ],
@@ -770,8 +1003,8 @@
           },
           "level": 2,
           "description": {
-            "tr": "Gümüş Yol Denizi, Pilkard kıyıları ve açık denizlerdeki tüm savaş kadırgalarının, deniz üslerinin ve sahil tahkimatlarının baş amiralidir. Deniz ticaret yollarının korsanlardan temizlenmesinden sorumludur.",
-            "en": "Commands war galleys, coastal batteries, and naval bases across the Silver Road Sea and Pilkard waters."
+            "tr": "Gümüş Yol Denizi, Pilkard boğaz çıkışı ve Gamhuyha açıklarındaki ~120–150 savaş gemilik imparatorluk donanmasını yönetir. Selya (liman/vinç), Seltanya (tersane) ve Khasinya (açık deniz akademisi) üçlüsüne dayanır.",
+            "en": "Commands the ~120–150 warship imperial fleet spanning the Silver Road Sea, built on the Seltanya–Selya–Khasinya maritime triad."
           },
           "powers": {
             "tr": [
@@ -787,21 +1020,37 @@
           },
           "current": {
             "name": {
-              "tr": "Dirdar Poenta",
-              "en": "Dirdar Poenta"
+              "tr": "Ralhe Hedon & Dirdar Poenta",
+              "en": "Ralhe Hedon & Dirdar Poenta"
             },
             "epithet": {
-              "tr": "Dalgaların Gazisi · Kaptan-ı Derya",
-              "en": "Veteran of the Waves · Grand Admiral"
+              "tr": "Güneşin Kralı · Dalgaların Gazisi",
+              "en": "King of the Sun · Veteran of the Waves"
             },
             "house": "selya",
             "charId": "dirdar-poenta",
             "bio": {
-              "tr": "Denizlerin çarpıntısını yüzünde taşıyan, yılların fırtınalarıyla yoğrulmuş cesur bir kaptan. Durgun denizden hoşlanmayan, sürekli teyakkuzda bir bahriye efsanesidir.",
-              "en": "A weathered sea captain bearing the scars of countless tempests. Always vigilant, keeping the fleet primed for coastal defense."
+              "tr": "Amadon döneminde atanan Büyük Amiral Ralhe Hedon ile bahriye filosunun tecrübeli kaptanı Dirdar Poenta, güney denizleri ile Pilkard geçidinin güvenliğini sağlar.",
+              "en": "Grand Admiral Ralhe Hedon and veteran sea captain Dirdar Poenta safeguarding the southern seas and Pilkard strait."
             }
           },
           "predecessors": [
+            {
+              "name": {
+                "tr": "Qyser Sersen",
+                "en": "Qyser Sersen"
+              },
+              "epithet": {
+                "tr": "Döngüsel Yılan · Khasinya Akademisi",
+                "en": "Coiling Serpent · Khasinya Academy"
+              },
+              "era": "KS 1451 — 1466",
+              "charId": "yunghar-khasin",
+              "reason": {
+                "tr": "Amadon tahta çıkana kadar imparatorluk donanmasına komuta etti.",
+                "en": "Commanded the imperial navy throughout Imloth's reign until Amadon's accession."
+              }
+            },
             {
               "name": {
                 "tr": "Domkha Remal Stallhart",
@@ -814,8 +1063,8 @@
               "era": "KS 1280 — 1305 (Tarihi)",
               "charId": "remal",
               "reason": {
-                "tr": "İmparatorluk donanmasını sıfırdan kurup açık denizlerin hakimi kılan efsanevi denizci imparatordur.",
-                "en": "Legendary seafaring emperor who established the imperial battle fleet from the ground up."
+                "tr": "İmparatorluk donanmasını açık denizlerin hakimi kılan efsanevi denizci imparator.",
+                "en": "Legendary seafaring emperor who turned the imperial fleet into an oceanic force."
               }
             }
           ]
@@ -896,8 +1145,8 @@
           },
           "level": 3,
           "description": {
-            "tr": "Memanth eyaletinde konuşlu 40.000 kişilik devasa sınır ordusunu ve doğu kalelerini Arathen Krallığı'nın akınlarına karşı savunan kıdemli sınır garnizonudur.",
-            "en": "40,000-man border army stationed along Memanth's frontier forts to repulse Arathen raids."
+            "tr": "Memanth eyaletinde konuşlu ~30.000 kişilik (fiilî ~26.000) sınır garnizonunu ve doğu kalelerini Arathen akınlarına karşı savunan hudut komutanlığıdır. Memanth halkı para vergisi yerine hane başına bir asker verir.",
+            "en": "Commands the ~30,000-man (26,000 active) Memanth border garrisons defending against Arathen raids under military-service tax exemption."
           },
           "powers": {
             "tr": [
@@ -937,11 +1186,11 @@
                 "tr": "Direnen Sınır",
                 "en": "The Unyielding Frontier"
               },
-              "era": "KS 1460 — 1475",
+              "era": "KS 1455 — 1471",
               "charId": "kalrez-brekfa",
               "reason": {
-                "tr": "Doğu sınırını yıllarca Arathen'e karşı sarsılmaz bir sur gibi savunmuş, salgın hastalığa yenik düşerek makamı oğluna devretmiştir.",
-                "en": "Held the eastern frontier against Arathen for years before succumbing to sickness."
+                "tr": "Doğu sınırını savundu; Büyük Salgın'da (KS 1470–1471) hayatını kaybedince görev oğlu Vizeho Brekfa'ya geçti.",
+                "en": "Defended the eastern border until succumbing to the Great Plague (KS 1470–1471), succeeded by his son Vizeho Brekfa."
               }
             }
           ]
@@ -1125,18 +1374,18 @@
           },
           "current": {
             "name": {
-              "tr": "Kalrez Brekfa (Adliye Vekili)",
-              "en": "Kalrez Brekfa (Chief Justice)"
+              "tr": "Lidren Brekfa (Adliye Veziri)",
+              "en": "Lidren Brekfa (Chief Justice)"
             },
             "epithet": {
-              "tr": "Adaletin Kılıcı",
-              "en": "Sword of Justice"
+              "tr": "Hukukun Terazisi",
+              "en": "Scales of Law"
             },
             "house": "brekfa",
             "charId": "kalrez-brekfa",
             "bio": {
-              "tr": "İsyan sonrası adliye vekilliğini üstlenen, kanun maddelerini tavizsiz bir disiplinle uygulayan sert ve vakur yargıç.",
-              "en": "Stern and unbending jurist who assumed legal leadership following the rebellions, enforcing statutes with martial discipline."
+              "tr": "Büyük Salgın'da vefat eden Memanth Beyi Kalrez Brekfa'nın yeğeni; Todkal Kalpear sonrasında Adliye Vezirliği ve Kefil divanı başhakimliğini devralmıştır.",
+              "en": "Nephew of the late Kalrez Brekfa (who perished in the Great Plague); assumed Chief Justice duties and guarantor tribunal oversight after Todkal Kalpear."
             }
           },
           "predecessors": [
@@ -1309,8 +1558,8 @@
         {
           "id": "engizisyon_takip",
           "title": {
-            "tr": "Mabed Muhafızları & Engizisyon (Tfa Rion)",
-            "en": "Inquisition of the Mabed & Heresy Wardens (Tfa Rion)"
+            "tr": "Kül Cüppeliler & Mabed Muhafızları (Engizisyon / Tfa Rion)",
+            "en": "Ash-Robed Inquisitors & Sanctuary Wardens (Tfa Rion)"
           },
           "term": "Tfa Rion / Engizisyon",
           "rank": {
@@ -1319,8 +1568,8 @@
           },
           "level": 3,
           "description": {
-            "tr": "Büyünün teolojik olarak yasak olması ilkesini denetleyen; yeraltı 'İlk Anne Kültü'nü, Kaos Fraksiyonu'nu, nekromansi ve sapkın büyü pratiklerini soruşturan, Mabed Eyaleti'ne bağlı yeminli muhafız birlikleridir.",
-            "en": "Enforces the theological ban on sorcery. Investigates the subterranean Cult of the First Mother, Chaos factions, and forbidden necromantic rites."
+            "tr": "Büyünün teolojik yasağını denetleyen, ölüm döşeğindeki itirafları dinleyen ve yeraltı 'İlk Anne Kültü' ile sapkın büyü pratiklerini soruşturan Kül Cüppeliler (Maraz rahipleri) ile 2.000 kişilik Tfa Rion tapınak muhafızlarıdır. İki Yüce Rahip'ten bağımsız hareket etme gücüne ulaşmışlardır.",
+            "en": "The Ash-Robed Inquisitors (Priests of Maraz) who collect deathbed confessions and hunt forbidden magic and the First Mother Cult alongside 2,000 Tfa Rion temple guards."
           },
           "powers": {
             "tr": [
@@ -1375,5 +1624,231 @@
         }
       ]
     }
-  ]
+  ],
+  "institutions": {
+    "kurultay": {
+      "title": {
+        "tr": "Yüce Kurultay (Veron) & 11 Makam Nizamı",
+        "en": "High Kurultay (Veron) & The 11-Seat Order"
+      },
+      "summary": {
+        "tr": "Kurultay, sivil vezirlerin haftalık toplanan daimî divanıdır. 10 daimî sivil vezirlik (Mühürdar/Başvezir, Hazine, Hariciye, Dahiliye, Adliye, İstihbarat, Tarım-Lojistik, Maarif, Ticaret, Evkaf) ile Stallhart hanedanından Yagbu koltuğundan oluşur. Yagbu yoksa 11. koltuk boş kalır.",
+        "en": "The Kurultay is the permanent weekly assembly of 10 civil viziers plus 1 dynastic Yagbu seat (vacant if no Yagbu serves). Military marshals join only during war; High Priests join only on theological questions."
+      },
+      "rules": {
+        "tr": [
+          "Askerî başkomutanlar (Harbiye, Bahriye, Yüksek Praetor) yalnızca savaş zamanında divana çağrılır.",
+          "Mabed Yüce Rahipleri Kurultay üyesi değildir; savaş ilanı gibi dinî onay gerektiren konularda danışma amacıyla katılırlar.",
+          "Protokol Veziri (Serat Rhoven) saray makamıdır; Kurultay oylamasında yer almaz.",
+          "Taht boşaldığında (mühür süresi olmaksızın) yeni Kağan/varis gelene dek Başvezir devletin naibi olur.",
+          "Kadın devlet görevlileri Mabed, Hazine/Ticaret, Maarif ve Evkaf alanlarında yetkilidir; ordu komutası ve eyalet valiliği üç hanedan imparatoriçesi dışında kapalıdır."
+        ],
+        "en": [
+          "Military marshals attend only during wartime declarations and active campaigns.",
+          "Mabed High Priests are non-members summoned solely for religious consultation and prophecy checks.",
+          "The Minister of Protocol holds a non-voting palace office.",
+          "During an interregnum, the Grand Vizier serves as Regent until the lawful heir claims the throne.",
+          "Women hold high authority across Mabed, Treasury/Trade, Education/Archives, and Evkaf, while field command and governorships remain closed outside the three ruling Empresses."
+        ]
+      }
+    },
+    "intelligenceTriangle": {
+      "title": {
+        "tr": "İstihbarat Üçgeni & Gözetmen Konseyi",
+        "en": "The Intelligence Triangle & Overseers Council"
+      },
+      "items": [
+        {
+          "name": {
+            "tr": "İstihbarat (Gölge) Vezirliği",
+            "en": "Shadow Ministry"
+          },
+          "role": {
+            "tr": "İç-dış casusluk, şantaj, gizli infazlar ve Engizisyon teması.",
+            "en": "Domestic/foreign espionage, blackmail, covert eliminations, and Inquisition liaison."
+          }
+        },
+        {
+          "name": {
+            "tr": "Aralis Hanesi",
+            "en": "House Aralis"
+          },
+          "role": {
+            "tr": "Doğrudan hükümdara bağlı saray hafiyeleri; Adamen'de dahi diplomatik misafir sıfatıyla göz bulundururlar.",
+            "en": "Royal palace informants answering to the Emperor; stationed even in autonomous Adamen as diplomatic observers."
+          }
+        },
+        {
+          "name": {
+            "tr": "Arhan Hanesi",
+            "en": "House Arhan"
+          },
+          "role": {
+            "tr": "Kont Fihor Arhan yönetimindeki askerî ve sınır istihbaratı ağı.",
+            "en": "Military and frontier intelligence apparatus overseen by Count Fihor Arhan."
+          }
+        },
+        {
+          "name": {
+            "tr": "Gözetmen Konseyi",
+            "en": "Overseers Council"
+          },
+          "role": {
+            "tr": "Taşradaki Melik/valilerin yanına atanan ve doğrudan Kağan ile Gölge Veziri'ne rapor veren denge organı.",
+            "en": "Balance mechanism attached to royal governors/Meliks, reporting directly to the Emperor and Shadow Vizier."
+          }
+        }
+      ]
+    },
+    "scribesChamber": {
+      "title": {
+        "tr": "Kâtip Divanı & Defter Makası",
+        "en": "Scribes' Chamber & The Ledger Gap"
+      },
+      "summary": {
+        "tr": "İmparatorluğun gerçek hafızası merkez ve eyalet kâtipleri arasındaki \"Defter Makası\"nda saklıdır. Merkez kâtipleri Dahiliye Veziri'ne, taşra kâtipleri ise eyalet valilerine bağlıdır; aradaki uyuşmazlık vergi kaçaklarının ve hayalet askerlerin başlıca gizlenme alanıdır.",
+        "en": "Central scribes answer to the Interior Ministry while provincial scribes report to local governors—creating the \"Ledger Gap\" where ghost soldiers and hidden revenues conceal provincial autonomy."
+      }
+    },
+    "economy": {
+      "title": {
+        "tr": "Stal Para Birimi, Vergiler & Ekonomi",
+        "en": "Currency (Stal), Taxation & Economy"
+      },
+      "currency": {
+        "tr": "Resmî para birimi Stal'dır (bakır, gümüş ve altın basımları).",
+        "en": "The official imperial currency is the Stal (minted in brass/copper, silver, and gold)."
+      },
+      "taxes": [
+        {
+          "name": {
+            "tr": "Aşar",
+            "en": "Tithe (Aşar)"
+          },
+          "desc": {
+            "tr": "Eyalette toplanır, eyaletin kendi ordusunu ve yerel idaresini finanse eder.",
+            "en": "Collected locally to fund provincial garrisons and administration."
+          }
+        },
+        {
+          "name": {
+            "tr": "Taç Payı (1/3)",
+            "en": "Crown Share (1/3)"
+          },
+          "desc": {
+            "tr": "Eyalet toplam gelirinin yaklaşık üçte biri Arava Hazine'sine gönderilir.",
+            "en": "Roughly one-third of total provincial revenue transmitted directly to Arava."
+          }
+        },
+        {
+          "name": {
+            "tr": "Rüsum & Gümrük",
+            "en": "Customs & Tolls (Rüsum)"
+          },
+          "desc": {
+            "tr": "Limanlar (Selya, Pilkard, Crosdar) ve büyük kervan düğümlerinden (Lougat) doğrudan Hazine'ye aktarılır.",
+            "en": "Port and caravan customs channeled directly to the Imperial Treasury."
+          }
+        },
+        {
+          "name": {
+            "tr": "Maden Payı (%20–30)",
+            "en": "Mining Royalty (20–30%)"
+          },
+          "desc": {
+            "tr": "Galetsha bakır ocakları ve Adamen altın/çelik madenlerinden doğrudan Hazine'ye ödenen imtiyaz payıdır.",
+            "en": "20–30% crown share levied on Galetsha copper and Adamen gold/steel concessions."
+          }
+        },
+        {
+          "name": {
+            "tr": "Hesap Fermanı & Defter-Kredisi",
+            "en": "Ledger Edict & Caravan Credit"
+          },
+          "desc": {
+            "tr": "Rones Alvro'nun valilere 30 yıllık defter sunma zorunluluğu getiren Hesap Fermanı Elron döneminde terk edilmiştir. Z'ela'daki Lougat tüccarları ise Arava–Memanth–Seltanya arasında kâğıt \"defter-kredisi\" sistemi işletir.",
+            "en": "Rones Alvro's Ledger Audit Edict was abandoned under Elron; meanwhile Lougat merchants operate overland paper ledger-credit routes across the West."
+          }
+        }
+      ]
+    },
+    "law": {
+      "title": {
+        "tr": "Hukuk, Kefil & Toplumsal Nizam",
+        "en": "Imperial Law, Guarantors & Social Order"
+      },
+      "items": [
+        {
+          "name": {
+            "tr": "Kefil Hukuku",
+            "en": "Law of the Guarantor"
+          },
+          "desc": {
+            "tr": "Soylu bir kefilin mührü avamın kellesinden ağırdır; ancak mühür çatladığında kefil de suça ortak sayılır. Kefil mühürleri Arava'daki Adliye ve Mühürdar divanına sunulur.",
+            "en": "A noble guarantor's seal outweighs a commoner's plea, yet breaking faith implicates the guarantor. All seals are adjudicated in Arava's High Court."
+          }
+        },
+        {
+          "name": {
+            "tr": "Kölelik Yasası",
+            "en": "Bondage Statutes"
+          },
+          "desc": {
+            "tr": "Kölelik yalnızca yabancı savaş esirleri ile borç kölelerini kapsar; imparatorluk tebaası (Z'ela dâhil) köleleştirilemez. Bu kısıt maden ve tersanelerde sürekli bir işgücü darlığı doğurur.",
+            "en": "Imperial subjects (including Z'ela) cannot legally be enslaved; bondage applies solely to foreign captives and debt-bondsmen."
+          }
+        },
+        {
+          "name": {
+            "tr": "Toprağa Bağ Fermanı",
+            "en": "Edict of Soil-Binding"
+          },
+          "desc": {
+            "tr": "Büyük Salgın (KS 1470–1471, nüfusun ~%10 kaybı) sonrası işgücü açığını kapatmak ve üretimi zorla sürdürmek amacıyla köylüleri toprağa bağlayan sert ferman.",
+            "en": "Issued after the Great Plague (~10% population loss) to anchor rural peasantry to their farmland amid severe labor shortages."
+          }
+        },
+        {
+          "name": {
+            "tr": "Sulanan Kan Doktrini",
+            "en": "Watered Blood Doctrine"
+          },
+          "desc": {
+            "tr": "II. Remal'in ilanı: \"Stallhart'ın en cılız damlası yabancı bir tacın en saf ırmağından daha kutsaldır.\"",
+            "en": "II. Remal's legal doctrine affirming that even diluted Stallhart lineage preserves sacred precedence."
+          }
+        }
+      ]
+    },
+    "calendar": {
+      "title": {
+        "tr": "İmparatorluk Takvimi & Yas Âdetleri",
+        "en": "Imperial Calendar & Mourning Customs"
+      },
+      "summary": {
+        "tr": "İmparatorluk yılı 14 ay × 26 gün + 1 Muhafız Günü = 365 gündür. Yılın ilk günü tarafsız tanrı Galdra (Muhafız) adına kutlanan Muhafız Günü'dür. Resmî yas süresi 14 gündür; 40. gün anma töreni bundan ayrı icra edilir.",
+        "en": "The imperial year consists of 14 months of 26 days plus 1 Guardian's Day (365 days), opening with Guardian's Day. State mourning lasts 14 days, followed separately by the 40th-day memorial rite."
+      }
+    },
+    "peoplesAndMagic": {
+      "title": {
+        "tr": "Halklar & Kadim İlimler",
+        "en": "Peoples & Ancient Crafts"
+      },
+      "summary": {
+        "tr": "Kıtada Cüceler (Adamen), Merenler ve Elfler (Zelaina) ayrı türlerdir; insan halkları ise ağırlıkla Stallhart tebaası ile doğuda Ern (halk) ve Reth (yönetici/askerî kast) sınıflarına bölünmüş Arathen toplumudur. Saat, cam, gözlük ve yalnız İmparatorluk ile Arathen elindeki barut \"tanrıların insanlara armağanı\" sayılır. Büyü ise son derece nadir ve ağır bedellidir; Denge Konseyi ve Engizisyon tarafından yasaklanmıştır.",
+        "en": "Dwarves (Adamen), Meren, and Elves (Zelaina) are distinct peoples; eastern Arathen divides humanity into Reth ruling castes and Ern commoners. Clocks, glass, spectacles, and gunpowder (held solely by Stallhart and Arathen) are revered as gifts of the gods, while magic remains rare, costly, and outlawed."
+      }
+    },
+    "specialInstitutions": {
+      "title": {
+        "tr": "Kül Cüppeliler & Elit Diriliş Enstitüsü",
+        "en": "Ash-Robed Inquisitors & Elite Revival Institute"
+      },
+      "summary": {
+        "tr": "Büyük Salgın sonrasında güç kazanan Kül Cüppeliler (Maraz rahipleri), ölüm döşeğinde günah/itiraf toplayan bağımsız bir engizisyon odağıdır. Başkent Arava'daki Elit Diriliş Enstitüsü ise hanedan ve yüksek soylu çocuklarını 2.000 kişilik seçkin Stall Elit Birliği'ne subay olarak hazırlayan askerî akademidir.",
+        "en": "Rising after the Great Plague, the Ash-Robed Inquisitors serve as independent deathbed confessors and heresy hunters. In Arava, the Elite Revival Institute trains noble scions to officer the 2,000-strong Stall Elite Guard."
+      }
+    }
+  }
 }

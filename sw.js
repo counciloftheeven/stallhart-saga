@@ -6,8 +6,8 @@
    ═══════════════════════════════════════════════════════════════ */
 'use strict';
 
-const CACHE_NAME = 'stallhart-v12';
-const MAX_CACHE_ENTRIES = 80;
+const CACHE_NAME = 'stallhart-v16';
+const MAX_CACHE_ENTRIES = 95;
 
 // Önbellek üst sınırı koruması (Cache Eviction / FIFO)
 async function limitCacheSize(cacheName, maxItems) {
@@ -45,6 +45,9 @@ const PRECACHE_ASSETS = [
   '/tanrilar.html',
   '/tanri-detay.html',
   '/lore.html',
+  '/eyalet-detay.html',
+  '/kurumlar.html',
+  '/lisan.html',
   '/canavarlar.html',
   '/canavar-detay.html',
   '/olay-detay.html',
@@ -61,6 +64,8 @@ const PRECACHE_ASSETS = [
   '/404.html',
   '/assets/css/styles.css',
   '/assets/css/styles.css?v=3.2',
+  '/assets/css/wiki-article.css',
+  '/assets/css/wiki-article.css?v=1.0',
   '/assets/css/kurultay.css',
   '/assets/css/community.css',
   '/assets/css/harita.css',
@@ -71,7 +76,9 @@ const PRECACHE_ASSETS = [
   '/assets/js/patches.js',
   '/assets/js/patches.js?v=3.2',
   '/assets/js/wiki.js',
-  '/assets/js/wiki.js?v=3.2',
+  '/assets/js/wiki.js?v=3.3',
+  '/assets/js/wiki-article.js',
+  '/assets/js/wiki-article.js?v=1.0',
   '/assets/js/icons.js',
   '/assets/js/icons.js?v=1.0',
   '/assets/js/community.js',
@@ -188,7 +195,26 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  // Statik Varlıklar (CSS, JS, Görseller, Fontlar): Stale-While-Revalidate
+  // Betik ve Stil Varlıkları (.js, .css): Network-First, Çevrimdışında Önbellekten Sun
+  if (/\.(?:js|css)$/i.test(url.pathname)) {
+    event.respondWith(
+      fetch(req)
+        .then(networkResponse => {
+          if (networkResponse && networkResponse.status === 200) {
+            const responseToCache = networkResponse.clone();
+            caches.open(CACHE_NAME).then(async cache => {
+              await cache.put(req, responseToCache);
+              limitCacheSize(CACHE_NAME, MAX_CACHE_ENTRIES);
+            });
+          }
+          return networkResponse;
+        })
+        .catch(() => caches.match(req, { ignoreSearch: true }))
+    );
+    return;
+  }
+
+  // Diğer Statik Varlıklar (Görseller, Fontlar): Stale-While-Revalidate
   event.respondWith(
     caches.match(req, { ignoreSearch: true }).then(cachedResponse => {
       const fetchPromise = fetch(req).then(networkResponse => {

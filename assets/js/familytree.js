@@ -69,11 +69,17 @@ const isNum = v => typeof v === 'number' && isFinite(v);
 const HEX = /^#[0-9a-f]{3,8}$/i;
 
 /* ── Tema ────────────────────────────────────────────────── */
-const PRESETS = {
+const PRESETS_DARK = {
   imperial: { fill: 'rgba(20,14,6,.85)', stroke: 'rgba(122,92,24,.75)', mfill: 'rgba(30,20,4,.9)', mstroke: '#C4962A',
               name: '#F0E6C8', mname: '#E8B84B', line: '#3D2A14', dash: 'rgba(61,42,20,.65)', msym: '#7A5C18', anno: '#5C3F1E' },
   selya:    { fill: 'rgba(18,10,28,.85)', stroke: 'rgba(122,58,154,.6)', mfill: 'rgba(28,15,40,.9)', mstroke: 'rgba(175,110,210,.8)',
               name: '#D4C0F0', mname: '#C09AE0', line: 'rgba(92,58,122,.7)', dash: 'rgba(92,58,122,.45)', msym: '#7A3A9A', anno: '#6A3A8A' }
+};
+const PRESETS_LIGHT = {
+  imperial: { fill: 'rgba(251,245,230,.95)', stroke: 'rgba(138,90,30,.65)', mfill: 'rgba(233,219,184,.96)', mstroke: '#8a5a1e',
+              name: '#1c150e', mname: '#6b4415', line: '#a8894f', dash: 'rgba(138,90,30,.5)', msym: '#8a5a1e', anno: '#6b5c45' },
+  selya:    { fill: 'rgba(251,245,230,.95)', stroke: 'rgba(116,74,142,.55)', mfill: 'rgba(240,229,247,.95)', mstroke: '#6c3483',
+              name: '#23162b', mname: '#5b2c6f', line: 'rgba(116,74,142,.55)', dash: 'rgba(116,74,142,.42)', msym: '#6c3483', anno: '#5b4668' }
 };
 function hex2rgb(h) {
   h = String(h || '').replace('#', '');
@@ -86,16 +92,30 @@ const rgba = (c, a) => 'rgba(' + c.join(',') + ',' + a + ')';
 const toHex = c => '#' + c.map(v => v.toString(16).padStart(2, '0')).join('');
 
 function themeVars(tree) {
-  let t = PRESETS[tree.theme];
+  const isLight = typeof document !== 'undefined' && document.documentElement.getAttribute('data-theme') === 'light';
+  let t = (isLight ? PRESETS_LIGHT : PRESETS_DARK)[tree.theme];
   if (!t) {
-    const rgb = hex2rgb(tree.accent), base = [13, 8, 4], light = [240, 230, 200];
-    t = {
-      fill: rgba(mix(base, rgb, .14), .86), stroke: rgba(rgb, .62),
-      mfill: rgba(mix(base, rgb, .24), .92), mstroke: rgba(mix(rgb, light, .15), .9),
-      name: toHex(mix(rgb, light, .72)), mname: toHex(mix(rgb, light, .42)),
-      line: rgba(mix(rgb, base, .3), .8), dash: rgba(mix(rgb, base, .3), .5),
-      msym: toHex(rgb), anno: toHex(mix(rgb, base, .25))
-    };
+    const rgb = hex2rgb(tree.accent);
+    if (isLight) {
+      const base = [251, 245, 230], surface2 = [233, 219, 184], ink = [28, 21, 14], muted = [107, 92, 69];
+      const darkAccent = mix(rgb, ink, .42);
+      t = {
+        fill: rgba(mix(base, rgb, .08), .95), stroke: rgba(darkAccent, .65),
+        mfill: rgba(mix(surface2, rgb, .14), .96), mstroke: toHex(darkAccent),
+        name: toHex(mix(ink, darkAccent, .18)), mname: toHex(mix(darkAccent, ink, .22)),
+        line: rgba(mix(darkAccent, muted, .35), .75), dash: rgba(mix(darkAccent, muted, .35), .48),
+        msym: toHex(darkAccent), anno: toHex(mix(darkAccent, muted, .5))
+      };
+    } else {
+      const base = [13, 8, 4], light = [240, 230, 200];
+      t = {
+        fill: rgba(mix(base, rgb, .14), .86), stroke: rgba(rgb, .62),
+        mfill: rgba(mix(base, rgb, .24), .92), mstroke: rgba(mix(rgb, light, .15), .9),
+        name: toHex(mix(rgb, light, .72)), mname: toHex(mix(rgb, light, .42)),
+        line: rgba(mix(rgb, base, .3), .8), dash: rgba(mix(rgb, base, .3), .5),
+        msym: toHex(rgb), anno: toHex(mix(rgb, base, .25))
+      };
+    }
   }
   return '--t-fill:' + t.fill + ';--t-stroke:' + t.stroke + ';--t-mfill:' + t.mfill + ';--t-mstroke:' + t.mstroke +
     ';--t-name:' + t.name + ';--t-mname:' + t.mname + ';--t-line:' + t.line + ';--t-dash:' + t.dash +

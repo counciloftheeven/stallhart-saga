@@ -56,8 +56,8 @@
 .arc-header:first-of-type { margin-top: 0; }
 .arc-num {
   font-family: var(--font-display); font-style: italic;
-  font-size: .72rem; color: var(--goldd); letter-spacing: .12em;
-  flex-shrink: 0;
+  font-size: .74rem; color: var(--gold-ink); letter-spacing: .12em;
+  flex-shrink: 0; font-variant-numeric: tabular-nums;
 }
 .arc-name {
   font-family: var(--font-display);
@@ -65,43 +65,46 @@
 }
 .arc-count {
   margin-left: auto; font-family: var(--font-display);
-  font-style: italic; font-size: .72rem; color: var(--parchd);
+  font-style: italic; font-size: .74rem; color: var(--parchd);
+  font-variant-numeric: tabular-nums;
 }
 
-/* Bölüm satırı (genişletilmiş) */
+/* Bölüm satırı (genişletilmiş editoryal satır) */
 .ci {
   position: relative;
   cursor: pointer;
 }
-.ci-status {
-  position: absolute; left: 0; top: 0; bottom: 0;
-  width: 3px;
-}
-.ci-status.read { background: var(--gold-line); }
-.ci-status.unread { background: transparent; }
-
+.ci-v { font-variant-numeric: tabular-nums; }
 .ci-check {
   margin-left: auto; display: flex; align-items: center;
-  gap: .4rem; flex-shrink: 0; padding-top: .3rem;
+  gap: .5rem; flex-shrink: 0; padding-top: .25rem; flex-wrap: wrap;
 }
-.read-btn {
+.read-btn,
+.ci-preview-btn {
   background: none; border: 1px solid var(--border);
-  color: var(--parchd); font-size: .7rem; padding: 3px 8px;
-  cursor: pointer; transition: .15s;
+  color: var(--parchd); font-size: .72rem; padding: .28rem .7rem;
+  cursor: pointer; transition: border-color .16s cubic-bezier(0.16, 1, 0.3, 1), color .16s cubic-bezier(0.16, 1, 0.3, 1);
   font-family: var(--font-display); font-style: italic;
   white-space: nowrap;
 }
-.read-btn:hover { border-color: var(--gold-line); color: var(--gold); }
+.read-btn:hover,
+.ci-preview-btn:hover { border-color: var(--gold-line); color: var(--gold-ink); }
 .read-btn.read-done {
-  border-color: var(--gold-line); color: var(--goldd);
-  background: rgba(196,150,42,.07);
+  border-color: var(--gold-line); color: var(--gold-ink);
+  background: var(--tint-copper);
+}
+.ci-bm-inline {
+  font-size: .74rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  color: var(--gold-ink);
+  margin-left: .45rem;
 }
 
 /* İlk satır metni */
 .ci-first-line {
-  font-size: .78rem; color: rgba(154,136,112,.55);
-  font-style: italic; margin-top: .5rem;
-  border-left: 1px solid var(--border); padding-left: .75rem;
+  font-size: .79rem; color: var(--parchd);
+  font-style: italic; margin-top: .45rem;
 }
 
 /* İlerleme çubuğu */
@@ -111,20 +114,22 @@
   display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap;
 }
 .progress-bar-outer {
-  flex: 1; min-width: 120px; height: 4px;
-  background: var(--border); border-radius: 2px; overflow: hidden;
+  flex: 1; min-width: 120px; height: 3px;
+  background: var(--border); overflow: hidden;
 }
 .progress-bar-inner {
   height: 100%; background: var(--gold);
-  border-radius: 2px; transition: width .4s ease;
+  transition: width .35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .progress-text {
   font-family: var(--font-display); font-style: italic;
   font-size: .82rem; color: var(--parchd); white-space: nowrap;
+  font-variant-numeric: tabular-nums;
 }
 .progress-pct {
-  font-size: 1.1rem; color: var(--gold);
+  font-size: 1.15rem; color: var(--gold-ink);
   font-family: var(--font-display);
+  font-variant-numeric: tabular-nums;
 }
 .reset-btn {
   background: none; border: 1px solid var(--border);
@@ -193,18 +198,17 @@
     <!-- Okuma Platformları Entegrasyon Barı -->
     <div class="platform-action-bar">
       <div class="pab-label">
-        <span>📖</span>
-        <strong data-tr="Hikayeyi Takip Et:" data-en="Follow the Story:">Hikayeyi Takip Et:</strong>
+        <strong data-tr="Dış Platformlar:" data-en="External Editions:">Dış Platformlar:</strong>
       </div>
       <div class="pab-btns">
         <a href="https://www.wattpad.com/story/414192162-the-stallhart-saga-the-last-emperor-part-i" target="_blank" rel="noopener noreferrer" class="pab-btn wattpad">
-          <span>🟠</span> Wattpad'de Oku
+          Wattpad'de Oku
         </a>
         <a href="https://substack.com" target="_blank" rel="noopener noreferrer" class="pab-btn substack">
-          <span>✉️</span> Substack'e Abone Ol
+          Substack'e Abone Ol
         </a>
         <a href="https://www.royalroad.com" target="_blank" rel="noopener noreferrer" class="pab-btn royalroad">
-          <span>⚔️</span> Royal Road'da İncele
+          Royal Road'da İncele
         </a>
       </div>
     </div>
@@ -234,7 +238,7 @@
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.3"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script>
 const { Lang, loadData, initWiki, ReadTracker, esc } = Wiki;
@@ -338,39 +342,33 @@ function renderChapter(ch, l, t) {
   const syn = clean(t(ch.synopsis)), pov = clean(t(ch.pov));
 
   return `
-    <div class="ci${ok ? '' : ' dim'}" id="bolum-${ch.id}" ${ok ? `data-href="${href}"` : ''} style="padding-left:2.5rem;">
-      <div class="ci-status ${isRead ? 'read' : 'unread'}"></div>
+    <div class="ci${ok ? '' : ' dim'}" id="bolum-${ch.id}" ${ok ? `data-href="${href}"` : ''}>
       <div class="ci-v">
         ${esc(Lang.eraTag(ch.ks || ''))} ${ch.arc ? `${ch.ks ? '· ' : ''}${l === 'tr' ? 'Yay' : 'Arc'} ${ch.arc}` : ''}
       </div>
       <div>
         <div class="ci-n">
           ${ok ? `<a class="ci-link" href="${href}">${esc(ch.num)}. ${esc(t(ch.title))}</a>` : `${esc(ch.num)}. ${esc(t(ch.title))}`}
-          ${bm ? `<span class="ci-bm-badge" style="display:inline-flex;align-items:center;gap:3px;font-size:.68rem;padding:1px 6px;border-radius:3px;background:rgba(196,150,42,.18);border:1px solid rgba(196,150,42,.45);color:var(--gold);margin-left:.4rem;font-weight:600;">🔖 ${l === 'tr' ? 'Ayraç' : 'Bookmark'}${typeof bm.pIdx === 'number' ? ` (P.${bm.pIdx + 1})` : ''}</span>` : ''}
-          ${ok ? `<span class="ci-min">≈ ${mins(ch)} ${l === 'tr' ? 'dk' : 'min'}</span>` : `<span class="locked-badge">${l === 'tr' ? '(yakında)' : '(coming soon)'}</span>`}
+          ${ok ? `<span class="ci-min tabular-nums">· ${mins(ch)} ${l === 'tr' ? 'dk' : 'min'}</span>` : `<span class="locked-badge">· ${l === 'tr' ? 'Yakında' : 'Coming soon'}</span>`}
+          ${bm ? `<span class="ci-bm-inline">· ${l === 'tr' ? 'Ayraç' : 'Bookmark'}${typeof bm.pIdx === 'number' ? ` (P.${bm.pIdx + 1})` : ''}</span>` : ''}
         </div>
         ${ok ? `
           ${syn ? `<div class="ci-d">${esc(syn)}</div>` : ''}
-          ${ch.firstLine && clean(ch.firstLine) ? `<div class="ci-first-line">"${esc(ch.firstLine)}"</div>` : ''}
+          ${ch.firstLine && clean(ch.firstLine) ? `<div class="ci-first-line">“${esc(ch.firstLine)}”</div>` : ''}
           ${(ch.tags||[]).length ? `<div class="ci-tags">${ch.tags.map(tg=>`<span class="ci-tag">#${esc(tg)}</span>`).join('')}</div>` : ''}
-          <div class="ci-platforms" style="margin-top:.45rem;display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;">
-            <span style="font-size:.68rem;color:var(--parchd);font-style:italic;">${l === 'tr' ? 'Farklı platformda incele:' : 'Read on platforms:'}</span>
-            <a href="https://www.wattpad.com/story/414192162-the-stallhart-saga-the-last-emperor-part-i" target="_blank" rel="noopener noreferrer" class="ci-plat-link" style="font-size:.68rem;padding:2px 8px;border-radius:3px;background:rgba(255,102,0,0.12);color:#ff9040;border:1px solid rgba(255,102,0,0.3);text-decoration:none;" onclick="event.stopPropagation()">🟠 Wattpad'de Oku</a>
-            <a href="https://substack.com" target="_blank" rel="noopener noreferrer" class="ci-plat-link" style="font-size:.68rem;padding:2px 8px;border-radius:3px;background:rgba(255,103,25,0.12);color:#ff9e66;border:1px solid rgba(255,103,25,0.3);text-decoration:none;" onclick="event.stopPropagation()">✉️ Substack'e Abone Ol</a>
-            <a href="https://www.royalroad.com" target="_blank" rel="noopener noreferrer" class="ci-plat-link" style="font-size:.68rem;padding:2px 8px;border-radius:3px;background:rgba(224,197,143,0.12);color:var(--goldb);border:1px solid rgba(224,197,143,0.3);text-decoration:none;" onclick="event.stopPropagation()">⚔️ Royal Road'da İncele</a>
-          </div>
-        ` : `<div class="ci-d" style="color:var(--border);font-style:italic">
+        ` : `<div class="ci-d" style="color:var(--parchd);font-style:italic">
           ${l === 'tr' ? 'Bu bölüm henüz yayınlanmadı.' : 'This chapter has not been published yet.'}</div>`}
       </div>
       <div class="ci-check">
-        ${pov ? `<div class="ci-p" style="margin-right:.5rem">${esc(pov)}</div>` : ''}
+        ${pov ? `<div class="ci-p" style="margin-right:.35rem">${esc(pov)}</div>` : ''}
+        <button type="button" class="ci-preview-btn" data-preview-ch="${ch.id}">${l === 'tr' ? 'Özet' : 'Summary'}</button>
         ${ok ? `
           <button class="read-btn ${isRead ? 'read-done' : ''}" data-rid="ch-${ch.id}">
             ${isRead
               ? (l === 'tr' ? '✓ Okundu' : '✓ Read')
               : (l === 'tr' ? 'Okunmadı' : 'Unread')}
           </button>
-          <a class="rbtn" href="${href}" style="font-size:.72rem;padding:.3rem .8rem;text-decoration:none">${l === 'tr' ? 'Oku →' : 'Read →'}</a>` : ''}
+          <a class="rbtn" href="${href}" style="font-size:.74rem;padding:.3rem .8rem;text-decoration:none">${l === 'tr' ? 'Oku →' : 'Read →'}</a>` : ''}
       </div>
     </div>`;
 }
@@ -393,7 +391,7 @@ function renderResume() {
     const chTarget = list.find(c => String(c.id) === String(latestBm.chapterId));
     if (chTarget) {
       target = chTarget;
-      kicker = l === 'tr' ? '🔖 Kayıtlı Ayraç' : '🔖 Saved Bookmark';
+      kicker = l === 'tr' ? 'Kayıtlı Ayraç' : 'Saved Bookmark';
       const pStr = (typeof latestBm.pIdx === 'number') ? (l === 'tr' ? `Paragraf ${latestBm.pIdx + 1}` : `Paragraph ${latestBm.pIdx + 1}`) : '';
       const pctStr = latestBm.pct ? `%${Math.round(latestBm.pct * 100)}` : '';
       note = [pStr, pctStr].filter(Boolean).join(' · ');
@@ -444,6 +442,14 @@ function renderProgress() {
    her filtre/dil değişiminde yeniden oluşsa da tek delegasyon
    listener'ı kapsayıcıya bağlı kaldığı için tıklama kaybı olmaz. */
 document.getElementById('chapters-list').addEventListener('click', e => {
+  const prevBtn = e.target.closest('.ci-preview-btn');
+  if (prevBtn && chapData && chapData.chapters) {
+    e.stopPropagation();
+    const ch = chapData.chapters.find(c => String(c.id) === String(prevBtn.dataset.previewCh));
+    if (ch && Wiki.Preview) Wiki.Preview.open({ type: 'chapter', item: ch });
+    return;
+  }
+
   /* Satırın boş bir yerine tıklamak bölümü açar (bağlantı/düğmeler kendi işini yapar) */
   const row = e.target.closest('.ci[data-href]');
   if (row && !e.target.closest('a, button')) { location.href = row.dataset.href; return; }
@@ -457,12 +463,10 @@ document.getElementById('chapters-list').addEventListener('click', e => {
       ReadTracker.unmark(id);
       trackBtn.textContent = l === 'tr' ? 'Okunmadı' : 'Unread';
       trackBtn.classList.remove('read-done');
-      trackBtn.closest('.ci')?.querySelector('.ci-status')?.classList.replace('read', 'unread');
     } else {
       ReadTracker.mark(id);
       trackBtn.textContent = l === 'tr' ? '✓ Okundu' : '✓ Read';
       trackBtn.classList.add('read-done');
-      trackBtn.closest('.ci')?.querySelector('.ci-status')?.classList.replace('unread', 'read');
     }
     renderProgress();
   }
@@ -506,6 +510,6 @@ initWiki({ onLangChange: applyLang });
 init();
 </script>
 
+<script src="assets/js/page-editor.js?v=1.0" defer></script>
 </body>
-</ht<script src="assets/js/page-editor.js?v=1.0" defer></script>
-ml>
+</html>

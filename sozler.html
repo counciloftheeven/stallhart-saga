@@ -74,6 +74,9 @@
   display: block; margin-bottom: .5rem;
   user-select: none;
 }
+html[data-theme="light"] .q-mark {
+  color: var(--tint-copper-md);
+}
 .q-text {
   font-size: .92rem; color: var(--parch);
   line-height: 1.88; font-style: italic;
@@ -183,7 +186,7 @@ a.q-speaker:hover { color: var(--goldb); }
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.3"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script>
 const { Lang, loadData, initWiki, esc } = Wiki;
@@ -374,6 +377,6 @@ initWiki({ onLangChange: applyLang });
 applyLang(Lang.get());
 init();
 </script>
-</body>
 <script src="assets/js/page-editor.js?v=1.0" defer></script>
+</body>
 </html>

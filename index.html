@@ -48,30 +48,65 @@
 <style>
 /* ── İNDEX'E ÖZEL STİLLER ─────────────────────────── */
 .hero {
-  min-height: 100vh; display: flex; flex-direction: column;
-  align-items: center; justify-content: center;
-  text-align: center; padding: 80px 2rem 5rem;
-  position: relative; overflow: hidden;
+  min-height: calc(100vh - var(--nav-h));
+  display: flex;
+  align-items: center;
+  padding: clamp(5.5rem, 9vh, 7.5rem) 2rem clamp(3.5rem, 6vh, 5rem);
+  position: relative;
+  overflow: hidden;
 }
 .hero::after {
   content: ''; position: absolute; bottom: 0; left: 0; right: 0;
-  height: 200px; background: linear-gradient(to bottom, transparent, var(--bg));
+  height: 120px; background: linear-gradient(to bottom, transparent, var(--bg));
   pointer-events: none;
+}
+.hero-grid {
+  max-width: 1180px;
+  margin: 0 auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+  gap: clamp(2rem, 4.5vw, 4.5rem);
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  min-width: 0;
 }
 /* ── KADİM ÇARK & İMPARATORLUK MÜHRÜ (Stallhart Astrolabe Seal) ── */
 .hero-seal {
-  width: 176px;
-  height: 176px;
-  margin-bottom: 2.2rem;
+  width: 82px;
+  height: 82px;
+  margin-bottom: 0;
   display: block;
+  flex-shrink: 0;
   overflow: visible;
-  filter: drop-shadow(0 0 18px rgba(196,150,42,0.28));
-  transition: transform .45s cubic-bezier(0.2, 0.8, 0.2, 1), filter .45s ease;
+  filter: drop-shadow(0 0 12px rgba(196,150,42,0.22));
+  transition: transform .35s cubic-bezier(0.16, 1, 0.3, 1), filter .35s ease;
   cursor: pointer;
 }
 .hero-seal:hover {
-  transform: scale(1.05);
-  filter: drop-shadow(0 0 32px rgba(229,190,101,0.52));
+  transform: scale(1.04);
+  filter: drop-shadow(0 0 22px rgba(229,190,101,0.42));
+}
+html[data-theme="light"] .hero-seal {
+  filter: drop-shadow(0 2px 8px rgba(138,90,30,0.18));
+}
+html[data-theme="light"] .hero-seal:hover {
+  filter: drop-shadow(0 4px 14px rgba(138,90,30,0.28));
+}
+html[data-theme="light"] #sg-glow stop[offset="0%"] {
+  stop-color: #8a5a1e;
+  stop-opacity: 0.20;
+}
+html[data-theme="light"] #sg-glow stop[offset="45%"] {
+  stop-color: #ad7a34;
+  stop-opacity: 0.08;
 }
 .seal-outer-ring {
   animation: seal-rot-cw 55s linear infinite;
@@ -110,26 +145,211 @@
 }
 .hero-eye {
   font-family: var(--font-display); font-style: italic;
-  font-size: .82rem; letter-spacing: .2em;
-  color: var(--goldd); margin-bottom: 2rem;
+  font-size: .8rem; letter-spacing: .18em; text-transform: uppercase;
+  color: var(--gold-ink); margin-bottom: 1.15rem;
 }
 picture { display: contents; } /* <picture> yerleşimi bozmasın */
 .hero-logo {
-  width: 1000px; max-width: 92vw; height: auto; margin-bottom: 2.5rem;
+  width: 560px; max-width: 100%; height: auto; margin-bottom: 1.65rem;
   display: block; filter: brightness(1.08) drop-shadow(0 0 18px rgba(196,150,42,.12));
   transition: filter var(--theme-transition-duration, .35s) ease;
 }
-/* Logo gümüş/açık tonlarda çizildiği için ışık modunun parşömen
-   zemininde zor seçilir — renkleri tersine çevrilip koyulaştırılır. */
 html[data-theme="light"] .hero-logo {
-  filter: invert(1) brightness(.92) drop-shadow(0 0 14px rgba(138,90,30,.15));
+  filter: invert(1) brightness(.92) drop-shadow(0 0 14px rgba(138,90,30,.12));
 }
 .hero-q {
-  max-width: 500px; font-size: 1rem; font-style: italic;
-  color: var(--parchd); line-height: 1.88; margin-bottom: 2.5rem;
-  border-left: 2px solid var(--border); padding-left: 1.25rem; text-align: left;
+  max-width: 520px; font-size: 1.02rem; font-style: italic;
+  color: var(--parch); line-height: 1.85; margin: 0 0 2rem;
+  padding: 1rem 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+  text-align: left;
 }
-.hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+.hero-ctas { display: flex; gap: .85rem; flex-wrap: wrap; justify-content: flex-start; align-items: center; }
+.hero-platform-links {
+  margin-top: 1.35rem;
+  display: flex;
+  gap: 1.35rem;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: .8rem;
+  color: var(--parchd);
+}
+.hero-plat-link {
+  color: var(--parchd);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  padding-bottom: 2px;
+  font-family: var(--font-display);
+  letter-spacing: .03em;
+  transition: color .18s cubic-bezier(0.16, 1, 0.3, 1), border-color .18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.hero-plat-link:hover {
+  color: var(--gold-ink);
+  border-bottom-color: var(--gold-line);
+}
+
+/* Hero Sağ Sütun: Küresel Editoryal Vitrin Kartı */
+.hero-showcase {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 1.55rem 1.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  min-width: 0;
+}
+.hero-showcase-head {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+.hero-showcase-meta { min-width: 0; }
+.hero-showcase-kicker {
+  font-family: var(--font-display);
+  font-size: .72rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+  margin-bottom: .22rem;
+}
+.hero-showcase-title {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  color: var(--parchl);
+  line-height: 1.3;
+  text-wrap: balance;
+}
+.hero-showcase-tabs {
+  display: flex;
+  gap: 1rem;
+  border-bottom: 1px solid var(--border);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.hero-showcase-tabs::-webkit-scrollbar { display: none; }
+.hero-tab {
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: .5rem 0;
+  margin-bottom: -1px;
+  font-family: var(--font-display);
+  font-size: .78rem;
+  color: var(--parchd);
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: color .16s cubic-bezier(0.16, 1, 0.3, 1), border-color .16s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.hero-tab:hover { color: var(--parchl); }
+.hero-tab.on { color: var(--gold-ink); border-bottom-color: var(--gold); }
+.hero-showcase-panel {
+  min-height: 168px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: .9rem;
+}
+.hs-kicker {
+  font-family: var(--font-display);
+  font-size: .74rem;
+  color: var(--gold-ink);
+  font-style: italic;
+  margin-bottom: .3rem;
+}
+.hs-heading {
+  font-family: var(--font-display);
+  font-size: 1.22rem;
+  color: var(--parchl);
+  line-height: 1.28;
+  margin-bottom: .5rem;
+  text-wrap: balance;
+}
+.hs-excerpt {
+  font-size: .86rem;
+  line-height: 1.68;
+  color: var(--parchd);
+}
+.hs-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding-top: .85rem;
+  border-top: 1px solid var(--border);
+  font-size: .8rem;
+}
+.hs-action {
+  color: var(--gold-ink);
+  font-family: var(--font-display);
+  text-decoration: none;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-size: .82rem;
+}
+.hs-action:hover { color: var(--parchl); text-decoration: underline; }
+.hs-secondary {
+  color: var(--parchd);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: .78rem;
+  text-decoration: none;
+}
+.hs-secondary:hover { color: var(--gold-ink); }
+
+@media (max-width: 960px) {
+  .hero { min-height: auto; padding: 5.25rem 1.25rem 3rem; }
+  .hero-grid { grid-template-columns: 1fr; gap: 2.25rem; }
+}
+
+/* ── EDİTORYAL KPI ŞERİDİ ─────────────────────────────── */
+.ed-kpi-strip {
+  background: var(--deep);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 0;
+}
+.ed-kpi-grid {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.ed-kpi-cell {
+  display: flex;
+  flex-direction: column;
+  gap: .28rem;
+  padding: 1.65rem 1.75rem;
+  text-decoration: none;
+  border-right: 1px solid var(--border);
+  transition: background-color .18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.ed-kpi-cell:last-child { border-right: none; }
+.ed-kpi-cell:hover { background: var(--surface); }
+.ed-kpi-num {
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 2.4vw, 2.05rem);
+  color: var(--parchl);
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.ed-kpi-label {
+  font-size: .8rem;
+  color: var(--parchd);
+  letter-spacing: .02em;
+}
+@media (max-width: 780px) {
+  .ed-kpi-grid { grid-template-columns: repeat(2, 1fr); }
+  .ed-kpi-cell { padding: 1.25rem 1.15rem; border-bottom: 1px solid var(--border); }
+  .ed-kpi-cell:nth-child(2n) { border-right: none; }
+  .ed-kpi-cell:nth-last-child(-n+2) { border-bottom: none; }
+}
 
 /* Evren */
 #evren { background: var(--deep); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
@@ -145,21 +365,16 @@ html[data-theme="light"] #evren {
 html[data-theme="light"] #evren .lc {
   background: var(--surface);
   border-color: var(--border);
-  box-shadow: 0 4px 14px rgba(70, 50, 25, 0.08);
 }
 html[data-theme="light"] #evren .lc:hover {
   border-color: var(--borderl);
-  box-shadow: 0 6px 20px rgba(70, 50, 25, 0.12);
-}
-html[data-theme="light"] #evren .lc::before {
-  border-color: rgba(138, 90, 30, 0.2);
 }
 html[data-theme="light"] #evren .lc h3 {
   color: var(--goldb);
   font-weight: 700;
 }
 html[data-theme="light"] #evren .lc p {
-  color: #241c14;
+  color: var(--parch);
 }
 html[data-theme="light"] #evren .tab-b.on {
   color: var(--goldb);
@@ -169,28 +384,146 @@ html[data-theme="light"] #evren .btn-o {
   background: var(--surface);
   color: var(--goldb);
   border-color: var(--borderl);
-  box-shadow: 0 2px 8px rgba(70, 50, 25, 0.06);
 }
 html[data-theme="light"] #evren .btn-o:hover {
   border-color: var(--gold);
   color: var(--gold);
 }
 
-/* Karakterler (önizleme) */
+/* Karakterler (önizleme kartları + alt aksiyon şeridi) */
 #karakterler { background: var(--bg); }
-.chars-more {
-  margin-top: 2rem; text-align: center;
+.chars-more { margin-top: 2.25rem; text-align: center; }
+.cc-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: default;
 }
+.cc-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.cc-status-txt {
+  color: var(--parchd);
+  font-style: normal;
+  font-size: .72rem;
+}
+.cc-card-foot {
+  margin-top: 1rem;
+  padding-top: .75rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+}
+.cc-preview-btn {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--parchd);
+  font-family: var(--font-display);
+  font-size: .74rem;
+  padding: .28rem .68rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color .16s cubic-bezier(0.16, 1, 0.3, 1), color .16s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.cc-preview-btn:hover { border-color: var(--gold-line); color: var(--gold-ink); }
+.cc-open-link {
+  font-family: var(--font-display);
+  font-size: .76rem;
+  color: var(--gold-ink);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.cc-open-link:hover { color: var(--parchl); text-decoration: underline; }
 
 /* Bölümler (önizleme) */
 #bolumler { background: var(--deep); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-.chapters-more { margin-top: 1.5rem; text-align: center; }
+.chapters-more { margin-top: 1.75rem; text-align: center; }
+.ci-actions {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  justify-content: flex-end;
+  white-space: nowrap;
+}
+.ci-action-btn {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--parchd);
+  font-family: var(--font-display);
+  font-size: .74rem;
+  padding: .28rem .68rem;
+  cursor: pointer;
+  transition: border-color .16s cubic-bezier(0.16, 1, 0.3, 1), color .16s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.ci-action-btn:hover { border-color: var(--gold-line); color: var(--gold-ink); }
+.ci-read-link {
+  font-family: var(--font-display);
+  font-size: .78rem;
+  color: var(--gold-ink);
+  text-decoration: none;
+}
+.ci-read-link:hover { color: var(--parchl); text-decoration: underline; }
+@media (max-width: 640px) {
+  .ci-actions { justify-content: flex-start; margin-top: .5rem; }
+}
 
-/* Harita önizleme */
+/* Harita önizleme (Asimetrik 2 sütun) */
 #harita { background: var(--bg); }
+.map-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+  gap: clamp(1.75rem, 3.5vw, 3rem);
+  align-items: center;
+}
 .map-w { border: 1px solid var(--border); overflow: hidden; background: var(--deep); }
 .map-w img { display: block; width: 100%; height: auto; }
-.map-btn-wrap { margin-top: 1.5rem; }
+.map-editorial {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+.map-editorial-lead {
+  font-size: .95rem;
+  line-height: 1.78;
+  color: var(--parch);
+}
+.map-prov-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid var(--border);
+  border-left: 1px solid var(--border);
+}
+.map-prov-link {
+  display: flex;
+  flex-direction: column;
+  gap: .18rem;
+  padding: .85rem .95rem;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  text-decoration: none;
+  background: var(--surface);
+  transition: background-color .16s cubic-bezier(0.16, 1, 0.3, 1), border-color .16s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.map-prov-link:hover { background: var(--deep); }
+.map-prov-link strong {
+  font-family: var(--font-display);
+  font-size: .88rem;
+  color: var(--parchl);
+}
+.map-prov-link:hover strong { color: var(--gold-ink); }
+.map-prov-link span {
+  font-size: .74rem;
+  color: var(--parchd);
+  font-style: italic;
+}
+.map-btn-wrap { margin-top: .35rem; }
+@media (max-width: 900px) {
+  .map-showcase { grid-template-columns: 1fr; }
+}
 
 /* SSS */
 #sss { background: var(--deep); border-top: 1px solid var(--border); }
@@ -244,33 +577,23 @@ html[data-theme="light"] #evren .btn-o:hover {
 }
 .fv-icon {
   display: inline-flex;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
   align-items: center;
   justify-content: center;
-  background: rgba(196,150,42,.15);
-  border: 1px solid var(--gold);
-  color: var(--gold);
-  transition: background-color var(--theme-transition-duration) ease,
-              border-color var(--theme-transition-duration) ease,
-              color var(--theme-transition-duration) ease;
+  color: var(--gold-ink);
+  transition: color var(--theme-transition-duration) ease;
 }
 .fv-card.fv-teori .fv-icon {
-  background: rgba(139,30,30,.2);
-  border-color: #8b1e1e;
-  color: #e5989b;
+  color: var(--bloodb);
 }
 .fv-badge {
-  border: 1px solid rgba(196,150,42,.3);
-  color: var(--goldd);
-  font-size: .7rem;
-  padding: .25rem .6rem;
-  border-radius: 3px;
-  background: rgba(0,0,0,.25);
-  transition: background-color var(--theme-transition-duration) ease,
-              border-color var(--theme-transition-duration) ease,
-              color var(--theme-transition-duration) ease;
+  border: none;
+  background: none;
+  padding: 0;
+  color: var(--parchd);
+  font-size: .74rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .04em;
+  transition: color var(--theme-transition-duration) ease;
 }
 .fv-card .cc-name {
   font-family: var(--font-display);
@@ -374,24 +697,23 @@ html[data-theme="light"] .fv-card:hover .fv-card-inner {
   box-shadow: 0 8px 24px rgba(70, 50, 25, 0.14);
 }
 html[data-theme="light"] .fv-icon {
-  background: radial-gradient(circle, rgba(138, 90, 30, 0.14), rgba(244, 236, 216, 0.9));
-  border-color: var(--borderl);
+  background: none;
+  border: none;
   color: var(--gold);
 }
 html[data-theme="light"] .fv-card.fv-teori .fv-icon {
-  background: radial-gradient(circle, rgba(163, 50, 50, 0.12), rgba(244, 236, 216, 0.9));
-  border-color: var(--blood);
+  background: none;
+  border: none;
   color: var(--bloodb);
 }
 html[data-theme="light"] .fv-card:hover .fv-icon {
-  border-color: var(--goldb);
   color: var(--goldb);
 }
 html[data-theme="light"] .fv-badge {
-  background: var(--deep);
-  border-color: var(--border);
-  color: var(--goldb);
-  font-weight: 600;
+  background: none;
+  border: none;
+  color: var(--parchd);
+  font-weight: 400;
 }
 html[data-theme="light"] .fv-card .cc-name {
   color: var(--parchl);
@@ -401,7 +723,7 @@ html[data-theme="light"] .fv-card:hover .cc-name {
   color: var(--gold);
 }
 html[data-theme="light"] .fv-card .cc-desc {
-  color: #241c14; /* Koyu, net ve okunaklı metin */
+  color: var(--parch);
 }
 html[data-theme="light"] .fv-foot {
   border-top-color: var(--border);
@@ -413,14 +735,7 @@ html[data-theme="light"] .fv-card:hover .fv-action {
 html[data-theme="light"] .fv-poll-slot .sw-poll-card {
   background: var(--surface);
   border: 1px solid var(--border);
-  box-shadow: 0 4px 18px rgba(70, 50, 25, 0.08);
-}
-html[data-theme="light"] .fv-poll-slot .sw-poll-card::before {
-  content: '';
-  position: absolute;
-  inset: 5px;
-  border: 1px solid rgba(138, 90, 30, 0.14);
-  pointer-events: none;
+  box-shadow: var(--shadow-soft);
 }
 html[data-theme="light"] .fv-poll-header {
   border-bottom-color: var(--border);
@@ -437,12 +752,12 @@ html[data-theme="light"] .fv-poll-link:hover {
 }
 html[data-theme="light"] #forum-vitrini .btn-g {
   background: var(--gold);
-  color: #fff;
-  box-shadow: 0 2px 10px rgba(138, 90, 30, 0.2);
+  color: var(--on-gold);
+  box-shadow: var(--shadow-soft);
 }
 html[data-theme="light"] #forum-vitrini .btn-g:hover {
   background: var(--goldb);
-  box-shadow: 0 4px 14px rgba(138, 90, 30, 0.3);
+  box-shadow: var(--shadow-elevated);
 }
 </style>
 <script src="assets/js/router.js?v=3.2"></script>
@@ -451,9 +766,44 @@ html[data-theme="light"] #forum-vitrini .btn-g:hover {
 </head>
 <body>
 
-<!-- HERO -->
+<!-- HERO (Asimetrik Split Vitrin) -->
 <section class="hero">
-  <svg class="hero-seal" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stallhart Hanedan Mührü" data-tr="Stallhart Hanedan Mührü" data-en="Seal of House Stallhart" data-i18n-attr="aria-label">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="hero-eye" id="hero-eye">Stallhart Destanı · Cilt I</p>
+      <picture><source type="image/webp"
+        srcset="assets/images/logo-stallhart-480w.webp 480w, assets/images/logo-stallhart-960w.webp 960w, assets/images/logo-stallhart.webp 1400w"
+        sizes="(max-width: 960px) 90vw, 560px">
+      <img src="assets/images/logo-stallhart.png" class="hero-logo"
+           width="1400" height="506" decoding="async" fetchpriority="high"
+           alt="The Stallhart Saga" id="hero-logo"
+           onerror="var s=this.previousElementSibling;if(s&&s.tagName==='SOURCE'){s.remove();this.src=this.getAttribute('src');}else{this.style.display='none';var f=document.getElementById('hero-title-fallback');if(f){f.classList.remove('sr-only');f.style.display='block';}}"></picture>
+      <h1 id="hero-title-fallback" class="sr-only" data-tr="Stallhart Destanı — Son İmparator" data-en="The Stallhart Saga — The Last Emperor" style="font-family:var(--font-display); font-size:clamp(2rem,5vw,3.5rem); color:var(--parchl); margin-bottom:1.5rem; letter-spacing:.04em; text-wrap:balance;">
+        Stallhart Destanı — Son İmparator
+      </h1>
+      <blockquote class="hero-q" id="hero-q" data-tr="&quot;İmparatorluklar taştan değil, itaatten inşa edilir.&lt;br&gt;
+        Ve itaat, her zaman bir günün gelip çatacağını bilir.&quot;" data-en="&quot;Empires are built not from stone, but from obedience.&lt;br&gt;
+        And obedience always knows that a day will come.&quot;" data-i18n-attr="html">
+        "İmparatorluklar taştan değil, itaatten inşa edilir.<br>
+        Ve itaat, her zaman bir günün gelip çatacağını bilir."
+      </blockquote>
+      <div id="hero-resume-card" class="hero-resume" hidden style="width:100%;margin-bottom:1.5rem;"></div>
+      <div class="hero-ctas">
+        <a href="oku.html" class="btn-g" id="cta1">Okumaya Başla</a>
+        <a href="karakterler.html" class="btn-o" id="cta2">Karakterler</a>
+      </div>
+      <div class="hero-platform-links">
+        <a href="https://www.wattpad.com/story/414192162-the-stallhart-saga-the-last-emperor-part-i" target="_blank" rel="noopener noreferrer" class="hero-plat-link" data-tr="Wattpad" data-en="Wattpad">Wattpad</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://substack.com" target="_blank" rel="noopener noreferrer" class="hero-plat-link" data-tr="Substack Bülteni" data-en="Substack">Substack Bülteni</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://www.royalroad.com" target="_blank" rel="noopener noreferrer" class="hero-plat-link" data-tr="Royal Road" data-en="Royal Road">Royal Road</a>
+      </div>
+    </div>
+
+    <aside class="hero-showcase" aria-label="Evren Vitrini">
+      <div class="hero-showcase-head">
+        <svg class="hero-seal" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stallhart Hanedan Mührü" data-tr="Stallhart Hanedan Mührü" data-en="Seal of House Stallhart" data-i18n-attr="aria-label">
     <defs>
       <!-- Altın ve Mücevher Degradeleri -->
       <linearGradient id="sg-main" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -680,44 +1030,54 @@ html[data-theme="light"] #forum-vitrini .btn-g:hover {
       </g>
     </g>
   </svg>
-  <p class="hero-eye" id="hero-eye">Stallhart Destanı · Cilt I</p>
-  <picture><source type="image/webp"
-    srcset="assets/images/logo-stallhart-480w.webp 480w, assets/images/logo-stallhart-960w.webp 960w, assets/images/logo-stallhart.webp 1400w"
-    sizes="(max-width: 1086px) 92vw, 1000px">
-  <img src="assets/images/logo-stallhart.png" class="hero-logo"
-       width="1400" height="506" decoding="async" fetchpriority="high"
-       alt="The Stallhart Saga" id="hero-logo"
-       onerror="var s=this.previousElementSibling;if(s&&s.tagName==='SOURCE'){s.remove();this.src=this.getAttribute('src');}else{this.style.display='none';var f=document.getElementById('hero-title-fallback');if(f){f.classList.remove('sr-only');f.style.display='block';}}"></picture>
-  <!-- Logo görseli görsel olarak "The Stallhart Saga" başlığını taşıyor (alt metni de bunu içeriyor),
-       ama arama motorlarının sayfada gerçek bir metinsel <h1> görmesi için bu başlık her zaman
-       DOM'da tutuluyor — sr-only ile sadece görsel olarak gizleniyor (display:none değil).
-       Logo yüklenemezse onerror ile görünür hale gelip yedek başlık olarak devreye giriyor. -->
-  <h1 id="hero-title-fallback" class="sr-only" data-tr="Stallhart Destanı — Son İmparator" data-en="The Stallhart Saga — The Last Emperor" style="font-family:var(--font-display); font-size:clamp(2rem,5vw,3.5rem); color:var(--parchl); margin-bottom:2.5rem; letter-spacing:.05em;">
-    Stallhart Destanı — Son İmparator
-  </h1>
-  <blockquote class="hero-q" id="hero-q" data-tr="&quot;İmparatorluklar taştan değil, itaatten inşa edilir.&lt;br&gt;
-    Ve itaat, her zaman bir günün gelip çatacağını bilir.&quot;" data-en="&quot;Empires are built not from stone, but from obedience.&lt;br&gt;
-    And obedience always knows that a day will come.&quot;" data-i18n-attr="html">
-    "İmparatorluklar taştan değil, itaatten inşa edilir.<br>
-    Ve itaat, her zaman bir günün gelip çatacağını bilir."
-  </blockquote>
-  <div id="hero-resume-card" class="hero-resume" hidden></div>
-  <div class="hero-ctas">
-    <a href="#bolumler" class="btn-g" id="cta1">Bölümleri Oku</a>
-    <a href="karakterler.html" class="btn-o" id="cta2">Karakterler</a>
-  </div>
-  <div class="hero-platform-links" style="margin-top:1.25rem;display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center;">
-    <a href="https://www.wattpad.com/story/414192162-the-stallhart-saga-the-last-emperor-part-i" target="_blank" rel="noopener noreferrer" class="pab-btn wattpad" title="Wattpad üzerinden oku" data-tr="Wattpad üzerinden oku" data-en="Read on Wattpad" data-i18n-attr="title">
-      <span>🟠</span> <span data-tr="Wattpad&#x27;de Oku" data-en="Read on Wattpad">Wattpad'de Oku</span>
-    </a>
-    <a href="https://substack.com" target="_blank" rel="noopener noreferrer" class="pab-btn substack" title="Substack bültenine abone ol" data-tr="Substack bültenine abone ol" data-en="Subscribe to the Substack newsletter" data-i18n-attr="title">
-      <span>✉️</span> <span data-tr="Substack&#x27;e Abone Ol" data-en="Subscribe on Substack">Substack'e Abone Ol</span>
-    </a>
-    <a href="https://www.royalroad.com" target="_blank" rel="noopener noreferrer" class="pab-btn royalroad" title="Royal Road'da incele" data-tr="Royal Road&#x27;da incele" data-en="View on Royal Road" data-i18n-attr="title">
-      <span>⚔️</span> <span data-tr="Royal Road&#x27;da İncele" data-en="View on Royal Road">Royal Road'da İncele</span>
-    </a>
+        <div class="hero-showcase-meta">
+          <div class="hero-showcase-kicker" data-tr="Arava Arşivi · KS 1485" data-en="Arava Archive · KS 1485">Arava Arşivi · KS 1485</div>
+          <div class="hero-showcase-title" data-tr="Stallhart Destanı — Evren Vitrini" data-en="The Stallhart Saga — Realm Showcase">Stallhart Destanı — Evren Vitrini</div>
+        </div>
+      </div>
+
+      <div class="hero-showcase-tabs" role="tablist" aria-label="Vitrin Seçenekleri">
+        <button type="button" class="hero-tab on" role="tab" aria-selected="true" data-hs-tab="chapter" data-tr="Son Bölüm" data-en="Latest Chapter">Son Bölüm</button>
+        <button type="button" class="hero-tab" role="tab" aria-selected="false" data-hs-tab="character" data-tr="Öne Çıkan Karakter" data-en="Featured Figure">Öne Çıkan Karakter</button>
+        <button type="button" class="hero-tab" role="tab" aria-selected="false" data-hs-tab="realm" data-tr="Evren Özeti" data-en="Realm Brief">Evren Özeti</button>
+      </div>
+
+      <div class="hero-showcase-panel" id="hero-showcase-panel">
+        <div>
+          <div class="hs-kicker" data-tr="Bölüm I · KS 1485" data-en="Chapter I · KS 1485">Bölüm I · KS 1485</div>
+          <h2 class="hs-heading" data-tr="Son İmparator" data-en="The Last Emperor">Son İmparator</h2>
+          <p class="hs-excerpt" data-tr="Arava Taç Sarayı’nda otorite sarsılırken, on iki eyaletin kaderi mühürlü fermanlar ve gizli ittifakların ucunda asılıdır." data-en="As authority falters within Arava Crown Palace, the fate of twelve provinces hangs on sealed decrees and quiet alliances.">Arava Taç Sarayı’nda otorite sarsılırken, on iki eyaletin kaderi mühürlü fermanlar ve gizli ittifakların ucunda asılıdır.</p>
+        </div>
+        <div class="hs-foot">
+          <a href="oku.html" class="hs-action" data-tr="Okumaya Başla →" data-en="Start Reading →">Okumaya Başla →</a>
+          <a href="bolumler.html" class="hs-secondary" data-tr="Tüm Bölümler" data-en="All Chapters">Tüm Bölümler</a>
+        </div>
+      </div>
+    </aside>
   </div>
 </section>
+
+<!-- EDİTORYAL KPI ŞERİDİ -->
+<div class="ed-kpi-strip" aria-label="Evren İstatistikleri">
+  <div class="ed-kpi-grid">
+    <a href="lore.html" class="ed-kpi-cell">
+      <span class="ed-kpi-num tabular-nums" id="kpi-provinces">12</span>
+      <span class="ed-kpi-label" data-tr="Eyalet &amp; Diyar" data-en="Provinces &amp; Realms">Eyalet &amp; Diyar</span>
+    </a>
+    <a href="bolumler.html" class="ed-kpi-cell">
+      <span class="ed-kpi-num tabular-nums" id="kpi-chapters">5</span>
+      <span class="ed-kpi-label" data-tr="Yayınlanan Bölüm" data-en="Published Chapters">Yayınlanan Bölüm</span>
+    </a>
+    <a href="karakterler.html" class="ed-kpi-cell">
+      <span class="ed-kpi-num tabular-nums" id="kpi-chars">35+</span>
+      <span class="ed-kpi-label" data-tr="Karakter Kütüğü" data-en="Character Registry">Karakter Kütüğü</span>
+    </a>
+    <a href="lisan.html" class="ed-kpi-cell">
+      <span class="ed-kpi-num tabular-nums" id="kpi-lexicon">35+</span>
+      <span class="ed-kpi-label" data-tr="Kadim Terim &amp; Dil" data-en="Lexicon &amp; Tongues">Kadim Terim &amp; Dil</span>
+    </a>
+  </div>
+</div>
 
 <!-- DUYURULAR / İMPARATORLUK BİLDİRİLERİ -->
 <section id="duyurular">
@@ -732,9 +1092,7 @@ html[data-theme="light"] #forum-vitrini .btn-g:hover {
       <!-- 1. Wattpad & Yeni Bölümler -->
       <a href="https://www.wattpad.com/story/414192162-the-stallhart-saga-the-last-emperor-part-i" target="_blank" rel="noopener noreferrer" class="ann-card">
         <div class="ann-card-top">
-          <span class="ann-badge ann-new">
-            <span>🟠</span> <span data-tr="YENİ YAYIN" data-en="NEW RELEASE">YENİ YAYIN</span>
-          </span>
+          <span class="ann-kicker ann-new" data-tr="YENİ YAYIN" data-en="NEW RELEASE">YENİ YAYIN</span>
           <span class="ann-date">KS 1485 · Wattpad</span>
         </div>
         <h3 class="ann-title" data-tr="The Stallhart Saga — Son İmparator (Cilt I) Wattpad'de" data-en="The Stallhart Saga — The Last Emperor (Vol. I) on Wattpad">The Stallhart Saga — Son İmparator (Cilt I) Wattpad'de</h3>
@@ -748,10 +1106,7 @@ html[data-theme="light"] #forum-vitrini .btn-g:hover {
       <!-- 2. Yönetim Kademesi & Hiyerarşi -->
       <a href="hiyerarsi.html" class="ann-card">
         <div class="ann-card-top">
-          <span class="ann-badge ann-lore">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18h18v2H3zM4 18l2-11 5 5 5-7 5 7 2 11H4z"/></svg>
-            <span data-tr="EVREN DOKTRİNİ" data-en="REALM DOCTRINE">EVREN DOKTRİNİ</span>
-          </span>
+          <span class="ann-kicker ann-lore" data-tr="EVREN DOKTRİNİ" data-en="REALM DOCTRINE">EVREN DOKTRİNİ</span>
           <span class="ann-date" data-tr="Arava Taç Sarayı" data-en="Arava Crown Palace">Arava Taç Sarayı</span>
         </div>
         <h3 class="ann-title" data-tr="İmparatorluk Yönetim Kademesi &amp; Ferman Kütüğü" data-en="Imperial Administrative Hierarchy &amp; Decree Codex">İmparatorluk Yönetim Kademesi &amp; Ferman Kütüğü</h3>
@@ -765,14 +1120,11 @@ html[data-theme="light"] #forum-vitrini .btn-g:hover {
       <!-- 3. Harita & Kartografya -->
       <a href="harita.html" class="ann-card">
         <div class="ann-card-top">
-          <span class="ann-badge ann-map">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/></svg>
-            <span data-tr="KARTOGRAFYA" data-en="CARTOGRAPHY">KARTOGRAFYA</span>
-          </span>
+          <span class="ann-kicker ann-map" data-tr="KARTOGRAFYA" data-en="CARTOGRAPHY">KARTOGRAFYA</span>
           <span class="ann-date" data-tr="Gümüş Yol Dairesi" data-en="Silver Way Circle">Gümüş Yol Dairesi</span>
         </div>
         <h3 class="ann-title" data-tr="İnteraktif Siyasi Harita: Eyaletler &amp; Highsanjak" data-en="Interactive Political Map: Provinces &amp; Highsanjak">İnteraktif Siyasi Harita: Eyaletler &amp; Highsanjak</h3>
-        <p class="ann-desc" data-tr="Highsanjak (Taç Diyarı), Seltanya, Galetsha, Arathen Krallığı ve Gümüş Yol Boğazı'nın sınırlarını, şehirlerini ve stratejik geçitlerini barındıran harita kütüğü güncellendi." data-en="The high-detail map codex featuring Highsanjak (Crown Land), Seltanya, Galetsha, the Kingdom of Arathen, and the strategic Silver Way strait has been updated.">Highsanjak (Taç Diyarı), Seltanya, Galetsha, Arathen Krallığı ve Gümüş Yol Boğazı'nın sınırlarını, şehirlerini ve stratejik geçitlerini barındıran harita kütüğü güncellendi.</p>
+        <p class="ann-desc" data-tr="Highsanjak (Taç Diyarı), Seltanya, Galetsha, Arathen Krallığı ve Gümüş Yol Denizi'nin sınırlarını, şehirlerini ve stratejik geçitlerini barındıran harita kütüğü güncellendi." data-en="The high-detail map codex featuring Highsanjak (Crown Land), Seltanya, Galetsha, the Kingdom of Arathen, and the strategic Silver Way Sea has been updated.">Highsanjak (Taç Diyarı), Seltanya, Galetsha, Arathen Krallığı ve Gümüş Yol Denizi'nin sınırlarını, şehirlerini ve stratejik geçitlerini barındıran harita kütüğü güncellendi.</p>
         <div class="ann-link-btn">
           <span data-tr="Siyasi Haritayı Aç" data-en="Open Political Map">Siyasi Haritayı Aç</span>
           <span>→</span>
@@ -782,10 +1134,7 @@ html[data-theme="light"] #forum-vitrini .btn-g:hover {
       <!-- 4. Kurultay & Tartışmalar -->
       <a href="forum.html" class="ann-card">
         <div class="ann-card-top">
-          <span class="ann-badge ann-forum">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 6l7-3 7 3M2 13l3-7 3 7a3 3 0 0 1-6 0zM16 13l3-7 3 7a3 3 0 0 1-6 0z"/></svg>
-            <span data-tr="KURULTAY MECLİSİ" data-en="COUNCIL CHAMBERS">KURULTAY MECLİSİ</span>
-          </span>
+          <span class="ann-kicker ann-forum" data-tr="KURULTAY MECLİSİ" data-en="COUNCIL CHAMBERS">KURULTAY MECLİSİ</span>
           <span class="ann-date" data-tr="Haftalık Divan" data-en="Weekly Divan">Haftalık Divan</span>
         </div>
         <h3 class="ann-title" data-tr="Kurultay Forumu: Denge Konseyi &amp; Teori Müzakereleri" data-en="Kurultay Forum: Council of the Even &amp; Theories">Kurultay Forumu: Denge Konseyi &amp; Teori Müzakereleri</h3>
@@ -815,8 +1164,8 @@ html[data-theme="light"] #forum-vitrini .btn-g:hover {
     </div>
     <!-- Coğrafya -->
     <div class="tab-p on" id="tab-cog">
-      <div class="lc"><h3 data-tr="Stallhart İmparatorluğu" data-en="The Stallhart Empire">Stallhart İmparatorluğu</h3><p data-tr="Gümüş Yol Boğazı ile ikiye ayrılan kıtanın büyük bölümüne hükmeden Stallhart İmparatorluğu, onlarca eyaleti bünyesinde barındırır. Başkent Başsancak topraklarında yer alır." data-en="Ruling most of the continent split by the Silver Way strait, the Stallhart Empire holds dozens of provinces. The capital sits in the Highsanjak province.">Gümüş Yol Boğazı ile ikiye ayrılan kıtanın büyük bölümüne hükmeden Stallhart İmparatorluğu, onlarca eyaleti bünyesinde barındırır. Başkent Başsancak topraklarında yer alır.</p></div>
-      <div class="lc"><h3 data-tr="Gümüş Yol Boğazı" data-en="The Silver Way">Gümüş Yol Boğazı</h3><p data-tr="Kıtanın en stratejik su yolu. Kuzeyde Garall (Z'ela) ile güneyde Todfa ve Gom Ara arasında uzanan bu boğaz, doğuyla batı arasındaki ticareti ve askerî hareketliliği belirler." data-en="The continent's most strategic waterway. Stretching from Garall (Z'ela) in the north to Todfa and Gom Ara in the south, this strait governs trade and military movement between east and west.">Kıtanın en stratejik su yolu. Kuzeyde Garall (Z'ela) ile güneyde Todfa ve Gom Ara arasında uzanan bu boğaz, doğuyla batı arasındaki ticareti ve askerî hareketliliği belirler.</p></div>
+      <div class="lc"><h3 data-tr="Stallhart İmparatorluğu" data-en="The Stallhart Empire">Stallhart İmparatorluğu</h3><p data-tr="Gümüş Yol Denizi ile ikiye ayrılan kıtanın büyük bölümüne hükmeden Stallhart İmparatorluğu, on iki eyaleti bünyesinde barındırır. Başkent Başsancak topraklarında yer alır." data-en="Ruling most of the continent bordering the Silver Way Sea, the Stallhart Empire holds twelve provinces. The capital sits in the Highsanjak province.">Gümüş Yol Denizi ile ikiye ayrılan kıtanın büyük bölümüne hükmeden Stallhart İmparatorluğu, on iki eyaleti bünyesinde barındırır. Başkent Başsancak topraklarında yer alır.</p></div>
+      <div class="lc"><h3 data-tr="Gümüş Yol Denizi" data-en="The Silver Way Sea">Gümüş Yol Denizi</h3><p data-tr="Kıtanın en stratejik su yolu. Kuzeyde Garall (Z'ela) ile güneyde Todfa ve Gom Ara arasındaki boğazla birleşen bu deniz, doğuyla batı arasındaki ticareti ve askerî hareketliliği belirler." data-en="The continent's most strategic waterway. Connected via the strait between Todfa and Gom Ara, this sea governs trade and military movement across the realm.">Kıtanın en stratejik su yolu. Kuzeyde Garall (Z'ela) ile güneyde Todfa ve Gom Ara arasındaki boğazla birleşen bu deniz, doğuyla batı arasındaki ticareti ve askerî hareketliliği belirler.</p></div>
       <div class="lc"><h3 data-tr="Kuzey Eyaletleri" data-en="The Northern Provinces">Kuzey Eyaletleri</h3><p data-tr="Galetsha ve Memanth, imparatorluğun sert kuzey sınırlarını oluştururlar. Sarp dağlar, ormanlar ve geçit vermez vadilerle dolu bu topraklar askerî stratejinin merkezindedir." data-en="Galetsha and Memanth form the empire's harsh northern frontier. Covered in steep mountains, forests and impassable valleys, this land is central to military strategy.">Galetsha ve Memanth, imparatorluğun sert kuzey sınırlarını oluştururlar. Sarp dağlar, ormanlar ve geçit vermez vadilerle dolu bu topraklar askerî stratejinin merkezindedir.</p></div>
       <div class="lc"><h3 data-tr="Adalar &amp; Güney" data-en="Islands &amp; South">Adalar &amp; Güney</h3><p data-tr="Selya, Khasinya ve Pilkard adaları deniz gücünün temelidir. Selya stratejik konumuyla öne çıkar; bilge Celios Selya'nın yönetiminde yarı özerk bir yapı sürdürür." data-en="The islands of Selya, Khasinya and Pilkard are the foundation of naval power. Selya stands out for its strategic position, maintaining a semi-autonomous structure under the wise Celios Selya.">Selya, Khasinya ve Pilkard adaları deniz gücünün temelidir. Selya stratejik konumuyla öne çıkar; bilge Celios Selya'nın yönetiminde yarı özerk bir yapı sürdürür.</p></div>
     </div>
@@ -840,10 +1189,9 @@ html[data-theme="light"] #forum-vitrini .btn-g:hover {
       <div class="lc"><h3 data-tr="Yabancı Güçler" data-en="Foreign Powers">Yabancı Güçler</h3><p data-tr="Batıda Zelaina Elfin İmparatorluğu binyıllardan beri seçimle yönetilir. Doğuda Arathen Krallığı imparatorluğu içten çökertmeye kararlıdır. Garchar ise büyük güçlerin oyuncağına dönmüştür." data-en="To the west, the Zelaina Elven Empire has been ruled by election for millennia. To the east, the Kingdom of Arathen is determined to collapse the empire from within. Garchar, meanwhile, has become a plaything of the great powers.">Batıda Zelaina Elfin İmparatorluğu binyıllardan beri seçimle yönetilir. Doğuda Arathen Krallığı imparatorluğu içten çökertmeye kararlıdır. Garchar ise büyük güçlerin oyuncağına dönmüştür.</p></div>
       <div class="lc"><h3 data-tr="Karabıçaklar" data-en="The Black Claws">Karabıçaklar</h3><p data-tr="Amadon Stallhart'ın kurduğu gizli polis. Muhalifleri, sihir kullanıcılarını ve yasak inanç mensuplarını takip eder. İmparatorluğun en korku salıcı kurumlarından biridir." data-en="The secret police founded by Amadon Stallhart. They track dissidents, magic users and members of forbidden faiths. One of the empire's most feared institutions.">Amadon Stallhart'ın kurduğu gizli polis. Muhalifleri, sihir kullanıcılarını ve yasak inanç mensuplarını takip eder. İmparatorluğun en korku salıcı kurumlarından biridir.</p></div>
     </div>
-    <div style="text-align: center; margin-top: 2rem;">
-      <a href="hiyerarsi.html" class="btn-o" style="display:inline-flex;align-items:center;gap:.6rem;padding:.7rem 1.4rem;">
-        <span>👑</span>
-        <span data-tr="İmparatorluk Yönetim Hiyerarşisi (Siyasi, Askeri, Dini Ağaç) ➔" data-en="Imperial Administrative Hierarchy (Civil, Military, Religious Tree) ➔">İmparatorluk Yönetim Hiyerarşisi (Siyasi, Askeri, Dini Ağaç) ➔</span>
+    <div style="text-align: center; margin-top: 2.25rem;">
+      <a href="hiyerarsi.html" class="btn-o">
+        <span data-tr="İmparatorluk Yönetim Hiyerarşisi →" data-en="Imperial Administrative Hierarchy →">İmparatorluk Yönetim Hiyerarşisi →</span>
       </a>
     </div>
   </div>
@@ -877,18 +1225,17 @@ html[data-theme="light"] #forum-vitrini .btn-g:hover {
     </div>
     <div class="platform-action-bar" style="margin-bottom:1.5rem;">
       <div class="pab-label">
-        <span>📖</span>
-        <strong data-tr="Romanı Takip Edin:" data-en="Follow the Novel:">Romanı Takip Edin:</strong>
+        <strong data-tr="Dış Platformlar:" data-en="External Editions:">Dış Platformlar:</strong>
       </div>
       <div class="pab-btns">
         <a href="https://www.wattpad.com/story/414192162-the-stallhart-saga-the-last-emperor-part-i" target="_blank" rel="noopener noreferrer" class="pab-btn wattpad">
-          <span>🟠</span> <span data-tr="Wattpad&#x27;de Oku" data-en="Read on Wattpad">Wattpad'de Oku</span>
+          <span data-tr="Wattpad&#x27;de Oku" data-en="Read on Wattpad">Wattpad'de Oku</span>
         </a>
         <a href="https://substack.com" target="_blank" rel="noopener noreferrer" class="pab-btn substack">
-          <span>✉️</span> <span data-tr="Substack&#x27;e Abone Ol" data-en="Subscribe on Substack">Substack'e Abone Ol</span>
+          <span data-tr="Substack&#x27;e Abone Ol" data-en="Subscribe on Substack">Substack'e Abone Ol</span>
         </a>
         <a href="https://www.royalroad.com" target="_blank" rel="noopener noreferrer" class="pab-btn royalroad">
-          <span>⚔️</span> <span data-tr="Royal Road&#x27;da İncele" data-en="View on Royal Road">Royal Road'da İncele</span>
+          <span data-tr="Royal Road&#x27;da İncele" data-en="View on Royal Road">Royal Road'da İncele</span>
         </a>
       </div>
     </div>
@@ -974,32 +1321,55 @@ html[data-theme="light"] #forum-vitrini .btn-g:hover {
     <!-- İNTERAKTİF KURULTAY OYLAMASI (POLL PREVIEW CARD) -->
     <div id="vitrin-poll-slot" class="fv-poll-slot"></div>
 
-    <div class="fv-cta-wrap" style="display:flex;justify-content:center;gap:.75rem;flex-wrap:wrap;align-items:center;">
-      <a href="forum.html" class="btn-g" data-tr="Kurultay Forumuna Gir (Tüm Meclis Odaları)" data-en="Enter Kurultay Forum (All Chambers)">Kurultay Forumuna Gir (Tüm Meclis Odaları)</a>
-      <button type="button" class="btn-o" id="btn-vitrin-open-ledger" style="padding:.75rem 1.4rem;font-size:.85rem;cursor:pointer;">
-        🔮 <span data-tr="Kadim Kehanet Kütüğü" data-en="The Prophecy Ledger">Kadim Kehanet Kütüğü</span>
+    <div class="fv-cta-wrap" style="display:flex;justify-content:center;gap:.85rem;flex-wrap:wrap;align-items:center;">
+      <a href="forum.html" class="btn-g" data-tr="Kurultay Forumuna Gir" data-en="Enter Kurultay Forum">Kurultay Forumuna Gir</a>
+      <button type="button" class="btn-o" id="btn-vitrin-open-ledger">
+        <span data-tr="Kadim Kehanet Kütüğü" data-en="The Prophecy Ledger">Kadim Kehanet Kütüğü</span>
       </button>
     </div>
   </div>
 </section>
 
-<!-- HARİTA ÖNİZLEME -->
+<!-- HARİTA ÖNİZLEME (Asimetrik 2 Sütun) -->
 <section id="harita">
   <div class="inn">
     <div class="sec-h">
       <h2 class="sec-t" data-tr="İmparatorluk Haritası" data-en="Empire Map">İmparatorluk Haritası</h2>
-      <p class="sec-s" data-tr="Stallhart İmparatorluğu'nun siyasi haritası." data-en="Political map of the Stallhart Empire.">Stallhart İmparatorluğu'nun siyasi haritası.</p>
+      <p class="sec-s" data-tr="Stallhart İmparatorluğu'nun siyasi coğrafyası, eyalet sınırları ve deniz geçitleri." data-en="Political geography, provincial borders and sea passages of the Stallhart Empire.">Stallhart İmparatorluğu'nun siyasi coğrafyası, eyalet sınırları ve deniz geçitleri.</p>
       <span class="rule"></span>
     </div>
-    <div class="map-w">
-      <picture><source type="image/webp" srcset="assets/images/SIYASI_HARITA_onizleme.webp">
-      <img src="assets/images/SIYASI_HARITA_onizleme.jpg" width="1800" height="1325"
-           loading="lazy" decoding="async"
-           alt="Stallhart İmparatorluğu Haritası" id="map-preview" data-tr="Stallhart İmparatorluğu Haritası" data-en="Map of the Stallhart Empire" data-i18n-attr="alt"
-           onerror="var s=this.previousElementSibling;if(s&&s.tagName==='SOURCE'){s.remove();this.src=this.getAttribute('src');}else{var w=this.closest('.map-w');if(w)w.innerHTML='&lt;p style=&quot;padding:3rem;text-align:center;color:var(--parchd);font-style:italic&quot;&gt;Harita görseli bulunamadı.&lt;/p&gt;';}"></picture>
-    </div>
-    <div class="map-btn-wrap">
-      <a href="harita.html" class="btn-o" data-tr="İnteraktif Haritayı Aç" data-en="Open Interactive Map">İnteraktif Haritayı Aç</a>
+    <div class="map-showcase">
+      <div class="map-w">
+        <picture><source type="image/webp" srcset="assets/images/SIYASI_HARITA_onizleme.webp">
+        <img src="assets/images/SIYASI_HARITA_onizleme.jpg" width="1800" height="1325"
+             loading="lazy" decoding="async"
+             alt="Stallhart İmparatorluğu Haritası" id="map-preview" data-tr="Stallhart İmparatorluğu Haritası" data-en="Map of the Stallhart Empire" data-i18n-attr="alt"
+             onerror="var s=this.previousElementSibling;if(s&&s.tagName==='SOURCE'){s.remove();this.src=this.getAttribute('src');}else{var w=this.closest('.map-w');if(w)w.innerHTML='&lt;p style=&quot;padding:3rem;text-align:center;color:var(--parchd);font-style:italic&quot;&gt;Harita görseli bulunamadı.&lt;/p&gt;';}"></picture>
+      </div>
+      <div class="map-editorial">
+        <p class="map-editorial-lead" data-tr="Gümüş Yol Denizi’nin iki yakasına yayılan on iki eyalet, kuzeyin geçit vermez dağlarından güney takımadalarına kadar imparatorluğun kaderini çizer." data-en="Twelve provinces spanning both shores of the Silver Way Sea shape the empire's destiny, from the impassable northern peaks to the southern archipelagos.">Gümüş Yol Denizi’nin iki yakasına yayılan on iki eyalet, kuzeyin geçit vermez dağlarından güney takımadalarına kadar imparatorluğun kaderini çizer.</p>
+        <div class="map-prov-list">
+          <a href="eyalet-detay.html?id=bassancak" class="map-prov-link">
+            <strong data-tr="Başsancak" data-en="Highsanjak">Başsancak</strong>
+            <span data-tr="Taç Diyarı · Arava" data-en="Crown Land · Arava">Taç Diyarı · Arava</span>
+          </a>
+          <a href="eyalet-detay.html?id=gumus-yol" class="map-prov-link">
+            <strong data-tr="Gümüş Yol" data-en="Silver Way">Gümüş Yol</strong>
+            <span data-tr="Stratejik Boğaz" data-en="Strategic Strait">Stratejik Boğaz</span>
+          </a>
+          <a href="eyalet-detay.html?id=galetsha" class="map-prov-link">
+            <strong data-tr="Galetsha" data-en="Galetsha">Galetsha</strong>
+            <span data-tr="Kuzey Sınırları" data-en="Northern Frontier">Kuzey Sınırları</span>
+          </a>
+          <a href="eyalet-detay.html?id=selya" class="map-prov-link">
+            <strong data-tr="Selya" data-en="Selya">Selya</strong>
+            <span data-tr="Güney Adaları" data-en="Southern Islands">Güney Adaları</span>
+          </a>
+        </div>
+        <div class="map-btn-wrap">
+          <a href="harita.html" class="btn-o" data-tr="İnteraktif Haritayı Aç →" data-en="Open Interactive Map →">İnteraktif Haritayı Aç →</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -1050,7 +1420,7 @@ html[data-theme="light"] #forum-vitrini .btn-g:hover {
 <!-- wiki.js -->
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.3"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script src="assets/js/kurultay-seed.js?v=3.2"></script>
 <script src="assets/js/kurultay.js?v=3.2"></script>
@@ -1079,11 +1449,11 @@ initWiki({ onLangChange: () => { applyStaticLang(Lang.get()); renderFeatured(); 
 /* Sabit metinlerin dil karşılıkları */
 const STATIC_TEXT = {
   'hero-eye':   { tr: 'Stallhart Destanı · Cilt I', en: 'The Stallhart Saga · Vol. I' },
-  'cta1':       { tr: 'Bölümleri Oku', en: 'Read the Chapters' },
+  'cta1':       { tr: 'Okumaya Başla', en: 'Start Reading' },
   'cta2':       { tr: 'Karakterler', en: 'Characters' },
-  'ev-title':   { tr: 'Evren', en: 'The World' },
-  'ev-sub':     { tr: 'Stallhart İmparatorluğu\'nun tarihi, coğrafyası, inançları ve yasaları.',
-                  en: 'History, geography, faiths and laws of the Stallhart Empire.' },
+  'ev-title':   { tr: 'Karanlık Fantezi Evren Rehberi', en: 'The Dark Fantasy Realm Guide' },
+  'ev-sub':     { tr: 'Stallhart İmparatorluğu\'nun tarihi, coğrafyası, Denge Konseyi inançları ve feodal hanedanları.',
+                  en: 'History, geography, Council of the Even faiths and feudal dynasties of the Stallhart Empire.' },
   'fq-title':   { tr: 'Sıkça Sorulan Sorular', en: 'Frequently Asked Questions' },
   'fq-sub':     { tr: 'Evren hakkında en çok merak edilenler.', en: 'The most common questions about the world.' }
 };
@@ -1093,7 +1463,7 @@ function applyStaticLang(l) {
     const el = document.getElementById(id);
     if (el) el.textContent = STATIC_TEXT[id][l];
   });
-  document.title = l === 'tr' ? 'The Stallhart Saga' : 'The Stallhart Saga';
+  document.title = 'The Stallhart Saga';
   const desc = l === 'tr'
     ? 'Stallhart Destanı — Son İmparator, Türkçe dark fantasy epik roman'
     : 'The Stallhart Saga — The Last Emperor, a dark fantasy epic';
@@ -1102,8 +1472,90 @@ function applyStaticLang(l) {
   const ogl = document.querySelector('meta[property="og:locale"]'); if (ogl) ogl.setAttribute('content', l === 'tr' ? 'tr_TR' : 'en_US');
 }
 
-/* Öne çıkan karakterler — JSON'dan ilk 6 protagonist */
+/* Hero Vitrin Sekmeleri & Veriler */
 const FEATURED_IDS = ['zeandor','amadon','erthan','edlas','celios','leno-kridas'];
+let _heroCache = { chapter: null, character: null };
+let _activeHeroTab = 'chapter';
+
+function renderHeroShowcaseTab(tabKey) {
+  _activeHeroTab = tabKey || _activeHeroTab || 'chapter';
+  const l = Lang.get();
+  const t = obj => Lang.t(obj);
+  const panel = document.getElementById('hero-showcase-panel');
+  if (!panel) return;
+
+  document.querySelectorAll('.hero-tab').forEach(btn => {
+    const on = btn.dataset.hsTab === _activeHeroTab;
+    btn.classList.toggle('on', on);
+    btn.setAttribute('aria-selected', String(on));
+  });
+
+  if (_activeHeroTab === 'chapter') {
+    const ch = _heroCache.chapter;
+    const chNum = ch ? `${ch.num}. ` : '';
+    const chTitle = ch ? t(ch.title) : (l === 'tr' ? 'Son İmparator' : 'The Last Emperor');
+    const chEra = ch ? Lang.eraTag(ch.ks) : 'KS 1485';
+    const chPov = ch ? t(ch.pov) : '';
+    const chSyn = ch ? t(ch.synopsis) : (l === 'tr'
+      ? 'Arava Taç Sarayı’nda otorite sarsılırken, on iki eyaletin kaderi mühürlü fermanlar ve gizli ittifakların ucunda asılıdır.'
+      : 'As authority falters within Arava Crown Palace, the fate of twelve provinces hangs on sealed decrees and quiet alliances.');
+    const chHref = ch ? SWRoute.href('bolum', ch.id) : 'oku.html';
+    panel.innerHTML = `
+      <div>
+        <div class="hs-kicker tabular-nums">${esc(chEra)}${chPov ? ` · ${esc(chPov)}` : ''}</div>
+        <h2 class="hs-heading">${esc(chNum)}${esc(chTitle)}</h2>
+        <p class="hs-excerpt">${esc(chSyn.slice(0, 165))}${chSyn.length > 165 ? '…' : ''}</p>
+      </div>
+      <div class="hs-foot">
+        <a href="${esc(chHref)}" class="hs-action">${l === 'tr' ? 'Bölümü Oku →' : 'Read Chapter →'}</a>
+        <button type="button" class="hs-secondary" id="hs-preview-btn">${l === 'tr' ? 'Hızlı Özet' : 'Quick Summary'}</button>
+      </div>`;
+    const pBtn = document.getElementById('hs-preview-btn');
+    if (pBtn && ch && Wiki.Preview) {
+      pBtn.addEventListener('click', () => Wiki.Preview.open({ type: 'chapter', item: ch }));
+    }
+  } else if (_activeHeroTab === 'character') {
+    const c = _heroCache.character;
+    const cName = c ? t(c.name) : 'Zeandor Stallhart';
+    const cHouse = c ? t(c.house) : (l === 'tr' ? 'Stallhart Hanedanı' : 'House Stallhart');
+    const cTitle = c ? t(c.title) : (l === 'tr' ? 'Son İmparator' : 'The Last Emperor');
+    const cBio = c ? t(c.bio) : (l === 'tr'
+      ? 'Çöküşün eşiğindeki bir imparatorluğun tahtında, meşruiyet ve korku arasında hüküm süren genç imparator.'
+      : 'Ruling upon a fracturing throne, caught between dynastic legitimacy and silent dread.');
+    const cHref = c ? SWRoute.href('karakter', c.id) : 'karakterler.html';
+    panel.innerHTML = `
+      <div>
+        <div class="hs-kicker">${esc(cHouse)} · ${esc(cTitle)}</div>
+        <h2 class="hs-heading">${esc(cName)}</h2>
+        <p class="hs-excerpt">${esc(cBio.slice(0, 165))}${cBio.length > 165 ? '…' : ''}</p>
+      </div>
+      <div class="hs-foot">
+        <a href="${esc(cHref)}" class="hs-action">${l === 'tr' ? 'Karakter Dosyası →' : 'Character File →'}</a>
+        <button type="button" class="hs-secondary" id="hs-preview-btn">${l === 'tr' ? 'Önizle' : 'Preview'}</button>
+      </div>`;
+    const pBtn = document.getElementById('hs-preview-btn');
+    if (pBtn && c && Wiki.Preview) {
+      pBtn.addEventListener('click', () => Wiki.Preview.open({ type: 'character', item: c }));
+    }
+  } else {
+    panel.innerHTML = `
+      <div>
+        <div class="hs-kicker">${l === 'tr' ? 'Karanlık Fantezi Ansiklopedisi · 12 Eyalet' : 'Dark Fantasy Codex · 12 Provinces'}</div>
+        <h2 class="hs-heading">${l === 'tr' ? 'Kutsal Kan & Denge Konseyi' : 'Holy Blood & Council of the Even'}</h2>
+        <p class="hs-excerpt">${l === 'tr'
+          ? 'KS 1144’te kurulan Stallhart İmparatorluğu; yasak İlk Anne inancı, Karabıçak istihbaratı ve üç yasak sihir okulunun gölgesinde çatırdar.'
+          : 'Founded in KS 1144, the Stallhart Empire fractures beneath the shadow of the outlawed First Mother faith, the Black Claws, and forbidden magic.'}</p>
+      </div>
+      <div class="hs-foot">
+        <a href="lore.html" class="hs-action">${l === 'tr' ? 'Evren Rehberini Aç →' : 'Open Realm Guide →'}</a>
+        <a href="harita.html" class="hs-secondary">${l === 'tr' ? 'Siyasi Harita' : 'Political Map'}</a>
+      </div>`;
+  }
+}
+
+document.querySelectorAll('.hero-tab').forEach(btn => {
+  btn.addEventListener('click', () => renderHeroShowcaseTab(btn.dataset.hsTab));
+});
 
 async function renderFeatured() {
   const l = Lang.get();
@@ -1120,34 +1572,83 @@ async function renderFeatured() {
   try {
     /* Karakterler */
     const cData = await loadData('characters.json');
-    const featured = cData.characters.filter(c => FEATURED_IDS.includes(c.id));
+    const allChars = Array.isArray(cData.characters) ? cData.characters : [];
+    const kpiChars = document.getElementById('kpi-chars');
+    if (kpiChars && allChars.length) kpiChars.textContent = String(allChars.length);
+
+    const featured = allChars.filter(c => FEATURED_IDS.includes(c.id));
     const sortOrder = FEATURED_IDS.reduce((a,id,i) => (a[id]=i, a), {});
     featured.sort((a,b) => (sortOrder[a.id]||0) - (sortOrder[b.id]||0));
 
+    if (featured.length) _heroCache.character = featured[0];
+
+    const charMap = {};
+    featured.forEach(c => { charMap[c.id] = c; });
+
+    const statusLabel = s => s === 'dead'
+      ? (l === 'tr' ? 'Vefat' : 'Deceased')
+      : s === 'hist'
+        ? (l === 'tr' ? 'Tarihsel' : 'Historical')
+        : (l === 'tr' ? 'Hayatta' : 'Alive');
+
     document.getElementById('featured-chars').innerHTML = featured.map(c => `
-      <a class="cc ${groupClass(c.group)}" href="${SWRoute.href('karakter', c.id)}">
-        <div class="cc-dot ${c.status}"></div>
-        <p class="cc-house">${esc(t(c.house))}</p>
-        <h3 class="cc-name">${esc(t(c.name))}</h3>
-        <p class="cc-role">${esc(t(c.title))}</p>
-        <p class="cc-desc">${esc(t(c.bio).substring(0,120))}…</p>
-        ${t(c.epi) ? `<span class="cc-epi">${esc(t(c.epi))}</span>` : ''}
-      </a>
+      <article class="cc cc-card ${groupClass(c.group)}">
+        <a class="cc-card-link" href="${SWRoute.href('karakter', c.id)}">
+          <p class="cc-house">${esc(t(c.house))}<span class="cc-status-txt"> · ${esc(statusLabel(c.status))}</span></p>
+          <h3 class="cc-name">${esc(t(c.name))}</h3>
+          <p class="cc-role">${esc(t(c.title))}</p>
+          <p class="cc-desc">${esc(t(c.bio).substring(0,120))}…</p>
+          ${t(c.epi) ? `<span class="cc-epi">${esc(t(c.epi))}</span>` : ''}
+        </a>
+        <div class="cc-card-foot">
+          <button type="button" class="cc-preview-btn" data-preview-char="${esc(c.id)}">${l === 'tr' ? 'Önizle' : 'Preview'}</button>
+          <a class="cc-open-link" href="${SWRoute.href('karakter', c.id)}">${l === 'tr' ? 'Profil →' : 'Profile →'}</a>
+        </div>
+      </article>
     `).join('');
+
+    document.querySelectorAll('[data-preview-char]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = charMap[btn.dataset.previewChar];
+        if (item && Wiki.Preview) Wiki.Preview.open({ type: 'character', item });
+      });
+    });
 
     /* Bölümler — ilk 4 */
     const bData = await loadData('chapters.json');
-    const first4 = bData.chapters.slice(0, 4);
+    const allChapters = Array.isArray(bData.chapters) ? bData.chapters : [];
+    const kpiChaps = document.getElementById('kpi-chapters');
+    if (kpiChaps && allChapters.length) kpiChaps.textContent = String(allChapters.filter(x => x.free).length || allChapters.length);
+
+    const openChaps = allChapters.filter(x => x.free);
+    _heroCache.chapter = openChaps[openChaps.length - 1] || allChapters[0] || null;
+    renderHeroShowcaseTab(_activeHeroTab);
+
+    const first4 = allChapters.slice(0, 4);
+    const chapMap = {};
+    first4.forEach(ch => { chapMap[String(ch.id)] = ch; });
+
     document.getElementById('featured-chapters').innerHTML = first4.map(ch => `
       <div class="ci${!ch.free ? ' dim' : ''}" id="bolum-${ch.id}">
-        <div class="ci-v">${esc(Lang.eraTag(ch.ks))}</div>
+        <div class="ci-v tabular-nums">${esc(Lang.eraTag(ch.ks))}</div>
         <div>
-          <div class="ci-n">${esc(ch.num)}. ${esc(t(ch.title))}${!ch.free ? ' <span style="font-size:.7rem;color:var(--goldd);font-style:italic">(kilitli)</span>' : ''}</div>
+          <div class="ci-n">${esc(ch.num)}. ${esc(t(ch.title))}${!ch.free ? ` <span style="font-size:.72rem;color:var(--parchd);font-style:italic">· ${l === 'tr' ? 'Yakında' : 'Soon'}</span>` : ''}</div>
           <div class="ci-d">${esc(t(ch.synopsis).substring(0,140))}…</div>
         </div>
-        <div class="ci-p">${esc(t(ch.pov))}</div>
+        <div class="ci-actions">
+          <span class="ci-p">${esc(t(ch.pov))}</span>
+          <button type="button" class="ci-action-btn" data-preview-chap="${esc(ch.id)}">${l === 'tr' ? 'Özet' : 'Summary'}</button>
+          ${ch.free ? `<a class="ci-read-link" href="${SWRoute.href('bolum', ch.id)}">${l === 'tr' ? 'Oku →' : 'Read →'}</a>` : ''}
+        </div>
       </div>
     `).join('');
+
+    document.querySelectorAll('[data-preview-chap]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = chapMap[btn.dataset.previewChap];
+        if (item && Wiki.Preview) Wiki.Preview.open({ type: 'chapter', item });
+      });
+    });
 
     Wiki.Tooltip.scan(document.getElementById('featured-chars'));
     Wiki.Tooltip.scan(document.getElementById('featured-chapters'));
@@ -1192,20 +1693,17 @@ function checkResume() {
     const pIdx = (typeof primary.pIdx === 'number') ? primary.pIdx : null;
     const snippet = primary.snippet ? primary.snippet.trim() : '';
 
-    // Doğrudan paragrafa atlama bağlantısı
     const targetUrl = SWRoute.href('bolum', chapId) + (pIdx !== null ? `#p-${pIdx}` : '');
 
-    // Rozet & bilgi
     const badgeHtml = isBookmark
-      ? `<span class="hr-badge">🔖 ${l === 'tr' ? 'Kayıtlı Ayraç' : 'Saved Bookmark'}</span>`
-      : `<span class="hr-badge" style="background:rgba(196,150,42,.12);border-color:rgba(196,150,42,.35);color:var(--goldd);">📖 ${l === 'tr' ? 'Okuma İlerlemesi' : 'Reading Progress'}</span>`;
+      ? `<span class="hr-badge">${l === 'tr' ? 'Kayıtlı Ayraç' : 'Saved Bookmark'}</span>`
+      : `<span class="hr-badge">${l === 'tr' ? 'Kaldığın Yer' : 'Resume Reading'}</span>`;
 
     const subDetails = [
       pIdx !== null ? (l === 'tr' ? `Paragraf ${pIdx + 1}` : `Paragraph ${pIdx + 1}`) : '',
       pct > 0 ? `%${pct}` : ''
     ].filter(Boolean).join(' · ');
 
-    // Birden fazla ayraç varsa diğer ayraçlar için hızlı atlama çipleri
     let otherPillsHtml = '';
     if (bookmarks.length > 1) {
       const otherBms = bookmarks.slice(1, 4);
@@ -1218,7 +1716,6 @@ function checkResume() {
             const bUrl = SWRoute.href('bolum', b.chapterId || b.id) + (bPIdx !== null ? `#p-${bPIdx}` : '');
             return `
               <a class="hr-extra-chip" href="${bUrl}" title="${esc(bTitle)}">
-                <span>🔖</span>
                 <span>${esc(b.chapterNum ? `${b.chapterNum}. Bölüm` : bTitle)}${bPIdx !== null ? ` (P.${bPIdx + 1})` : ''}</span>
               </a>
             `;
@@ -1229,11 +1726,10 @@ function checkResume() {
 
     box.innerHTML = `
       <a class="hero-resume-link" href="${targetUrl}" aria-label="${l === 'tr' ? 'Kaldığın yerden bölüme devam et' : 'Resume reading chapter'}">
-        <span class="hr-icon">${isBookmark ? '🔖' : '📖'}</span>
         <span class="hr-text">
           ${badgeHtml}
           <strong>${esc(chapNum ? `${chapNum}. ` : '')}${esc(title)}</strong>
-          ${subDetails ? `<small>${esc(subDetails)}</small>` : ''}
+          ${subDetails ? `<small class="tabular-nums">${esc(subDetails)}</small>` : ''}
           ${snippet ? `<div class="hr-snippet">“${esc(snippet)}”</div>` : ''}
         </span>
         <span class="hr-arrow" aria-hidden="true">→</span>
@@ -1258,7 +1754,6 @@ function renderVitrinPoll() {
     <div style="max-width: 860px; margin: 0 auto;">
       <div class="fv-poll-header">
         <span class="fv-poll-title">
-          <span>⚖️</span>
           <span>${l === 'tr' ? 'Haftanın Meclis Oylaması' : 'Assembly Ballot of the Week'}</span>
         </span>
         <a class="fv-poll-link" href="forum-konu.html?id=${encodeURIComponent(pollThread.id)}">
@@ -1317,6 +1812,6 @@ document.addEventListener('langchange', () => {
 });
 document.addEventListener('bookmarkschange', checkResume);
 </script>
+<script src="assets/js/page-editor.js?v=1.0" defer></script>
 </body>
 </html>
-<script src="assets/js/page-editor.js?v=1.0" defer></script>

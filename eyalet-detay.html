@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title data-tr="Eyalet Rehberi &amp; Kültür Profili | The Stallhart Saga" data-en="Province Guide &amp; Cultural Profile | The Stallhart Saga">Eyalet Rehberi &amp; Kültür Profili | The Stallhart Saga</title>
+<meta name="description" content="Stallhart İmparatorluğu'nun 12 eyaleti ve eski 13. eyalet Burria: Coğrafya, şehirler, ekonomi, ordu garnizonları, soylu haneler, tarihçe ve kültür profilleri." data-tr="Stallhart İmparatorluğu'nun 12 eyaleti ve eski 13. eyalet Burria: Coğrafya, şehirler, ekonomi, ordu garnizonları, soylu haneler, tarihçe ve kültür profilleri." data-en="The 12 provinces of the Stallhart Empire and former 13th province Burria: geography, cities, economy, garrisons, noble houses, history, and culture profiles." data-i18n-attr="content">
+<meta name="keywords" content="Stallhart eyaletleri, Başsancak, Onneva, Solgar, Selya, Galetsha, Adamen, Mabed, Burria, Stallhart coğrafya">
+<meta name="theme-color" content="#0c121f">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Stallhart Saga">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Eyalet Rehberi &amp; Kültür Profili | The Stallhart Saga">
+<meta property="og:description" content="Stallhart İmparatorluğu'nun 12 eyaleti ve Burria hakkında ayrıntılı coğrafi, iktisadi, askerî ve kültürel madde.">
+<meta property="og:image" content="assets/images/logo-stallhart.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Eyalet Rehberi &amp; Kültür Profili | The Stallhart Saga">
+<meta name="twitter:description" content="Stallhart İmparatorluğu'nun 12 eyaleti ve Burria hakkında ayrıntılı coğrafi, iktisadi, askerî ve kültürel madde.">
+<meta name="twitter:image" content="assets/images/logo-stallhart.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Modern+Antiqua&amp;family=IM+Fell+English:ital@0;1&amp;family=Merriweather:ital,wght@0,400;0,700;1,400&amp;display=swap">
+<link rel="stylesheet" href="assets/css/styles.css?v=3.2">
+<link rel="stylesheet" href="assets/css/wiki-article.css?v=1.0">
+<link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
+<style>
+body{background:var(--bg)}
+.prov-houses-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.75rem;margin:.75rem 0 1.25rem}
+.prov-house-card{display:flex;flex-direction:column;gap:.28rem;padding:.8rem .95rem;background:var(--surface);border:1px solid var(--border);text-decoration:none;transition:border-color .16s ease,transform .16s ease}
+.prov-house-card:hover{border-color:var(--gold-line);transform:translateY(-2px)}
+.prov-house-top{display:flex;align-items:center;gap:.5rem}
+.prov-house-swatch{width:14px;height:14px;border:1px solid var(--border);flex-shrink:0}
+.prov-house-name{font-family:var(--font-display);font-size:.94rem;color:var(--parchl)}
+.prov-house-meta{font-size:.76rem;color:var(--gold-ink)}
+.prov-house-desc{font-size:.8rem;color:var(--parchd);line-height:1.48}
+.not-found{text-align:center;padding:5rem 2rem;font-family:var(--font-display);font-style:italic;color:var(--parchd)}
+.not-found h2{font-size:1.5rem;color:var(--parchl);margin-bottom:.75rem}
+.not-found a{color:var(--gold-ink)}
+</style>
+<script src="assets/js/router.js?v=3.2"></script>
+<script src="assets/js/icons.js?v=1.0" defer></script>
+</head>
+<body>
+
+<div id="wiki-root" class="wp-page">
+  <div id="content">
+    <div style="color:var(--parchd);font-style:italic;padding:2rem 0">Yükleniyor…</div>
+  </div>
+</div>
+
+<section class="wp-divan-wrap">
+  <div id="divan-mount"></div>
+</section>
+
+<script src="assets/js/config.js?v=3.2"></script>
+<script src="assets/js/patches.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.3"></script>
+<script src="assets/js/community.js?v=3.2"></script>
+<script src="assets/js/wiki-article.js?v=1.0"></script>
+<script>
+'use strict';
+const { Lang, loadData, initWiki, Bookmarks, esc } = Wiki;
+const WP = window.SWWikiArticle;
+
+let geoData = null;
+let housesData = null;
+
+const ALIAS_MAP = {
+  'highsanjak': 'bassancak',
+  'tac-diyari': 'bassancak',
+  'tac-diyari-bassancak': 'bassancak',
+  'yer-bassancak': 'bassancak',
+  'yer-bassancak-tac-diyari': 'bassancak',
+  'yer-onneva': 'onneva',
+  'yer-memanth': 'memanth',
+  'solgar-p': 'solgar',
+  'yer-solgar': 'solgar',
+  'zela-p': 'zela',
+  'yer-zela': 'zela',
+  'yer-z-ela': 'zela',
+  'shelia': 'selya',
+  'yer-selya': 'selya',
+  'yer-selya-shelia': 'selya',
+  'seltania': 'seltanya',
+  'seltanya-p': 'seltanya',
+  'yer-seltanya': 'seltanya',
+  'yer-seltanya-seltania': 'seltanya',
+  'yer-galetsha': 'galetsha',
+  'adamen-p': 'adamen',
+  'yer-adamen': 'adamen',
+  'sanctuary': 'mabed',
+  'mabed-p': 'mabed',
+  'yer-mabed': 'mabed',
+  'yer-mabed-the-sanctuary': 'mabed',
+  'khasinya': 'khasinia',
+  'khasinia-p': 'khasinia',
+  'yer-khasinya': 'khasinia',
+  'yer-khasinya-khasinia': 'khasinia',
+  'pilkkard': 'pilkard',
+  'pilkkard-p': 'pilkard',
+  'yer-pilkard': 'pilkard',
+  'yer-pilkard-pilkkard': 'pilkard',
+  'yer-burria': 'burria'
+};
+
+const HOUSE_PROV_LINK = {
+  'bassancak': 'tac-diyari',
+  'galetsha': 'galetsha',
+  'memanth': 'memanth',
+  'onneva': 'onneva',
+  'selya': 'selya',
+  'solgar': 'solgar-p',
+  'khasinia': 'khasinia-p',
+  'pilkard': 'pilkkard-p',
+  'zela': 'zela-p',
+  'adamen': 'adamen-p',
+  'mabed': 'mabed-p',
+  'seltanya': 'seltanya-p'
+};
+
+function resolveProvinceId(raw) {
+  const s = String(raw || '').toLowerCase().trim();
+  if (!s) return 'bassancak';
+  return ALIAS_MAP[s] || s;
+}
+
+function getTargetProvinceId() {
+  const rId = SWRoute.id('eyalet');
+  if (rId) return resolveProvinceId(rId);
+  const qs = new URLSearchParams(location.search).get('id');
+  if (qs) return resolveProvinceId(qs);
+  return 'bassancak';
+}
+
+function bannerSvgHtml(p) {
+  const c1 = p.color || 'var(--gold)';
+  const c2 = 'var(--deep)';
+  const short = (p.id || 'SW').slice(0, 3).toUpperCase();
+  return `<svg viewBox="0 0 180 96" width="180" height="96" aria-hidden="true" style="display:block;border:1px solid var(--border)">
+    <rect width="180" height="96" fill="${esc(c2)}"/>
+    <rect width="180" height="32" y="32" fill="${esc(c1)}" opacity="0.9"/>
+    <rect x="6" y="6" width="168" height="84" fill="none" stroke="var(--gold-line)" stroke-width="1.2" opacity="0.75"/>
+    <text x="90" y="54" text-anchor="middle" fill="#faf3e2" stroke="rgba(16,12,8,0.55)" stroke-width="2" paint-order="stroke" font-family="Georgia,serif" font-size="16" letter-spacing="3">${esc(short)}</text>
+  </svg>`;
+}
+
+async function init() {
+  try {
+    const [gData, hData] = await Promise.all([
+      loadData('geography.json'),
+      loadData('houses.json').catch(() => ({ provinces: [] }))
+    ]);
+    geoData = gData;
+    housesData = hData;
+    render();
+  } catch (err) {
+    console.error('Eyalet verisi yüklenemedi:', err);
+    Wiki.renderError('content', err);
+  }
+}
+
+function render() {
+  if (!geoData || !geoData.provinces) return;
+  const l = Lang.get();
+  const t = o => Lang.t(o);
+  const provinces = geoData.provinces || [];
+  const pid = getTargetProvinceId();
+  const prov = provinces.find(p => p.id === pid) || provinces[0];
+
+  if (!prov) {
+    document.getElementById('content').innerHTML = `
+      <div class="not-found">
+        <h2>${l === 'tr' ? 'Eyalet Bulunamadı' : 'Province Not Found'}</h2>
+        <p>${l === 'tr' ? 'Aradığınız eyalet kaydı mevcut değil.' : 'The requested province record was not found.'}</p>
+        <br><a href="lore.html">← ${l === 'tr' ? 'Evren Ansiklopedisi' : 'World Encyclopedia'}</a>
+      </div>`;
+    return;
+  }
+
+  const pName = t(prov.name);
+  const pEyebrow = t(prov.eyebrow);
+  const fullTitle = `${pName} — ${l === 'tr' ? 'Eyalet Rehberi' : 'Province Guide'} | The Stallhart Saga`;
+  document.title = fullTitle;
+  document.documentElement.lang = l;
+
+  try {
+    const desc = `${pName}: ${pEyebrow}. ${t(prov.economy) || ''} ${t(prov.history) || ''}`.trim().slice(0, 158);
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.content = desc;
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.content = fullTitle;
+    const twTitle = document.querySelector('meta[name="twitter:title"]');
+    if (twTitle) twTitle.content = fullTitle;
+  } catch (e) {}
+
+  /* Bağlı Soylu Haneler */
+  const houseProvId = HOUSE_PROV_LINK[prov.id];
+  const houseProv = (housesData && housesData.provinces || []).find(hp => hp.id === houseProvId);
+  const linkedHouses = (houseProv && houseProv.houses) || [];
+
+  /* Dipnotlar */
+  const refs = WP.createRefManager();
+  const rGeo = refs.add(
+    l === 'tr' ? 'İmparatorluk Coğrafya Sicili — 12 Eyalet ve Sınır Kayıtları' : 'Imperial Geography Registry — 12 Provinces & Frontier Records',
+    'lore.html#/evren/cog'
+  );
+  const rArmy = refs.add(
+    l === 'tr' ? 'Harbiye Divanı Garnizon Cetveli (Kâğıt Mevcudu vs. Fiilî Askerî Güç)' : 'War Office Garrison Ledger (Nominal vs. Active Strength)',
+    'kurumlar.html#ekonomi'
+  );
+  const rHouseRef = linkedHouses.length
+    ? refs.add(
+        l === 'tr' ? `Eyalet Hanedan Kütüğü: ${linkedHouses.map(h => h.name).join(', ')}` : `Provincial House Registry: ${linkedHouses.map(h => h.name).join(', ')}`,
+        'haneler.html'
+      )
+    : '';
+
+  const bmId = `prov_${prov.id}`;
+  const headerHTML = WP.renderHeader({
+    title: pName,
+    tagline: l === 'tr' ? 'Stallhart Ansiklopedisi, özgür evren arşivi' : 'Stallhart Encyclopedia, the open world archive',
+    verifiedText: pEyebrow || (l === 'tr' ? 'İmparatorluk Eyaleti' : 'Imperial Province'),
+    bookmarkId: bmId,
+    bookmarked: Bookmarks.has(bmId),
+    breadcrumbs: [
+      { label: l === 'tr' ? 'Ana Sayfa' : 'Home', href: 'index.html' },
+      { label: l === 'tr' ? 'Evren Coğrafyası' : 'World Geography', href: 'lore.html#/evren/cog' },
+      { label: pName }
+    ]
+  });
+
+  /* Infobox */
+  const ibRows = [
+    t(prov.capital) ? { k: l === 'tr' ? 'Başkent' : 'Capital', v: esc(t(prov.capital)) } : null,
+    prov.area ? { k: l === 'tr' ? 'Yüzölçümü' : 'Area', v: `<span class="wp-num">${esc(prov.area)}</span>` } : null,
+    prov.population ? { k: l === 'tr' ? 'Nüfus' : 'Population', v: `<span class="wp-num">${esc(prov.population)}</span>` } : null,
+    prov.troopsPaper ? { k: l === 'tr' ? 'Kâğıt Ordu' : 'Nominal Army', v: `<span class="wp-num">${esc(prov.troopsPaper)}</span>` } : null,
+    prov.troopsReal ? { k: l === 'tr' ? 'Fiilî Garnizon' : 'Active Strength', v: `<span class="wp-num">${esc(prov.troopsReal)}</span>` } : null,
+    t(prov.governor) ? { k: l === 'tr' ? 'Yönetim / Vali' : 'Administration', v: esc(t(prov.governor)) } : null,
+    t(prov.taxExemption) ? { k: l === 'tr' ? 'Vergi & Muafiyet' : 'Tax & Exemption', v: esc(t(prov.taxExemption)) } : null,
+    t(prov.flag) ? { k: l === 'tr' ? 'Sancak' : 'Standard', v: esc(t(prov.flag)) } : null
+  ].filter(Boolean);
+
+  const ibSections = [
+    { title: l === 'tr' ? 'İdari & İktisadi Künye' : 'Administrative Profile', rows: ibRows }
+  ];
+
+  const cityItems = String(t(prov.cities) || '').split(',').map(s => s.trim()).filter(Boolean).slice(0, 6).map(cn => ({
+    label: cn.replace(/\s*\([^)]*\)/g, '').trim(),
+    color: prov.color || 'var(--gold)'
+  }));
+  const houseSplitItems = linkedHouses.length
+    ? linkedHouses.slice(0, 6).map(h => ({
+        label: l === 'tr' ? `${h.name} Hanesi` : `House ${h.name}`,
+        href: SWRoute.href('hane', h.id),
+        color: (h.colors && (h.colors[1] || h.colors[0])) || '#b87333'
+      }))
+    : String(t(prov.houses) || '').split(',').map(s => s.trim()).filter(Boolean).slice(0, 6).map(hn => ({
+        label: hn,
+        color: '#b87333'
+      }));
+
+  if (houseSplitItems.length || cityItems.length) {
+    ibSections.push({
+      type: 'split',
+      title: l === 'tr' ? 'Haneler ve Şehirler' : 'Noble Houses & Cities',
+      left: houseSplitItems.length ? houseSplitItems : [{ label: '—' }],
+      right: cityItems.length ? cityItems : [{ label: '—' }]
+    });
+  }
+
+  const mapHref = prov.mapId ? SWRoute.href('harita', 'imparatorluk', prov.mapId) : 'harita.html';
+  const infoboxHTML = WP.renderInfobox({
+    title: pName,
+    subhead: pEyebrow,
+    media: {
+      src: '',
+      alt: pName,
+      placeholderHtml: bannerSvgHtml(prov),
+      caption: t(prov.flag) || (l === 'tr' ? 'Eyalet sancağı ve temsili arma' : 'Provincial standard and emblem')
+    },
+    sections: ibSections,
+    actions: [
+      prov.id !== 'burria' ? { label: l === 'tr' ? 'Siyasi Haritada Odaklan' : 'View on Political Map', href: mapHref } : { label: l === 'tr' ? 'Dünya Haritasını Aç' : 'Open World Map', href: 'harita.html' },
+      { label: l === 'tr' ? 'Devlet, Kurumlar & Vergi Cetveli' : 'State Institutions & Tax Table', href: 'kurumlar.html#ekonomi' },
+      { label: l === 'tr' ? '← Evren Coğrafyası' : '← World Geography', href: 'lore.html#/evren/cog' }
+    ]
+  });
+
+  /* Üst Eyalet Geçiş Şeridi */
+  const jumpBarHTML = `
+    <div class="wp-jump-bar" aria-label="${l === 'tr' ? 'Eyaletler' : 'Provinces'}">
+      ${provinces.map(p => {
+        const label = t(p.name).replace(/\s*\([^)]*\)/g, '');
+        return p.id === prov.id
+          ? `<span class="is-cur">${esc(label)}</span>`
+          : `<a href="${SWRoute.href('eyalet', p.id)}">${esc(label)}</a>`;
+      }).join(' · ')}
+    </div>`;
+
+  /* İçindekiler */
+  const tocItems = [
+    { id: 'cografya', num: '1', label: l === 'tr' ? 'Coğrafya, Sınırlar & Doğal İşaretler' : 'Geography, Borders & Landmarks' },
+    { id: 'yerlesimler', num: '2', label: l === 'tr' ? 'Yerleşimler & Şehir Ağı' : 'Settlements & Cities' },
+    { id: 'ekonomi-ordu', num: '3', label: l === 'tr' ? 'Ekonomi, Vergi & Askerî Denge' : 'Economy, Taxation & Military' },
+    { id: 'haneler', num: '4', label: l === 'tr' ? 'Yönetim ve Soylu Haneler' : 'Governance & Noble Houses' },
+    { id: 'tarihce', num: '5', label: l === 'tr' ? 'Tarihçe & Merkez–Eyalet İlişkileri' : 'History & Center–Province Ties' },
+    prov.culture ? { id: 'kultur', num: '6', label: l === 'tr' ? 'Kültür & Toplum Profili' : 'Culture & Social Profile' } : null,
+    { id: 'kaynakca-baslik', num: String(prov.culture ? 7 : 6), label: l === 'tr' ? 'Kaynakça & Notlar' : 'References & Notes' }
+  ].filter(Boolean);
+
+  const cult = prov.culture || {};
+  const leadParagraph = l === 'tr'
+    ? `<strong>${esc(pName)}</strong>, ${prov.id === 'burria' ? 'eskiden Stallhart İmparatorluğu\'nun 13. eyaleti iken KS ~1447 bağımsızlığını kazanmış egemen bir kuzeydoğu krallığıdır' : `Stallhart İmparatorluğu'nun on iki eyaletinden biridir (${esc(pEyebrow)})`}.${t(prov.capital) ? ` İdari merkezi <strong>${esc(t(prov.capital))}</strong> kentidir.` : ''}${prov.area ? ` ${esc(prov.area)} yüzölçümü` : ''}${prov.population ? ` ve yaklaşık ${esc(prov.population)} nüfusu` : ''} ile imparatorluk coğrafyasında stratejik bir yere sahiptir.${rGeo}${rArmy}`
+    : `<strong>${esc(pName)}</strong> is ${prov.id === 'burria' ? 'a sovereign northeastern kingdom that formerly served as the 13th province of the Stallhart Empire before winning independence around KS ~1447' : `one of the twelve provinces of the Stallhart Empire (${esc(pEyebrow)})`}.${t(prov.capital) ? ` Its administrative center is <strong>${esc(t(prov.capital))}</strong>.` : ''}${prov.area ? ` Covering ${esc(prov.area)}` : ''}${prov.population ? ` with an estimated population of ${esc(prov.population)}` : ''}, it occupies a pivotal position in imperial geography.${rGeo}${rArmy}`;
+
+  const navboxHTML = WP.renderNavbox({
+    title: l === 'tr' ? 'Stallhart İmparatorluğu Eyaletleri (12 Eyalet & Eski 13. Eyalet Burria)' : 'Provinces of the Stallhart Empire (12 Provinces & Former 13th Burria)',
+    listHref: 'lore.html#/evren/cog',
+    wide: true,
+    items: provinces.map(p => ({
+      label: t(p.name).replace(/\s*\([^)]*\)/g, ''),
+      href: SWRoute.href('eyalet', p.id),
+      current: p.id === prov.id
+    }))
+  });
+
+  const mainHTML = `
+    <article class="wp-article">
+      ${jumpBarHTML}
+      <p class="art-p">${leadParagraph}</p>
+
+      ${WP.renderToc(tocItems)}
+
+      ${WP.renderHeading('cografya', l === 'tr' ? 'Coğrafya, Sınırlar & Doğal İşaretler' : 'Geography, Borders & Landmarks', 2)}
+      ${t(prov.neighbors) ? `<p class="art-p"><strong>${l === 'tr' ? 'Sınırlar ve Komşular:' : 'Borders & Neighbors:'}</strong> ${esc(t(prov.neighbors))}</p>` : ''}
+      <div class="wp-table-wrap">
+        <table class="wp-compare-table">
+          <tbody>
+            ${t(prov.rivers) ? `<tr><th scope="row">${l === 'tr' ? 'Nehirler ve Su Yolları' : 'Rivers & Waterways'}</th><td>${esc(t(prov.rivers))}</td></tr>` : ''}
+            ${t(prov.lake) ? `<tr><th scope="row">${l === 'tr' ? 'Göller ve Havzalar' : 'Lakes & Basins'}</th><td>${esc(t(prov.lake))}</td></tr>` : ''}
+            ${t(prov.mountains) ? `<tr><th scope="row">${l === 'tr' ? 'Dağlar ve Geçitler' : 'Mountains & Passes'}</th><td>${esc(t(prov.mountains))}</td></tr>` : ''}
+            ${t(prov.forests) ? `<tr><th scope="row">${l === 'tr' ? 'Ormanlar' : 'Forests'}</th><td>${esc(t(prov.forests))}</td></tr>` : ''}
+          </tbody>
+        </table>
+      </div>
+
+      ${WP.renderHeading('yerlesimler', l === 'tr' ? 'Yerleşimler & Şehir Ağı' : 'Settlements & Cities', 2)}
+      ${t(prov.cities) ? `<p class="art-p">${esc(t(prov.cities))}</p>` : `<p class="art-p">${l === 'tr' ? 'Kayıtlı şehir listesi bulunmuyor.' : 'No recorded city directory.'}</p>`}
+
+      ${WP.renderHeading('ekonomi-ordu', l === 'tr' ? 'Ekonomi, Vergi & Askerî Denge' : 'Economy, Taxation & Military', 2)}
+      ${t(prov.economy) ? `<p class="art-p">${esc(t(prov.economy))}${rArmy}</p>` : ''}
+      <div class="wp-table-wrap">
+        <table class="wp-compare-table">
+          <thead>
+            <tr>
+              <th>${l === 'tr' ? 'Ölçüt' : 'Metric'}</th>
+              <th>${l === 'tr' ? 'Kayıtlı Değer' : 'Recorded Value'}</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th>${l === 'tr' ? 'Yüzölçümü' : 'Area'}</th><td class="wp-num">${esc(prov.area || '—')}</td></tr>
+            <tr><th>${l === 'tr' ? 'Tahmini Nüfus' : 'Population'}</th><td class="wp-num">${esc(prov.population || '—')}</td></tr>
+            <tr><th>${l === 'tr' ? 'Kâğıt Üzerindeki Ordu' : 'Nominal Paper Force'}</th><td class="wp-num">${esc(prov.troopsPaper || '—')}</td></tr>
+            <tr><th>${l === 'tr' ? 'Fiilî Hazır Garnizon' : 'Actual Active Garrison'}</th><td class="wp-num">${esc(prov.troopsReal || '—')}</td></tr>
+            ${t(prov.taxExemption) ? `<tr><th>${l === 'tr' ? 'Vergi ve Muafiyet Rejimi' : 'Tax & Exemption Regime'}</th><td>${esc(t(prov.taxExemption))}</td></tr>` : ''}
+          </tbody>
+        </table>
+      </div>
+
+      ${WP.renderHeading('haneler', l === 'tr' ? 'Yönetim ve Soylu Haneler' : 'Governance & Noble Houses', 2)}
+      ${t(prov.governor) ? `<p class="art-p"><strong>${l === 'tr' ? 'Valilik ve İdari Makam:' : 'Governorship & Administration:'}</strong> ${esc(t(prov.governor))}${rHouseRef}</p>` : ''}
+      ${t(prov.houses) ? `<p class="art-p"><strong>${l === 'tr' ? 'Kayıtlı Haneler:' : 'Recorded Houses:'}</strong> ${esc(t(prov.houses))}</p>` : ''}
+      ${linkedHouses.length ? `
+        <div class="prov-houses-grid">
+          ${linkedHouses.map(h => {
+            const c = (h.colors && (h.colors[1] || h.colors[0])) || '#b87333';
+            return `<a class="prov-house-card" href="${SWRoute.href('hane', h.id)}">
+              <div class="prov-house-top">
+                <span class="prov-house-swatch" style="background:${esc(c)}"></span>
+                <span class="prov-house-name">${esc(h.name)}</span>
+              </div>
+              <div class="prov-house-meta">${esc(t(h.meaning) || '')}</div>
+              <div class="prov-house-desc">${esc((t(h.desc) || '').slice(0, 115))}${(t(h.desc) || '').length > 115 ? '…' : ''}</div>
+            </a>`;
+          }).join('')}
+        </div>` : ''}
+
+      ${WP.renderHeading('tarihce', l === 'tr' ? 'Tarihçe & Merkez–Eyalet İlişkileri' : 'History & Center–Province Ties', 2)}
+      ${t(prov.history) ? `<p class="art-p">${esc(t(prov.history))}</p>` : ''}
+
+      ${prov.culture ? `
+        ${WP.renderHeading('kultur', l === 'tr' ? 'Kültür & Toplum Profili' : 'Culture & Social Profile', 2)}
+        <div class="wp-culture-grid">
+          <div class="wp-culture-cell">
+            <div class="wp-culture-label">${l === 'tr' ? 'Dil & Lehçe' : 'Language & Dialect'}</div>
+            <div class="wp-culture-val">${esc(t(cult.language) || '—')}</div>
+          </div>
+          <div class="wp-culture-cell">
+            <div class="wp-culture-label">${l === 'tr' ? 'Selamlama Âdeti' : 'Greeting Custom'}</div>
+            <div class="wp-culture-val">${esc(t(cult.greeting) || '—')}</div>
+          </div>
+          <div class="wp-culture-cell">
+            <div class="wp-culture-label">${l === 'tr' ? 'Evlilik Hukuku' : 'Marriage Law'}</div>
+            <div class="wp-culture-val">${esc(t(cult.marriageLaw) || '—')}</div>
+          </div>
+          <div class="wp-culture-cell">
+            <div class="wp-culture-label">${l === 'tr' ? 'Mutfak & İçecek' : 'Food & Drink'}</div>
+            <div class="wp-culture-val">${esc(t(cult.foodDrink) || '—')}</div>
+          </div>
+          <div class="wp-culture-cell">
+            <div class="wp-culture-label">${l === 'tr' ? 'İnanç & Mabed Odağı' : 'Faith Focus'}</div>
+            <div class="wp-culture-val">${esc(t(cult.faithFocus) || '—')}</div>
+          </div>
+        </div>
+      ` : ''}
+
+      ${refs.renderSection()}
+      ${navboxHTML}
+
+      <div class="wp-cat-box">
+        <strong>${l === 'tr' ? 'Kategoriler:' : 'Categories:'}</strong>
+        <a href="lore.html#/evren/cog">${l === 'tr' ? 'İmparatorluk Coğrafyası' : 'Imperial Geography'}</a>
+        · <a href="haneler.html">${l === 'tr' ? 'Eyalet Haneleri' : 'Provincial Houses'}</a>
+        · <a href="kurumlar.html">${l === 'tr' ? 'Devlet & Maliye' : 'State & Treasury'}</a>
+        · <span>${esc(pEyebrow)}</span>
+      </div>
+    </article>`;
+
+  document.getElementById('content').innerHTML = `
+    ${headerHTML}
+    <div class="wp-body-grid">
+      <div class="wp-main-col">${mainHTML}</div>
+      <div class="wp-side-col">${infoboxHTML}</div>
+    </div>`;
+
+  WP.setContext({
+    type: 'other',
+    suggestType: 'other',
+    id: prov.id,
+    title: pName,
+    bookmarkId: bmId,
+    sourceFile: 'geography.json',
+    historyEntries: [
+      { label: l === 'tr' ? 'Kayıt Kimliği' : 'Entry ID', detail: `geography.json › provinces › ${prov.id}` },
+      { label: l === 'tr' ? 'Başkent & Alan' : 'Capital & Area', detail: `${t(prov.capital)} · ${prov.area}` },
+      { label: l === 'tr' ? 'Nüfus & Askerî Denge' : 'Pop & Strength', detail: `${prov.population} · ${prov.troopsPaper} / ${prov.troopsReal}` }
+    ]
+  });
+
+  Wiki.Tooltip.scan(document.getElementById('content'));
+  if (Wiki.Community) Wiki.Community.mountComments('divan-mount', { type: 'lore', id: 'prov-' + prov.id, title: pName });
+}
+
+SWRoute.canonicalize();
+SWRoute.watch();
+initWiki({ onLangChange: render });
+init();
+</script>
+<script src="assets/js/page-editor.js?v=1.0" defer></script>
+</body>
+</html>

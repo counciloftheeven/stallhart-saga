@@ -237,7 +237,7 @@
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.3"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script src="assets/js/kurultay-seed.js?v=3.2"></script>
 <script src="assets/js/kurultay.js?v=3.2"></script>
@@ -443,7 +443,7 @@ function openNewThreadModal(presetCat) {
     .map(c => `<option value="${esc(c.id)}"${c.id === (presetCat || activeCat) ? ' selected' : ''}>${esc(K.catLabel(c, l))}</option>`).join('');
 
   const modalHtml = `
-    <h2 class="sw-h" style="font-family:var(--font-display);color:var(--parchl);border-bottom:1px solid rgba(196,150,42,.3);padding-bottom:.5rem">⚔ ${l === 'tr' ? 'Mecliste Yeni Bir Müzakere Başlat' : 'Open a New Discussion'}</h2>
+    <h2 class="sw-h" style="font-family:var(--font-display);color:var(--parchl);border-bottom:1px solid var(--border);padding-bottom:.5rem">⚔ ${l === 'tr' ? 'Mecliste Yeni Bir Müzakere Başlat' : 'Open a New Discussion'}</h2>
     <p class="sw-sub" style="color:var(--parchd);font-style:italic;margin-top:.4rem">${l === 'tr' ? 'Kurultay Yönergesi\'ne uygun, saygılı ve editoryal bir üslup kullanınız. Spoiler ve alıntı araçlarını kullanabilirsiniz.' : 'Maintain a respectful tone in alignment with the Kurultay Codex. Use the toolbar for quotes and spoilers.'}</p>
     <form class="sw-form" id="fr-nt-form" style="margin-top:1.25rem">
       <label class="sw-l"><span>${l === 'tr' ? 'Meclis Odası / Kategori' : 'Chamber / Category'}</span>
@@ -464,7 +464,7 @@ function openNewThreadModal(presetCat) {
       </div>
 
       <!-- Anket Ekleme Alanı -->
-      <div class="fr-nt-poll-box" style="margin-top:.9rem;padding:.85rem;background:rgba(12,16,26,.8);border:1px dashed rgba(196,150,42,.3);">
+      <div class="fr-nt-poll-box" style="margin-top:.9rem;padding:.85rem;background:var(--panel-soft);border:1px dashed var(--gold-line);">
         <div style="display:flex;align-items:center;gap:.6rem">
           <input type="checkbox" id="fr-poll-chk" name="has_poll" style="accent-color:var(--gold)">
           <label for="fr-poll-chk" style="font-size:.85rem;color:var(--gold);font-family:var(--font-display);font-weight:600">📊 ${l === 'tr' ? 'Bu konuya bir Kurultay Oylaması (Anket) ekle' : 'Attach a Kurultay Ballot (Poll)'}</label>
@@ -484,7 +484,7 @@ function openNewThreadModal(presetCat) {
       <p class="sw-err" id="fr-nt-err" hidden style="color:var(--bloodb);margin-top:.6rem"></p>
       <div class="sw-actions" style="margin-top:1.4rem;display:flex;justify-content:flex-end;gap:.8rem">
         <button type="button" class="sw-btn" data-close>${l === 'tr' ? 'Vazgeç' : 'Cancel'}</button>
-        <button type="submit" class="sw-btn primary" style="background:linear-gradient(135deg,rgba(139,30,30,.9),rgba(196,150,42,.85));border-color:var(--gold);color:#fff">${l === 'tr' ? 'Müzakereyi Başlat' : 'Post Discussion'}</button>
+        <button type="submit" class="sw-btn primary" style="background:linear-gradient(135deg,var(--bloodb),var(--gold));border-color:var(--gold);color:var(--on-accent)">${l === 'tr' ? 'Müzakereyi Başlat' : 'Post Discussion'}</button>
       </div>
     </form>`;
 

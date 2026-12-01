@@ -1918,6 +1918,179 @@ html[data-theme="light"] .hy-quick-dock {
   .hy-quick-dock { width: calc(100% - 1.5rem); justify-content: space-around; padding: .3rem .5rem; }
   .hy-dock-btn { font-size: .74rem; padding: .3rem .5rem; }
 }
+
+/* ── IŞIK TEMASI (WARM PARCHMENT + COPPER + CRIMSON) ──────────── */
+html[data-theme="light"] #hy-sec {
+  background-image:
+    radial-gradient(ellipse at 50% 0%, var(--tint-copper), transparent 55%),
+    radial-gradient(circle at 12% 28%, var(--tint-blood), transparent 45%),
+    radial-gradient(circle at 88% 28%, rgba(91, 59, 122, 0.06), transparent 45%);
+}
+html[data-theme="light"] .card-military .hy-stat-crest .hy-svg-icon,
+html[data-theme="light"] .hy-col.col-military .hy-col-icon .hy-svg-icon { stroke: var(--bloodb); }
+html[data-theme="light"] .card-religious .hy-stat-crest .hy-svg-icon,
+html[data-theme="light"] .hy-col.col-religious .hy-col-icon .hy-svg-icon { stroke: #5b3b7a; }
+html[data-theme="light"] .hy-col-icon,
+html[data-theme="light"] .hy-search-kbd,
+html[data-theme="light"] .hy-segmented,
+html[data-theme="light"] .hy-chip-cnt,
+html[data-theme="light"] .hy-dock-cnt,
+html[data-theme="light"] .hy-col-action-btn,
+html[data-theme="light"] .hy-pedestal-pill,
+html[data-theme="light"] .hy-lineage-item,
+html[data-theme="light"] .hy-tier-banner.tb-3 .hy-tier-badge {
+  background: var(--deep);
+}
+html[data-theme="light"] .hy-summary-strip,
+html[data-theme="light"] .hy-controls-deck,
+html[data-theme="light"] .hy-col,
+html[data-theme="light"] .hy-office-card {
+  box-shadow: var(--shadow-soft);
+}
+html[data-theme="light"] .hy-stat-card:hover {
+  background: var(--card-grad-a);
+  box-shadow: var(--shadow-soft);
+}
+html[data-theme="light"] .hy-stat-card.active {
+  background: linear-gradient(180deg, var(--card-grad-a) 0%, var(--card-grad-b) 100%);
+  box-shadow: 0 0 14px var(--tint-copper-md);
+}
+html[data-theme="light"] .hy-stat-card.active .hy-stat-badge {
+  background: var(--tint-copper);
+}
+html[data-theme="light"] .hy-search-wrap,
+html[data-theme="light"] .hy-btn-pill,
+html[data-theme="light"] .hy-branch-chip,
+html[data-theme="light"] .hy-m-tab-btn,
+html[data-theme="light"] .hy-tier-banner.tb-2 .hy-tier-badge,
+html[data-theme="light"] .hy-tier-lineage-node {
+  background: var(--card);
+  color: var(--parchd);
+}
+html[data-theme="light"] .hy-tier-banner.tb-2 .hy-tier-badge {
+  color: var(--parchl);
+  border-color: var(--borderl);
+}
+html[data-theme="light"] .hy-btn-pill:hover,
+html[data-theme="light"] .hy-col-action-btn:hover,
+html[data-theme="light"] .hy-nav-btn:hover:not(:disabled),
+html[data-theme="light"] .hy-dock-btn:hover {
+  background: var(--tint-copper);
+  color: var(--parchl);
+}
+html[data-theme="light"] .hy-btn-pill.active,
+html[data-theme="light"] .hy-seg-btn.active,
+html[data-theme="light"] .hy-m-tab-btn.active,
+html[data-theme="light"] .hy-branch-chip.b-pol.active,
+html[data-theme="light"] .hy-pedestal-pill.p-pol.active {
+  background: var(--tint-copper-md);
+  border-color: var(--gold);
+  color: var(--goldb);
+  box-shadow: 0 0 10px var(--tint-copper);
+}
+html[data-theme="light"] .hy-branch-chip.b-mil.active,
+html[data-theme="light"] .hy-pedestal-pill.p-mil.active {
+  border-color: var(--bloodb);
+  color: var(--bloodb);
+  background: var(--tint-blood);
+  box-shadow: 0 0 10px var(--tint-blood);
+}
+html[data-theme="light"] .hy-branch-chip.b-rel.active,
+html[data-theme="light"] .hy-pedestal-pill.p-rel.active {
+  border-color: #5b3b7a;
+  color: #4c2d6a;
+  background: rgba(91, 59, 122, 0.12);
+  box-shadow: 0 0 10px rgba(91, 59, 122, 0.14);
+}
+html[data-theme="light"] .hy-filter-row,
+html[data-theme="light"] .hy-status-bar,
+html[data-theme="light"] .hy-card-arrow {
+  border-color: var(--border);
+}
+html[data-theme="light"] .hy-solo-banner {
+  background: linear-gradient(135deg, var(--card-grad-a) 0%, var(--card-grad-b) 100%);
+  box-shadow: var(--shadow-soft);
+}
+html[data-theme="light"] .hy-solo-restore-btn,
+html[data-theme="light"] .hy-char-archive-btn,
+html[data-theme="light"] .hy-copy-permalink-btn,
+html[data-theme="light"] .hy-motto-banner {
+  background: var(--tint-copper);
+}
+html[data-theme="light"] .hy-solo-restore-btn:hover,
+html[data-theme="light"] .hy-char-archive-btn:hover,
+html[data-theme="light"] .hy-copy-permalink-btn:hover {
+  background: var(--gold);
+  color: var(--on-gold);
+}
+html[data-theme="light"] .hy-throne-card {
+  background: radial-gradient(ellipse at 50% 0%, var(--card-grad-a), var(--card-grad-b));
+  box-shadow: var(--shadow-elevated), 0 0 22px var(--tint-copper);
+}
+html[data-theme="light"] .hy-throne-card:hover {
+  box-shadow: var(--shadow-elevated), 0 0 30px var(--tint-copper-md);
+}
+html[data-theme="light"] .hy-throne-holder,
+html[data-theme="light"] .hy-holder-val,
+html[data-theme="light"] .hy-dossier-name,
+html[data-theme="light"] .hy-office-card.tier-1 .hy-office-name,
+html[data-theme="light"] .hy-office-card.tier-2 .hy-office-name {
+  color: var(--parchl);
+}
+html[data-theme="light"] .hy-throne-avatar-frame,
+html[data-theme="light"] .hy-tier1-portrait,
+html[data-theme="light"] .hy-tier2-portrait,
+html[data-theme="light"] .hy-dossier-avatar {
+  background: radial-gradient(circle, var(--tint-copper-md), var(--deep));
+  box-shadow: var(--shadow-soft);
+}
+html[data-theme="light"] .hy-flow-svg {
+  filter: drop-shadow(0 2px 6px var(--tint-copper-md));
+}
+html[data-theme="light"] .hy-flow-apex-node { fill: #8a5a1e; }
+html[data-theme="light"] #flow-pol stop[offset="0%"],
+html[data-theme="light"] #flow-mil stop[offset="0%"],
+html[data-theme="light"] #flow-rel stop[offset="0%"] { stop-color: #8a5a1e; }
+html[data-theme="light"] .hy-col.col-military .hy-office-card:hover::before { background: var(--bloodb); }
+html[data-theme="light"] .hy-col.col-religious .hy-office-card:hover::before { background: #5b3b7a; }
+html[data-theme="light"] .hy-office-card:hover {
+  background: var(--surface);
+  box-shadow: var(--shadow-elevated), 0 0 14px var(--tint-copper);
+}
+html[data-theme="light"] .hy-office-card.tier-1 {
+  background: radial-gradient(ellipse at 50% 0%, var(--card-grad-a), var(--card));
+  border-color: var(--gold-line);
+  box-shadow: var(--shadow-soft), 0 0 14px var(--tint-copper);
+}
+html[data-theme="light"] .hy-office-card.tier-1:hover {
+  border-color: var(--gold);
+  box-shadow: var(--shadow-elevated), 0 0 22px var(--tint-copper-md);
+}
+html[data-theme="light"] .hy-office-card.tier-2 {
+  border-color: var(--borderl);
+}
+html[data-theme="light"] .hy-dock-btn.active {
+  background: var(--tint-copper-hi);
+  color: var(--goldb);
+}
+html[data-theme="light"] .hy-modal-scrim {
+  background: var(--overlay-bg);
+}
+html[data-theme="light"] .hy-modal-folio {
+  box-shadow: var(--shadow-elevated);
+}
+html[data-theme="light"] .hy-modal-header {
+  background: linear-gradient(180deg, var(--card-grad-a) 0%, var(--deep) 100%);
+  border-bottom-color: var(--border);
+}
+html[data-theme="light"] .hy-modal-close-btn:hover {
+  color: var(--parchl);
+  background: var(--tint-copper);
+}
+html[data-theme="light"] .hy-modal-footer {
+  background: var(--deep);
+  border-top-color: var(--border);
+}
 </style>
 <script src="assets/js/router.js?v=3.2"></script>
 <link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
@@ -1943,6 +2116,7 @@ html[data-theme="light"] .hy-quick-dock {
       <a href="lore.html" id="l-crumb-lore">Evren</a>
       <span>›</span>
       <strong style="color:var(--parchl)" id="l-crumb-cur">Yönetici Kademesi</strong>
+      <span style="margin-left:auto"><a href="kurumlar.html" data-tr="🏛 Devlet, Kurumlar, Hukuk &amp; Takvim Rehberi →" data-en="🏛 State, Institutions, Law &amp; Calendar Guide →">🏛 Devlet, Kurumlar, Hukuk &amp; Takvim Rehberi →</a></span>
     </nav>
 
     <!-- HERALDİK METRİK ÖZET ŞERİDİ -->
@@ -1954,7 +2128,7 @@ html[data-theme="light"] .hy-quick-dock {
           </span>
           <span class="hy-stat-badge" data-tr="Apex Taht" data-en="Apex Throne">Apex Taht</span>
         </div>
-        <div class="hy-stat-num">I. Creas</div>
+        <div class="hy-stat-num" data-tr="İmparator" data-en="Emperor">İmparator</div>
         <div class="hy-stat-title" data-tr="Mutlak Kağan &amp; Taht" data-en="Supreme Khagan &amp; Throne">Mutlak Kağan &amp; Taht</div>
         <div class="hy-stat-sub" data-tr="Kutsal Kan Doktrini · Zeandor" data-en="Holy Blood Doctrine · Zeandor">Kutsal Kan Doktrini · Zeandor</div>
       </div>
@@ -1964,11 +2138,11 @@ html[data-theme="light"] .hy-quick-dock {
           <span class="hy-stat-crest">
             <svg class="hy-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 18h16M12 2L3 7v2h18V7L12 2zM6 9v9M10 9v9M14 9v9M18 9v9"/></svg>
           </span>
-          <span class="hy-stat-badge" id="strip-cnt-political">8 Makam</span>
+          <span class="hy-stat-badge" id="strip-cnt-political">10 Makam</span>
         </div>
         <div class="hy-stat-num">Veron</div>
         <div class="hy-stat-title" data-tr="Siyasi &amp; Mülki İdare" data-en="Civil &amp; Administrative">Siyasi &amp; Mülki İdare</div>
-        <div class="hy-stat-sub" data-tr="Başvezir Edun Solgar &amp; Katipler" data-en="Grand Vizier Edun Solgar">Başvezir Edun Solgar &amp; Katipler</div>
+        <div class="hy-stat-sub" data-tr="Başvezir Edun Solgar &amp; 11 Koltuk" data-en="Grand Vizier Edun Solgar &amp; 11 Seats">Başvezir Edun Solgar &amp; 11 Koltuk</div>
       </div>
 
       <div class="hy-stat-card card-military" data-focus="military" title="Askeri Teşkilat (Gharion Harbiye) Koluna Odaklan" data-title-en="Focus on the Military Organization (Gharion War Office) Branch">
@@ -1980,7 +2154,7 @@ html[data-theme="light"] .hy-quick-dock {
         </div>
         <div class="hy-stat-num">Gharion</div>
         <div class="hy-stat-title" data-tr="Askeri Teşkilat &amp; Ordu" data-en="Military &amp; Legions">Askeri Teşkilat &amp; Ordu</div>
-        <div class="hy-stat-sub" data-tr="140.000 Muhafız &amp; Süvari" data-en="140,000 Guards &amp; Cavalry">140.000 Muhafız &amp; Süvari</div>
+        <div class="hy-stat-sub" data-tr="140.000 Kâğıt / ~101.500 Fiilî" data-en="140,000 Paper / ~101,500 Active">140.000 Kâğıt / ~101.500 Fiilî</div>
       </div>
 
       <div class="hy-stat-card card-religious" data-focus="religious" title="Dini Nizam (Mabed Ruhbanlığı) Koluna Odaklan" data-title-en="Focus on the Religious Order (Mabed Priesthood) Branch">
@@ -2244,7 +2418,7 @@ html[data-theme="light"] .hy-quick-dock {
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.3"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script>
 'use strict';
@@ -3391,7 +3565,10 @@ html[data-theme="light"] .hy-quick-dock {
         currentY = touch.clientY;
         folio.style.transform = `translateY(${deltaY}px)`;
         const progress = Math.min(deltaY / 260, 0.75);
-        scrim.style.backgroundColor = `rgba(5, 8, 15, ${0.88 * (1 - progress)})`;
+        const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+        scrim.style.backgroundColor = isLight
+          ? `rgba(28, 21, 14, ${0.46 * (1 - progress)})`
+          : `rgba(5, 8, 15, ${0.88 * (1 - progress)})`;
         if (e.cancelable) e.preventDefault();
       } else {
         folio.style.transform = 'translateY(0)';
@@ -3494,6 +3671,6 @@ html[data-theme="light"] .hy-quick-dock {
   loadHierarchy();
 })();
 </script>
+<script src="assets/js/page-editor.js?v=1.0" defer></script>
 </body>
 </html>
-<script src="assets/js/page-editor.js?v=1.0" defer></script>

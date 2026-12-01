@@ -1639,7 +1639,7 @@ function threadRowHTML(t, l, opts) {
         (unread ? '<i class="ft-dot" title="' + (l === 'tr' ? 'Okunmadı' : 'Unread') + '"></i>' : '') +
         (t.is_pinned ? '<span class="ft-pin-pill"><svg viewBox="0 0 24 24"><path d="M12 2l1.5 5.5L19 9l-4.5 3L16 18l-4-3-4 3 1.5-6L5 9l5.5-1.5z"/></svg>' + (l === 'tr' ? 'Ferman' : 'Decree') + '</span>' : '') +
         (t.is_canonized ? '<span class="ft-canon-pill" title="' + (l === 'tr' ? 'Yazar tarafından doğrulanmış kanon teori' : 'Verified canon theory') + '">🔮 ' + (l === 'tr' ? 'Doğrulanan Kehanet' : 'Canonized') + '</span>' : '') +
-        (t.author_reply ? '<span class="ft-poll-pill" style="border-color:var(--gold);color:var(--gold);background:rgba(196,150,42,.15)">👑 ' + (l === 'tr' ? 'Yazar Yanıtı' : 'Author Reply') + '</span>' : '') +
+        (t.author_reply ? '<span class="ft-poll-pill" style="border-color:var(--gold);color:var(--gold);background:var(--tint-copper-md)">👑 ' + (l === 'tr' ? 'Yazar Yanıtı' : 'Author Reply') + '</span>' : '') +
         (t.poll ? '<span class="ft-poll-pill">📊 ' + (l === 'tr' ? 'Anket' : 'Poll') + '</span>' : '') +
         (t.is_locked ? '<svg class="ft-lock-i" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>' : '') +
         '<span class="ft-title-text">' + esc(l === 'tr' ? t.title : (t.title_en || t.title)) + '</span>' +

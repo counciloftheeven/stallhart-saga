@@ -62,18 +62,18 @@
   --cn-g-glow-h:   rgba(244,236,216,.50);
 }
 html[data-theme="light"] {
-  --cn-order-ink:  #7d4e22;
-  --cn-kaos-ink:   #8b0000;
-  --cn-order-glow: rgba(255,255,255,.75);
-  --cn-order-wash: rgba(255,255,255,.18);
-  --cn-kaos-glow:  rgba(139,0,0,.10);
-  --cn-kaos-wash:  rgba(90,50,30,.06);
-  --cn-line-mid:   rgba(60,40,20,.28);
-  --cn-kaos-shadow: rgba(139,0,0,.32);
-  --cn-g-ring:     rgba(184,115,51,.18);
-  --cn-g-glow:     rgba(184,115,51,.38);
-  --cn-g-ring-h:   rgba(184,115,51,.28);
-  --cn-g-glow-h:   rgba(184,115,51,.55);
+  --cn-order-ink:  #6b4415;
+  --cn-kaos-ink:   #7a1010;
+  --cn-order-glow: rgba(138, 90, 30, .12);
+  --cn-order-wash: rgba(251, 245, 230, .35);
+  --cn-kaos-glow:  rgba(122, 16, 16, .10);
+  --cn-kaos-wash:  rgba(122, 16, 16, .04);
+  --cn-line-mid:   rgba(58, 47, 34, .24);
+  --cn-kaos-shadow: rgba(122, 16, 16, .24);
+  --cn-g-ring:     rgba(138, 90, 30, .18);
+  --cn-g-glow:     rgba(138, 90, 30, .28);
+  --cn-g-ring-h:   rgba(138, 90, 30, .28);
+  --cn-g-glow-h:   rgba(138, 90, 30, .42);
 }
 
 #council-sec { padding: 0; }
@@ -334,18 +334,18 @@ html[data-theme="light"] .god-label .gl-badge {
 
 html[data-theme="light"] .god-node:active .god-label .gl-badge,
 html[data-theme="light"] .god-node:focus-visible .god-label .gl-badge {
-  background: #ffffff;
-  color: #2b1807;
-  border-color: #b87333;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.25), 0 0 12px rgba(184,115,51,.45);
+  background: var(--surface);
+  color: var(--parchl);
+  border-color: var(--gold);
+  box-shadow: var(--shadow-elevated), 0 0 10px var(--tint-copper-md);
 }
 html[data-theme="light"] .god-node.on-order:active .god-label .gl-badge small,
 html[data-theme="light"] .god-node.on-order:focus-visible .god-label .gl-badge small {
-  color: #7d4e22;
+  color: var(--goldb);
 }
 html[data-theme="light"] .god-node.on-kaos:active .god-label .gl-badge small,
 html[data-theme="light"] .god-node.on-kaos:focus-visible .god-label .gl-badge small {
-  color: #8b0000;
+  color: var(--bloodb);
 }
 
 /* Muhafız (Galdra) Merkez Dairesi :active */
@@ -371,6 +371,13 @@ html[data-theme="light"] .god-node.on-kaos:focus-visible .god-label .gl-badge sm
   box-shadow: 0 6px 20px rgba(0,0,0,0.85), 0 0 14px rgba(184,115,51,.55);
   color: #fff;
   z-index: 60;
+}
+html[data-theme="light"] .god-galdra:active .god-galdra-label,
+html[data-theme="light"] .god-galdra:focus-within .god-galdra-label {
+  background: var(--surface);
+  color: var(--parchl);
+  border-color: var(--gold);
+  box-shadow: var(--shadow-elevated), 0 0 12px var(--tint-copper-md);
 }
 
 /* ── GÖRÜNÜM SEÇİCİ (VIEW TOGGLE) ───────────────────── */
@@ -413,15 +420,20 @@ html[data-theme="light"] .god-node.on-kaos:focus-visible .god-label .gl-badge sm
   box-shadow: 0 0 16px rgba(184,115,51,.28);
 }
 html[data-theme="light"] .cv-tab-btn {
-  background: rgba(244, 236, 216, .85);
+  background: var(--surface);
   color: var(--parchd);
-  border-color: rgba(125, 78, 34, .35);
+  border-color: var(--border);
+}
+html[data-theme="light"] .cv-tab-btn:hover {
+  background: var(--card-grad-a);
+  color: var(--parchl);
+  border-color: var(--gold-line);
 }
 html[data-theme="light"] .cv-tab-btn.active {
-  background: rgba(216, 148, 85, .25);
-  color: #4a2c0f;
-  border-color: #b87333;
-  box-shadow: 0 0 12px rgba(184,115,51,.2);
+  background: var(--tint-copper-md);
+  color: var(--goldb);
+  border-color: var(--gold);
+  box-shadow: 0 0 10px var(--tint-copper);
 }
 
 /* ── DENGE TERAZİSİ (KARŞIT ÇİFTLER AKIŞI) ───────────── */
@@ -461,8 +473,13 @@ html[data-theme="light"] .cv-tab-btn.active {
   box-shadow: 0 0 45px rgba(184,115,51,.32);
 }
 html[data-theme="light"] .galdra-throne {
-  background: radial-gradient(circle at 50% 30%, rgba(255,255,255,.95), rgba(244,236,216,.85));
-  border-color: rgba(184,115,51,.35);
+  background: radial-gradient(circle at 50% 30%, var(--card-grad-a), var(--surface));
+  border-color: var(--borderl);
+  box-shadow: var(--shadow-soft);
+}
+html[data-theme="light"] .galdra-throne:hover {
+  border-color: var(--gold);
+  box-shadow: var(--shadow-elevated), 0 0 24px var(--tint-copper);
 }
 .galdra-throne-kicker {
   font-family: var(--font-display);
@@ -574,8 +591,13 @@ html[data-theme="light"] .galdra-throne {
   box-shadow: 0 6px 24px rgba(0,0,0,.35);
 }
 html[data-theme="light"] .balance-pair-row {
-  background: rgba(255, 255, 255, .75);
-  border-color: rgba(125,78,34,.22);
+  background: var(--card);
+  border-color: var(--border);
+  box-shadow: var(--shadow-soft);
+}
+html[data-theme="light"] .balance-pair-row:hover {
+  border-color: var(--borderl);
+  box-shadow: var(--shadow-elevated);
 }
 
 /* Çift Başlığı */
@@ -594,7 +616,8 @@ html[data-theme="light"] .balance-pair-row {
   color: var(--parchd);
 }
 html[data-theme="light"] .pair-row-header {
-  background: rgba(244, 236, 216, .75);
+  background: var(--deep);
+  border-bottom-color: var(--border);
 }
 .pair-row-header b {
   color: var(--gold);
@@ -815,6 +838,13 @@ html[data-theme="light"] .pair-row-header {
   border: 1px dashed rgba(184,115,51,.3);
 }
 
+html[data-theme="light"] .galdra-tenure-badge {
+  background: var(--deep);
+  border-color: var(--borderl);
+}
+html[data-theme="light"] .side-order-card .pair-god-etym { color: var(--goldb); }
+html[data-theme="light"] .side-kaos-card .pair-god-etym { color: var(--bloodb); }
+
 /* Fraksiyonlar ve Kozmoloji Bölümü */
 .council-factions-sec {
   grid-column: 1 / -1;
@@ -859,13 +889,27 @@ html[data-theme="light"] .pair-row-header {
   flex-direction: column;
 }
 html[data-theme="light"] .c-faction-card {
-  background: rgba(255, 255, 255, .88);
-  border-color: rgba(125,78,34,.25);
+  background: var(--card);
+  border-color: var(--border);
+  box-shadow: var(--shadow-soft);
 }
 
 .c-faction-card.order-card { border-top: 4px solid var(--cn-order-ink); }
 .c-faction-card.kaos-card { border-top: 4px solid var(--cn-kaos-ink); }
 .c-faction-card.neutral-card { border-top: 4px solid var(--gold); }
+.c-faction-card.cult-card { border-top: 4px solid #4a6741; background: rgba(12, 20, 15, .85); }
+.c-faction-card.cult-card .c-faction-title { color: #7cb36e; }
+.c-faction-card.cult-card .cult-badge { font-size: .65rem; border: 1px solid #7cb36e; padding: .1rem .4rem; border-radius: 3px; }
+.c-faction-card.cult-card .c-faction-members { color: #a8d59d; }
+.c-faction-card.cult-card .cult-status { color: #e0575d; }
+html[data-theme="light"] .c-faction-card.cult-card {
+  border-top: 4px solid #355a2e;
+  background: var(--card);
+}
+html[data-theme="light"] .c-faction-card.cult-card .c-faction-title { color: #2b4d24; }
+html[data-theme="light"] .c-faction-card.cult-card .cult-badge { border-color: #355a2e; color: #2b4d24; }
+html[data-theme="light"] .c-faction-card.cult-card .c-faction-members { color: #3d6334; }
+html[data-theme="light"] .c-faction-card.cult-card .cult-status { color: var(--bloodb); }
 
 .c-faction-title {
   font-family: var(--font-display);
@@ -1010,7 +1054,9 @@ html[data-theme="light"] .c-faction-card {
   border-radius: 8px;
 }
 html[data-theme="light"] .dir-controls {
-  background: rgba(255, 255, 255, .9);
+  background: var(--surface);
+  border-color: var(--border);
+  box-shadow: var(--shadow-soft);
 }
 .dir-search-input {
   width: 100%;
@@ -1055,6 +1101,12 @@ html[data-theme="light"] .dir-controls {
   font-weight: 700;
   box-shadow: 0 0 8px rgba(196,150,42,.2);
 }
+html[data-theme="light"] .dir-filter-btn.active {
+  background: var(--tint-copper-md);
+  border-color: var(--gold);
+  color: var(--goldb);
+  box-shadow: 0 0 8px var(--tint-copper);
+}
 .dir-gods-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
@@ -1074,12 +1126,17 @@ html[data-theme="light"] .dir-controls {
   box-shadow: 0 4px 16px rgba(0,0,0,.25);
 }
 html[data-theme="light"] .dir-god-card {
-  background: rgba(255, 255, 255, .92);
+  background: var(--card);
+  border-color: var(--border);
+  box-shadow: var(--shadow-soft);
 }
 .dir-god-card:hover {
   transform: translateY(-3px);
   border-color: var(--gold);
   box-shadow: 0 8px 24px rgba(196,150,42,.18);
+}
+html[data-theme="light"] .dir-god-card:hover {
+  box-shadow: var(--shadow-elevated);
 }
 .dir-card-head {
   display: flex;
@@ -1150,6 +1207,15 @@ html[data-theme="light"] .dir-god-card {
   background: rgba(196,150,42,.18);
   border: 1px solid var(--gold);
   color: var(--gold);
+}
+html[data-theme="light"] .dir-card-badge.badge-order {
+  background: var(--tint-copper);
+}
+html[data-theme="light"] .dir-card-badge.badge-kaos {
+  background: var(--tint-blood);
+}
+html[data-theme="light"] .dir-card-badge.badge-neutral {
+  background: var(--tint-copper-md);
 }
 .dir-card-role {
   font-size: .86rem;
@@ -1260,7 +1326,7 @@ html[data-theme="light"] .dir-god-card {
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.3"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script>
 const { Lang, loadData, initWiki, esc } = Wiki;
@@ -1651,11 +1717,11 @@ function renderFactionsAndTheology() {
     const sym = Lang.t(cult.symbol);
     const desc = Lang.t(cult.desc);
     html += `
-      <div class="c-faction-card" style="border-top: 4px solid #4a6741;background:rgba(12,20,15,.85)">
-        <h3 class="c-faction-title" style="color:#7cb36e">🌿 ${esc(cultName)} <span style="font-size:.65rem;border:1px solid #7cb36e;padding:.1rem .4rem;border-radius:3px">${l === 'tr' ? 'Yasak Kült' : 'Forbidden Cult'}</span></h3>
-        <div class="c-faction-members" style="color:#a8d59d">☘️ ${esc(sym)}</div>
+      <div class="c-faction-card cult-card">
+        <h3 class="c-faction-title">🌿 ${esc(cultName)} <span class="cult-badge">${l === 'tr' ? 'Yasak Kült' : 'Forbidden Cult'}</span></h3>
+        <div class="c-faction-members">☘️ ${esc(sym)}</div>
         <p class="c-faction-p">${esc(desc)}</p>
-        ${status ? `<div class="c-faction-imperial" style="color:#e0575d"><b>${l === 'tr' ? 'Yasal Statü:' : 'Legal Status:'}</b> ${esc(status)}</div>` : ''}
+        ${status ? `<div class="c-faction-imperial cult-status"><b>${l === 'tr' ? 'Yasal Statü:' : 'Legal Status:'}</b> ${esc(status)}</div>` : ''}
       </div>
     `;
   }
@@ -1774,6 +1840,6 @@ function applyLang(l) {
 initWiki({ onLangChange: applyLang });
 init();
 </script>
+<script src="assets/js/page-editor.js?v=1.0" defer></script>
 </body>
 </html>
-<script src="assets/js/page-editor.js?v=1.0" defer></script>
