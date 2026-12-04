@@ -1214,3 +1214,42 @@ html[data-theme="light"] .wp-link-missing {
   font-weight: 700;
 }
 
+/* Otomatik Çapraz Köprü (Wiki.autoLink) */
+a.wk-autolink {
+  color: var(--gold-ink);
+  text-decoration: none;
+  border-bottom: 1px dotted color-mix(in srgb, var(--gold-ink) 50%, transparent);
+  transition: color .15s ease, border-color .15s ease;
+}
+a.wk-autolink:hover {
+  color: var(--parchl);
+  border-bottom-color: var(--gold-ink);
+}
+
+/* Resmî / Teori / Yasak durumsal etiket (sade köşeli arşiv damgası) */
+.wp-status-tag {
+  display: inline-block;
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  padding: .12rem .42rem;
+  border: 1px solid var(--border);
+  color: var(--gold-ink);
+  background: var(--deep);
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.wp-status-tag.is-crimson {
+  color: var(--crimson);
+  border-color: color-mix(in srgb, var(--crimson) 45%, var(--border));
+}
+.wp-status-tag.is-muted {
+  color: var(--parchd);
+}
+
+.wp-filter-btn {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+

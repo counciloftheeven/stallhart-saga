@@ -1007,7 +1007,7 @@ function openModal(id) {
 
     ${t(c.quote) ? `<blockquote class="modal-quote">"${SWRich.inline(Lang.html(c.quote))}"</blockquote>` : ''}
 
-    ${SWRich.isHtml(Lang.html(c.bio)) ? SWRich.render(Lang.html(c.bio)).replace('class="sw-rich"','class="sw-rich modal-bio"') : `<p class="modal-bio">${esc(t(c.bio))}</p>`}
+    ${SWRich.para(Lang.html(c.bio), 'modal-bio')}
 
     <dl class="modal-meta">
       <dt>${l === 'tr' ? 'Durum' : 'Status'}</dt>
@@ -1201,7 +1201,9 @@ function showTreeInfo(id) {
   const title = Lang.t(p.title) || (ch && Lang.t(ch.title)) || '';
   const status = p.status || (ch && ch.status) || '';
   const sl = Lang.t(STATUS_LABEL[status]) || '';
-  const desc = Lang.t(p.desc) || (ch ? excerpt(Lang.t(ch.bio), 340) : '');
+  const descHtml = p.desc && Lang.t(p.desc)
+    ? SWRich.inline(Lang.html(p.desc))
+    : (ch ? esc(excerpt(Lang.t(ch.bio), 340)) : '');
   const epi = Lang.t(p.epi) || (ch && Lang.t(ch.epi)) || '';
   const g = FamilyTree.graph(curTree);
   const fa = p.fatherId && g.byId[p.fatherId] ? [p.fatherId] : [];
@@ -1224,7 +1226,7 @@ function showTreeInfo(id) {
     (p.ks ? '<span class="ip-ks">' + esc(Lang.t(p.ks)) + '</span> ' : '') + badge +
     '<div class="ip-rule"></div>' +
     (sl ? lbl('DURUM', 'STATUS') + '<p class="ip-val">' + esc(sl) + '</p>' : '') +
-    (desc ? lbl('AÇIKLAMA', 'DESCRIPTION') + '<p class="ip-val">' + esc(desc) + '</p>' : '') +
+    (descHtml ? lbl('AÇIKLAMA', 'DESCRIPTION') + '<p class="ip-val">' + descHtml + '</p>' : '') +
     (fa.length ? lbl('BABA', 'FATHER') + relBtns(fa) : '') +
     (mo.length ? lbl('ANNE', 'MOTHER') + relBtns(mo) : '') +
     (other.length ? lbl('EBEVEYN', 'PARENT') + relBtns(other) : '') +

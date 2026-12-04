@@ -62,9 +62,9 @@ function applyLang(l) {
   document.documentElement.lang = l;
   document.getElementById('nf-title').textContent =
     l === 'tr' ? 'Bu sayfa haritada yok' : 'This page is not on the map';
-  document.getElementById('nf-sub').textContent = l === 'tr'
-    ? 'Aradığın belge taşınmış, adı değişmiş ya da hiç var olmamış olabilir. Aşağıdaki bağlantılardan devam edebilir veya Ctrl+K ile arama yapabilirsin.'
-    : 'The page you are looking for may have moved, been renamed, or never existed. Continue from the links below, or press Ctrl+K to search.';
+  document.getElementById('nf-sub').innerHTML = l === 'tr'
+    ? 'Aradığın belge taşınmış, adı değişmiş ya da hiç var olmamış olabilir. Aşağıdaki bağlantılardan devam edebilir veya <kbd>Ctrl</kbd>+<kbd>K</kbd> ile arama yapabilirsin.'
+    : 'The page you are looking for may have moved, been renamed, or never existed. Continue from the links below, or press <kbd>Ctrl</kbd>+<kbd>K</kbd> to search.';
   document.getElementById('nf-home').textContent  = l === 'tr' ? 'Ana Sayfa'   : 'Home';
   document.getElementById('nf-chars').textContent = l === 'tr' ? 'Karakterler' : 'Characters';
   document.getElementById('nf-map').textContent   = l === 'tr' ? 'Harita'      : 'Map';

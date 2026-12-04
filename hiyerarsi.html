@@ -732,6 +732,10 @@
   line-height: 1.68;
   margin: 0;
 }
+.hy-throne-desc p { margin: 0; }
+.hy-throne-desc p + p { margin-top: .55rem; }
+.hy-throne-desc p { margin: 0; }
+.hy-throne-desc p + p { margin-top: .55rem; }
 
 .hy-throne-footer {
   margin-top: 1.35rem;
@@ -1184,6 +1188,10 @@ html[data-theme="light"] .hy-quick-dock {
   line-height: 1.62;
   margin: 0;
 }
+.hy-col-desc p { margin: 0; }
+.hy-col-desc p + p { margin-top: .5rem; }
+.hy-col-desc p { margin: 0; }
+.hy-col-desc p + p { margin-top: .5rem; }
 
 /* ── MAKAM / GÖREV KARTLARI (OFFICE CARDS) ──────────────────── */
 .hy-offices-list {
@@ -2116,7 +2124,11 @@ html[data-theme="light"] .hy-modal-footer {
       <a href="lore.html" id="l-crumb-lore">Evren</a>
       <span>›</span>
       <strong style="color:var(--parchl)" id="l-crumb-cur">Yönetici Kademesi</strong>
-      <span style="margin-left:auto"><a href="kurumlar.html" data-tr="🏛 Devlet, Kurumlar, Hukuk &amp; Takvim Rehberi →" data-en="🏛 State, Institutions, Law &amp; Calendar Guide →">🏛 Devlet, Kurumlar, Hukuk &amp; Takvim Rehberi →</a></span>
+      <span style="margin-left:auto;display:flex;gap:.75rem;flex-wrap:wrap">
+        <a href="hukumdarlar.html" data-tr="👑 21 Hükümdar Külliyatı" data-en="👑 21 Rulers Chronicle">👑 21 Hükümdar Külliyatı</a>
+        <a href="inanc.html" data-tr="⚖ Denge Dini &amp; Mabed" data-en="⚖ Council Faith &amp; Mabed">⚖ Denge Dini &amp; Mabed</a>
+        <a href="kurumlar.html" data-tr="🏛 Kurumlar, Hukuk &amp; Takvim →" data-en="🏛 Institutions, Law &amp; Calendar →">🏛 Kurumlar, Hukuk &amp; Takvim →</a>
+      </span>
     </nav>
 
     <!-- HERALDİK METRİK ÖZET ŞERİDİ -->
@@ -2154,7 +2166,7 @@ html[data-theme="light"] .hy-modal-footer {
         </div>
         <div class="hy-stat-num">Gharion</div>
         <div class="hy-stat-title" data-tr="Askeri Teşkilat &amp; Ordu" data-en="Military &amp; Legions">Askeri Teşkilat &amp; Ordu</div>
-        <div class="hy-stat-sub" data-tr="140.000 Kâğıt / ~101.500 Fiilî" data-en="140,000 Paper / ~101,500 Active">140.000 Kâğıt / ~101.500 Fiilî</div>
+        <div class="hy-stat-sub" data-tr="140.000 Kâğıt / ~95.000–105.000 Fiilî" data-en="140,000 Paper / ~95,000–105,000 Active">140.000 Kâğıt / ~95.000–105.000 Fiilî</div>
       </div>
 
       <div class="hy-stat-card card-religious" data-focus="religious" title="Dini Nizam (Mabed Ruhbanlığı) Koluna Odaklan" data-title-en="Focus on the Religious Order (Mabed Priesthood) Branch">
@@ -2582,10 +2594,10 @@ html[data-theme="light"] .hy-modal-footer {
 
   function getLocalized(obj) {
     if (!obj) return '';
-    if (typeof obj === 'string') return obj;
+    if (typeof obj === 'string') return window.SWRich ? SWRich.toPlain(obj) : obj;
     const l = Lang.get();
     const v = obj[l] || obj.tr || obj.en || '';
-    return (window.SWRich && SWRich.isHtml(v)) ? SWRich.toPlain(v) : v;
+    return window.SWRich ? SWRich.toPlain(v) : v;
   }
   /* Ham değer (HTML olabilir) — zengin gösterim için */
   function getRich(obj) {
@@ -2874,7 +2886,7 @@ html[data-theme="light"] .hy-modal-footer {
               <h2 class="hy-throne-title">${esc(getLocalized(emp.title))}</h2>
               <div class="hy-throne-holder">${esc(getLocalized(emp.current.name))}</div>
               <div class="hy-throne-epithet">${esc(getLocalized(emp.current.epithet))} · ${esc(emp.current.era)}</div>
-              <p class="hy-throne-desc">${esc(getLocalized(emp.description))}</p>
+              <div class="hy-throne-desc">${SWRich.para(getRich(emp.description), '')}</div>
             </div>
           </div>
           <div class="hy-throne-footer">
@@ -3134,7 +3146,7 @@ html[data-theme="light"] .hy-modal-footer {
               </div>
             </div>
             <p class="hy-col-motto">“${esc(b.motto || '')}”</p>
-            <p class="hy-col-desc">${esc(getLocalized(b.description))}</p>
+            <div class="hy-col-desc">${SWRich.para(getRich(b.description), '')}</div>
           </div>
           <div class="hy-offices-list ${isCompactCards ? 'compact' : ''}">
             ${officesHTML || `<p style="padding:1.5rem;color:var(--parchd);text-align:center;font-style:italic">${l === 'tr' ? 'Kriterlere uygun makam bulunamadı.' : 'No matching offices found.'}</p>`}
@@ -3216,7 +3228,7 @@ html[data-theme="light"] .hy-modal-footer {
                   <span class="hy-lineage-name">${esc(getLocalized(p.name))} ${p.epithet ? `<small style="color:var(--goldb);font-style:italic">(${esc(getLocalized(p.epithet))})</small>` : ''}</span>
                   <span class="hy-lineage-era">${esc(p.era || '')}</span>
                 </div>
-                ${p.reason ? `<p class="hy-lineage-reason"><b>${l === 'tr' ? 'Görevden Ayrılış:' : 'Departure:'}</b> ${esc(getLocalized(p.reason))}</p>` : ''}
+                ${p.reason ? `<p class="hy-lineage-reason"><strong>${l === 'tr' ? 'Görevden Ayrılış:' : 'Departure:'}</strong> ${SWRich.inline(getRich(p.reason))}</p>` : ''}
               </li>
             `).join('')}
           </ul>
@@ -3232,7 +3244,7 @@ html[data-theme="light"] .hy-modal-footer {
         <div class="hy-folio-section">
           <h4 class="hy-folio-sec-title">${HY_ICONS.scroll} ${l === 'tr' ? 'Makamın Yetkileri & Ferman Hakkı' : 'Official Prerogatives & Decrees'}</h4>
           <ul class="hy-powers-list">
-            ${powers.map(pw => `<li>${esc(pw)}</li>`).join('')}
+            ${powers.map(pw => `<li>${SWRich.inline(pw)}</li>`).join('')}
           </ul>
         </div>
       `;
@@ -3244,7 +3256,7 @@ html[data-theme="light"] .hy-modal-footer {
       insigniaHTML = `
         <div class="hy-folio-section">
           <h4 class="hy-folio-sec-title">${HY_ICONS.shield} ${l === 'tr' ? 'Resmi Nişan & Mühür' : 'Official Regalia & Seal'}</h4>
-          <p class="hy-folio-text" style="color:var(--goldb);font-style:italic">${esc(getLocalized(item.insignia))}</p>
+          <p class="hy-folio-text" style="color:var(--goldb);font-style:italic">${SWRich.inline(getRich(item.insignia))}</p>
         </div>
       `;
     }

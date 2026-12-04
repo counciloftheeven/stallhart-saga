@@ -267,15 +267,15 @@ function render() {
 
   const mainHTML = `
     <article class="wp-article">
-      <p class="art-p">${l === 'tr'
-        ? `<strong>Ortak Lisan</strong>, Stallhart İmparatorluğu'nun resmî yazışma, tapınak, ordu ve saray dilidir.${rInst} Sert patlayıcı ünsüzleri ("Khaan ve Çelik"), akışkan ("Düş ve Dua") ve yumuşak/kutsal ("Kutsal ve Ruhani") ses kümeleri üzerine kurulu ikili-üçlü fonetik dengesi, yer adlarının ve soylu hanelerin yüzyıllar içindeki ses dönüşümlerini açıklayan 10 temel ses yasasıyla korunur.${rLex}`
-        : `<strong>The Common Tongue</strong> serves as the official administrative, sacred, martial, and court language of the Stallhart Empire.${rInst} Structured around hard martial stops, flowing resonant tones, and sacred fricative clusters, its historical evolution across place names and noble lineages follows ten documented sound laws.${rLex}`}</p>
+      ${l === 'tr'
+        ? `<p class="art-p"><strong>Ortak Lisan</strong>, Stallhart İmparatorluğu’nun resmî yazışma, tapınak, ordu ve saray dilidir.${rInst}</p><p class="art-p">Sert patlayıcı ünsüzleri (<em>“Khaan ve Çelik”</em>), akışkan (<em>“Düş ve Dua”</em>) ve yumuşak/kutsal (<em>“Kutsal ve Ruhani”</em>) ses kümeleri üzerine kurulu üçlü fonetik dengesi, yer adlarının ve soylu hanelerin yüzyıllar içindeki ses dönüşümlerini açıklayan <strong>10 temel ses yasasıyla</strong> korunur.${rLex}</p>`
+        : `<p class="art-p"><strong>The Common Tongue</strong> serves as the official administrative, sacred, martial, and court language of the Stallhart Empire.${rInst}</p><p class="art-p">Structured around hard martial stops, flowing resonant tones, and sacred fricative clusters, its historical evolution across place names and noble lineages follows <strong>ten documented sound laws</strong>.${rLex}</p>`}
 
       ${WP.renderToc(tocItems)}
 
       ${WP.renderHeading('fonetik', l === 'tr' ? 'Fonetik, Ünsüz Sınıfları & 10 Ses Yasası' : 'Phonetics, Consonants & 10 Sound Laws', 2)}
-      ${g.phonetics ? `<p class="art-p">${esc(t(g.phonetics))}</p>` : ''}
-      ${g.syllableAndStress ? `<p class="art-p">${esc(t(g.syllableAndStress))}</p>` : ''}
+      ${g.phonetics ? SWRich.para(Lang.html(g.phonetics), 'art-p') : ''}
+      ${g.syllableAndStress ? SWRich.para(Lang.html(g.syllableAndStress), 'art-p') : ''}
 
       <div class="wp-table-wrap">
         <table class="wp-compare-table">
@@ -317,7 +317,7 @@ function render() {
         </div>` : ''}
 
       ${WP.renderHeading('dilbilgisi', l === 'tr' ? 'Dilbilgisi, Zamirler, Zamanlar & Ekler' : 'Morphology, Pronouns, Tenses & Affixes', 2)}
-      ${g.morphology ? `<p class="art-p">${esc(t(g.morphology))}</p>` : ''}
+      ${g.morphology ? SWRich.para(Lang.html(g.morphology), 'art-p') : ''}
 
       ${(g.pronouns && g.pronouns.length) ? `
         <div class="wp-table-wrap">
@@ -440,7 +440,8 @@ function render() {
           </tbody>
         </table>
       </div>
-      ${(nums.teensRule || nums.tensRule) ? `<p class="art-p">${esc(t(nums.teensRule))} ${esc(t(nums.tensRule))}</p>` : ''}
+      ${nums.teensRule ? SWRich.para(Lang.html(nums.teensRule), 'art-p') : ''}
+      ${nums.tensRule ? SWRich.para(Lang.html(nums.tensRule), 'art-p') : ''}
 
       <h3 class="wp-h3">${l === 'tr' ? `Akrabalık Terimleri (${(langData.kinship || []).length} Terim)` : `Kinship Terms (${(langData.kinship || []).length} Terms)`}</h3>
       <div class="wp-table-wrap">
@@ -513,6 +514,9 @@ function render() {
         wide: true,
         items: [
           { label: l === 'tr' ? 'Ortak Lisan Rehberi' : 'Common Tongue Guide', href: 'lisan.html', current: true },
+          { label: l === 'tr' ? 'Denge Konseyi Dini' : 'Faith & Doctrine', href: 'inanc.html' },
+          { label: l === 'tr' ? 'Hükümdarlar Külliyatı' : 'Rulers Chronicle', href: 'hukumdarlar.html' },
+          { label: l === 'tr' ? 'Halklar & Dünya' : 'Peoples & World', href: 'halklar.html' },
           { label: l === 'tr' ? 'Eyalet Rehberleri' : 'Provinces Guide', href: SWRoute.href('eyalet', 'bassancak') },
           { label: l === 'tr' ? 'Devlet & Kurumlar' : 'State & Institutions', href: 'kurumlar.html' },
           { label: l === 'tr' ? 'Denge Konseyi Tanrıları' : 'Council of the Even', href: 'tanrilar.html' },
@@ -523,7 +527,8 @@ function render() {
       <div class="wp-cat-box">
         <strong>${l === 'tr' ? 'Kategoriler:' : 'Categories:'}</strong>
         <a href="lisan.html">${l === 'tr' ? 'Ortak Lisan' : 'Common Tongue'}</a>
-        · <a href="lore.html#/evren/cog">${l === 'tr' ? 'Evren Coğrafyası' : 'World Geography'}</a>
+        · <a href="inanc.html">${l === 'tr' ? 'Ayin & İnanç Lisanı' : 'Liturgical Faith'}</a>
+        · <a href="halklar.html">${l === 'tr' ? 'Halklar & Türler' : 'Peoples & Species'}</a>
         · <a href="kurumlar.html">${l === 'tr' ? 'İmparatorluk Kurumları' : 'Imperial Institutions'}</a>
       </div>
     </article>`;
@@ -587,6 +592,7 @@ function render() {
     ]
   });
 
+  if (Wiki.autoLink) Wiki.autoLink(document.getElementById('content'));
   Wiki.Tooltip.scan(document.getElementById('content'));
   if (Wiki.Community) Wiki.Community.mountComments('divan-mount', { type: 'lore', id: 'lisan', title: titleStr });
 }

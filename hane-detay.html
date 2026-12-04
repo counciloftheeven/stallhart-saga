@@ -540,7 +540,7 @@ function render() {
               <span class="hh-type">${l === 'tr' ? 'Arşiv Kaydı' : 'Archive Record'}</span>
             </div>
             <h4 class="hh-title">${esc(h.name)} — ${l === 'tr' ? 'Hane Kökeni' : 'House Roots'}</h4>
-            <p class="hh-desc">${esc(t(h.origin) || t(h.desc) || '')}</p>
+            ${SWRich.para(Lang.html(h.origin) || Lang.html(h.desc), 'hh-desc')}
             <a href="lore.html#/evren/tarih" class="hh-link">
               <span>${l === 'tr' ? 'İmparatorluk Tarih Çizelgesi' : 'Imperial Timeline'}</span>
               <span>→</span>

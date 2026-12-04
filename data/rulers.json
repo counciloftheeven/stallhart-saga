@@ -1,0 +1,950 @@
+{
+  "overview": {
+    "tr": "**Stallhart Hanedanı**, **KS 1144**’te I. Craes Stallhart’ın krallığı ilanıyla kurulmuş ve **KS 1161**’de I. Nadima’nın Eretay’ı fethetmesiyle imparatorluğa dönüşmüştür.\n\n**KS 1144–1491** arasındaki **347 yıllık** kesintisiz iktidar boyunca **5 hanedan çağında** toplam **21 hükümdar** hüküm sürmüştür. Aşağıdaki külliyat; resmi kronolojileri, 4 evreli Veraset Hukuku’nu, *\"Üç İmparatoriçe\"* dönemini ve Arathen karşı kronolojisini bir araya getirir.",
+    "en": "The **Stallhart Dynasty** was established with Craes Stallhart I’s royal proclamation in **KS 1144** and elevated to an empire upon Nadima I’s conquest of Eretay in **KS 1161**.\n\nAcross **347 unbroken years** (*KS 1144–1491*), **21 monarchs** reigned through **5 dynastic eras**. This compendium unites the official regnal chronicle, the four-phase Succession Law, the *\"Three Empresses,\"* and the Arathen counter-chronology."
+  },
+  "canonNotes": [
+    {
+      "tr": "Nesil zinciri: II. Craes KS 1222 doğumlu yetişkindir; naiplik yalnızca II. Remal'in 14 yaşındaki tahta çıkışına (KS 1406–1407) aittir.",
+      "en": "Generational continuity: Craes II (b. KS 1222) ascended as an adult; the sole regency occurred upon Remal II's accession at age 14 (KS 1406–1407)."
+    },
+    {
+      "tr": "En geniş sınırlar: I. Merethorn dönemi en geniş nüfuz alanı (haraca bağlı Örebas dâhil); II. Lun Aldris dönemi ise en geniş doğrudan idare sınırıdır. Rones Alvro Burria'yı geri almış ve Memanth sınırında son coğrafi genişlemeyi gerçekleştirmiştir.",
+      "en": "Peak borders: Merethorn I achieved the widest sphere of influence (including tributary Örebas); Lun Aldris II held the widest direct imperial administration. Rones Alvro later reclaimed Burria and led the final Memanth frontier expansion."
+    },
+    {
+      "tr": "Resmî numaralandırma: II. Remal, Rones Alvro ve Elron olağan hanedan halkalarıdır (Rones Alvro ile Elron sıra sayısı almaz; Garnor ve Scifella sıra sayısız anılır).",
+      "en": "Official numbering: II. Remal, Rones Alvro, and Elron are continuous links in the lineage (Rones Alvro, Elron, Garnor, and Scifella carry no regnal numerals)."
+    },
+    {
+      "tr": "Başkent Arava: KS 1161'de imparatorluğun başkenti oldu; I. Lun Aldris KS 1211 sonrasında şehri baştan imar etti.",
+      "en": "Capital of Arava: Established as imperial capital in KS 1161 and rebuilt on grand scale by Lun Aldris I after KS 1211."
+    },
+    {
+      "tr": "Galet hanedanı: 386 yıllık kadim soy; '254 kış' ifadesi Garnor'un fethinden sonraki sadık valilik dönemini ifade eder.",
+      "en": "House Galet: A 386-year-old lineage; '254 winters' denotes its loyal provincial governorship following Garnor's pacification."
+    },
+    {
+      "tr": "KS 1458 referans yaşları: İmparator Imloth 41, Şehzade Amadon 22, Erthan ~18 ve Arathen Kralı Leno Kridas 24 yaşındadır (KS 1487 seferinde 53).",
+      "en": "Reference ages in KS 1458: Emperor Imloth is 41, Prince Amadon 22, Erthan ~18, and King Leno Kridas of Arathen 24 (53 during the KS 1487 campaign)."
+    }
+  ],
+  "periods": [
+    {
+      "id": "kurulus",
+      "era": "KS 1144–1204",
+      "name": {
+        "tr": "Kuruluş Çağı",
+        "en": "Era of Foundation"
+      },
+      "rulers": [
+        "I. Craes",
+        "I. Nadima",
+        "Garnor"
+      ],
+      "summary": {
+        "tr": "Kutsal Kan Doktrini'nin ilanı, din–devlet ortaklığının kurumsallaşması, Eretay'ın düşüşüyle imparatorluk ilanı (KS 1161) ve Veraset Fermanı.",
+        "en": "Proclamation of the Holy Blood Doctrine, institutionalization of Church and Throne, elevation to Empire after the fall of Eretay (KS 1161), and the Edict of Succession."
+      }
+    },
+    {
+      "id": "fetih-reform",
+      "era": "KS 1204–1305",
+      "name": {
+        "tr": "Fetih ve Reform Çağı",
+        "en": "Era of Conquest & Reform"
+      },
+      "rulers": [
+        "I. Lun Aldris",
+        "Scifella",
+        "II. Craes",
+        "Mazurekt",
+        "I. Atrion",
+        "Domkha Remal"
+      ],
+      "summary": {
+        "tr": "Donanmanın kuruluşu, Scifella'nın kıta fetihleri, II. Craes suikastı ve Mazurekt krizi, Atrion'un Sürgün/Altın Kafes mekanizmaları ile Domkha Remal'in deniz hâkimiyeti ve Büyük Tasfiyesi.",
+        "en": "Creation of the imperial fleet, Scifella's continental conquests, the murder of Craes II and Mazurekt crisis, Atrion's Golden Cage edicts, and Domkha Remal's naval supremacy and Great Purge."
+      }
+    },
+    {
+      "id": "zirve-zulum",
+      "era": "KS 1305–1383",
+      "name": {
+        "tr": "Zirve ve Zulüm Çağı",
+        "en": "Era of Zenith & Iron Rule"
+      },
+      "rulers": [
+        "I. Merethorn",
+        "Reanloth",
+        "II. Lun Aldris"
+      ],
+      "summary": {
+        "tr": "I. Merethorn'un Örebas seferi ve sıkıyönetimi, Reanloth'un Büyük Kütüphane'yi yeniden inşası, II. Lun Aldris'in Burria ilhakı ve 'Yeter' Fermanı.",
+        "en": "Merethorn I's Örebas campaign and martial law, Reanloth's reconstruction of the Great Library, and Lun Aldris II's conquest of Burria followed by the 'Enough' Edict."
+      }
+    },
+    {
+      "id": "kirik-tac",
+      "era": "KS 1383–1398",
+      "name": {
+        "tr": "Kırık Taç Çağı",
+        "en": "Age of the Broken Crown"
+      },
+      "rulers": [
+        "I. Jega Cal",
+        "II. Nadima"
+      ],
+      "summary": {
+        "tr": "Hibas Katliamı ile sarsılan iç savaş, Batı Ordusu Komutanı II. Nadima'nın Arathen akınlarına karşı mücadelesi ve sürgünü.",
+        "en": "Civil war scarred by the Hibas Massacre, Western Army Commander Nadima II's struggle against Arathen raids, and her final exile."
+      }
+    },
+    {
+      "id": "toparlanma",
+      "era": "KS 1398–1451",
+      "name": {
+        "tr": "Toparlanma ve Merkezîleşme Çağı",
+        "en": "Era of Recovery & Centralization"
+      },
+      "rulers": [
+        "Lunrye",
+        "II. Remal",
+        "Rones Alvro",
+        "Elron"
+      ],
+      "summary": {
+        "tr": "Lunrye'nin intikam seferleri, II. Remal'in Büyük Kan Fermanı, Rones Alvro'nun Hesap Fermanı ve ardından Elron döneminde mali denetimin terk edilmesi.",
+        "en": "Lunrye's campaigns of vengeance, Remal II's Great Blood Edict, Rones Alvro's Ledger Audit Edict, and the subsequent abandonment of fiscal oversight under Elron."
+      }
+    },
+    {
+      "id": "cozulme",
+      "era": "KS 1451–1491",
+      "name": {
+        "tr": "Çözülme Çağı",
+        "en": "Era of Dissolution"
+      },
+      "rulers": [
+        "Imloth",
+        "Amadon",
+        "Zeandor"
+      ],
+      "summary": {
+        "tr": "Imloth'un içe kapanışı, Amadon çağında Büyük Salgın (KS 1470–1471) ve Erthan İsyanı, Zeandor'un tahta çıkışı ve KS 1487 Arathen seferiyle imparatorluğun KS 1491'de dağılışı.",
+        "en": "Imloth's withdrawal, the Great Plague (KS 1470–1471) and Erthan Uprising under Amadon, Zeandor's accession, the KS 1487 Arathen campaign, and imperial dissolution in KS 1491."
+      }
+    }
+  ],
+  "successionPhases": [
+    {
+      "phase": "I",
+      "year": "KS 1144",
+      "title": {
+        "tr": "Craes Kuralı",
+        "en": "Rule of Craes"
+      },
+      "desc": {
+        "tr": "16 yaşından büyük en büyük evlat tahta geçer; amca ancak hükümdarın evladı yoksa varis olur.",
+        "en": "The eldest child over age 16 inherits the throne; an uncle becomes heir only if the monarch leaves no issue."
+      }
+    },
+    {
+      "phase": "II",
+      "year": "~KS 1200",
+      "title": {
+        "tr": "Garnor Fermanı",
+        "en": "Edict of Garnor"
+      },
+      "desc": {
+        "tr": "Taht adayı eyalet valiliği ve askerî komutanlık tecrübesi taşımalıdır; çocuk varis tahta oturtulmaz.",
+        "en": "Any claimant must hold prior provincial governorship and military command experience; minors are barred from the throne."
+      }
+    },
+    {
+      "phase": "III",
+      "year": "KS 1406",
+      "title": {
+        "tr": "Kuralın Çatlaması",
+        "en": "Cracking of the Law"
+      },
+      "desc": {
+        "tr": "II. Remal 14 yaşında tahta çıkar; Kurultay ilk kez yazılı kuralın dışına çıkarak bir yıllık naiplik tayin eder.",
+        "en": "Remal II ascends at age 14; for the first time the Kurultay bends the written edict by appointing a one-year regency."
+      }
+    },
+    {
+      "phase": "IV",
+      "year": "KS 1412+",
+      "title": {
+        "tr": "Fiilî Kalkış ve Kurultay Seçimi",
+        "en": "De Facto Suspension & Council Choice"
+      },
+      "desc": {
+        "tr": "Rones Alvro'yu doğrudan Kurultay seçer. Kural kâğıt üstünde kalır ancak uygulanmaz; Imloth–Amadon–Zeandor veraset krizi bu emsal üzerinde şekillenir.",
+        "en": "The Kurultay elects Rones Alvro directly. Though written on paper, the rule loses binding force—setting the precedent behind the Imloth–Amadon–Zeandor succession crisis."
+      }
+    }
+  ],
+  "femaleRulers": [
+    {
+      "charId": "i-nadima-stallhart",
+      "name": {
+        "tr": "I. Nadima",
+        "en": "Nadima I"
+      },
+      "reign": "KS 1160–1197",
+      "foundation": {
+        "tr": "İktidarı dinî yetkiye ve Mabed'in kurumsallaşmasına dayandırdı; Kutsal Kan'ı Era ile birleştirdi.",
+        "en": "Anchored her rule in ecclesiastical authority and institutionalization of the Mabed, linking Sacred Blood to Era."
+      },
+      "trial": {
+        "tr": "KS 1161–1163 'sessiz iç savaş' sonunda ordu gücünü üvey kardeşi Garnor ile paylaşmak zorunda kalması.",
+        "en": "Compelled to share military command with her stepbrother Garnor following the 'silent civil war' of KS 1161–1163."
+      }
+    },
+    {
+      "charId": "i-scifella-stallhart",
+      "name": {
+        "tr": "Scifella",
+        "en": "Scifella"
+      },
+      "reign": "KS 1242–1263",
+      "foundation": {
+        "tr": "Onneva Valiliği'nden Arava'yı kansız alarak Seltanya, Selya, Solgar ve Pilkard fetihleriyle imparatorluğu büyüttü.",
+        "en": "Seized Arava bloodlessly from her Onneva governorship and expanded the empire across Seltanya, Selya, Solgar, and Pilkard."
+      },
+      "trial": {
+        "tr": "İlk resmî hanedan içi kanı dökmesi ve oğlu II. Craes'in Solgar kanı taşıması nedeniyle meşruiyet zeminini baltalaması.",
+        "en": "Shedding the first official intra-dynastic blood and leaving her son Craes II vulnerable over his Solgar maternal lineage."
+      }
+    },
+    {
+      "charId": "ii-nadima-stallhart",
+      "name": {
+        "tr": "II. Nadima",
+        "en": "Nadima II"
+      },
+      "reign": "KS 1388–1398",
+      "foundation": {
+        "tr": "Batı Ordusu Komutanı olarak başkente kardeşi Gulon'dan önce ulaşıp Divan onayıyla Kırık Taç Çağı'nda meşruiyeti savundu.",
+        "en": "As Commander of the Western Army, reached Arava ahead of her brother Gulon to secure Divan recognition during the Broken Crown era."
+      },
+      "trial": {
+        "tr": "Askerî kademenin tam güvenini kazanamaması ve Arathen akınlarının baskısı altında tahtı Lunrye'ye bırakarak sürgüne çekilmesi.",
+        "en": "Unable to command the full loyalty of the military caste amidst relentless Arathen raids, relinquishing the throne to Lunrye."
+      }
+    }
+  ],
+  "arathenCounterChronology": [
+    {
+      "era": "KS 1307–1309",
+      "event": {
+        "tr": "Düzmece Craes Ayaklanması",
+        "en": "False Craes Uprising"
+      },
+      "motive": {
+        "tr": "Önleyici saldırı: Arathen, Örebas vergilerini geciktirmek ve Merethorn'u içeriden meşgul etmek için ayaklanmayı finanse etti.",
+        "en": "Preemptive strike: Arathen financed the rebellion to delay Örebas tribute and tie Merethorn down internally."
+      }
+    },
+    {
+      "era": "KS 1347–1356",
+      "event": {
+        "tr": "Reanloth Çağı ve Kızılköprü",
+        "en": "Reign of Reanloth & Redbridge"
+      },
+      "motive": {
+        "tr": "Zilas komplosunda sahte kanıt üreterek imparatorluğu içeriden zayıflatma girişimi; Kızılköprü Muharebesi'nde yenilgiyle sonuçlandı.",
+        "en": "Attempted internal destabilization through fabricated evidence in the Zilas plot, ending in Arathen's defeat at Redbridge."
+      }
+    },
+    {
+      "era": "KS 1388–1398",
+      "event": {
+        "tr": "II. Nadima Dönemi İç Çatışması",
+        "en": "Internal Strife under Nadima II"
+      },
+      "motive": {
+        "tr": "İmparatorluk içi taht mücadelesini fırsat bilerek doğu sınırına yönelik akınları yoğunlaştırdı.",
+        "en": "Exploited the imperial succession crisis by escalating eastern border raids."
+      }
+    },
+    {
+      "era": "KS 1406–1411",
+      "event": {
+        "tr": "Kızıl Vadi Çarpışması",
+        "en": "Skirmish of Crimson Valley"
+      },
+      "motive": {
+        "tr": "Lunrye'nin ölümü ve 14 yaşındaki II. Remal'in tahta çıkışıyla açılan meşruiyet çatlağını sınadı; geri püskürtüldü.",
+        "en": "Tested the legitimacy gap following Lunrye's death and Remal II's boy accession; repelled at Crimson Valley."
+      }
+    },
+    {
+      "era": "KS 1421–1431",
+      "event": {
+        "tr": "Rones Alvro ve 'Buzlu Barış'",
+        "en": "Rones Alvro & the 'Frozen Peace'"
+      },
+      "motive": {
+        "tr": "Üç küçük sınır seferi boyunca dağ geçitlerini koruyup büyük çatışmadan kaçınarak vakit kazanma stratejisi izledi.",
+        "en": "Avoided decisive engagement across three frontier campaigns, holding mountain passes to buy strategic time."
+      }
+    },
+    {
+      "era": "KS 1441–1451",
+      "event": {
+        "tr": "Elron Dönemi Toprak Satışları",
+        "en": "Territorial Sales under Elron"
+      },
+      "motive": {
+        "tr": "Stallhart'ın para karşılığında elden çıkardığı eski sınır topraklarını satın aldı ve sabırla güç biriktirdi.",
+        "en": "Purchased former frontier borderlands sold off by Elron and patiently consolidated strength."
+      }
+    },
+    {
+      "era": "KS 1451–1487",
+      "event": {
+        "tr": "Leno Kridas'ın Sabır Stratejisi",
+        "en": "Leno Kridas's Strategy of Patience"
+      },
+      "motive": {
+        "tr": "Örebas'la evlilik ittifakı kurup büyücü destekli demir kuşatma topları hazırlayarak Stallhart'ın iç çözülmesini bekledi ve KS 1487'de sefere çıktı.",
+        "en": "Forged an Örebas marriage alliance, prepared mage-assisted iron siege cannons, awaited Stallhart's internal decay, and invaded in KS 1487."
+      }
+    }
+  ],
+  "institutionsAndEconomy": [
+    {
+      "title": {
+        "tr": "Üç Ayaklı Gelir Omurgası",
+        "en": "Three-Pillar Revenue Spine"
+      },
+      "desc": {
+        "tr": "Devlet hazinesi üç temel eksenle işler: **Galetsha bakırı**, **Onneva tahılı** ve **Selya limanları**.\n\n**Örebas**’ın Isonwell haracı ile **Adamen** cücelerinin imtiyazlı altın ve çelik madenleri bu gelir omurgasını tamamlar.",
+        "en": "Imperial finances rest upon three core axes: **Galetsha copper**, **Onneva grain**, and **Selya ports**.\n\nSupplementary revenues derive from **Örebas** tribute at Isonwell and autonomous **Adamen** dwarf gold and steel mines."
+      }
+    },
+    {
+      "title": {
+        "tr": "Altın Kafes ve Sürgün Fermanı",
+        "en": "The Golden Cage & Exile Edict"
+      },
+      "desc": {
+        "tr": "**I. Atrion** tarafından Mazurekt soyunu idamsız denetim altında tutmak amacıyla kurulan başkent çevresindeki *gözetmenli malikâneler* sistemidir.\n\nKaçan hain sayılır; bu uygulama zamanla diğer hanedan mensuplarına da teşmil edilmiştir.",
+        "en": "Instituted by **Atrion I** to monitor Mazurekt’s kin within *supervised estates* near the capital without bloodshed.\n\nAny attempt at flight constitutes high treason; over time the practice was extended to other dynastic branches."
+      }
+    },
+    {
+      "title": {
+        "tr": "Mabed Eş Başkanlığı",
+        "en": "Mabed Co-Priesthood"
+      },
+      "desc": {
+        "tr": "**Domkha Remal**’in Büyük Tasfiyesi sonrasında tek bir ruhani liderin tahtla yüzleşmesini önlemek amacıyla kurulan eş yönetim düzenidir.\n\nErkek **Yüce Rahip** (*Ulu Mabed*) ile kadın **Yüce Rahibe** (*Arava Centruion*) eşit yetkiyle eşbaşkanlık yürütür.",
+        "en": "Instituted after **Domkha Remal**’s Great Purge so no single pontiff could ever confront the throne alone.\n\nIt pairs a male **High Priest** (*Great Temple*) and a female **High Priestess** (*Arava Centruion*) in co-equal authority."
+      }
+    },
+    {
+      "title": {
+        "tr": "Elit Lejyon ve Garryon Ayrımı",
+        "en": "Stall Elite vs. Garryon Guard"
+      },
+      "desc": {
+        "tr": "**2.000 kişilik Stall Elit Birliği** yalnızca İmparator’a bağlıyken, **Saray Muhafızları (Garryon)** Kurultay’a bağlıdır.\n\nBu ikili komuta ayrımı, iç krizlerde iki muhafız kuvvetinin birbirini *karşılıklı dengelemesini* sağlar.",
+        "en": "The **2,000-strong Stall Elite Guard** answers solely to the Emperor, whereas the **Garryon Palace Guard** answers to the Kurultay.\n\nThis deliberate split creates a *mutual check* between palace forces during court crises."
+      }
+    }
+  ],
+  "rulers": [
+    {
+      "num": 1,
+      "id": "craes",
+      "charId": "craes",
+      "periodId": "kurulus",
+      "name": {
+        "tr": "I. Craes Stallhart",
+        "en": "Craes I Stallhart"
+      },
+      "epithet": {
+        "tr": "Kurucu · Tanrıların Gözü · İlteriş",
+        "en": "The Founder · Eye of the Gods · Ilterish"
+      },
+      "lifespan": "~1112–1160 (48)",
+      "reign": "KS 1144–1160",
+      "summary": {
+        "tr": "Paralı asker lideri olarak **KS 1136**’da Amuseya Beyi oldu; Darova’da küçük kardeşini kaybetti (*1139*) ve beş yıl Nýrdal zindanlarında kalarak tek gözünü yitirdi.\n\nAleron yarasından ötürü aksak kaldıysa da Eyyros, Nýrdal seferleri ve Eretay savunmasıyla **KS 1144**’te Stallhart Krallığı’nı kurdu.",
+        "en": "Mercenary captain who became Lord of Amuseya in **KS 1136**; lost his younger brother at Darova (*1139*) and spent five years in Nýrdal captivity, losing an eye.\n\nLamed by the Aleron wound, he founded the **Stallhart Kingdom** in **KS 1144** after his return and victories at Eyyros and Eretay."
+      },
+      "legacy": {
+        "tr": "Kutsal Kan Doktrini (Avcı/Raxes kaynağı), 16 yaş veraset kuralı ve kardeşinin oğlunu üvey evlat ilan etme geleneği.",
+        "en": "Holy Blood Doctrine (sourced in Raxes the Hunter), the 16-year succession rule, and dynastic adoption tradition."
+      },
+      "chronicleNote": {
+        "tr": "Resmî kroniklerde kurtuluşu Avcı'nın lütfuyla açıklanır; saltanatı boyunca boyları tek sancak altında topladı.",
+        "en": "Official chronicles attribute his prison escape to the grace of Raxes the Hunter."
+      }
+    },
+    {
+      "num": 2,
+      "id": "nadima-1",
+      "charId": "i-nadima-stallhart",
+      "periodId": "kurulus",
+      "name": {
+        "tr": "I. Nadima Stallhart",
+        "en": "Nadima I Stallhart"
+      },
+      "epithet": {
+        "tr": "Anne · İnancın Kraliçesi",
+        "en": "The Mother · Queen of Faith"
+      },
+      "lifespan": "1136–1197 (61)",
+      "reign": "KS 1160–1197",
+      "summary": {
+        "tr": "**İlk İmparatoriçe.** **KS 1161**’de Eretay’ın düşüşüyle krallığı imparatorluğa yükseltti ve **Arava**’yı başkent yaptı.\n\n**KS 1161–1163** *\"sessiz iç savaş\"* sonunda ordu gücünü üvey kardeşi **Garnor**’la paylaştı; ardında varis bırakmadı.",
+        "en": "**First Empress of Stallhart.** Elevated the realm to an Empire in **KS 1161** upon Eretay’s fall with **Arava** as capital.\n\nAfter the *\"silent civil war\"* of **KS 1161–1163**, she shared military power with stepbrother **Garnor** and left no direct heir."
+      },
+      "legacy": {
+        "tr": "Denge Konseyi inancının devlet dini olarak standartlaştırılması, Mabed'in kurumsallaşması ve Kutsal Kan'ın Era ile bağlanması.",
+        "en": "Standardization of the Council faith as state religion, institutionalization of the Mabed, and theological alignment of Holy Blood with Era."
+      },
+      "chronicleNote": {
+        "tr": "Nadima–Garnor Uzlaşması sırasında Mabed tam desteğiyle Nadima'nın yanında durdu.",
+        "en": "During the Nadima–Garnor settlement of KS 1163, the Mabed threw its full weight behind Nadima."
+      }
+    },
+    {
+      "num": 3,
+      "id": "garnor",
+      "charId": "i-garnor-stallhart",
+      "periodId": "kurulus",
+      "name": {
+        "tr": "Garnor Stallhart",
+        "en": "Garnor Stallhart"
+      },
+      "epithet": {
+        "tr": "Demir Vezir · Kılıcın Prensi",
+        "en": "The Iron Vizier · Prince of the Sword"
+      },
+      "lifespan": "~1138–1204 (66)",
+      "reign": "KS 1197–1204 (Başvezir: 1163–1197)",
+      "summary": {
+        "tr": "I. Craes’in Darova’da ölen kardeşinin oğludur; Craes onu **1139**’da üvey oğlu ilan etti ve kırk yıla yakın Başvezirlik yaptıktan sonra yaşlı yaşta tahta çıktı.\n\n**Galetsha**’yı bastırıp Xora ve Exagna direnişini kırdı; madenleri hazineye bağlayıp **Galet Hanedanı**’nı sadık valiler olarak yerinde bıraktı.",
+        "en": "Son of Craes’s fallen brother at Darova, adopted in **KS 1139**; after serving nearly forty years as Grand Vizier, he ascended late in life.\n\nSubdued **Galetsha** by crushing Xora and Exagna resistance, tying the mines to the Treasury while retaining loyal **House Galet** as governors."
+      },
+      "legacy": {
+        "tr": "Garnor Veraset Fermanı (~KS 1200): 16 yaşından büyük, eyalet valiliği ve komutanlık deneyimi olan varis şartı.",
+        "en": "Garnor's Edict of Succession (~KS 1200), mandating provincial governance and military experience for heirs aged 16+."
+      },
+      "chronicleNote": {
+        "tr": "Resmî kayıtlar Craes'in kardeşinin adını anmaz; Garnor liyakat ilkesiyle kendi meşruiyetini güvenceye almıştır.",
+        "en": "Official annals omit the name of Craes's brother; Garnor anchored his legitimacy in proven statecraft."
+      }
+    },
+    {
+      "num": 4,
+      "id": "lun-aldris-1",
+      "charId": "i-lun-aldris-stallhart",
+      "periodId": "fetih-reform",
+      "name": {
+        "tr": "I. Lun Aldris Stallhart",
+        "en": "Lun Aldris I Stallhart"
+      },
+      "epithet": {
+        "tr": "Reformcu · Ay Gözcüsü",
+        "en": "The Reformer · Moonwatcher"
+      },
+      "lifespan": "~1170–1242 (72)",
+      "reign": "KS 1204–1242",
+      "summary": {
+        "tr": "Ablası Prenses **Zelen**’in Seltanya’ya sığınmasıyla başlayan *\"Kardeşin Gölgesi Savaşı\"* (**1205–1240**) sırasında kapsamlı ordu ve donanma reformu yaptı.\n\n**Gom Ara**’yı (*1211*) ve **Vlaupson**’u (*1219*) ilhak etti; **Khasinya** korsan filosunu yok etti (*1224*) ve **Onneva**’yı teslim aldı (*~1240*).",
+        "en": "Modernized the army and forged an oceanic navy during the *\"War of the Brother’s Shadow\"* (**1205–1240**), sparked by Princess **Zelen**’s flight to Seltanya.\n\nAnnexed **Gom Ara** (*1211*) and **Vlaupson** (*1219*), crushed **Khasinia**’s pirates (*1224*), and secured **Onneva** (*~1240*)."
+      },
+      "legacy": {
+        "tr": "İmparatorluk donanması, mühendislik birlikleri, Arava'nın yeniden imarı ve Adamen'le kansız Razva Paktı.",
+        "en": "Imperial navy, siege engineer corps, reconstruction of Arava, and the bloodless Razva Pact with Adamen."
+      },
+      "chronicleNote": {
+        "tr": "Arava'yı KS 1211'den itibaren gerçek bir imparatorluk metropolüne dönüştürdü.",
+        "en": "Rebuilt Arava into a monumental imperial capital beginning in KS 1211."
+      }
+    },
+    {
+      "num": 5,
+      "id": "scifella",
+      "charId": "i-scifella-stallhart",
+      "periodId": "fetih-reform",
+      "name": {
+        "tr": "Scifella Stallhart",
+        "en": "Scifella Stallhart"
+      },
+      "epithet": {
+        "tr": "Fatih",
+        "en": "The Conqueror"
+      },
+      "lifespan": "~1200–1263 (63)",
+      "reign": "KS 1242–1263",
+      "summary": {
+        "tr": "Onneva Valisi iken babasının ölümünü herkesten önce öğrenip **Arava**’yı kansız ele geçirdi; ardından rakiplerini boğdurarak *ilk resmî hanedan içi kanı* döktü.\n\n**Seltanya** (*1248–1249*, 86 günlük kuşatma), **Selya** (*1253*), **Solgar** (*1254*, evlilikle) ve **Pilkard**’ı (*1258*) imparatorluğa kattı.",
+        "en": "As Governor of Onneva, seized **Arava** ahead of court rivals and executed dynastic contenders, shedding *the dynasty’s first official kin-blood*.\n\nConquered **Seltanya** (*1248–1249*), **Selya** (*1253*), **Solgar** (*1254* by marriage), and **Pilkard** (*1258*)."
+      },
+      "legacy": {
+        "tr": "Büyük batı-güney genişlemesi ve oğlu II. Craes'in Solgar kanı nedeniyle doğacak 'Kırık Kalkan' veraset krizinin tohumu.",
+        "en": "Vast western and southern expansion, paired with the future legitimacy tension around her son Craes II's mixed Solgar blood."
+      },
+      "chronicleNote": {
+        "tr": "İmparatorluk tarihinin en büyük fetih hamlelerinden birini yöneten ikinci kadın hükümdardır.",
+        "en": "The second reigning Empress, celebrated for forging the empire's continental heartland."
+      }
+    },
+    {
+      "num": 6,
+      "id": "craes-2",
+      "charId": "ii-craes-stallhart",
+      "periodId": "fetih-reform",
+      "name": {
+        "tr": "II. Craes Stallhart",
+        "en": "Craes II Stallhart"
+      },
+      "epithet": {
+        "tr": "Alim · Barışçıl",
+        "en": "The Scholar · The Peaceful"
+      },
+      "lifespan": "~1222–1275 (53)",
+      "reign": "KS 1263–1275",
+      "summary": {
+        "tr": "Savaşsız saltanat süren alim hükümdar; Niron’un batı yakasında **Büyük Kütüphane**’yi inşa ettirdi.\n\nAnnesinden gelen Solgar bağı yüzünden *\"yarım Stallhart\"* eleştirilerine hedef oldu ve **KS 1275**’te Büyük Kütüphane’de hançerlenerek öldürüldü.",
+        "en": "Peaceful scholar-emperor who built the **Great Library** along the western bank of the Niron.\n\nAttacked in Divan politics as *\"half-Stallhart\"* over his Solgar ancestry, he was assassinated inside the Great Library in **KS 1275**."
+      },
+      "legacy": {
+        "tr": "Büyük Kütüphane ve resmî tarihin 'Mazurekt'in günahı' diye kaydettiği kutsal kan tabusunun ihlali.",
+        "en": "The Great Library and the unprecedented taboo breach recorded in annals as Mazurekt's Sin."
+      },
+      "chronicleNote": {
+        "tr": "Resmî yıllıklarda suikast, hükümdarın zayıflığı değil Mazurekt'in ihanetinin günahı olarak anılır.",
+        "en": "Official chronicles frame the regicide not as Craes II's failing, but as Mazurekt's sacrilege."
+      }
+    },
+    {
+      "num": 7,
+      "id": "mazurekt",
+      "charId": "mazurekt-stallhart",
+      "periodId": "fetih-reform",
+      "name": {
+        "tr": "Mazurekt Stallhart",
+        "en": "Mazurekt Stallhart"
+      },
+      "epithet": {
+        "tr": "Gaspçı",
+        "en": "The Usurper"
+      },
+      "lifespan": "—",
+      "reign": "KS 1275–1276",
+      "summary": {
+        "tr": "II. Craes’in kuzenidir; darbesini *\"saf kanı koruma ayini\"* diye meşrulaştırmaya çalıştı.\n\n**Kızılçay**’da Galetsha’nın ihaneti ve **Atrion**’un Arava kuşatmasıyla devrildi; denizde yakalanıp hanedan kanı akıtılmadan boğularak idam edildi.",
+        "en": "Cousin of Craes II who framed his usurpation as a *\"rite to preserve pure blood.\"*\n\nToppled by Galetsha’s defection at **Kızılçay** and **Atrion**’s siege of Arava, he was captured at sea and drowned without shedding royal blood."
+      },
+      "legacy": {
+        "tr": "Kutsal Kan krizi ve ardından gelen kurumsal Sürgün/Altın Kafes yasalarının doğuşu.",
+        "en": "The Sacred Blood crisis that prompted the Empire's permanent Exile and Golden Cage institutions."
+      },
+      "chronicleNote": {
+        "tr": "Taht silsilesinde gaspçı sıfatıyla anılır; kanı akıtılmadan idam edilmesi hanedan tabusunun gereğidir.",
+        "en": "Recorded strictly as a usurper; his bloodless execution honored the taboo against spilling Stallhart blood."
+      }
+    },
+    {
+      "num": 8,
+      "id": "atrion",
+      "charId": "i-atrion-stallhart",
+      "periodId": "fetih-reform",
+      "name": {
+        "tr": "I. Atrion Stallhart",
+        "en": "Atrion I Stallhart"
+      },
+      "epithet": {
+        "tr": "Kurtarıcı",
+        "en": "The Savior"
+      },
+      "lifespan": "~1245–1280 (35)",
+      "reign": "KS 1276–1280",
+      "summary": {
+        "tr": "Kuşatmadan sonra Mazurekt’in soyunu ve destekçilerini idam etmeyi reddederek merhamet yerine kontrollü denetim yolunu seçti: **Sürgün Fermanı** ve **Altın Kafes Metodu** ile rakiplerini başkent çevresinde gözetim altında tuttu.\n\n**İlk Anne Kültü**’nü yasakladıysa da af politikası uyarınca idam uygulatmadı; hastalıktan vefat etti.",
+        "en": "Refused to execute Mazurekt’s kin after retaking Arava, instituting instead the **Edict of Exile** and **Golden Cage Method** to contain rivals near the capital.\n\nOutlawed the **First Mother Cult** without capital executions before dying of illness."
+      },
+      "legacy": {
+        "tr": "Sürgün Fermanı, Altın Kafes Metodu ve kan dökmeden iç barışı koruma doktrini.",
+        "en": "The Edict of Exile, the Golden Cage system, and statecraft containment without dynastic slaughter."
+      },
+      "chronicleNote": {
+        "tr": "'Merhametli kurtarıcı' imajı vakanüvislerce parlatılmış olmakla birlikte Altın Kafes katı bir siyasi gözetim aracıydı.",
+        "en": "Though praised as merciful by chroniclers, the Golden Cage operated as strict political surveillance."
+      }
+    },
+    {
+      "num": 9,
+      "id": "domkha-remal",
+      "charId": "domkha-remal-stallhart",
+      "periodId": "fetih-reform",
+      "name": {
+        "tr": "Domkha Remal Stallhart",
+        "en": "Domkha Remal Stallhart"
+      },
+      "epithet": {
+        "tr": "Deniz Lordu",
+        "en": "The Sea Lord"
+      },
+      "lifespan": "~1262–1305 (43)",
+      "reign": "KS 1280–1305",
+      "summary": {
+        "tr": "**Khasinya ablukasını** ve **KS 1285 Galantha** deniz zaferini kazandı.\n\nCariyesiyle evlenip oğullarını meşru ilan edince karşı çıkan Mabed’e karşı **Büyük Tasfiye** ile muhalif rahipleri idam ettirdi; hastalıktan vefat etti.",
+        "en": "Crushed the **Khasinia blockade** and won the **KS 1285 Battle of Galantha**.\n\nWhen the Mabed opposed legitimizing his sons by a concubine, he launched the **Great Purge** against dissenting clergy before dying of illness."
+      },
+      "legacy": {
+        "tr": "Açık deniz doktrini ve sonrasında tek ruhani liderin tahtla yüzleşmesini önlemek için kurulan Mabed kadın-erkek eş başkanlığı.",
+        "en": "Imperial oceanic doctrine and the Mabed's dual male-female High Priesthood created to curb singular clerical power."
+      },
+      "chronicleNote": {
+        "tr": "Büyük Tasfiye'den bu yana imparatorluk onayı olmadan Mabed'de tek bir dua dahi kutsanamaz hâle gelmiştir.",
+        "en": "Since the Great Purge, no prayer within the Mabed holds official sanction without imperial approval."
+      }
+    },
+    {
+      "num": 10,
+      "id": "merethorn",
+      "charId": "i-merethorn-stallhart",
+      "periodId": "zirve-zulum",
+      "name": {
+        "tr": "I. Merethorn Stallhart",
+        "en": "Merethorn I Stallhart"
+      },
+      "epithet": {
+        "tr": "Zalim · Acımasız",
+        "en": "The Cruel · The Ruthless"
+      },
+      "lifespan": "~1285–1344 (59)",
+      "reign": "KS 1305–1344 (1304 eş yönetim)",
+      "summary": {
+        "tr": "**Örebas Seferi**’ni (*1306, Alyoren*) kazanarak **Isonwell Antlaşması**’nı dayattı ve imparatorluğun en geniş nüfuz alanına ulaştı.\n\n**KS 1307–1309 Düzmece Craes Ayaklanması**’nda Büyük Kütüphane yandı; sıkıyönetim ve *ilk yazılı ceza kanunu* ile demir nizam kurdu.",
+        "en": "Won the **Örebas Campaign** (*1306, Alyoren*) and enforced the **Isonwell Treaty**, reaching the empire’s widest sphere of influence.\n\nImposed martial law after the **False Craes Rebellion** (*1307–1309*) burned the Great Library and enacted the *first written penal code*."
+      },
+      "legacy": {
+        "tr": "Haraca bağlı Örebas'ı da kapsayan en geniş nüfuz sınırı ve yazılı imparatorluk ceza hukuku.",
+        "en": "Widest imperial sphere of influence (including tributary Örebas) and the first codified imperial penal code."
+      },
+      "chronicleNote": {
+        "tr": "Zilas vakasında komplo gerçek olmakla birlikte resmi dosyadaki kanıtın Arathen kaynaklı olduğu kroniklerde tartışmalıdır.",
+        "en": "In the Zilas affair, while conspiracy existed, chronicles note that the formal dossier rested on suspect Arathen testimony."
+      }
+    },
+    {
+      "num": 11,
+      "id": "reanloth",
+      "charId": "reanloth-stallhart",
+      "periodId": "zirve-zulum",
+      "name": {
+        "tr": "Reanloth Stallhart",
+        "en": "Reanloth Stallhart"
+      },
+      "epithet": {
+        "tr": "Sağır İmparator",
+        "en": "The Deaf Emperor"
+      },
+      "lifespan": "~1318–1369 (51)",
+      "reign": "KS 1344–1369",
+      "summary": {
+        "tr": "**KS 1347 Megina Vadisi**’nde patlayıcı tuzaklar yüzünden işitmesini yitirdi; buna rağmen **Melerya**’yı (*1351*) ve Kızılköprü’de **Arathen**’i (*1356*) yenip **Memanth**’ı eyaletleştirdi (*1365*).\n\n**Büyük Kütüphane**’yi *Bilge Veleris* adına yeniden inşa ettirdi (**1359–1364**).",
+        "en": "Lost his hearing to explosive traps at **Megina Valley** (*KS 1347*), yet defeated **Melerya** (*1351*) and **Arathen** at Redbridge (*1356*), formalizing **Memanth** as a province (*1365*).\n\nRebuilt the **Great Library** in honor of *Veleris the Wise* (**1359–1364**)."
+      },
+      "legacy": {
+        "tr": "Memanth eyaletinin fethi, Büyük Kütüphane'nin ihyası ve sessiz işaret komuta sistemi.",
+        "en": "Annexation of Memanth, reconstruction of the Great Library, and silent tactical sign-command."
+      },
+      "chronicleNote": {
+        "tr": "Sağırlık işaret sisteminin doğası tarihçilerce salt zihinsel disiplin yahut gizli bir sanat olarak farklı yorumlanır.",
+        "en": "Chroniclers debate whether his silent battle signaling was pure discipline or an arcane craft."
+      }
+    },
+    {
+      "num": 12,
+      "id": "lun-aldris-2",
+      "charId": "ii-lun-aldris-stallhart",
+      "periodId": "zirve-zulum",
+      "name": {
+        "tr": "II. Lun Aldris Stallhart",
+        "en": "Lun Aldris II Stallhart"
+      },
+      "epithet": {
+        "tr": "Şair İmparator",
+        "en": "The Poet Emperor"
+      },
+      "lifespan": "~1340–1383 (43)",
+      "reign": "KS 1369–1383",
+      "summary": {
+        "tr": "Büyük Kütüphane’de yetişen *şair hükümdar*; **KS 1373 İkiz Tepe Geçidi**’ndeki Burria Seferi ile imparatorluğu en geniş doğrudan idare sınırına ulaştırdı.\n\nArdından **KS 1383 \"Yeter\" Fermanı** ile fetihleri durdurdu; veremden vefat etti.",
+        "en": "*Scholar-poet* raised in the Great Library; reached the empire’s widest direct territorial span by annexing **Burria** at Twin Peak Pass (**KS 1373**).\n\nHalted expansion with the **KS 1383 \"Enough\" Edict** before dying of consumption."
+      },
+      "legacy": {
+        "tr": "'Yeter' Fermanı (din adamlarınca Hakim'in sınırları diye yorumlandı) ve valilerin artan yerel özerkliği.",
+        "en": "The 'Enough' Edict (interpreted by clergy as Lidros's sacred boundary) and growing autonomy among provincial governors."
+      },
+      "chronicleNote": {
+        "tr": "Fetihlerin durmasıyla taşra beyleri zamanla küçük krallar gibi davranmaya başladı.",
+        "en": "Following the halt of imperial campaigns, distant governors increasingly acted as petty kings."
+      }
+    },
+    {
+      "num": 13,
+      "id": "jega-cal",
+      "charId": "i-jega-cal-stallhart",
+      "periodId": "kirik-tac",
+      "name": {
+        "tr": "I. Jega Cal Stallhart",
+        "en": "Jega Cal I Stallhart"
+      },
+      "epithet": {
+        "tr": "Talihsiz",
+        "en": "The Ill-Fated"
+      },
+      "lifespan": "~1359–1388 (29)",
+      "reign": "KS 1383–1388",
+      "summary": {
+        "tr": "**Memanth** savunmasını güçlendirdi ve Ardera seferine çıktı.\n\nAncak Onneva Valisi olan kardeşi **Gulon** 30.000 askerle ordugâhta *İsyan Selamı* verdi; **Hibas Katliamı**’nda (*~10.000 ölü*) General Kalberan’ın tuzağıyla öldürüldü.",
+        "en": "Fortified **Memanth** and marched on Ardera, only for his brother **Gulon** of Onneva to raise the *Salute of Defiance* with 30,000 troops.\n\nSlain in General Kalberan’s trap during the **Hibas Massacre** (*~10,000 dead*)."
+      },
+      "legacy": {
+        "tr": "İmparatorluğu on yıl sürecek Kırık Taç Çağı'na sürükleyen taht krizi.",
+        "en": "The mutiny that plunged the empire into the decade-long Age of the Broken Crown."
+      },
+      "chronicleNote": {
+        "tr": "Resmî kayıtlarda İsyan Selamı'nın açıkça verildiği en kanlı ordugâh ayaklanmasıdır.",
+        "en": "Remembered in annals as the bloodiest military mutiny triggered by an open Salute of Defiance."
+      }
+    },
+    {
+      "num": 14,
+      "id": "nadima-2",
+      "charId": "ii-nadima-stallhart",
+      "periodId": "kirik-tac",
+      "name": {
+        "tr": "II. Nadima Stallhart",
+        "en": "Nadima II Stallhart"
+      },
+      "epithet": {
+        "tr": "Kış İmparatoriçesi",
+        "en": "The Winter Empress"
+      },
+      "lifespan": "~1361–1400'ler başı",
+      "reign": "KS 1388–1398",
+      "summary": {
+        "tr": "Batı Ordusu Komutanı iken başkente Gulon’dan önce ulaşıp Divan tarafından meşru hükümdar ilan edildi; ancak Gulon’un sürgün ve tasfiyesine rağmen askerî kademenin tam desteğini alamadı ve Arathen akınları sürdü.\n\n**KS 1398**’de tahtı **Lunrye**’ye bırakıp Z’ela’da kocası General Ekdor’la sürgünde öldü.",
+        "en": "Commander of the Western Army who reached Arava ahead of Gulon and was acclaimed by the Divan; yet even after defeating Gulon’s faction, she lacked full backing from the military brass amidst Arathen raids.\n\nCeded the throne to **Lunrye** in **KS 1398** and died in exile in Z’ela alongside General Ekdor."
+      },
+      "legacy": {
+        "tr": "Kırık Taç Çağı'nın kapanışı ve üçüncü kadın hükümdarın kurumsal sınavı.",
+        "en": "Closing of the Age of the Broken Crown and the final test of the third ruling Empress."
+      },
+      "chronicleNote": {
+        "tr": "Kocası Z'ela'lı General Ekdor'dur (bazı eski listelerdeki yanlış eşleştirmeler düzeltilmiştir).",
+        "en": "Wed to General Ekdor of Z'ela; she lived out her final years in quiet Z'elan exile."
+      }
+    },
+    {
+      "num": 15,
+      "id": "lunrye",
+      "charId": "lunrye-stallhart",
+      "periodId": "toparlanma",
+      "name": {
+        "tr": "Lunrye Stallhart",
+        "en": "Lunrye Stallhart"
+      },
+      "epithet": {
+        "tr": "Piç Kurt · Kurtarıcı",
+        "en": "The Bastard Wolf"
+      },
+      "lifespan": "~1376–1406 (30)",
+      "reign": "KS 1398–1406",
+      "summary": {
+        "tr": "**I. Jega Cal**’ın gayrimeşru oğludur; babasının katillerinden intikam aldı, **Ardera**’yı 70.000’lik orduyla fethetti (*1402*), **Selya** isyanlarını bastırdı ve **Gümüş Yol**’u korsanlardan temizledi.\n\nYalnız **Pilkard Kuşatması**’nda yenildi ve hastalıktan vefat etti.",
+        "en": "Natural son of **Jega Cal I** who avenged his father, conquered **Ardera** with a 70,000-strong host (*1402*), quelled **Selya** revolts, and cleared **Silver Way** piracy.\n\nSuffered his lone siege defeat at **Pilkard** before succumbing to illness."
+      },
+      "legacy": {
+        "tr": "Merkezî ordu disiplininin iadesi ve Gümüş Yol deniz güvenliği.",
+        "en": "Restoration of central military discipline and Silver Way maritime security."
+      },
+      "chronicleNote": {
+        "tr": "Pilkard'daki yenilgi, adanın yerel hanesinin otonomisini sonraki kuşaklara taşımasını sağladı.",
+        "en": "His repulse at Pilkard preserved the island's local dynastic autonomy for generations."
+      }
+    },
+    {
+      "num": 16,
+      "id": "remal-2",
+      "charId": "ii-remal-stallhart",
+      "periodId": "toparlanma",
+      "name": {
+        "tr": "II. Remal Stallhart",
+        "en": "Remal II Stallhart"
+      },
+      "epithet": {
+        "tr": "Sulanan Kan",
+        "en": "The Watered Blood"
+      },
+      "lifespan": "~1392–1411 (19)",
+      "reign": "KS 1406–1411",
+      "summary": {
+        "tr": "Lunrye’nin oğlu; **14 yaşında** tahta çıkınca Kurultay ilk kez veraset kuralını esneterek **KS 1407**’ye dek naiplik atadı.\n\n**Büyük Kan Fermanı**’nı (*\"kutsallık miktarda değil kaynaktadır\"*) ilan etti ve **Kızıl Vadi**’de Arathen’i geri püskürttü.",
+        "en": "Son of Lunrye who ascended at age **14** under a one-year Kurultay regency (**1406–1407**).\n\nProclaimed the **Great Blood Edict** (*\"sacredness lies in origin, not dilution\"*) and repelled Arathen at **Crimson Valley**."
+      },
+      "legacy": {
+        "tr": "Büyük Kan Fermanı (KS 1406) ile seyreltilmiş Kutsal Kan'ın hukuken meşrulaştırılması.",
+        "en": "Legalization of diluted royal lineage under the Great Blood Edict (KS 1406)."
+      },
+      "chronicleNote": {
+        "tr": "KS 1411'de Mabed ayininde şarap içtikten sonraki av partisinde attan düşerek ölümü resmî kayıtlarda soruşturmasız ve belirsiz bırakılmıştır.",
+        "en": "His sudden death in KS 1411 during a hunt following a Mabed ceremony remains officially uninvestigated and inconclusive."
+      }
+    },
+    {
+      "num": 17,
+      "id": "rones",
+      "charId": "rones",
+      "periodId": "toparlanma",
+      "name": {
+        "tr": "Rones Alvro Stallhart",
+        "en": "Rones Alvro Stallhart"
+      },
+      "epithet": {
+        "tr": "Demiryumruk",
+        "en": "Ironfist"
+      },
+      "lifespan": "~1368–1441 (73)",
+      "reign": "KS 1412–1441",
+      "summary": {
+        "tr": "Solgar sınır garnizonlarında yetişmiş bir Yagbu iken Kurultay kararıyla tahta seçildi; eski bir imparatorun evlilik dışı oğludur.\n\n**Hesap Fermanı** ile üç valinin mülküne el koydu, **KS 1419**’da **Burria**’yı vergiye bağladı ve **KS 1421–1431** Arathen sınır seferleriyle *\"buzlu barış\"* sağladı.",
+        "en": "Former Solgar frontier Yagbu—natural son of a previous emperor—elected by the Kurultay.\n\nEnforced the **Ledger Audit Edict**, re-subjugated **Burria** (*1419*), and expanded Memanth through three Arathen campaigns (**1421–1431**) to secure a *\"frozen peace.\"*"
+      },
+      "legacy": {
+        "tr": "Hesap Fermanı, imparatorluğun son coğrafi genişlemesi ve Kurultay'ın kanun yerine iradeyle hükümdar seçme emsali.",
+        "en": "The Ledger Audit Edict, the empire's final border expansion, and the precedent of Kurultay selection overriding succession rules."
+      },
+      "chronicleNote": {
+        "tr": "Başkent halkınca düzenin koruyucusu olarak anılırken taşrada ağır vergi ve defter baskısı nedeniyle sert biçimde eleştirilmiştir.",
+        "en": "Revered in Arava for order while resented in outlying provinces for unforgiving fiscal audits."
+      }
+    },
+    {
+      "num": 18,
+      "id": "elron",
+      "charId": "elron",
+      "periodId": "toparlanma",
+      "name": {
+        "tr": "Elron Stallhart",
+        "en": "Elron Stallhart"
+      },
+      "epithet": {
+        "tr": "Barışsever",
+        "en": "The Peaceful"
+      },
+      "lifespan": "~1395–1451 (56)",
+      "reign": "KS 1441–1451",
+      "summary": {
+        "tr": "Rones Alvro’nun oğlu; çatışmadan kaçınan bir saltanat sürdü, sefer düzenlemedi ve hudut garnizonlarını boşaltarak bazı eski sınır topraklarını Arathen’e bedel karşılığı bıraktı.\n\n**~KS 1447**’de Burria’nın *sessiz kopuşunu* kabullendi ve **Hesap Fermanı**’nı terk etti.",
+        "en": "Son of Rones Alvro who avoided war, emptied frontier garrisons, and sold old border territories back to Arathen.\n\nAccepted Burria’s *quiet secession* (**~KS 1447**) and abandoned the **Ledger Audit Edict**."
+      },
+      "legacy": {
+        "tr": "Merkezî mali gözetimin çöküşü, Defter Makası'nın büyümesi ve oğulları Imloth ile Amadon'un zıt karakterleri.",
+        "en": "Collapse of central fiscal auditing, expansion of the Ledger Gap, and the contrasting temperaments of his sons Imloth and Amadon."
+      },
+      "chronicleNote": {
+        "tr": "On yıllık barış döneminde eyalet ordularının finansmanı tamamen yerel valilerin denetimine kalmıştır.",
+        "en": "During his decade of peace, provincial military budgets slipped entirely under local governor control."
+      }
+    },
+    {
+      "num": 19,
+      "id": "imloth",
+      "charId": "imloth",
+      "periodId": "cozulme",
+      "name": {
+        "tr": "Imloth Stallhart",
+        "en": "Imloth Stallhart"
+      },
+      "epithet": {
+        "tr": "Derin Tuzak · Tembel",
+        "en": "Deep Trap · The Slothful"
+      },
+      "lifespan": "~1417–1466 (49)",
+      "reign": "KS 1451–1466",
+      "summary": {
+        "tr": "Elron’un büyük oğlu (**KS 1458**’de 41 yaşında). İnce ve hesaplı bir yöneticiyken eşi **Selmira**’nın **KS 1458**’deki ölümüyle derin bir kedere ve paranoyaya kapıldı; kardeşi **Amadon**’u 17 yaşında Seltanya’ya uzaklaştırdı.\n\n**KS 1466**’da ölüm döşeğinde Amadon’u **Şad** ilan edip oğlu **Zeandor**’un canı için söz aldı.",
+        "en": "Elder son of Elron (*aged 41 in KS 1458*). Subtle and calculating until Empress **Selmira**’s death in **KS 1458** broke his spirit into paranoia, having earlier sent **Amadon** to Seltanya at 17.\n\nNamed Amadon **Shad** on his deathbed in **KS 1466** under a solemn oath to spare young **Zeandor**."
+      },
+      "legacy": {
+        "tr": "Bürokratik tıkanma, Adamen ile Galetsha dengelerinin korunması ve Amadon–Zeandor geçişinin zemini.",
+        "en": "Bureaucratic paralysis balanced by fragile provincial pacts and the fateful Amadon–Zeandor succession vow."
+      },
+      "chronicleNote": {
+        "tr": "Resmî kayıtlara göre hastalık ve hüzün sonucu vefat etmiştir; 'Tembel' lakabı muhalif çevrelerin yakıştırmasıdır.",
+        "en": "Official annals record his passing as the result of illness and grief; 'The Slothful' was a moniker coined by detractors."
+      }
+    },
+    {
+      "num": 20,
+      "id": "amadon",
+      "charId": "amadon",
+      "periodId": "cozulme",
+      "name": {
+        "tr": "Amadon Stallhart",
+        "en": "Amadon Stallhart"
+      },
+      "epithet": {
+        "tr": "Enkazın Hükümdarı · Gökyüzü Çeliği",
+        "en": "Ruler of the Ruins · Sky-Steel"
+      },
+      "lifespan": "~1436–1480 (44)",
+      "reign": "KS 1466–1480",
+      "summary": {
+        "tr": "**KS 1453–1458** arası Seltanya Meliği olarak adil yönetimiyle sevildi; Yagbu olarak Kurultay’a girip **KS 1466**’da tahta çıktı.\n\n**Büyük Salgın** (*1470–1471*) sırasında oğlu Lunin’i, ardından **Olinder Albea**’yı kaybetti; **Toprağa Bağ Fermanı** ve **Erthan isyanıyla** sarsılan saltanatının sonunda **KS 1480**’de hastalığa yenik düştü.",
+        "en": "Beloved Melik of Seltanya (**1453–1458**) who entered the Kurultay as Yagbu and ascended in **KS 1466**.\n\nStruck by the **Great Plague** (*1470–1471*, losing Prince Lunin), **Olinder Albea**’s assassination, the **Soil-Binding Edict**, and **Erthan’s uprising** before succumbing to illness in **KS 1480**."
+      },
+      "legacy": {
+        "tr": "Mühürlü vasiyetle tahtı yeğeni Zeandor'a devretmesi ve Büyük Salgın sonrası merkezi sertleşme.",
+        "en": "His sealed testament transferring the crown to Zeandor and harsh post-plague centralization."
+      },
+      "chronicleNote": {
+        "tr": "Mabed'in muhafaza ettiği vasiyeti KS 1480'de Zeandor'un meşruiyetini tasdik etmiştir.",
+        "en": "His sealed will held by the Mabed ratified Zeandor's accession in KS 1480."
+      }
+    },
+    {
+      "num": 21,
+      "id": "zeandor",
+      "charId": "zeandor",
+      "periodId": "cozulme",
+      "name": {
+        "tr": "Zeandor Stallhart",
+        "en": "Zeandor Stallhart"
+      },
+      "epithet": {
+        "tr": "Yarının Hükümdarı · Hak Edilen Prens",
+        "en": "Ruler of Tomorrow · The Earned Prince"
+      },
+      "lifespan": "d. KS 1458",
+      "reign": "KS 1480–1491",
+      "summary": {
+        "tr": "Imloth’un oğlu; **9 yaşından** itibaren Selya’da Melik Vali olarak büyüdü, **KS 1476 Karagöl Çetesi** baskınında ve **KS 1477 Bakırsu Uzlaşması**’nda öne çıktı.\n\n**KS 1480**’de Amadon’un vasiyetiyle tahta çıkıp Edun Solgar’ı sürdü; ancak **KS 1487 Arathen seferi**nin ardından Seltanya (*1490*), Solgaria ve Onneva’nın (*1491*) kopuşuyla imparatorluk dağıldı.",
+        "en": "Son of Imloth raised from age **nine** as Melik of Selya; distinguished himself at **Karagöl** (*1476*) and **Copperwater** (*1477*).\n\nEnthroned via Amadon’s will in **KS 1480** while exiling Edun Solgar; following the **KS 1487 Arathen invasion**, provincial secessions in **1490–1491** dissolved the Empire."
+      },
+      "legacy": {
+        "tr": "Stallhart İmparatorluğu'nun son hükümdarı; saltanatının sonunda Moloz Çağı başladı.",
+        "en": "Final Emperor of the Stallhart dynasty; his reign closed with the Empire's dissolution."
+      },
+      "chronicleNote": {
+        "tr": "KS 1491 çözülüşünün ardından şahsi akıbeti resmî kroniklerde açık bırakılmıştır.",
+        "en": "His personal fate following the KS 1491 dissolution remains unrecorded in imperial chronicles."
+      }
+    }
+  ]
+}

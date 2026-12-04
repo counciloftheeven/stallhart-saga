@@ -158,12 +158,14 @@ function render() {
           { k: l === 'tr' ? 'Takvim Sistemi' : 'Calendar', v: '<span class="wp-num">14 × 26 + 1 = 365</span>' },
           { k: l === 'tr' ? 'Yas Süresi' : 'State Mourning', v: l === 'tr' ? '<span class="wp-num">14 gün</span> (+ 40. gün anması)' : '<span class="wp-num">14 days</span> (+ 40th-day rite)' },
           { k: l === 'tr' ? 'Kâğıt Ordu' : 'Nominal Army', v: '<span class="wp-num">140.000</span>' },
-          { k: l === 'tr' ? 'Fiilî Hazır Güç' : 'Actual Ready Force', v: '<span class="wp-num">~101.500</span>' }
+          { k: l === 'tr' ? 'Fiilî Hazır Güç' : 'Actual Ready Force', v: '<span class="wp-num">~95.000–105.000</span>' }
         ]
       }
     ],
     actions: [
       { label: l === 'tr' ? 'Yönetim Hiyerarşisi Ağacı' : 'Governance Hierarchy Tree', href: 'hiyerarsi.html' },
+      { label: l === 'tr' ? 'Hükümdarlar Külliyatı' : 'Rulers Chronicle', href: 'hukumdarlar.html' },
+      { label: l === 'tr' ? 'Halklar & Dünya Kuralları' : 'Peoples & World Rules', href: 'halklar.html' },
       { label: l === 'tr' ? 'Eyalet Detayları (12 + Burria)' : 'Province Details (12 + Burria)', href: SWRoute.href('eyalet', 'bassancak') },
       { label: l === 'tr' ? 'Ortak Lisan & Sözlük' : 'Common Tongue & Lexicon', href: 'lisan.html' }
     ]
@@ -193,6 +195,9 @@ function render() {
     items: [
       { label: l === 'tr' ? 'Yönetim Hiyerarşisi' : 'Hierarchy Tree', href: 'hiyerarsi.html' },
       { label: l === 'tr' ? 'Devlet & Kurumlar' : 'State & Institutions', href: 'kurumlar.html', current: true },
+      { label: l === 'tr' ? 'Hükümdarlar Külliyatı' : 'Rulers Chronicle', href: 'hukumdarlar.html' },
+      { label: l === 'tr' ? 'Denge Konseyi Dini' : 'Faith & Doctrine', href: 'inanc.html' },
+      { label: l === 'tr' ? 'Halklar & Dünya' : 'Peoples & World', href: 'halklar.html' },
       { label: l === 'tr' ? 'Eyalet Rehberi' : 'Provinces Guide', href: SWRoute.href('eyalet', 'bassancak') },
       { label: l === 'tr' ? 'Soylu Haneler' : 'Noble Houses', href: 'haneler.html' },
       { label: l === 'tr' ? 'Ortak Lisan & Sözlük' : 'Common Tongue', href: 'lisan.html' },
@@ -207,9 +212,9 @@ function render() {
       ${WP.renderToc(tocItems)}
 
       ${WP.renderHeading('kurultay', t(inst.kurultay.title), 2)}
-      <p class="art-p">${esc(t(inst.kurultay.summary))}${rLang}</p>
+      ${SWRich.para(Lang.html(inst.kurultay.summary), 'art-p', rLang)}
       <ul class="inst-rule-list">
-        ${(t(inst.kurultay.rules) || []).map(r => `<li>${esc(r)}</li>`).join('')}
+        ${(Lang.html(inst.kurultay.rules) || []).map(r => `<li>${SWRich.inline(r)}</li>`).join('')}
       </ul>
       ${civilOffices.length ? `
         <div class="wp-table-wrap">
@@ -239,18 +244,18 @@ function render() {
         ${(inst.intelligenceTriangle.items || []).map(it => `
           <div class="inst-card">
             <div class="inst-card-title">${esc(t(it.name))}</div>
-            <div class="inst-card-body">${esc(t(it.role))}</div>
+            <div class="inst-card-body">${SWRich.para(Lang.html(it.role), '')}</div>
           </div>`).join('')}
       </div>
 
       ${WP.renderHeading('katipler', t(inst.scribesChamber.title), 2)}
       <div class="wp-callout">
         <div class="wp-callout-title">${l === 'tr' ? 'Merkez–Taşra İdari Dengesi' : 'Center–Province Administrative Tension'}</div>
-        <p class="art-p" style="margin-bottom:0">${esc(t(inst.scribesChamber.summary))}</p>
+        ${SWRich.para(Lang.html(inst.scribesChamber.summary), 'art-p')}
       </div>
 
       ${WP.renderHeading('ekonomi', t(inst.economy.title), 2)}
-      <p class="art-p">${esc(t(inst.economy.currency))}</p>
+      ${SWRich.para(Lang.html(inst.economy.currency), 'art-p')}
       <div class="wp-table-wrap">
         <table class="wp-compare-table">
           <thead>
@@ -263,7 +268,7 @@ function render() {
             ${(inst.economy.taxes || []).map(tx => `
               <tr>
                 <th>${esc(t(tx.name))}</th>
-                <td>${esc(t(tx.desc))}</td>
+                <td>${SWRich.inline(Lang.html(tx.desc))}</td>
               </tr>`).join('')}
           </tbody>
         </table>
@@ -303,12 +308,12 @@ function render() {
         ${(inst.law.items || []).map(it => `
           <div class="inst-card">
             <div class="inst-card-title">${esc(t(it.name))}</div>
-            <div class="inst-card-body">${esc(t(it.desc))}</div>
+            <div class="inst-card-body">${SWRich.para(Lang.html(it.desc), '')}</div>
           </div>`).join('')}
       </div>
 
       ${WP.renderHeading('takvim', t(inst.calendar.title), 2)}
-      <p class="art-p">${esc(t(inst.calendar.summary))}</p>
+      ${SWRich.para(Lang.html(inst.calendar.summary), 'art-p')}
       <div class="wp-table-wrap">
         <table class="wp-compare-table">
           <tbody>
@@ -329,16 +334,16 @@ function render() {
       </div>
 
       ${WP.renderHeading('toplum', t(inst.peoplesAndMagic.title), 2)}
-      <p class="art-p">${esc(t(inst.peoplesAndMagic.summary))}</p>
+      ${SWRich.para(Lang.html(inst.peoplesAndMagic.summary), 'art-p')}
       <div class="wp-callout">
         <div class="wp-callout-title">${l === 'tr' ? 'Kadınların Devlet ve Toplum Hayatındaki Konumu' : 'Women in State, Temple & Public Life'}</div>
-        <p class="art-p" style="margin-bottom:0">${l === 'tr'
-          ? 'Kadınlar Mabed Yüce Rahipliği\'nden Hazine, Ticaret, Evkaf, Maarif ve Arşiv vekâletlerine kadar yüksek idarî makamlarda söz sahibidir. Buna karşın tarih boyunca üç hükümran imparatoriçe (Selmira, Nadima, Scifella) dışında eyalet valilikleri ve saha ordu komutanlığı kadınlara kapalı tutulmuştur.'
-          : 'Women hold high institutional authority spanning the Mabed High Priesthood, Treasury/Trade, Foundations (Evkaf), Education, and Imperial Archives. Outside the three sovereign Empresses (Selmira, Nadima, Scifella), however, provincial governorships and field army command remain closed.'}</p>
+        ${l === 'tr'
+          ? '<p class="art-p">Kadınlar <strong>Mabed Yüce Rahipliği</strong>\'nden <em>Hazine, Ticaret, Evkaf, Maarif</em> ve <em>Arşiv</em> vekâletlerine kadar yüksek idarî makamlarda doğrudan söz sahibidir.</p><p class="art-p" style="margin-bottom:0">Buna karşın tarih boyunca üç hükümran imparatoriçe (<strong>I. Nadima</strong>, <strong>Scifella</strong> ve <strong>II. Nadima</strong>) dışında eyalet valilikleri ve saha ordu komutanlığı kadınlara kapalı tutulmuştur.</p>'
+          : '<p class="art-p">Women hold high institutional authority spanning the <strong>Mabed High Priesthood</strong>, <em>Treasury, Trade, Foundations (Evkaf), Education</em>, and <em>Imperial Archives</em>.</p><p class="art-p" style="margin-bottom:0">Outside the three sovereign Empresses (<strong>Nadima I</strong>, <strong>Scifella</strong>, and <strong>Nadima II</strong>), however, provincial governorships and field army command remain closed.</p>'}
       </div>
 
       ${WP.renderHeading('ozel-kurumlar', t(inst.specialInstitutions.title), 2)}
-      <p class="art-p">${esc(t(inst.specialInstitutions.summary))}</p>
+      ${SWRich.para(Lang.html(inst.specialInstitutions.summary), 'art-p')}
 
       ${refs.renderSection()}
       ${navboxHTML}
@@ -346,8 +351,10 @@ function render() {
       <div class="wp-cat-box">
         <strong>${l === 'tr' ? 'Kategoriler:' : 'Categories:'}</strong>
         <a href="hiyerarsi.html">${l === 'tr' ? 'Devlet Teşkilatı' : 'Imperial State'}</a>
+        · <a href="hukumdarlar.html">${l === 'tr' ? 'Hükümdarlar Külliyatı' : 'Rulers Chronicle'}</a>
+        · <a href="inanc.html">${l === 'tr' ? 'Denge Konseyi Dini' : 'Faith & Theology'}</a>
+        · <a href="halklar.html">${l === 'tr' ? 'Halklar & Dünya Kuralları' : 'Peoples & World'}</a>
         · <a href="eyalet-detay.html">${l === 'tr' ? 'Eyaletler & Maliye' : 'Provinces & Fiscal Law'}</a>
-        · <a href="haneler.html">${l === 'tr' ? 'Soylu Haneler' : 'Noble Houses'}</a>
       </div>
     </article>`;
 
@@ -371,6 +378,7 @@ function render() {
     ]
   });
 
+  if (Wiki.autoLink) Wiki.autoLink(document.getElementById('content'));
   Wiki.Tooltip.scan(document.getElementById('content'));
   if (Wiki.Community) Wiki.Community.mountComments('divan-mount', { type: 'lore', id: 'kurumlar', title: titleStr });
 }

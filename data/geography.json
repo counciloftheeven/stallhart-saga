@@ -21,8 +21,8 @@
       "en": "At marching pace (~40 km/day), ~80 days north–south and ~60 days east–west (Arava–Galetsha 6 days by horse, Arava–Seltanya ~16 days by caravan / 12–14 days by courier)"
     },
     "army": {
-      "tr": "Kâğıt üstünde ~140.000 (33.000 Başsancak + 107.000 eyalet); fiilî saha mevcudu ~101.500 (~95.000–105.000); donanma ~120–150 savaş gemisi",
-      "en": "~140,000 on paper (33,000 Başsancak + 107,000 provincial); ~101,500 actual field strength (~95,000–105,000); navy ~120–150 warships"
+      "tr": "Kâğıt üstünde ~140.000 (33.000 Başsancak + 107.000 eyalet); fiilî saha mevcudu ~95.000–105.000; donanma ~120–150 savaş gemisi",
+      "en": "~140,000 on paper (33,000 Başsancak + 107,000 provincial); ~95,000–105,000 actual field strength (~95,000–105,000); navy ~120–150 warships"
     },
     "currency": {
       "tr": "Stal (bakır günlük, gümüş ticaret, altın hazine kademeleri; büyük ticarette Lougat defter-kredisi)",
@@ -66,8 +66,8 @@
         "en": "Niron River & Fork"
       },
       "desc": {
-        "tr": "Galetsha güneyinden başlayıp Z’ela (güneybatı yaka) ile Başsancak/Arava (kuzeydoğu yaka) arasından güneye akan ana su ekseni. Başsancak’ın güney ucunda ikiye ayrılır: kuzeydoğu kolu Başsancak ile Onneva’yı ayırarak Beryazz/Behazz Gölü’ne dökülür; ana gövde ise Garall–Todfa boğazından Gümüş Yol Denizi’ne kavuşur.",
-        "en": "Major waterway flowing south from southern Galetsha between Z’ela (southwest bank) and Başsancak/Arava (northeast bank). At Başsancak’s southern tip it forks: the northeast arm separates Başsancak from Onneva into Lake Beryazz/Behazz, while the main stem descends through Garall–Todfa to the Silver Way Sea."
+        "tr": "Galetsha güneyinden başlayıp **Z’ela** (*güneybatı yaka*) ile **Başsancak / Arava** (*kuzeydoğu yaka*) arasından güneye akan ana su eksenidir.\n\nBaşsancak’ın güney ucunda ikiye ayrılır: kuzeydoğu kolu Başsancak ile Onneva’yı ayırarak **Beryazz/Behazz Gölü**’ne dökülür; ana gövde ise **Garall–Todfa boğazından** Gümüş Yol Denizi’ne kavuşur.",
+        "en": "Major waterway flowing south from southern Galetsha between **Z’ela** (*southwest bank*) and **Başsancak / Arava** (*northeast bank*).\n\nAt Başsancak’s southern tip it forks: the northeast arm separates Başsancak from Onneva into **Lake Beryazz/Behazz**, while the main stem descends through **Garall–Todfa** to the Silver Way Sea."
       }
     },
     {
@@ -300,8 +300,8 @@
         "en": "No Governor — Ruled directly by the Khagan; frequently delegated to the Grand Vizier and High Sanjak Steward."
       },
       "houses": {
-        "tr": "Stallhart, Ablew, Albarth, Albea, Aralis, Oneda, Onnard, Untova, Sertfa, Dirde, Vardis",
-        "en": "Stallhart, Ablew, Albarth, Albea, Aralis, Oneda, Onnard, Untova, Sertfa, Dirde, Vardis"
+        "tr": "Stallhart, Ablew, Albarth, Albea, Aralis, Oneda, Onnard, Untova, Sertfa, Dirde",
+        "en": "Stallhart, Ablew, Albarth, Albea, Aralis, Oneda, Onnard, Untova, Sertfa, Dirde"
       },
       "flag": {
         "tr": "Siyah-beyaz dama tahtası zeminde altın çerçeveli kalkan ve sağa bakan yırtıcı kuşlu altın taç.",
@@ -388,8 +388,8 @@
         "en": "Ergall (\"Iron Pass\"), Bora Mountain Group"
       },
       "governor": {
-        "tr": "Elglew Onneva (Cerert Onneva’nın oğlu); Kurultay’da kuzeni Alfwen temsil eder.",
-        "en": "Elglew Onneva (son of Cerert Onneva); represented on the Kurultay by his cousin Alfwen."
+        "tr": "Elglew Onneva (Cerert Onneva’nın oğlu); başkentte Kurultay nezdinde hane temsilcisi yer alır.",
+        "en": "Elglew Onneva (son of Cerert Onneva); represented at the Kurultay by a provincial house envoy."
       },
       "houses": {
         "tr": "Onneva, Certfa, Dray, Sarem",
@@ -404,7 +404,7 @@
         "en": "Largest province by area; expansive watered plains feeding the eastern provinces, livestock herding, and Silver Way port commerce."
       },
       "history": {
-        "tr": "Eski Eretay hafızasının son kalesi olarak I. Garnor’a 20 yıl direndi; KS ~1240’ta Behazz Gölü kıyısında teslim oldu. I. Scifella buradan yürüyerek tahtı almıştır.",
+        "tr": "Eski Eretay hafızasının son kalesi olarak Garnor’a 20 yıl direndi; KS ~1240’ta Behazz Gölü kıyısında teslim oldu. I. Scifella buradan yürüyerek tahtı almıştır.",
         "en": "Held out 20 years against Garnor as the last heir of Eretay; surrendered near Lake Behazz c. KS 1240. Scifella I launched her march to the throne from Onneva."
       },
       "culture": {
@@ -588,8 +588,8 @@
         "en": "Commerce, manufacturing, finance, and fertile grain plains. Anchors the most powerful court bloc linking Grand Vizier, Commerce, Education, and Temple seats."
       },
       "history": {
-        "tr": "KS 1254’te I. Scifella’nın siyasi evliliğiyle kansız ilhak edildi. III. Elron tahta çıkmadan önce Solgar valiliği yapmıştır; hanenin saray ağırlığı bu geçmişe dayanır.",
-        "en": "Peacefully annexed in KS 1254 via Scifella I’s marriage alliance. Elron III served as Governor of Solgar prior to his accession."
+        "tr": "KS 1254’te I. Scifella’nın siyasi evliliğiyle kansız ilhak edildi. Elron tahta çıkmadan önce Solgar valiliği yapmıştır; hanenin saray ağırlığı bu geçmişe dayanır.",
+        "en": "Peacefully annexed in KS 1254 via Scifella I’s marriage alliance. Elron served as Governor of Solgar prior to his accession."
       },
       "culture": {
         "language": {
@@ -848,12 +848,12 @@
         "en": "Whisper Pass (Arava road) and northern Sanctuary range"
       },
       "governor": {
-        "tr": "Melik Amadon Stallhart (~KS 1453–1466) → Ekash Triala (sonradan Dahiliye Veziri). Yerel soylulardan Haldeth Hanesi (Orrin Haldeth).",
-        "en": "Melik Amadon Stallhart (c. KS 1453–1466) → Ekash Triala (later Interior Vizier). Prominent local house: Haldeth (Orrin Haldeth)."
+        "tr": "Melik Amadon Stallhart (~KS 1453–1466) → Ekash Triala (sonradan Dahiliye Veziri).",
+        "en": "Melik Amadon Stallhart (c. KS 1453–1466) → Ekash Triala (later Interior Vizier)."
       },
       "houses": {
-        "tr": "Haldeth, Triala (yönetici kadro)",
-        "en": "Haldeth, Triala (administrative line)"
+        "tr": "Triala, Aras (yerli haneler ve idari kadro)",
+        "en": "Triala, Aras (native houses and administrative line)"
       },
       "flag": {
         "tr": "Dikey yeşil-krem zeminde kabartma altın koç.",
@@ -864,8 +864,8 @@
         "en": "Western shipbuilding backbone of the Imperial Navy, ancient forest timber, highland herding, and doubled naval taxation."
       },
       "history": {
-        "tr": "KS 1248–1249’da I. Scifella tarafından 86 günlük kuşatma sonrası fethedildi. Bağımsızlık ateşini diri tutan eyalet III. Elron devrinde (~KS 1446) ayaklandı; Amadon Melik olarak demirle yatıştırdı.",
-        "en": "Conquered by Scifella I after an 86-day siege (KS 1248–1249). Fiercely proud of its identity; rebelled under Elron III (~KS 1446) before Amadon restored order as Melik."
+        "tr": "KS 1248–1249’da I. Scifella tarafından 86 günlük kuşatma sonrası fethedildi. Bağımsızlık ateşini diri tutan eyalet Elron devrinde (~KS 1446) ayaklandı; Amadon Melik olarak demirle yatıştırdı.",
+        "en": "Conquered by Scifella I after an 86-day siege (KS 1248–1249). Fiercely proud of its identity; rebelled under Elron (~KS 1446) before Amadon restored order as Melik."
       },
       "culture": {
         "language": {
@@ -956,7 +956,7 @@
         "en": "Copper (bronze cannon barrels, hull plating, heliograph mirrors), iron, coal, sulfur, mint bullion, and heavy foundries."
       },
       "history": {
-        "tr": "KS 1197–1204 arasında I. Garnor tarafından Xora ve Eksagna beylikleri bastırılarak fethedildi. KS 1275’te Mazurekt’in yanında Kızılçay’a yürüyüp saf değiştirdiğinden o tarihten beri merkez ordusunca dengelenir.",
+        "tr": "KS 1197–1204 arasında Garnor tarafından Xora ve Eksagna beylikleri bastırılarak fethedildi. KS 1275’te Mazurekt’in yanında Kızılçay’a yürüyüp saf değiştirdiğinden o tarihten beri merkez ordusunca dengelenir.",
         "en": "Subdued by Garnor (KS 1197–1204). Switched sides against Usurper Mazurekt at Kızılçay (KS 1275) and was henceforth kept militarily restrained by the Crown."
       },
       "culture": {
@@ -1100,8 +1100,8 @@
       "troopsReal": "~2.000",
       "troopsRealNum": 2000,
       "taxExemption": {
-        "tr": "Hacı vergisi ve vakıf sistemi — Evkaf Veziri (Lomeya Vardis) mali denetimi; imparatorluk onayı olmadan dua kutsanamaz.",
-        "en": "Pilgrim tithe & endowment — audited by the Vizier of Endowments (Lomeya Vardis); prayers require imperial sanction."
+        "tr": "Hacı vergisi ve vakıf sistemi — Evkaf Vezirliği mali denetimi; imparatorluk onayı olmadan dua kutsanamaz.",
+        "en": "Pilgrim tithe & endowment — audited by the Vizierate of Endowments; prayers require imperial sanction."
       },
       "neighbors": {
         "tr": "Kuzeyde Seltanya, doğuda Selya, batıda Gamhuyha okyanusu. Kuzey ve doğusu kışın kapanan sarp dağlarla kapalı havzadır.",
@@ -1128,16 +1128,16 @@
         "en": "No civil governor — Dual High Priesthood: Female High Priestess sits at Centruion Temple in Arava (Irin Onneva → Serme Onneva); Male High Priest sits at the Great Temple (Ertler Serbam)."
       },
       "houses": {
-        "tr": "Mabed Rahipliği, Onneva Dini Kolu, Serbam Rahipleri, Vardis (Evkaf)",
-        "en": "Temple Priesthood, Onneva Clerical Line, Serbam Clergy, Vardis (Endowments)"
+        "tr": "Mabed Rahipliği, Onneva Dini Kolu, Serbam Rahipleri, Evkaf Bürokrasi Kolu",
+        "en": "Temple Priesthood, Onneva Clerical Line, Serbam Clergy, Endowments Civil Office"
       },
       "flag": {
         "tr": "Bordo-mor zeminde Denge Konseyi’nin altın terazisi ve güneş-ay mührü.",
         "en": "Crimson-plum field displaying the golden scales and sun-moon seal of the Council of the Even."
       },
       "economy": {
-        "tr": "Hac mevsimi ekonomisi, adaklar, vakıf mülkleri ve tapınaklara özgü sınırlı güvercin haberleşme hattı.",
-        "en": "Pilgrimage economy, votive offerings, temple endowments, and exclusive temple-route carrier pigeons."
+        "tr": "Hacı vergisi ve vakıf sistemi — Evkaf Veziri (kadın sivil memur) mali denetimi; Domkha Remal döneminden beri imparatorluk onayı olmadan dua kutsanamaz.",
+        "en": "Pilgrim tithe & endowment — audited by the female Minister of Endowments; since Domkha Remal, no prayer receives official sanction without imperial approval."
       },
       "history": {
         "tr": "Domkha Remal’in Büyük Tasfiye’sinden beri teokratik özerkliği kâğıt üzerindedir; Büyük Salgın sonrası Kül Cüppeliler (Engizisyon) Adliye ile yetki çatışması içindedir.",
@@ -1308,12 +1308,12 @@
         "en": "Barren sheer sea cliffs"
       },
       "governor": {
-        "tr": "Merathar Hanesi (\"Deniz Kılıcı\"; Lunrye kuşatmasına direnen soyun torunları); Triala, Gemen ve Lufela haneleri.",
-        "en": "House Merathar (\"Sea-Sword\", heirs to the defenders who repelled Lunrye); Houses Triala, Gemen, and Lufela."
+        "tr": "Lunrye kuşatmasına direnen yerel ada savunucu haneleri: Triala, Gemen ve Lufela.",
+        "en": "Native maritime defender houses that repelled Lunrye's siege: Triala, Gemen, and Lufela."
       },
       "houses": {
-        "tr": "Merathar, Triala, Gemen, Lufela",
-        "en": "Merathar, Triala, Gemen, Lufela"
+        "tr": "Triala, Gemen, Lufela",
+        "en": "Triala, Gemen, Lufela"
       },
       "flag": {
         "tr": "Fırtına grisi ve mavi zeminde dalgakıran burun ve fırtına amblemi.",
@@ -1416,8 +1416,8 @@
         "en": "Large-scale agriculture, salt mining, and southern maritime trade; also struck by the Great Plague."
       },
       "history": {
-        "tr": "KS 1373’te II. Lun Aldris tarafından İkiz Tepe Geçidi’nde fethedildi; Kırık Taç Çağı’nda koptu; KS 1419’da Rones Alvro yeniden vergiye bağladı; III. Elron devrinde (KS ~1447) \"sessiz kopuş\" ile kalıcı olarak bağımsızlığını geri kazandı.",
-        "en": "Conquered at Twin Peaks Pass by Lun Aldris II (KS 1373); broke away in the Broken Crown Era; forced back to tribute by Rones Alvro (KS 1419); permanently regained independence via the \"silent secession\" under Elron III (~KS 1447)."
+        "tr": "**KS 1373**’te **II. Lun Aldris** tarafından İkiz Tepe Geçidi’nde fethedildi; **Kırık Taç Çağı**’nda koptu.\n\n**KS 1419**’da **Rones Alvro** tarafından yeniden vergiye bağlandıysa da **Elron** devrinde (*KS ~1447*) *\"sessiz kopuş\"* ile kalıcı bağımsızlığını geri kazandı.",
+        "en": "Conquered at **Twin Peaks Pass** by **Lun Aldris II** (*KS 1373*), then broke away during the **Broken Crown Era**.\n\nForced back to tribute by **Rones Alvro** (*KS 1419*), it permanently regained independence via *\"silent secession\"* under **Elron** (*~KS 1447*)."
       },
       "culture": {
         "language": {

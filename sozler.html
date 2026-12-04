@@ -219,7 +219,7 @@ function randomHero() {
   if (!allQuotes.length) return;
   currentHeroQuote = allQuotes[Math.floor(Math.random() * allQuotes.length)];
   const t = obj => Lang.t(obj);
-  document.getElementById('hero-text').textContent = t(currentHeroQuote.text);
+  document.getElementById('hero-text').innerHTML = SWRich.inline(Lang.html(currentHeroQuote.text));
   document.getElementById('hero-attr').textContent = '— ' + t(currentHeroQuote.speaker);
 }
 window.randomHero = randomHero;
@@ -305,7 +305,7 @@ function render() {
       <div class="qc">
         <span class="q-mark">"</span>
         <span class="q-theme">${l === 'tr' ? themeLabel : q.theme}</span>
-        <p class="q-text">${esc(t(q.text))}</p>
+        <p class="q-text">${SWRich.inline(Lang.html(q.text))}</p>
         <div class="q-speaker-wrap">
           <div class="q-line"></div>
           ${speakerEl}

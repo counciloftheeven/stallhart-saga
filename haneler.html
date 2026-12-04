@@ -272,8 +272,8 @@ async function renderHouses(){
           </div>
         </div>
         ${Wiki.safeImg(h.banner)?'':`<div class="hc-flag-note">${l==='tr'?'Bayrak henüz yüklenmemiş':'Flag not yet uploaded'}</div>`}
-        <div class="hc-symbol">${esc(t(h.symbol||{tr:'',en:''}))}</div>
-        <div class="hc-desc">${esc(t(h.desc))}</div>
+        <div class="hc-symbol">${SWRich.inline(Lang.html(h.symbol||{tr:'',en:''}))}</div>
+        <div class="hc-desc">${SWRich.para(Lang.html(h.desc), '')}</div>
         ${(h.memberIds||[]).length?`<a class="hc-more-link" href="${SWRoute.href('hane', h.id)}">${(h.memberIds||[]).length} ${l==='tr'?'üye →':'members →'}</a>`:''}
       </div>`).join('');
     return`<div class="prov-block${q?' open':''}">
@@ -287,10 +287,10 @@ async function renderHouses(){
       <div class="prov-body">
         ${prov.flagDesc||prov.economy||prov.neighbors||prov.cities ? `
         <div class="prov-geo">
-          ${prov.flagDesc ? `<p><strong>${l==='tr'?'Bayrak':'Flag'}:</strong> ${esc(t(prov.flagDesc))}</p>` : ''}
-          ${prov.economy ? `<p><strong>${l==='tr'?'Geçim':'Economy'}:</strong> ${esc(t(prov.economy))}</p>` : ''}
-          ${prov.neighbors ? `<p><strong>${l==='tr'?'Komşular':'Neighbors'}:</strong> ${esc(t(prov.neighbors))}</p>` : ''}
-          ${prov.cities ? `<p><strong>${l==='tr'?'Şehirler':'Cities'}:</strong> ${esc(t(prov.cities))}</p>` : ''}
+          ${prov.flagDesc ? `<p><strong>${l==='tr'?'Bayrak':'Flag'}:</strong> ${SWRich.inline(Lang.html(prov.flagDesc))}</p>` : ''}
+          ${prov.economy ? `<p><strong>${l==='tr'?'Geçim':'Economy'}:</strong> ${SWRich.inline(Lang.html(prov.economy))}</p>` : ''}
+          ${prov.neighbors ? `<p><strong>${l==='tr'?'Komşular':'Neighbors'}:</strong> ${SWRich.inline(Lang.html(prov.neighbors))}</p>` : ''}
+          ${prov.cities ? `<p><strong>${l==='tr'?'Şehirler':'Cities'}:</strong> ${SWRich.inline(Lang.html(prov.cities))}</p>` : ''}
           <p><a class="hc-more-link" href="${SWRoute.href('eyalet', prov.id)}">${l==='tr'?'Eyalet Rehberine Git →':'Open Province Guide →'}</a></p>
         </div>` : `<div class="prov-geo"><p><a class="hc-more-link" href="${SWRoute.href('eyalet', prov.id)}">${l==='tr'?'Eyalet Rehberine Git →':'Open Province Guide →'}</a></p></div>`}
         <div class="hg">${cards}</div>
@@ -335,10 +335,10 @@ async function renderKingdoms(){
         <span class="kc-status ${k.status}">${STATUS_LABELS[k.status]?.[l]||k.status}</span>
       </div>
       <div class="kc-body">
-        <p class="kc-desc">${esc(t(k.desc))}</p>
+        ${SWRich.para(Lang.html(k.desc), 'kc-desc')}
         ${k.founded?`<div class="kc-sl">${l==='tr'?'KURULUŞ':'FOUNDED'}</div><p style="font-size:.78rem;color:var(--parch);margin-bottom:.75rem">${k.founded}</p>`:''}
         ${strList.length?`<div class="kc-sl">${l==='tr'?'GÜÇLÜ YÖNLER':'STRENGTHS'}</div><ul class="kc-str">${strList.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}
-        ${relEntries.length?`<div class="kc-sl">${l==='tr'?'DIŞ İLİŞKİLER':'RELATIONS'}</div><div class="kc-rels">${relEntries.map(([k2,v])=>`<div class="kc-rel"><span class="kc-rel-name">${esc(k2.replace(/-/g,' '))}:</span><span>${esc(v)}</span></div>`).join('')}</div>`:(typeof relVal==='string'&&relVal.trim()?`<div class="kc-sl">${l==='tr'?'DIŞ İLİŞKİLER':'RELATIONS'}</div><p class="kc-desc" style="margin-bottom:.6rem">${esc(relVal)}</p>`:'')}
+        ${relEntries.length?`<div class="kc-sl">${l==='tr'?'DIŞ İLİŞKİLER':'RELATIONS'}</div><div class="kc-rels">${relEntries.map(([k2,v])=>`<div class="kc-rel"><span class="kc-rel-name">${esc(k2.replace(/-/g,' '))}:</span><span>${SWRich.inline(v)}</span></div>`).join('')}</div>`:(typeof relVal==='string'&&relVal.trim()?`<div class="kc-sl">${l==='tr'?'DIŞ İLİŞKİLER':'RELATIONS'}</div><div class="kc-desc" style="margin-bottom:.6rem">${SWRich.para(Lang.html(k.relations), '')}</div>`:'')}
         <a class="kc-more-link" href="${SWRoute.href('devlet', k.id)}">${l==='tr'?'Devlet sayfasına git →':'Go to state page →'}</a>
       </div>
     </div>`;

@@ -219,22 +219,22 @@ function render() {
 
       ${cDesc ? `
         ${WP.renderHeading('tanim', l === 'tr' ? 'Tanım & Fizyoloji' : 'Description & Traits', 2, '📜')}
-        ${rich(cDesc)}
+        ${rich(Lang.html(c.description))}
       ` : ''}
 
       ${cOrigin ? `
         ${WP.renderHeading('etimoloji', l === 'tr' ? 'Köken & Etimoloji' : 'Origin & Etymology', 2, '🔤')}
-        <p class="art-p">${esc(cOrigin)}${rLex}</p>
+        ${SWRich.para(Lang.html(c.origin), 'art-p', rLex)}
         ${cExample ? `
           <div class="wp-callout">
             <div class="wp-callout-title">${l === 'tr' ? 'Ortak Lisan Kullanım Örneği' : 'Common Dialect Usage Example'}</div>
-            <em>${esc(cExample)}</em>
+            <em>${SWRich.inline(Lang.html(c.example))}</em>
           </div>` : ''}
       ` : ''}
 
       ${cHabitat ? `
         ${WP.renderHeading('yasam', l === 'tr' ? 'Yaşam Alanı & Ekoloji' : 'Habitat & Ecology', 2, '🏞️')}
-        <p class="art-p">${esc(cHabitat)}${rBestiary}</p>
+        ${SWRich.para(Lang.html(c.habitat), 'art-p', rBestiary)}
       ` : ''}
 
       ${c.stub ? `

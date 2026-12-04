@@ -62,8 +62,8 @@ const LEGIT_GOLD = '#E8B84B', LEGIT_BLOOD = '#A83232';
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 function tx(lang, o) {
   if (o == null) return '';
-  if (typeof o === 'string') return o;
-  return o[lang] || o.tr || o.en || '';
+  const v = typeof o === 'string' ? o : (o[lang] || o.tr || o.en || '');
+  return (typeof window !== 'undefined' && window.SWRich) ? window.SWRich.toPlain(v) : String(v);
 }
 const isNum = v => typeof v === 'number' && isFinite(v);
 const HEX = /^#[0-9a-f]{3,8}$/i;

@@ -199,6 +199,12 @@ function histText(hv) {
   const v = hv.text != null ? tx(hv.text) : tx({ tr: hv.tr, en: hv.en });
   return typeof v === 'string' ? v : '';
 }
+function histHtml(hv) {
+  if (hv == null) return '';
+  if (typeof hv === 'string') return hv;
+  const v = hv.text != null ? Lang.html(hv.text) : Lang.html({ tr: hv.tr, en: hv.en });
+  return typeof v === 'string' ? v : '';
+}
 
 function mapPlaceholderHTML(l, failed) {
   const msg = failed
@@ -437,7 +443,7 @@ function render() {
           const type = hv && typeof hv === 'object' && HIST_TYPES[hv.type] ? hv.type : '';
           return `<li class="kg-tl-item${type ? ' kg-tl-' + type : ''}">
             <span class="kg-tl-year">${esc((hv && hv.year) || '')}</span>
-            <div class="kg-tl-body">${type ? `<span class="kg-tl-badge">[${esc(HIST_TYPES[type][l])}]</span>` : ''}<span class="kg-tl-text">${esc(histText(hv))}</span></div>
+            <div class="kg-tl-body">${type ? `<span class="kg-tl-badge">[${esc(HIST_TYPES[type][l])}]</span>` : ''}<span class="kg-tl-text">${SWRich.inline(histHtml(hv))}</span></div>
           </li>`;
         }).join('')}
       </ul>` : `<p class="art-p muted">${l === 'tr' ? 'Bu devletin ayrıntılı kronolojisi henüz vakanüvisler tarafından derlenmedi.' : "This state's detailed chronology has not yet been compiled."}</p>`}
@@ -483,7 +489,7 @@ function render() {
               <div class="kg-rel-name">
                 ${allKingdoms[otherId] ? `<a href="${SWRoute.href('devlet', otherId)}">${esc(t(allKingdoms[otherId].name))}</a>` : esc(otherId.replace(/-/g, ' '))}
               </div>
-              <div class="kg-rel-val">${esc(v)}</div>
+              <div class="kg-rel-val">${SWRich.inline(v)}</div>
             </div>`).join('')}
         </div>` : ''}
 

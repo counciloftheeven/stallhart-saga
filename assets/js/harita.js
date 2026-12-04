@@ -751,7 +751,7 @@ function showPopover(data, clientX, clientY) {
   }
 
   $('pop-title').textContent = data.title;
-  $('pop-desc').textContent = data.desc;
+  $('pop-desc').textContent = window.SWRich ? window.SWRich.toPlain(data.desc) : data.desc;
 
   const wikiBtn = $('pop-wiki-btn');
   wikiBtn.href = data.wikiUrl;
@@ -1215,7 +1215,7 @@ function renderFeatureInfo(f, kind) {
 
   $('ip-body').innerHTML =
     '<p class="ip-sl">' + esc(str('desc')) + '</p>' +
-    '<p class="ip-desc">' + esc(desc) + '</p>' +
+    (window.SWRich ? window.SWRich.para(desc, 'ip-desc') : '<p class="ip-desc">' + esc(desc) + '</p>') +
     '<div class="ip-links">' + links + '</div>';
 
   const provBtn = $('ip-body').querySelector('[data-prov-goto]');
@@ -1780,7 +1780,7 @@ function renderInfo(it) {
 
   $('ip-body').innerHTML =
     (ruler ? '<p class="ip-sl">' + esc(str('rule')) + '</p><span class="ip-house">' + esc(ruler) + '</span>' : '') +
-    (desc ? '<p class="ip-sl">' + esc(str('desc')) + '</p><p class="ip-desc">' + esc(desc) + '</p>' : '') +
+    (desc ? '<p class="ip-sl">' + esc(str('desc')) + '</p>' + (window.SWRich ? window.SWRich.para(desc, 'ip-desc') : '<p class="ip-desc">' + esc(desc) + '</p>') : '') +
     (tags.length ? '<p class="ip-sl">' + esc(str('tags')) + '</p><div class="ip-tags">' + tags.map(x => '<span class="iptag">' + esc(x) + '</span>').join('') + '</div>' : '') +
     (chars ? '<p class="ip-sl">' + esc(str('chars')) + '</p><div class="ip-chars">' + chars + '</div>' : '') +
     (links ? '<div class="ip-links">' + links + '</div>' : '');

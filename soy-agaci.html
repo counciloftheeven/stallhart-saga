@@ -253,7 +253,8 @@ function showInfo(id){
     (sp.length?lbl('EŞ','SPOUSE')+relBtns(sp):'')+
     (kids.length?lbl('ÇOCUKLAR','CHILDREN')+relBtns(kids):'')+
     (epi?'<p class="ip-epi">'+esc(epi)+'</p>':'')+
-    (ch?'<a class="ip-char-go" href="'+SWRoute.href('karakter',p.characterId)+'">'+(L==='tr'?'→ Karakter sayfasına git':'→ Go to character page')+'</a>':'');
+    (ch?'<a class="ip-char-go" href="'+SWRoute.href('karakter',p.characterId)+'">'+(L==='tr'?'→ Karakter sayfasına git':'→ Go to character page')+'</a>':'')+
+    ((cur && cur.id==='stallhart')?'<a class="ip-char-go" style="margin-top:.45rem" href="hukumdarlar.html">'+(L==='tr'?'→ Hükümdarlar Külliyatı (21 İmparator)':'→ Rulers Chronicle (21 Monarchs)')+'</a>':'');
   document.getElementById('ipanel').classList.add('open');
 }
 function closeInfo(){

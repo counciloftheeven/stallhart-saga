@@ -458,8 +458,8 @@
             "en": "Seltanya Citadel"
           },
           "ruler": {
-            "tr": "Melik Amadon → Ekash Triala (Haldeth Hanesi)",
-            "en": "Melik Amadon → Ekash Triala (House Haldeth)"
+            "tr": "Melik Amadon → Ekash Triala",
+            "en": "Melik Amadon → Ekash Triala"
           },
           "desc": {
             "tr": "İmparatorluk donanmasının batı tersane omurgası. Amadon KS 1453’ten itibaren Seltanya Meliki olarak burada hüküm sürmüş ve Karabıçaklar’ı kurmuştur. Kendi diline ve eski tanrılarına adak hakkına sahiptir.",
@@ -469,12 +469,12 @@
             "tr": [
               "Tersaneler",
               "Melik Amadon",
-              "Haldeth Hanesi"
+              "Ekash Triala"
             ],
             "en": [
               "Shipyards",
               "Melik Amadon",
-              "House Haldeth"
+              "Ekash Triala"
             ]
           },
           "chars": [
@@ -626,8 +626,8 @@
             "en": "Xoma ⚓"
           },
           "ruler": {
-            "tr": "Merathar Hanesi (\"Deniz Kılıcı\")",
-            "en": "House Merathar (\"Sea-Sword\")"
+            "tr": "Pilkard Eyalet İdaresi",
+            "en": "Pilkard Provincial Administration"
           },
           "desc": {
             "tr": "Gümüş Yol Denizi’nin güney ağzındaki dik kayalıklı kale-ada. 300.000 nüfusunun tamamı kuzey burnundaki Xoma çevresindedir; KS 1258’de Scifella fethetmiş, Lunrye ise kuşatmada yenilmiştir.",
@@ -4902,6 +4902,10 @@
           "sub": {
             "tr": "Korsan Burnu",
             "en": "Corsair Cape"
+          },
+          "ruler": {
+            "tr": "Triala, Gemen ve Lufela Haneleri",
+            "en": "Houses Triala, Gemen & Lufela"
           }
         },
         {
@@ -12319,6 +12323,22 @@
           "sub": {
             "tr": "Batı Donanması",
             "en": "Western Fleet"
+          },
+          "ruler": {
+            "tr": "Melik Amadon → Ekash Triala",
+            "en": "Melik Amadon → Ekash Triala"
+          },
+          "tags": {
+            "tr": [
+              "Tersaneler",
+              "Melik Amadon",
+              "Triala Yönetimi"
+            ],
+            "en": [
+              "Shipyards",
+              "Melik Amadon",
+              "Triala Rule"
+            ]
           }
         }
       ]

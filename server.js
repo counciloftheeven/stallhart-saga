@@ -38,7 +38,7 @@ const ALLOWED_DATA_FILES = new Set([
   'characters.json', 'chapters.json', 'book.json', 'quotes.json',
   'lore.json', 'houses.json', 'kingdoms.json', 'familytree.json',
   'geography.json', 'language.json', 'maps.json', 'hierarchy.json',
-  'pages.json'
+  'pages.json', 'creatures.json', 'rulers.json'
 ]);
 
 const ALLOWED_HTML_FILES = new Set([
@@ -46,7 +46,8 @@ const ALLOWED_HTML_FILES = new Set([
   'karakter-sablon.html', 'haneler.html', 'hane-detay.html', 'krallik-detay.html',
   'tanrilar.html', 'tanri-detay.html', 'harita.html', 'hiyerarsi.html',
   'soy-agaci.html', 'lore.html', 'olay-detay.html', 'eyalet-detay.html',
-  'kurumlar.html', 'lisan.html', 'canavarlar.html', 'canavar-detay.html',
+  'kurumlar.html', 'lisan.html', 'hukumdarlar.html', 'inanc.html',
+  'halklar.html', 'canavar-detay.html',
   'sozler.html', 'forum.html', 'forum-kategori.html', 'forum-konu.html', '404.html',
   'admin.html', 'hakkinda.html', 'iletisim.html', 'gizlilik-politikasi.html'
 ]);
@@ -186,21 +187,33 @@ app.post('/api/upload-image', async (req, res) => {
     if (!matches) {
       return res.status(400).json({ ok: false, error: 'Geçersiz Base64 formatı.' });
     }
-    const rawExt = matches[1].replace('jpeg', 'jpg');
+    const rawExt = matches[1].toLowerCase().replace('jpeg', 'jpg').replace('svg+xml', 'svg');
+    if (!/^(png|jpg|webp|gif|svg|ico)$/.test(rawExt)) {
+      return res.status(400).json({ ok: false, error: 'Desteklenmeyen görsel uzantısı.' });
+    }
     const base64Data = matches[2];
     const buffer = Buffer.from(base64Data, 'base64');
+    const imagesRoot = path.resolve(__dirname, 'assets', 'images');
 
     let finalRelPath = '';
-    if (targetPath && /^assets\/images\/[a-zA-Z0-9_\-\.\/]+$/i.test(targetPath)) {
-      finalRelPath = targetPath.replace(/\\/g, '/');
+    if (targetPath !== undefined && targetPath !== null && String(targetPath).trim() !== '') {
+      const normalized = String(targetPath).replace(/\\/g, '/').replace(/^\/+/, '').trim();
+      if (normalized.includes('..') || !/^assets\/images\/[a-zA-Z0-9_\-\.\/]+$/i.test(normalized)) {
+        return res.status(400).json({ ok: false, error: 'Geçersiz hedef görsel yolu.' });
+      }
+      finalRelPath = normalized;
     } else {
-      const safeFolder = String(folder || 'general').replace(/[^a-zA-Z0-9_-]/g, '');
+      const safeFolder = String(folder || 'general').replace(/[^a-zA-Z0-9_-]/g, '') || 'general';
       const rawName = String(fileName || ('resim-' + Date.now())).replace(/\.[a-zA-Z0-9]+$/, '');
-      const cleanName = rawName.replace(/[^a-zA-Z0-9_\-]/g, '_') + '.' + rawExt;
+      const cleanName = (rawName.replace(/[^a-zA-Z0-9_\-]/g, '_') || ('resim-' + Date.now())) + '.' + rawExt;
       finalRelPath = `assets/images/${safeFolder}/${cleanName}`;
     }
 
-    const fullDest = path.join(__dirname, finalRelPath);
+    const fullDest = path.resolve(__dirname, finalRelPath);
+    if (!fullDest.startsWith(imagesRoot + path.sep)) {
+      return res.status(400).json({ ok: false, error: 'Hedef görsel yolu assets/images/ dışına çıkamaz.' });
+    }
+
     await fsp.mkdir(path.dirname(fullDest), { recursive: true });
     await fsp.writeFile(fullDest, buffer);
 
@@ -219,11 +232,12 @@ app.post('/api/upload-image', async (req, res) => {
 // 4. Mevcut Görseli Doğrudan Değiştirme API'si
 app.post('/api/replace-image', async (req, res) => {
   try {
-    const { targetPath, dataUrl } = req.body;
-    if (!targetPath || !targetPath.startsWith('assets/images/')) {
+    const { targetPath, dataUrl } = req.body || {};
+    const normalized = typeof targetPath === 'string' ? targetPath.replace(/\\/g, '/').replace(/^\/+/, '').trim() : '';
+    if (!normalized || !normalized.startsWith('assets/images/') || !/^assets\/images\/[a-zA-Z0-9_\-\.\/]+$/i.test(normalized)) {
       return res.status(400).json({ ok: false, error: 'Hedef görsel yolu assets/images/ altında olmalıdır.' });
     }
-    if (targetPath.includes('..')) {
+    if (normalized.includes('..')) {
       return res.status(400).json({ ok: false, error: 'Geçersiz yol karakteri.' });
     }
     if (!dataUrl) {
@@ -235,12 +249,16 @@ app.post('/api/replace-image', async (req, res) => {
       return res.status(400).json({ ok: false, error: 'Geçersiz Base64 formatı.' });
     }
     const buffer = Buffer.from(matches[2], 'base64');
-    const fullDest = path.join(__dirname, targetPath);
+    const imagesRoot = path.resolve(__dirname, 'assets', 'images');
+    const fullDest = path.resolve(__dirname, normalized);
+    if (!fullDest.startsWith(imagesRoot + path.sep)) {
+      return res.status(400).json({ ok: false, error: 'Hedef görsel yolu assets/images/ dışına çıkamaz.' });
+    }
 
     await fsp.mkdir(path.dirname(fullDest), { recursive: true });
     await fsp.writeFile(fullDest, buffer);
 
-    return res.json({ ok: true, path: targetPath, size: buffer.length, updated: true });
+    return res.json({ ok: true, path: normalized, size: buffer.length, updated: true });
   } catch (err) {
     console.error('replace-image hatası:', err);
     return res.status(500).json({ ok: false, error: err.message });

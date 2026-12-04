@@ -33,7 +33,23 @@
   }
 
   function isHtml(s) {
-    return /^\s*<(p|h[1-6]|div|ul|ol|blockquote|table|hr|figure|span|br|img)[\s>\/]/i.test(String(s || ''));
+    return /^\s*<(p|h[1-6]|div|ul|ol|blockquote|table|hr|figure|span|br|img|strong|b|em|i|u|s|del|mark|cite)[\s>\/]/i.test(String(s || ''));
+  }
+
+  function mdInlineSafe(t) {
+    return String(t || '')
+      .replace(/\*\*\*([^\s\n](?:(?!\*\*\*).)*?[^\s\n]|[^\s*\n])\*\*\*/g, '<strong><em>$1</em></strong>')
+      .replace(/\*\*([^\s\n](?:(?!\*\*).)*?[^\s\n]|[^\s*\n])\*\*/g, '<strong>$1</strong>')
+      .replace(/(^|[^*])\*([^\s*\n](?:[^*\n]*?[^\s*\n])?)\*(?=[^*]|$)/g, '$1<em>$2</em>')
+      .replace(/(^|[^*])\*([^\s*\n](?:[^*\n]*?[^\s*\n])?)\*(?=[^*]|$)/g, '$1<em>$2</em>');
+  }
+
+  function stripMd(s) {
+    return String(s == null ? '' : s)
+      .replace(/\*\*\*([^\s\n](?:(?!\*\*\*).)*?[^\s\n]|[^\s*\n])\*\*\*/g, '$1')
+      .replace(/\*\*([^\s\n](?:(?!\*\*).)*?[^\s\n]|[^\s*\n])\*\*/g, '$1')
+      .replace(/(^|[^*])\*([^\s*\n](?:[^*\n]*?[^\s*\n])?)\*(?=[^*]|$)/g, '$1$2')
+      .replace(/(^|[^*])\*([^\s*\n](?:[^*\n]*?[^\s*\n])?)\*(?=[^*]|$)/g, '$1$2');
   }
 
   function cleanStyle(str) {
@@ -143,17 +159,20 @@
   /* Arama / özet / meta açıklaması için düz metin */
   function toPlain(s) {
     s = String(s == null ? '' : s);
-    if (!isHtml(s)) return s;
-    var t = s.replace(/<\/(p|div|h[1-6]|li|tr|blockquote)>|<br\s*\/?>/gi, ' ');
-    var doc = new DOMParser().parseFromString('<!doctype html><body>' + t, 'text/html');
-    doc.querySelectorAll('script,style').forEach(function (n) { n.remove(); });
-    return (doc.body.textContent || '').replace(/\s+/g, ' ').trim();
+    if (isHtml(s)) {
+      var t = s.replace(/<\/(p|div|h[1-6]|li|tr|blockquote)>|<br\s*\/?>/gi, ' ');
+      var doc = new DOMParser().parseFromString('<!doctype html><body>' + t, 'text/html');
+      doc.querySelectorAll('script,style').forEach(function (n) { n.remove(); });
+      s = doc.body.textContent || '';
+    }
+    return stripMd(s).replace(/\s+/g, ' ').trim();
   }
 
-  /* Tek satırlık kullanım (alıntı vb.): dış <p> sarmalarını kaldır */
+  /* Tek satırlık kullanım (alıntı vb.): dış <p> sarmalarını kaldır, kalın/italik markdown uygula */
   function inline(s) {
     s = String(s == null ? '' : s);
-    if (!isHtml(s)) return esc(s);
+    if (!s) return '';
+    if (!isHtml(s)) return mdInlineSafe(esc(s)).replace(/\n+/g, '<br>');
     return sanitize(s).replace(/<\/p>\s*<p[^>]*>/gi, '<br>').replace(/^\s*<p[^>]*>/i, '').replace(/<\/p>\s*$/i, '');
   }
 
@@ -161,12 +180,26 @@
     return '<div class="sw-rich">' + sanitize(s) + '</div>';
   }
 
-  /* Sayfa paragrafı: HTML ise zengin blok, değilse eski <p class=cls>düz metin</p>. Boşsa ''. */
-  function para(v, cls) {
+  /* Sayfa paragrafı: HTML ise zengin blok; değilse \n\n ile paragraflara böler ve kalın/italik uygular. Boşsa ''. */
+  function para(v, cls, suffixHtml) {
     v = String(v == null ? '' : v);
     if (!v.trim()) return '';
-    if (isHtml(v)) return render(v);
-    return '<p class="' + (cls || '') + '">' + esc(v) + '</p>';
+    var suf = suffixHtml ? String(suffixHtml) : '';
+    if (isHtml(v)) {
+      var h = render(v);
+      if (suf) {
+        var idx = h.lastIndexOf('</p>');
+        h = idx >= 0 ? h.slice(0, idx) + suf + h.slice(idx) : (h.slice(0, -6) + suf + '</div>');
+      }
+      return h;
+    }
+    var c = cls ? ' class="' + esc(cls) + '"' : '';
+    var parts = v.replace(/\r\n?/g, '\n').trim().split(/\n\s*\n+/);
+    return parts.map(function (p, i) {
+      var body = mdInlineSafe(esc(p.trim())).replace(/\n/g, '<br>');
+      if (suf && i === parts.length - 1) body += suf;
+      return '<p' + c + '>' + body + '</p>';
+    }).join('');
   }
 
   /* Eski Markdown / düz metin → HTML (yalnızca yönetim panelinde, düzenleme için) */
@@ -1008,7 +1041,7 @@ const Lang = (() => {
   }
   function t(obj) {
     const v = html(obj);
-    return (typeof v === 'string' && window.SWRich && window.SWRich.isHtml(v)) ? window.SWRich.toPlain(v) : v;
+    return (typeof v === 'string' && window.SWRich) ? window.SWRich.toPlain(v) : v;
   }
   return { get, set, toggle, t, html, chapterTag, eraTag, refresh: () => applyDom(current) };
 })();
@@ -1412,6 +1445,109 @@ const Search = (() => {
             bio: String((Lang.get() === 'en' && w.meaning_en) ? w.meaning_en : (w.meaning || '')).substring(0, 110),
             url: base + 'lisan.html?q=' + encodeURIComponent(w.word)
           }));
+          (d && d.grammar && d.grammar.templatePhrases || []).forEach(p => {
+            const ph = tt(p.phrase);
+            if (!ph || ph.length < 3) return;
+            push({
+              type: 'sozluk', typeLabel: { tr: 'Ortak Lisan Kalıp İfade', en: 'Common Tongue Phrase' },
+              id: 'lisan-ph-' + Book.slug(ph),
+              name: ph,
+              sub: Lang.get() === 'en' ? 'Common Tongue Phrase' : 'Ortak Lisan Kalıp İfade',
+              bio: String(Lang.t(p.meaning) || '').substring(0, 110),
+              url: base + 'lisan.html'
+            });
+          });
+        }],
+        ['rulers.json', d => {
+          if (!d) return;
+          push({
+            type: 'makam', typeLabel: { tr: 'Külliyat', en: 'Chronicle' },
+            id: 'hukumdarlar-main',
+            name: Lang.get() === 'en' ? 'Rulers Chronicle — 21 Monarchs & Succession Law' : 'Hükümdarlar Külliyatı — 21 İmparator ve Veraset Hukuku',
+            sub: Lang.get() === 'en' ? 'KS 1144–1491 Imperial Lineage' : 'KS 1144–1491 Hanedan Silsilesi',
+            bio: String(Lang.t(d.overview) || '').substring(0, 120),
+            url: base + 'hukumdarlar.html'
+          });
+          (d.periods || []).forEach(p => push({
+            type: 'makam', typeLabel: { tr: 'Tarihî Çağ', en: 'Historical Era' },
+            id: 'period-' + p.id,
+            name: Lang.t(p.name) + ' (' + p.era + ')',
+            sub: (p.rulers || []).join(' · '),
+            bio: String(Lang.t(p.summary) || '').substring(0, 120),
+            url: base + 'hukumdarlar.html#' + p.id
+          }));
+          (d.successionPhases || []).forEach(s => push({
+            type: 'makam', typeLabel: { tr: 'Veraset Evresi', en: 'Succession Phase' },
+            id: 'succ-' + s.phase,
+            name: Lang.t(s.title) + ' (' + s.year + ')',
+            sub: Lang.get() === 'en' ? 'Succession Law' : 'Veraset Hukuku',
+            bio: String(Lang.t(s.desc) || '').substring(0, 120),
+            url: base + 'hukumdarlar.html#veraset'
+          }));
+          (d.institutionsAndEconomy || []).forEach((it, idx) => push({
+            type: 'makam', typeLabel: { tr: 'Kurum & Ordu', en: 'Institution' },
+            id: 'reinst-' + idx,
+            name: Lang.t(it.title),
+            sub: Lang.get() === 'en' ? 'Rulers Chronicle' : 'Hükümdarlar Külliyatı',
+            bio: String(Lang.t(it.desc) || '').substring(0, 120),
+            url: base + 'hukumdarlar.html#kurumlar'
+          }));
+        }],
+        ['lore.json', d => {
+          const rel = d && d.religion;
+          if (rel) {
+            push({
+              type: 'tanri', typeLabel: { tr: 'Külliyat', en: 'Treatise' },
+              id: 'inanc-main',
+              name: Lang.get() === 'en' ? 'Faith of the Council of the Even — Cosmology & Doctrine' : 'Denge Konseyi Dini — Kozmoloji, Ritüel ve Teoloji',
+              sub: Lang.get() === 'en' ? 'Era, Ordo & Chaos, Six Hymns, Mabed' : 'Era, Ordo ve Kaos, Altı Ezgi, Mabed',
+              bio: String(Lang.t(rel.overview) || '').substring(0, 120),
+              url: base + 'inanc.html'
+            });
+            (rel.eraTerms || []).forEach((t, i) => push({
+              type: 'tanri', typeLabel: { tr: 'Kozmoloji', en: 'Cosmology' },
+              id: 'rel-era-' + i,
+              name: t.term,
+              sub: Lang.t(t.role),
+              bio: String(Lang.t(t.desc) || '').substring(0, 120),
+              url: base + 'inanc.html#kozmoloji'
+            }));
+            (rel.sixHymns || []).forEach(h => push({
+              type: 'tanri', typeLabel: { tr: 'Altı Ezgi', en: 'Six Hymns' },
+              id: 'hymn-' + h.num,
+              name: h.num + '. ' + Lang.t(h.title),
+              sub: Lang.get() === 'en' ? 'Sacred Book of the Council' : 'Denge Konseyi Kutsal Kitabı',
+              bio: String(Lang.t(h.summary) || '').substring(0, 120),
+              url: base + 'inanc.html#altiezgi'
+            }));
+            (rel.divineArtifacts || []).forEach((a, i) => push({
+              type: 'tanri', typeLabel: { tr: 'İlahi Eser', en: 'Divine Artifact' },
+              id: 'art-' + i,
+              name: Lang.t(a.name),
+              sub: Lang.t(a.clearance),
+              bio: String(Lang.t(a.desc) || '').substring(0, 120),
+              url: base + 'inanc.html#eserler'
+            }));
+          }
+          const pw = d && d.peoplesAndWorld;
+          if (pw) {
+            push({
+              type: 'sozluk', typeLabel: { tr: 'Külliyat', en: 'Treatise' },
+              id: 'halklar-main',
+              name: Lang.get() === 'en' ? 'Peoples, Species & World Rules' : 'Halklar, Türler ve Dünya Kuralları',
+              sub: Lang.get() === 'en' ? 'Dwarves, Meren, Elves, Plague, Economy' : 'Cüce, Meren, Elf, Salgın, Ekonomi',
+              bio: String(Lang.t(pw.overview) || '').substring(0, 120),
+              url: base + 'halklar.html'
+            });
+            (pw.speciesAndCastes || []).forEach((s, i) => push({
+              type: 'sozluk', typeLabel: { tr: 'Halk & Kast', en: 'Species & Caste' },
+              id: 'sp-' + i,
+              name: Lang.t(s.name),
+              sub: Lang.t(s.kind),
+              bio: String(Lang.t(s.desc) || '').substring(0, 120),
+              url: base + 'halklar.html#turler'
+            }));
+          }
         }],
         /* Kurultay Meclis Odaları & Başlıkları */
         ['lore.json', () => {
@@ -1867,7 +2003,10 @@ function injectFooter() {
             '<li><a href="' + BASE_PATH + 'harita.html" data-tr="Evren Haritası" data-en="Realm Map">' + (l === 'tr' ? 'Evren Haritası' : 'Realm Map') + '</a></li>' +
             '<li><a href="' + BASE_PATH + 'karakterler.html" data-tr="Karakter Rehberi" data-en="Characters">' + (l === 'tr' ? 'Karakter Rehberi' : 'Characters') + '</a></li>' +
             '<li><a href="' + BASE_PATH + 'haneler.html" data-tr="Haneler & Devletler" data-en="Houses & States">' + (l === 'tr' ? 'Haneler & Devletler' : 'Houses & States') + '</a></li>' +
+            '<li><a href="' + BASE_PATH + 'hukumdarlar.html" data-tr="Hükümdarlar Külliyatı" data-en="Rulers Chronicle">' + (l === 'tr' ? 'Hükümdarlar Külliyatı' : 'Rulers Chronicle') + '</a></li>' +
             '<li><a href="' + BASE_PATH + 'tanrilar.html" data-tr="Denge Konseyi Panteonu" data-en="Council of the Even">' + (l === 'tr' ? 'Denge Konseyi Panteonu' : 'Council of the Even') + '</a></li>' +
+            '<li><a href="' + BASE_PATH + 'inanc.html" data-tr="Din ve İnanç Külliyatı" data-en="Faith & Doctrine">' + (l === 'tr' ? 'Din ve İnanç Külliyatı' : 'Faith & Doctrine') + '</a></li>' +
+            '<li><a href="' + BASE_PATH + 'halklar.html" data-tr="Halklar ve Dünya Kuralları" data-en="Peoples & World Rules">' + (l === 'tr' ? 'Halklar ve Dünya Kuralları' : 'Peoples & World Rules') + '</a></li>' +
             '<li><a href="' + BASE_PATH + 'hiyerarsi.html" data-tr="İmparatorluk Hiyerarşisi" data-en="Hierarchy">' + (l === 'tr' ? 'İmparatorluk Hiyerarşisi' : 'Hierarchy') + '</a></li>' +
             '<li><a href="' + BASE_PATH + 'lore.html" data-tr="Kadim Tarihçe" data-en="Lore Archive">' + (l === 'tr' ? 'Kadim Tarihçe' : 'Lore Archive') + '</a></li>' +
           '</ul>' +
@@ -1913,15 +2052,18 @@ function injectFooter() {
 }
 
 const EVREN_SUB_LINKS = [
-  { href: 'lore.html',       tr: 'Tarihçe & Kronik',   en: 'Lore & Chronicle' },
-  { href: 'haneler.html',    tr: 'Haneler & Devletler', en: 'Houses & States' },
-  { href: 'tanrilar.html',   tr: 'Denge Konseyi',      en: 'Council of the Even' },
-  { href: 'hiyerarsi.html',  tr: 'İmparatorluk Düzeni', en: 'Imperial Hierarchy' },
-  { href: 'kurumlar.html',   tr: 'Kurumlar & Loncalar', en: 'Institutions' },
-  { href: 'lisan.html',      tr: 'Ortak Lisan',        en: 'Common Tongue' },
-  { href: 'canavarlar.html', tr: 'Canavarlar & Bestiarium', en: 'Bestiary' },
-  { href: 'sozler.html',     tr: 'Sözler & Epigraflar', en: 'Quotes & Epigraphs' },
-  { href: 'hakkinda.html',   tr: 'Hakkında & Yazar',   en: 'About & Author' }
+  { href: 'lore.html',        tr: 'Tarihçe & Kronik',         en: 'Lore & Chronicle' },
+  { href: 'hukumdarlar.html', tr: 'Hükümdarlar Külliyatı',    en: 'Rulers Chronicle' },
+  { href: 'haneler.html',     tr: 'Haneler & Devletler',      en: 'Houses & States' },
+  { href: 'tanrilar.html',    tr: 'Denge Konseyi Panteonu',   en: 'Council of the Even' },
+  { href: 'inanc.html',       tr: 'Din ve İnanç Külliyatı',   en: 'Faith & Doctrine' },
+  { href: 'halklar.html',     tr: 'Halklar ve Dünya Kuralları', en: 'Peoples & World Rules' },
+  { href: 'hiyerarsi.html',   tr: 'İmparatorluk Düzeni',      en: 'Imperial Hierarchy' },
+  { href: 'kurumlar.html',    tr: 'Kurumlar & Loncalar',      en: 'Institutions' },
+  { href: 'lisan.html',       tr: 'Ortak Lisan',              en: 'Common Tongue' },
+  { href: 'lore.html#/evren/canavar', tr: 'Canavarlar & Bestiarium', en: 'Bestiary' },
+  { href: 'sozler.html',      tr: 'Sözler & Epigraflar',      en: 'Quotes & Epigraphs' },
+  { href: 'hakkinda.html',    tr: 'Hakkında & Yazar',         en: 'About & Author' }
 ];
 
 const NAV_LINKS = [
@@ -2135,9 +2277,10 @@ function initNav() {
   /* Aktif sayfa — sorgu ve hash'ten arındırılmış dosya adına göre */
   const page = (location.pathname.split('/').pop() || 'index.html');
   const evrenPages = new Set([
-    'lore.html', 'haneler.html', 'hane-detay.html', 'krallik-detay.html',
+    'lore.html', 'hukumdarlar.html', 'inanc.html', 'halklar.html',
+    'haneler.html', 'hane-detay.html', 'krallik-detay.html',
     'tanrilar.html', 'tanri-detay.html', 'hiyerarsi.html', 'kurumlar.html',
-    'lisan.html', 'canavarlar.html', 'canavar-detay.html', 'eyalet-detay.html',
+    'lisan.html', 'canavar-detay.html', 'eyalet-detay.html',
     'sozler.html', 'hakkinda.html'
   ]);
   if (evrenBtn) {
@@ -2146,11 +2289,12 @@ function initNav() {
   document.querySelectorAll('.nav-links a[data-page]').forEach(a => {
     const href = a.dataset.page;
     a.classList.toggle('active',
-      href === page ||
+      (href === page && (page !== 'lore.html' || location.hash.indexOf('canavar') === -1)) ||
+      (page === 'lore.html' && href === 'lore.html#/evren/canavar' && location.hash.indexOf('canavar') !== -1) ||
       (page.indexOf('karakter') === 0 && href.indexOf('karakter') === 0) ||
       ((page === 'hane-detay.html' || page === 'krallik-detay.html') && href === 'haneler.html') ||
       (page === 'tanri-detay.html' && href === 'tanrilar.html') ||
-      (page === 'canavar-detay.html' && href === 'canavarlar.html') ||
+      (page === 'canavar-detay.html' && href === 'lore.html#/evren/canavar') ||
       (page === 'eyalet-detay.html' && href === 'lore.html'));
   });
 }
@@ -2257,7 +2401,7 @@ const Tooltip = (() => {
     const v = Lang.t(o);
     if (typeof v === 'string' && v.trim()) return v;
     const f = (o && typeof o.tr === 'string') ? o.tr : '';
-    return (window.SWRich && window.SWRich.isHtml(f)) ? window.SWRich.toPlain(f) : f;
+    return (window.SWRich) ? window.SWRich.toPlain(f) : f;
   }
   function tidy(s) {
     return String(s || '').replace(/\\([~*\[\]\\>#!-])/g, '$1').replace(/\s+/g, ' ').trim();
@@ -2311,8 +2455,8 @@ const Tooltip = (() => {
       const en = Lang.get() === 'en';
 
       /* ── Karakterler ── */
-      const pre = await Promise.all(['characters.json', 'houses.json', 'kingdoms.json', 'geography.json', 'lore.json', 'language.json'].map(load));
-      const charData = pre[0] || {}, hd = pre[1] || {}, kd = pre[2] || {}, geo = pre[3] || {}, lore = pre[4] || {}, langData = pre[5] || {};
+      const pre = await Promise.all(['characters.json', 'houses.json', 'kingdoms.json', 'geography.json', 'lore.json', 'language.json', 'rulers.json'].map(load));
+      const charData = pre[0] || {}, hd = pre[1] || {}, kd = pre[2] || {}, geo = pre[3] || {}, lore = pre[4] || {}, langData = pre[5] || {}, rulersData = pre[6] || {};
       const chars = charData.characters || [];
       /* Betimleme metinlerinde küçük harfle de geçen sözcükler ortak sözcüktür
          ("Sessiz Avcı" → "Sessiz", "Hazine Veziri" → "Veziri"): bunlardan takma ad üretme. */
@@ -2611,6 +2755,75 @@ const Tooltip = (() => {
         };
         addPrimary(ph, rec);
       });
+
+      /* ── Din, Halklar ve Hükümdarlar Külliyatı Terimleri ── */
+      if (lore && lore.religion) {
+        const rel = lore.religion;
+        (rel.eraTerms || []).forEach(it => {
+          const rec = {
+            uid: 'inanc:era:' + Book.slug(it.term), kind: 'tanri', title: it.term,
+            sub: tt(it.role) || (en ? 'Cosmology' : 'Kozmoloji'),
+            body: snip(tt(it.desc), 170), cs: true, url: url('inanc.html#kozmoloji')
+          };
+          addPrimary(it.term, rec);
+        });
+        (rel.divineArtifacts || []).forEach(a => {
+          const nm = tt(a.name);
+          if (!nm) return;
+          addPrimary(nm, {
+            uid: 'inanc:art:' + Book.slug(nm), kind: 'tanri', title: nm,
+            sub: tt(a.clearance), body: snip(tt(a.desc), 170), cs: true, url: url('inanc.html#eserler')
+          });
+        });
+        [
+          { k: 'Altı Ezgi', enK: 'Six Hymns', body: en ? 'The six canonical books of the Council of the Even scripture.' : 'Denge Konseyi inancının altı kitaplık kutsal metni.', anchor: 'inanc.html#altiezgi' },
+          { k: 'Cezalandırıcı Sessizlik', enK: 'Punitive Silence', body: en ? 'Official Mabed doctrine explaining divine silence as wrathful withdrawal.' : 'Mabed’in tanrısal sessizliği açıklayan resmî öğretisi.', anchor: 'inanc.html#sessizlik' },
+          { k: 'Arava Centruion', enK: 'Arava Centruion', body: en ? 'Political temple seat of the female High Priestess in the imperial capital.' : 'Başkentte kadın Yüce Rahibe’nin oturduğu siyasi tapınak merkezi.', anchor: 'inanc.html#mabed' },
+          { k: 'Üçlü Yemin', enK: 'Threefold Oath', body: en ? 'Sacred temple vow taken in adulthood before witness priests.' : 'Yetişkinliğe geçişte rahipler huzurunda edilen kutsal Mabed yemini.', anchor: 'inanc.html#rituel' },
+          { k: 'Kutsal Hançer', enK: 'Sacred Dagger', body: en ? 'Ritual bronze-and-gold dagger used in Stallhart wedding vows.' : 'Evlilik antlaşmasında kullanılan törensel hançer.', anchor: 'inanc.html#rituel' },
+          { k: 'Yasak Parşömenler', enK: 'Forbidden Scrolls', body: en ? 'Archival label for proscribed heterodox texts banned by the Mabed.' : 'Mabed tarafından yasaklanmış sapkın metinlerin arşiv sınıfı.', anchor: 'inanc.html#yasak-parsomenler' },
+          { k: 'İlk Anne Kültü', enK: 'Cult of the First Mother', body: en ? 'Pre-Council folk devotion formally absorbed and archived under the Mabed.' : 'Konsey öncesi halk inancı; Mabed arşivlerinde kayıtlı kadim gelenek.', anchor: 'inanc.html#ilk-anne' }
+        ].forEach(it => {
+          const rec = { uid: 'inanc:term:' + Book.slug(it.k), kind: 'sozluk', title: en ? it.enK : it.k, sub: en ? 'Faith & Doctrine' : 'Din ve İnanç', body: it.body, cs: true, url: url(it.anchor) };
+          addPrimary(it.k, rec);
+          if (it.enK !== it.k) addAlias(it.enK, rec);
+        });
+      }
+      if (lore && lore.peoplesAndWorld) {
+        (lore.peoplesAndWorld.speciesAndCastes || []).forEach(s => {
+          const nm = tt(s.name);
+          if (!nm) return;
+          const short = nm.split(/\s*[—–/(]\s*/)[0].trim();
+          const rec = {
+            uid: 'halk:sp:' + Book.slug(short), kind: 'sozluk', title: nm,
+            sub: tt(s.kind), body: snip(tt(s.desc), 170), cs: true, url: url('halklar.html#turler')
+          };
+          addPrimary(short, rec);
+        });
+        [
+          { k: 'Büyük Salgın', enK: 'Great Plague', body: en ? 'KS 1470–1471 epidemic that reduced imperial population from 14.4M to 13M.' : 'KS 1470–1471 salgınında nüfusu 14,4 milyondan 13 milyona düşüren felaket.', anchor: 'halklar.html#salgin' },
+          { k: 'Toprağa Bağ Fermanı', enK: 'Soil-Binding Edict', body: en ? 'Imperial decree binding free peasants to provincial estates after the Great Plague.' : 'Büyük Salgın sonrası köylülerin göçünü yasaklayan tarımsal emek fermanı.', anchor: 'halklar.html#salgin' },
+          { k: 'Lougat', enK: 'Lougat', body: en ? 'Letter-of-credit fiscal system audited under the Defter Makası bureaucracy.' : 'Defter Makası denetimi altında işleyen kâğıt kredi ve poliçe düzeni.', anchor: 'halklar.html#ekonomi' },
+          { k: 'Defter Makası', enK: 'Ledger Shears', body: en ? 'Dual-copy torn tax ledger system audited by the Scribes’ Chamber.' : 'Kâtipler Odası’nın çifte kayıt ve yırtmalı vergi makası denetim usulü.', anchor: 'halklar.html#ekonomi' },
+          { k: 'Ateş Kuleleri', enK: 'Beacon Towers', body: en ? 'Continental signal beacon network carrying urgent military dispatches.' : 'Acil askerî haberleşmeyi sağlayan kıtasal ateş kuleleri ağı.', anchor: 'halklar.html#olcek' }
+        ].forEach(it => {
+          const rec = { uid: 'halk:term:' + Book.slug(it.k), kind: 'sozluk', title: en ? it.enK : it.k, sub: en ? 'Peoples & World Rules' : 'Halklar ve Dünya Kuralları', body: it.body, cs: true, url: url(it.anchor) };
+          addPrimary(it.k, rec);
+          if (it.enK !== it.k) addAlias(it.enK, rec);
+        });
+      }
+      if (rulersData && rulersData.institutionsAndEconomy) {
+        [
+          { k: 'Altın Kafes', enK: 'Golden Cage', body: en ? 'Atrion I’s bloodless supervision estates around Arava for dynastic claimants.' : 'I. Atrion’un taht iddiacılarını idamsız gözetimde tuttuğu malikâne düzeni.', anchor: 'hukumdarlar.html#kurumlar' },
+          { k: 'Mabed Eş Başkanlığı', enK: 'Mabed Co-Priesthood', body: en ? 'Dual male High Priest and female High Priestess governance instituted after Domkha Remal.' : 'Domkha Remal sonrası kurulan erkek ve kadın Yüce Rahip eş başkanlığı.', anchor: 'hukumdarlar.html#kurumlar' },
+          { k: 'Stall Elit', enK: 'Stall Elite', body: en ? '2,000-strong royal guard answering solely to the Emperor.' : 'Yalnızca İmparator’a bağlı 2.000 kişilik seçkin hassa birliği.', anchor: 'hukumdarlar.html#kurumlar' },
+          { k: 'Garryon', enK: 'Garryon', body: en ? 'Palace guard answering to the Kurultay rather than the Emperor directly.' : 'Doğrudan İmparator’a değil Kurultay’a bağlı saray muhafız gücü.', anchor: 'hukumdarlar.html#kurumlar' }
+        ].forEach(it => {
+          const rec = { uid: 'huk:term:' + Book.slug(it.k), kind: 'unvan', title: en ? it.enK : it.k, sub: en ? 'Rulers Chronicle' : 'Hükümdarlar Külliyatı', body: it.body, cs: true, url: url(it.anchor) };
+          addPrimary(it.k, rec);
+          if (it.enK !== it.k) addAlias(it.enK, rec);
+        });
+      }
 
       const map = prim;
       aliasList.forEach(a => { if (!map[a[0]]) map[a[0]] = a[1]; });
@@ -3007,6 +3220,9 @@ const Prefetch = (() => {
     { match: /eyalet/i, files: ['geography.json', 'houses.json', 'characters.json'] },
     { match: /kurumlar/i, files: ['hierarchy.json', 'lore.json', 'characters.json'] },
     { match: /lisan/i, files: ['language.json'] },
+    { match: /hukumdarlar/i, files: ['rulers.json', 'characters.json'] },
+    { match: /inanc/i, files: ['lore.json', 'language.json'] },
+    { match: /halklar/i, files: ['lore.json', 'hierarchy.json', 'geography.json', 'kingdoms.json'] },
     { match: /harita/i, files: ['maps.json', 'geography.json'] },
     { match: /soy-agaci/i, files: ['familytree.json', 'characters.json'] },
     { match: /sozler/i, files: ['quotes.json'] }
@@ -4254,9 +4470,10 @@ function renderRichText(text) {
   });
   h = h.replace(/^((?:> .*?\n?)+)/gm, function(m, c) { return "<blockquote class=\"art-quote\">" + c.replace(/^> /gm, "") + "</blockquote>"; });
   h = h.replace(/^---$/gm, "<div class=\"art-hr-wrap\"><hr class=\"art-hr\"><span class=\"art-hr-crest\">❖</span></div>");
-  h = h.replace(/\*\*\*(.*?)\*\*\*/g, "<strong><em>$1</em></strong>");
-  h = h.replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>");
-  h = h.replace(/\*(.*?)\*/g, "<em>$1</em>");
+  h = h.replace(/\*\*\*([^\s\n](?:(?!\*\*\*).)*?[^\s\n]|[^\s*\n])\*\*\*/g, "<strong><em>$1</em></strong>");
+  h = h.replace(/\*\*([^\s\n](?:(?!\*\*).)*?[^\s\n]|[^\s*\n])\*\*/g, "<strong>$1</strong>");
+  h = h.replace(/(^|[^*])\*([^\s*\n](?:[^*\n]*?[^\s*\n])?)\*(?=[^*]|$)/g, "$1<em>$2</em>");
+  h = h.replace(/(^|[^*])\*([^\s*\n](?:[^*\n]*?[^\s*\n])?)\*(?=[^*]|$)/g, "$1<em>$2</em>");
   h = h.replace(/~~(.*?)~~/g, "<del>$1</del>");
   h = h.replace(/`([^`]+)`/g, "<code class=\"art-code\">$1</code>");
   h = h.replace(/&lt;u&gt;(.*?)&lt;\/u&gt;/g, "<u>$1</u>");
@@ -4372,8 +4589,8 @@ const Preview = (() => {
       sub = tt(item.role || item.title);
       if (item.born) meta.push((l === 'tr' ? 'Doğum: ' : 'Born: ') + tt(item.born));
       if (item.origin) meta.push(tt(item.origin));
-      quote = tt(item.quote);
-      text = tt(item.bio || item.shortBio);
+      quote = Lang.html(item.quote);
+      text = Lang.html(item.bio || item.shortBio);
       if (item.epitaph) pairs.push([l === 'tr' ? 'Mühürlü Yazıt' : 'Epitaph', tt(item.epitaph)]);
       if (!fullUrl) fullUrl = BASE_PATH + 'karakter-sablon.html?id=' + encodeURIComponent(item.id);
       ctaText = l === 'tr' ? 'Ansiklopedi Maddesini Aç →' : 'Open Article →';
@@ -4386,15 +4603,15 @@ const Preview = (() => {
       if (item.era) meta.push(tt(item.era));
       if (mins) meta.push(mins + (l === 'tr' ? ' dk okuma' : ' min read'));
       if (item.pov) meta.push('POV: ' + tt(item.pov));
-      quote = tt(item.first_line || item.epigraph);
-      text = tt(item.summary || item.desc);
+      quote = Lang.html(item.first_line || item.epigraph);
+      text = Lang.html(item.synopsis || item.summary || item.desc);
       if (!fullUrl) fullUrl = BASE_PATH + 'oku.html?ch=' + encodeURIComponent(item.id);
       ctaText = l === 'tr' ? 'Okuyucuda Aç →' : 'Read Chapter →';
     } else {
       kicker = tt(item.kicker || (l === 'tr' ? 'Evren Arşivi' : 'Lore Archive'));
       title = tt(item.name || item.title);
       sub = tt(item.motto || item.subtitle);
-      text = tt(item.summary || item.desc || item.history);
+      text = Lang.html(item.summary || item.desc || item.history);
       ctaText = l === 'tr' ? 'Detayları Gör →' : 'View Details →';
     }
 
@@ -4403,8 +4620,8 @@ const Preview = (() => {
     bodyEl.innerHTML =
       (sub ? '<div class="sw-pv-sub">' + esc(sub) + '</div>' : '') +
       (meta.length ? '<div class="sw-pv-meta tabular-nums">' + meta.map(m => '<span>' + esc(m) + '</span>').join('<span aria-hidden="true">·</span>') + '</div>' : '') +
-      (quote ? '<blockquote class="sw-pv-quote">“' + esc(quote) + '”</blockquote>' : '') +
-      (text ? '<div class="sw-pv-text">' + esc(text) + '</div>' : '') +
+      (quote ? '<blockquote class="sw-pv-quote">“' + SWRich.inline(quote) + '”</blockquote>' : '') +
+      (text ? '<div class="sw-pv-text">' + SWRich.para(text, 'sw-pv-text-p') + '</div>' : '') +
       (pairs.length ? '<dl class="sw-pv-dl">' + pairs.map(p => '<div><dt>' + esc(p[0]) + '</dt><dd>' + esc(p[1]) + '</dd></div>').join('') + '</dl>' : '');
 
     footEl.innerHTML =
@@ -4422,13 +4639,255 @@ const Preview = (() => {
   return { open, close };
 })();
 
+/* ── 13. OTOMATİK ÇAPRAZ KÖPRÜLEYİCİ (Wiki.autoLink) ──────────────── */
+const AutoLink = (() => {
+  let cachedLang = null;
+  let cachedEntries = null;
+  let building = null;
+
+  const lc = x => String(x || '').toLocaleLowerCase('tr');
+  const norm = x => lc(x).replace(/[\u2018\u2019\u02BC\u00B4`]/g, "'");
+  function normSafe(text) {
+    const n = norm(text);
+    if (n.length === text.length) return n;
+    return text.replace(/[\s\S]/g, c => { const l = norm(c); return l.length === 1 ? l : c; });
+  }
+  const WORD = /[\p{L}\p{N}]/u;
+
+  async function ensureDict() {
+    const l = Lang.get() === 'en' ? 'en' : 'tr';
+    if (cachedEntries && cachedLang === l) return cachedEntries;
+    if (building && cachedLang === l) return building;
+    cachedLang = l;
+    building = (async () => {
+      const safe = f => loadData(f).catch(() => null);
+      const [charD, loreD, geoD, houseD, kingD] = await Promise.all([
+        safe('characters.json'),
+        safe('lore.json'),
+        safe('geography.json'),
+        safe('houses.json'),
+        safe('kingdoms.json')
+      ]);
+      const map = Object.create(null);
+      const add = (key, href, uid) => {
+        const k = norm(String(key || '').trim());
+        if (k.length < 4) return;
+        if (!map[k]) map[k] = { key: k, href: BASE_PATH + href, uid: uid || (href + ':' + k) };
+      };
+      const tt = o => (o && typeof o === 'object') ? (o[l] || o.tr || o.en || '') : (o || '');
+
+      /* 1. Tanrılar */
+      ((loreD && loreD.gods) || []).forEach(g => {
+        if (g.trueName) add(g.trueName, R.href('tanri', g.id), 'tanri:' + g.id);
+      });
+
+      /* 2. Eyaletler */
+      ((geoD && geoD.provinces) || []).forEach(p => {
+        const nm = tt(p.name).replace(/\s*\([^)]*\)/g, '').trim();
+        if (nm) add(nm, R.href('eyalet', p.id), 'eyalet:' + p.id);
+      });
+
+      /* 3. Devletler */
+      ((kingD && kingD.kingdoms) || []).forEach(k => {
+        const nm = tt(k.name).replace(/\s*\([^)]*\)/g, '').trim();
+        if (nm) add(nm, R.href('devlet', k.id), 'devlet:' + k.id);
+      });
+
+      /* 4. Karakterler (tam ad + güvenli tekil hükümdar/kısa adlar) */
+      const shortCounts = Object.create(null);
+      const chars = (charD && charD.characters) || [];
+      chars.forEach(c => {
+        const nm = tt(c.name);
+        if (!nm) return;
+        nm.split('/').forEach(part => {
+          const base = part.replace(/\s*\([^)]*\)/g, '').trim();
+          const first = base.replace(/^[IVXL]+\.\s*/, '').split(/\s+/)[0];
+          if (first && first.length >= 5) shortCounts[norm(first)] = (shortCounts[norm(first)] || 0) + 1;
+        });
+      });
+      chars.forEach(c => {
+        const nm = tt(c.name);
+        if (!nm) return;
+        const href = R.href('karakter', c.id);
+        nm.split('/').forEach(part => {
+          const base = part.replace(/\s*\([^)]*\)/g, '').trim();
+          if (base) add(base, href, 'karakter:' + c.id);
+          const clean = base.replace(/\s+Stallhart$/i, '').trim();
+          if (clean && clean !== base && clean.length >= 5) add(clean, href, 'karakter:' + c.id);
+        });
+      });
+      /* Kısa adları yalnız çakışmıyorsa ekle */
+      ['Zeandor', 'Amadon', 'Imloth', 'Garnor', 'Scifella', 'Mazurekt', 'Reanloth', 'Lunrye', 'Elron', 'Rones Alvro', 'Leno Kridas', 'Celios Selya', 'Olinder Albea', 'Aertas Sınglew', 'Rean Certfa', 'Ralhe Hedon', 'Serme Onneva', 'Ertler Serbam', 'Hiles Vizelar', 'Erthan'].forEach(n => {
+        const hit = chars.find(c => {
+          const tnm = tt(c.name);
+          return tnm === n || tnm.startsWith(n + ' ') || tnm.includes(n + ' Stallhart');
+        });
+        if (hit) add(n, R.href('karakter', hit.id), 'karakter:' + hit.id);
+      });
+
+      /* 5. Haneler */
+      ((houseD && houseD.provinces) || []).forEach(p => (p.houses || []).forEach(h => {
+        if (!h.name) return;
+        const href = R.href('hane', h.id);
+        add(h.name + ' Hanesi', href, 'hane:' + h.id);
+        add(h.name + ' Hanedanı', href, 'hane:' + h.id);
+        add('House ' + h.name, href, 'hane:' + h.id);
+      }));
+
+      /* 6. Kanonik Doktrin & Kurum Terimleri */
+      const canonTerms = [
+        ['Denge Konseyi', 'tanrilar.html', 'doc:council'],
+        ['Council of the Even', 'tanrilar.html', 'doc:council'],
+        ['Hükümdarlar Külliyatı', 'hukumdarlar.html', 'doc:rulers'],
+        ['Rulers Chronicle', 'hukumdarlar.html', 'doc:rulers'],
+        ['Altı Ezgi', 'inanc.html#altiezgi', 'doc:hymns'],
+        ['Six Hymns', 'inanc.html#altiezgi', 'doc:hymns'],
+        ['Evren Atlası', 'inanc.html#eserler', 'doc:atlas'],
+        ['Atlas of the Universe', 'inanc.html#eserler', 'doc:atlas'],
+        ['Kozmik Kum Saati', 'inanc.html#eserler', 'doc:hourglass'],
+        ['Cosmic Hourglass', 'inanc.html#eserler', 'doc:hourglass'],
+        ['Mahşer Mekanizması', 'inanc.html#eserler', 'doc:doomsday'],
+        ['Doomsday Mechanism', 'inanc.html#eserler', 'doc:doomsday'],
+        ['Sessizlik Sorunu', 'inanc.html#sessizlik', 'doc:silence'],
+        ['Cezalandırıcı Sessizlik', 'inanc.html#sessizlik', 'doc:silence'],
+        ['Punitive Silence', 'inanc.html#sessizlik', 'doc:silence'],
+        ['Kutsal Kan Doktrini', 'inanc.html#kutsal-kan', 'doc:holyblood'],
+        ['Kutsal Kan', 'inanc.html#kutsal-kan', 'doc:holyblood'],
+        ['Holy Blood Doctrine', 'inanc.html#kutsal-kan', 'doc:holyblood'],
+        ['İlk Anne Kültü', 'inanc.html#ilk-anne', 'doc:firstmother'],
+        ['Cult of the First Mother', 'inanc.html#ilk-anne', 'doc:firstmother'],
+        ['Yasak Parşömenler', 'inanc.html#yasak-parsomenler', 'doc:scrolls'],
+        ['Forbidden Scrolls', 'inanc.html#yasak-parsomenler', 'doc:scrolls'],
+        ['Üçlü Yemin', 'inanc.html#rituel', 'doc:oath'],
+        ['Threefold Oath', 'inanc.html#rituel', 'doc:oath'],
+        ['Kutsal Hançer', 'inanc.html#rituel', 'doc:dagger'],
+        ['Sacred Dagger', 'inanc.html#rituel', 'doc:dagger'],
+        ['Kül Cüppeliler', 'inanc.html#engizisyon', 'doc:ash'],
+        ['Ash-Robed', 'inanc.html#engizisyon', 'doc:ash'],
+        ['Arava Centruion', 'inanc.html#mabed', 'doc:centruion'],
+        ['Mabed Eş Başkanlığı', 'hukumdarlar.html#kurumlar', 'doc:copriest'],
+        ['Büyük Salgın', 'halklar.html#salgin', 'doc:plague'],
+        ['Great Plague', 'halklar.html#salgin', 'doc:plague'],
+        ['Toprağa Bağ Fermanı', 'halklar.html#salgin', 'doc:serfdom'],
+        ['Soil-Binding Edict', 'halklar.html#salgin', 'doc:serfdom'],
+        ['Ateş Kuleleri', 'halklar.html#olcek', 'doc:beacons'],
+        ['Defter Makası', 'halklar.html#ekonomi', 'doc:shears'],
+        ['Ledger Shears', 'halklar.html#ekonomi', 'doc:shears'],
+        ['Lougat', 'halklar.html#ekonomi', 'doc:lougat'],
+        ['Altın Kafes', 'hukumdarlar.html#kurumlar', 'doc:cage'],
+        ['Golden Cage', 'hukumdarlar.html#kurumlar', 'doc:cage'],
+        ['Veraset Yasası', 'hukumdarlar.html#veraset', 'doc:succession'],
+        ['Kurultay', 'kurumlar.html#kurultay', 'doc:kurultay'],
+        ['İstihbarat Üçgeni', 'kurumlar.html#istihbarat', 'doc:intel'],
+        ['Kâtipler Odası', 'kurumlar.html#katipler', 'doc:scribes'],
+        ['Ortak Lisan', 'lisan.html', 'doc:tongue'],
+        ['Common Tongue', 'lisan.html', 'doc:tongue']
+      ];
+      canonTerms.forEach(([term, href, uid]) => add(term, href, uid));
+
+      const keys = Object.keys(map).sort((a, b) => b.length - a.length);
+      cachedEntries = { map, keys };
+      return cachedEntries;
+    })();
+    return building;
+  }
+
+  function isCurrentPage(href) {
+    try {
+      const curPage = (location.pathname.split('/').pop() || 'index.html').split('?')[0].split('#')[0];
+      const tgt = href.replace(BASE_PATH, '').split('?')[0].split('#')[0];
+      if (!tgt || tgt === curPage) return true;
+      const curRoute = R.current();
+      if (curRoute) {
+        const curHref = R.href.apply(null, [curRoute.type].concat(curRoute.parts));
+        if (href.replace(BASE_PATH, '') === curHref) return true;
+      }
+    } catch (_) {}
+    return false;
+  }
+
+  async function run(container, opts) {
+    const root = typeof container === 'string' ? document.querySelector(container) : container;
+    if (!root) return;
+    opts = opts || {};
+    const { map, keys } = await ensureDict();
+    if (!keys.length) return;
+
+    const seen = Object.create(null);
+    const maxLinks = opts.maxLinks || 60;
+    let total = 0;
+
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        if (!node.nodeValue || node.nodeValue.trim().length < 4) return NodeFilter.FILTER_REJECT;
+        if (node.parentElement && node.parentElement.closest('a, h1, h2, h3, h4, h5, h6, button, code, pre, script, style, svg, .wk, .wk-autolink, mark, nav, .wp-toc, .wp-infobox, .wp-navbox, .wp-cat-box, .wp-references, th, figcaption')) {
+          return NodeFilter.FILTER_REJECT;
+        }
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+
+    const nodes = [];
+    let n;
+    while ((n = walker.nextNode())) nodes.push(n);
+
+    for (let ni = 0; ni < nodes.length && total < maxLinks; ni++) {
+      let cur = nodes[ni];
+      while (cur && total < maxLinks) {
+        const text = cur.nodeValue;
+        if (!text || text.length < 4) break;
+        const low = normSafe(text);
+        let best = null;
+        for (let i = 0; i < keys.length; i++) {
+          const k = keys[i];
+          if (best && best.at === 0) break;
+          let from = 0, idx;
+          while ((idx = low.indexOf(k, from)) >= 0) {
+            const before = idx === 0 ? ' ' : text[idx - 1];
+            const after = idx + k.length >= text.length ? ' ' : text[idx + k.length];
+            const firstCh = text[idx];
+            if (!WORD.test(before) && !WORD.test(after) && firstCh === firstCh.toLocaleUpperCase('tr')) {
+              if (!best || idx < best.at || (idx === best.at && k.length > best.key.length)) {
+                best = { key: k, at: idx };
+              }
+              break;
+            }
+            from = idx + 1;
+          }
+        }
+        if (!best) break;
+        const rec = map[best.key];
+        const rest = cur.splitText(best.at);
+        const tail = rest.splitText(best.key.length);
+        if (seen[rec.uid] || isCurrentPage(rec.href)) {
+          cur = tail;
+          continue;
+        }
+        seen[rec.uid] = true;
+        const a = document.createElement('a');
+        a.className = 'wk-autolink';
+        a.href = rec.href;
+        a.textContent = rest.nodeValue;
+        rest.parentNode.replaceChild(a, rest);
+        total++;
+        cur = tail;
+      }
+    }
+  }
+
+  document.addEventListener('langchange', () => { cachedEntries = null; building = null; });
+  return { run };
+})();
+
+function autoLink(container, opts) { return AutoLink.run(container, opts); }
+
 Object.assign(window.Wiki, {
   renderRichText,
   LivePatches,
   Lang, Theme, FontSize, ParchmentAtmosphere, loadData, Store, Search, Tooltip, Bookmarks, ReadTracker, Book,
   initWiki, injectNav, groupClass, esc, safeImg, godImgHTML, wireGodImgs, godImgSources,
   getBasePath, BASE_PATH, renderError, showFatal, Tags, Prefetch, SelectionLookup, QuoteCard, Preview,
-  Img, imgAttrs: Img.attrs, imgUrl: Img.url, initOfflineIndicator
+  Img, imgAttrs: Img.attrs, imgUrl: Img.url, initOfflineIndicator, autoLink
 });
 window.QuoteCard = QuoteCard;
 window.Preview = Preview;

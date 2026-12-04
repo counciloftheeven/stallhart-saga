@@ -47,8 +47,8 @@
         "en": "Black-white checkerboard, central shield with golden crown. Oak branches and thorns."
       },
       "desc": {
-        "tr": "KS 1144’te I. Craes Stallhart tarafından kurulan, KS 1161 Eretay fethiyle imparatorluğa yükselen ve Kutsal Kan Doktrini ile yönetilen 12 eyaletli kıta devleti. Dünya güç sıralamasında 9,95 puanla 2. sıradadır.",
-        "en": "Continental empire of 12 provinces founded as a kingdom in KS 1144 by Craes Stallhart I, elevated to an empire in KS 1161, and governed under the Holy Blood Doctrine. Ranks 2nd worldwide (9.95)."
+        "tr": "**KS 1144**’te **I. Craes Stallhart** tarafından kurulan, **KS 1161** Eretay fethiyle imparatorluğa yükselen ve **Kutsal Kan Doktrini** ile yönetilen **12 eyaletli** kıta devletidir.\n\nDünya güç sıralamasında **9,95 puanla** 2. sıradadır.",
+        "en": "Continental empire of **12 provinces** founded as a kingdom in **KS 1144** by **Craes Stallhart I**, elevated to an empire in **KS 1161**, and governed under the **Holy Blood Doctrine**.\n\nRanks **2nd worldwide** (*9.95 power score*)."
       },
       "strengths": {
         "tr": [
@@ -91,8 +91,8 @@
         }
       },
       "garrison": {
-        "tr": "Kâğıt üstünde ~140.000 asker (33.000 Başsancak + 107.000 eyalet); fiilî saha gücü ~101.500; donanma ~120–150 savaş gemisi.",
-        "en": "~140,000 paper troops (33,000 Başsancak + 107,000 provincial); ~101,500 actual field strength; ~120–150 warships."
+        "tr": "Kâğıt üstünde ~140.000 asker (33.000 Başsancak + 107.000 eyalet); fiilî saha gücü ~95.000–105.000; donanma ~120–150 savaş gemisi.",
+        "en": "~140,000 paper troops (33,000 Başsancak + 107,000 provincial); ~95,000–105,000 actual field strength; ~120–150 warships."
       },
       "exports": {
         "tr": "Galetsha bakırı & bronz dökümü, Adamen altını ve çeliği, Z’ela kerestesi, Solgar & Onneva tahılı, Selya & Seltanya gemi yapımı",
@@ -155,8 +155,8 @@
         "en": "Not yet documented."
       },
       "desc": {
-        "tr": "Kemik Sırtı dağlarının doğusunda, başkenti Kalet olan ezeli Stallhart rakibi. 7,50 puanla dünya 4. gücüdür. Hızlı güvercin haberleşme ağı ve demir kuşatma toplarıyla tanınır; \"eşitlik\" propagandasının ardında Reth askerî kastı ile Ern halkı arasındaki derin uçurum yatar.",
-        "en": "Arch-rival of Stallhart east of Bone Ridge, ruled from Kalet. Ranks 4th globally (7.50). Known for rapid carrier pigeons and massive iron siege cannons, masking the Reth ruling caste’s dominance over the Ern."
+        "tr": "Kemik Sırtı dağlarının doğusunda, başkenti **Kalet** olan ezeli Stallhart rakibidir; **7,50 puanla** dünya 4. gücüdür.\n\nHızlı güvercin haberleşme ağı ve demir kuşatma toplarıyla tanınır; *\"eşitlik\"* propagandasının ardında **Reth** askerî kastı ile **Ern** halkı arasındaki derin uçurum yatar.",
+        "en": "Arch-rival of Stallhart east of Bone Ridge, ruled from **Kalet**; ranks **4th globally** (*7.50*).\n\nKnown for rapid carrier pigeons and massive iron siege cannons, masking the **Reth** ruling caste’s dominance over the **Ern** commoners beneath official rhetoric of *equality*."
       },
       "strengths": {
         "tr": [
@@ -256,8 +256,8 @@
         "en": "Not yet documented."
       },
       "desc": {
-        "tr": "10,00 puanla dünyanın tartışmasız 1. gücü. Kıtanın büyük savaşlarına doğrudan müdahil olmayan izolasyonist elf devi; ancak kıtadaki elçileri ve gözcüleriyle dengeleri yakından takip eder.",
-        "en": "Undisputed #1 world power (10.00). An isolationist elven colossus that abstains from human continental wars while monitoring events through quiet observers."
+        "tr": "**10,00 puanla** dünyanın tartışmasız **1. gücüdür**. Kıtanın büyük savaşlarına doğrudan müdahil olmayan *izolasyonist elf devi*; ancak kıtadaki elçileri ve gözcüleriyle dengeleri yakından takip eder.",
+        "en": "Undisputed **#1 world power** (*10.00*). An *isolationist elven colossus* that abstains from human continental wars while monitoring events through quiet observers."
       },
       "strengths": {
         "tr": [
@@ -338,8 +338,8 @@
         "en": "Not yet documented."
       },
       "desc": {
-        "tr": "Büyük güçlerin oyuncağına dönmüş küçük devlet. Hem Stallhart hem Arathen hem de Zelaina'nın nüfuz mücadelesinde tampon bölge konumunda. İç istikrarsızlığı onu sürekli dış müdahaleye açık bırakır.",
-        "en": "A small state that has become a plaything of great powers. A buffer zone in the influence struggle between Stallhart, Arathen, and Zelaina. Its internal instability leaves it perpetually open to foreign intervention."
+        "tr": "Büyük güçlerin oyuncağına dönmüş küçük devlet; hem **Stallhart**, hem **Arathen** hem de **Zelaina**'nın nüfuz mücadelesinde tampon bölge konumundadır.\n\nSüregelen iç istikrarsızlığı, krallığı dış müdahaleye açık bırakır.",
+        "en": "A small state caught as a pawn among great powers, serving as a buffer zone between **Stallhart**, **Arathen**, and **Zelaina**.\n\nChronic internal instability leaves the realm perpetually exposed to foreign intervention."
       },
       "strengths": {
         "tr": [
@@ -422,8 +422,8 @@
         "en": "Not yet documented."
       },
       "desc": {
-        "tr": "Memanth’ın doğusunda, Arathen’in güneybatısında yer alan tampon krallık (5,45 puan, 15. sıra). Denize çıkışı Memanth’taki Aleron göl-nehir limanı ve Niron hattı üzerindendir. Kral Kjizma döneminde hem Stallhart ticaret paktı hem Arathen evlilik diplomasisi arasında denge yürütür.",
-        "en": "Buffer kingdom east of Memanth and southwest of Arathen (5.45, rank 15). Maritime trade passes through Memanth’s Aleron lake-river port and the Niron corridor. Under King Kjizma it balances trade pacts with Stallhart and royal diplomacy with Arathen."
+        "tr": "Memanth’ın doğusunda, Arathen’in güneybatısında yer alan tampon krallıktır (**5,45 puan**, 15. sıra); denize çıkışı Memanth’taki **Aleron göl-nehir limanı** ve **Niron** hattı üzerindendir.\n\n**Kral Kjizma** döneminde hem Stallhart ticaret paktı hem de Arathen evlilik diplomasisi arasında hassas bir denge yürütür.",
+        "en": "Buffer kingdom east of Memanth and southwest of Arathen (**5.45**, rank 15); maritime trade passes through Memanth’s **Aleron lake-river port** and the **Niron** corridor.\n\nUnder **King Kjizma**, it balances trade pacts with Stallhart against royal diplomacy with Arathen."
       },
       "strengths": {
         "tr": [
@@ -506,8 +506,8 @@
         "en": "Unknown."
       },
       "desc": {
-        "tr": "Onneva’nın güneydoğusunda yaklaşık 1 milyon km² alana yayılan eski 13. Stallhart eyaleti. KS 1373’te II. Lun Aldris tarafından İkiz Tepe’de fethedilmiş, KS 1419’da Rones tarafından haraca bağlanmış, III. Elron devrinde (KS ~1447) sessiz kopuşla kalıcı bağımsızlığını geri almıştır.",
-        "en": "Former 13th Imperial province (~1,000,000 km²) southeast of Onneva. Conquered by Lun Aldris II in KS 1373, made tributary by Rones in KS 1419, and permanently regained independence during Elron III’s reign (~KS 1447)."
+        "tr": "Onneva’nın güneydoğusunda yaklaşık **1 milyon km²** alana yayılan eski **13. Stallhart eyaletidir**.\n\n**KS 1373**’te II. Lun Aldris tarafından İkiz Tepe’de fethedilmiş, **KS 1419**’da Rones tarafından haraca bağlanmış; **Elron** devrinde (*KS ~1447*) *\"sessiz kopuş\"* ile kalıcı bağımsızlığını geri almıştır.",
+        "en": "Former **13th Imperial province** (*~1,000,000 km²*) southeast of Onneva.\n\nConquered by **Lun Aldris II** in **KS 1373**, made tributary by **Rones** in **KS 1419**, and permanently restored to independence through *\"silent secession\"* during **Elron**’s reign (*~KS 1447*)."
       },
       "strengths": {
         "tr": [
@@ -593,8 +593,8 @@
         "en": "Copper-crimson field bearing an erupting valley emblem."
       },
       "desc": {
-        "tr": "Gümüş Yol Denizi’nin güney karşı kıyısında, Burria’ya komşu olan ve 5,24 puanla dünya 16. sırasında yer alan kıyı devleti. KS 1347 Megina Vadisi Muharebesi’nde imparatorluk ordusunu alkimyasal basınçlı tuzaklarla pusuya düşürerek İmparator Reanloth’un sağır kalmasına yol açmıştır. KS 1351’de kuzey kıyıları ablukayla fethedilmiş, sonradan yeniden bağımsızlığını kazanmıştır.",
-        "en": "Southern coastal state across the Silver Way Sea bordering Burria, ranking 16th globally (5.24). Infamous for the KS 1347 Megina Valley ambush where alchemical pressure traps deafened Emperor Reanloth; conquered by naval blockade in KS 1351 before later regaining independence."
+        "tr": "Gümüş Yol Denizi’nin güney karşı kıyısında, Burria’ya komşu olan ve **5,24 puanla** dünya 16. sırasında yer alan kıyı devletidir.\n\n**KS 1347 Megina Vadisi Muharebesi**’nde imparatorluk ordusunu alkimyasal basınçlı tuzaklarla pusuya düşürerek **İmparator Reanloth**’un sağır kalmasına yol açmıştır. **KS 1351**’de kuzey kıyıları ablukayla fethedilmiş, sonradan yeniden bağımsızlığını kazanmıştır.",
+        "en": "Southern coastal state across the Silver Way Sea bordering Burria, ranking **16th globally** (*5.24*).\n\nInfamous for the **KS 1347 Megina Valley** ambush where alchemical pressure traps deafened **Emperor Reanloth**; conquered by naval blockade in **KS 1351** before later regaining independence."
       },
       "strengths": {
         "tr": [

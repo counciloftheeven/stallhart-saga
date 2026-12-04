@@ -6,8 +6,8 @@
    ═══════════════════════════════════════════════════════════════ */
 'use strict';
 
-const CACHE_NAME = 'stallhart-v16';
-const MAX_CACHE_ENTRIES = 95;
+const CACHE_NAME = 'stallhart-v18';
+const MAX_CACHE_ENTRIES = 140;
 
 // Önbellek üst sınırı koruması (Cache Eviction / FIFO)
 async function limitCacheSize(cacheName, maxItems) {
@@ -47,8 +47,10 @@ const PRECACHE_ASSETS = [
   '/lore.html',
   '/eyalet-detay.html',
   '/kurumlar.html',
+  '/hukumdarlar.html',
+  '/inanc.html',
+  '/halklar.html',
   '/lisan.html',
-  '/canavarlar.html',
   '/canavar-detay.html',
   '/olay-detay.html',
   '/harita.html',
@@ -67,8 +69,13 @@ const PRECACHE_ASSETS = [
   '/assets/css/wiki-article.css',
   '/assets/css/wiki-article.css?v=1.0',
   '/assets/css/kurultay.css',
+  '/assets/css/kurultay.css?v=3.2',
   '/assets/css/community.css',
+  '/assets/css/community.css?v=3.2',
   '/assets/css/harita.css',
+  '/assets/css/harita.css?v=3.6',
+  '/assets/css/familytree.css',
+  '/assets/css/familytree.css?v=3.2',
   '/assets/js/router.js',
   '/assets/js/router.js?v=3.2',
   '/assets/js/config.js',
@@ -79,6 +86,8 @@ const PRECACHE_ASSETS = [
   '/assets/js/wiki.js?v=3.3',
   '/assets/js/wiki-article.js',
   '/assets/js/wiki-article.js?v=1.0',
+  '/assets/js/sw-rich.js',
+  '/assets/js/sw-rich.js?v=1.0',
   '/assets/js/icons.js',
   '/assets/js/icons.js?v=1.0',
   '/assets/js/community.js',
@@ -91,6 +100,8 @@ const PRECACHE_ASSETS = [
   '/assets/js/kurultay-seed.js?v=3.2',
   '/assets/js/familytree.js',
   '/assets/js/familytree.js?v=3.2',
+  '/assets/js/harita.js',
+  '/assets/js/harita.js?v=3.6',
   '/assets/js/travel-calc.js',
   '/data/book.json',
   '/data/chapters.json',
@@ -104,6 +115,7 @@ const PRECACHE_ASSETS = [
   '/data/language.json',
   '/data/creatures.json',
   '/data/familytree.json',
+  '/data/rulers.json',
   '/assets/images/logo-stallhart.png',
   '/assets/images/logo-stallhart-240w.webp',
   '/manifest.json',

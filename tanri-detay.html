@@ -291,8 +291,8 @@ function render() {
   /* Dipnotlar */
   const refs = WP.createRefManager();
   const rCouncil = refs.add(
-    l === 'tr' ? 'Denge Konseyi Teolojisi ve Kutsal Kan Doktrini' : 'Council of the Even Theology & Holy Blood Doctrine',
-    'lore.html#/evren/din'
+    l === 'tr' ? 'Denge Konseyi Dini — Kozmoloji, Ritüel ve Teoloji Külliyatı' : 'Faith of the Council of the Even — Cosmology, Ritual & Theology',
+    'inanc.html'
   );
   const rEtym = (etymologyText || dictMatch)
     ? refs.add(
@@ -389,7 +389,7 @@ function render() {
     ],
     actions: [
       { label: l === 'tr' ? '⚖ Denge Konseyi Panteonu' : '⚖ Council Pantheon', href: 'tanrilar.html' },
-      { label: l === 'tr' ? '📜 İnanç & Doktrin' : '📜 Faith & Doctrine', href: 'lore.html#/evren/din' }
+      { label: l === 'tr' ? '📜 İnanç, Ritüel & Mabed' : '📜 Faith, Rituals & Mabed', href: 'inanc.html' }
     ]
   });
 
@@ -397,6 +397,7 @@ function render() {
   const tocItems = [
     { id: 'sembol', num: '1', label: l === 'tr' ? 'Sembol & İkonografi' : 'Symbol & Iconography' },
     { id: 'gorev', num: '2', label: l === 'tr' ? 'Görevi & Kutsal Alanı' : 'Divine Role & Domain' },
+    { id: 'kusur', num: '2.1', label: l === 'tr' ? 'Teolojik Kusur & İlahi Bedel' : 'Theological Flaw & Divine Cost', sub: true },
     { id: 'psikoloji', num: '3', label: l === 'tr' ? 'Psikoloji & Tapınım Biçimi' : 'Psychology & Worship' },
     { id: 'rituel', num: '4', label: l === 'tr' ? 'Kutsal Ritüeller & Yeminler' : 'Sacred Rituals & Oaths' },
     { id: 'dil', num: '5', label: l === 'tr' ? 'Dilbilimsel Köken' : 'Linguistic Etymology' },
@@ -468,6 +469,12 @@ function render() {
       ${WP.renderHeading('gorev', l === 'tr' ? 'Görevi & Kutsal Alanı' : 'Divine Role & Domain', 2, '📜')}
       ${SWRich.para(Lang.html(g.role), 'art-p') || `<p class="art-p">${und}</p>`}
 
+      ${WP.renderHeading('kusur', l === 'tr' ? 'Teolojik Kusur & İlahi Bedel' : 'Theological Flaw & Divine Cost', 3)}
+      <div class="wp-callout">
+        <p class="art-p" style="margin-bottom:.45rem"><strong>${l === 'tr' ? 'Teolojik Kusur:' : 'Theological Flaw:'}</strong> ${SWRich.inline(Lang.html(g.flaw)) || und}</p>
+        <p class="art-p" style="margin-bottom:0"><strong>${l === 'tr' ? 'Bedel:' : 'Divine Cost:'}</strong> ${SWRich.inline(Lang.html(g.cost)) || und}</p>
+      </div>
+
       ${WP.renderHeading('psikoloji', l === 'tr' ? 'Psikoloji & Tapınım Biçimi' : 'Psychology & Worship', 2, '🧠')}
       ${SWRich.para(Lang.html(g.psychology), 'art-p') || `<p class="art-p">${und}</p>`}
 
@@ -502,13 +509,13 @@ function render() {
             <span class="pair-col-head" style="color:var(--gold-ink)">⚖️ ${l === 'tr' ? 'TARAFI OLMAYAN TEK MERKEZ' : 'THE UNALIGNED CENTRAL ANCHOR'}</span>
             <p class="art-p" style="margin-bottom:.5rem">
               ${l === 'tr'
-                ? 'Galdra, Denge Konseyi\'nin tam merkezinde yer alır ve karşıt kutbu bulunmayan <b>tek tarafsız tanrıdır</b>. Evrenin çatısı olan Crae\'nin bekçisidir; tanrılar arasındaki savaşın dünyayı yok etmesini engelleyen mutlak savunma gücüdür.'
-                : 'Galdra sits at the dead center of the Council and is the <b>sole neutral deity</b> without an opposing counter-pole. As guardian of Crae, the cosmic vault, Galdra constitutes the inviolable defense preventing war among deities from annihilating mortal life.'}
+                ? 'Galdra, <strong>Denge Konseyi</strong>\'nin tam merkezinde yer alır ve karşıt kutbu bulunmayan <strong>tek tarafsız tanrıdır</strong>. Evrenin çatısı olan <em>Crae</em>\'nin bekçisidir; tanrılar arasındaki savaşın dünyayı yok etmesini engelleyen mutlak savunma gücüdür.'
+                : 'Galdra sits at the dead center of the <strong>Council</strong> and is the <strong>sole neutral deity</strong> without an opposing counter-pole. As guardian of <em>Crae</em>, the cosmic vault, Galdra constitutes the inviolable defense preventing war among deities from annihilating mortal life.'}
             </p>
             <p class="art-p muted" style="margin:0">
               ${l === 'tr'
-                ? 'İnanca göre Galdra ölümsüz tek bir fert değil, yarı tanrı yarı insan bir makamdır; miyadı dolduğunda konsey tanrıları yeni bir muhafız seçer.'
-                : 'According to doctrine, Galdra is not an immutable individual, but an exalted half-god half-human title; once their mantle concludes, the Council convenes to elect a new successor.'}
+                ? 'İnanca göre Galdra ölümsüz tek bir fert değil, <strong>yarı tanrı yarı insan bir makamdır</strong>; miyadı dolduğunda konsey tanrıları yeni bir muhafız seçer.'
+                : 'According to doctrine, Galdra is not an immutable individual, but an exalted <strong>half-god half-human mantle</strong>; once their term concludes, the Council convenes to elect a new successor.'}
             </p>
           </div>
         </div>
@@ -544,19 +551,17 @@ function render() {
         </div>
         <p class="art-p">
           ${l === 'tr'
-            ? `Denge Konseyi teolojisinde <b>${esc(epithetTr)}</b> tek başına var olamaz. Karşısında duran <b>${esc(t(partner.epithet) || partner.trueName)}</b> ile aralarındaki kozmik gerilim, evrenin ne mutlak donmuş bir tiranlığa ne de kontrolsüz bir yok oluşa sürüklenmesini sağlar.`
-            : `In Council theology, <b>${esc(epithetEn)}</b> cannot exist in isolation. The eternal tension with <b>${esc(t(partner.epithet) || partner.trueName)}</b> ensures the cosmos neither freezes into tyrannical stagnation nor collapses into rampant annihilation.`}
+            ? `Denge Konseyi teolojisinde <strong>${esc(epithetTr)}</strong> tek başına var olamaz. Karşısında duran <strong>${esc(t(partner.epithet) || partner.trueName)}</strong> ile aralarındaki kozmik gerilim, evrenin ne mutlak donmuş bir tiranlığa ne de kontrolsüz bir yok oluşa sürüklenmesini sağlar.`
+            : `In Council theology, <strong>${esc(epithetEn)}</strong> cannot exist in isolation. The eternal tension with <strong>${esc(t(partner.epithet) || partner.trueName)}</strong> ensures the cosmos neither freezes into tyrannical stagnation nor collapses into rampant annihilation.`}
         </p>
       ` : `<p class="art-p muted">${und}</p>`}
 
       ${WP.renderHeading('imparatorluk', l === 'tr' ? 'İmparatorluk Nizamı & Doktrin' : 'Imperial Order & Doctrine', 2, '🏛️')}
-      <p class="art-p">
-        ${imperialTieText ? esc(imperialTieText) : (
-          l === 'tr'
-            ? 'Stallhart İmparatorluğu\'nun Kutsal Kan Doktrini, Denge Konseyi\'nin ruhani otoritesini tahtın meşruiyetiyle birleştirir. Kanunlar, mahkemeler ve askeri yeminler bu teolojik denge üzerine inşa edilmiştir.'
-            : 'Stallhart\'s Holy Blood Doctrine links the divine authority of the Council of the Even to sovereign imperial rule. Imperial tribunals, civil statutes, and military oaths are deeply grounded in this celestial balance.'
-        )}
-      </p>
+      ${imperialTieText ? SWRich.para(Lang.html(currentFaction.imperialTie), 'art-p') : `<p class="art-p">${
+        l === 'tr'
+          ? 'Stallhart İmparatorluğu\'nun <strong>Kutsal Kan Doktrini</strong>, Denge Konseyi\'nin ruhani otoritesini tahtın meşruiyetiyle birleştirir. Kanunlar, mahkemeler ve askeri yeminler bu teolojik denge üzerine inşa edilmiştir.'
+          : 'Stallhart\'s <strong>Holy Blood Doctrine</strong> links the divine authority of the Council of the Even to sovereign imperial rule. Imperial tribunals, civil statutes, and military oaths are deeply grounded in this celestial balance.'
+      }</p>`}
 
       ${refs.renderSection()}
       ${navboxHTML}
@@ -564,7 +569,8 @@ function render() {
       <div class="wp-cat-box">
         <strong>${l === 'tr' ? 'Kategoriler:' : 'Categories:'}</strong>
         <a href="tanrilar.html">${l === 'tr' ? 'Denge Konseyi Panteonu' : 'Council of the Even'}</a>
-        · <a href="lore.html#/evren/din">${l === 'tr' ? 'İmparatorluk Teolojisi' : 'Imperial Theology'}</a>
+        · <a href="inanc.html">${l === 'tr' ? 'Denge Konseyi Dini' : 'Council Faith & Theology'}</a>
+        · <a href="hukumdarlar.html">${l === 'tr' ? 'Kutsal Kan & Hükümdarlar' : 'Holy Blood & Rulers'}</a>
         · <span>${esc(factionLabel)}</span>
       </div>
     </article>`;
@@ -607,6 +613,7 @@ function render() {
     ].filter(Boolean)
   });
 
+  if (Wiki.autoLink) Wiki.autoLink(container);
   Wiki.Tooltip.scan(container);
   wireImgs(container);
   if (Wiki.Community) Wiki.Community.mountComments('divan-mount', { type: 'god', id: g.id, title: currentEpithet });

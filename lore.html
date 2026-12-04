@@ -360,6 +360,10 @@
   line-height: 1.6;
   color: var(--parchd);
 }
+.geo-feat-desc p { margin: 0; }
+.geo-feat-desc p + p { margin-top: .45rem; }
+.geo-feat-desc p { margin: 0; }
+.geo-feat-desc p + p { margin-top: .45rem; }
 
 /* Eyalet Kartları */
 .provinces-grid {
@@ -551,6 +555,10 @@
   color: var(--parch);
   margin-bottom: .85rem;
 }
+.god-card-role p { margin: 0; }
+.god-card-role p + p { margin-top: .45rem; }
+.god-card-role p { margin: 0; }
+.god-card-role p + p { margin-top: .45rem; }
 .god-card-quote {
   font-size: .8rem;
   font-style: italic;
@@ -1489,6 +1497,15 @@ html[data-theme="light"] .lore-stat-card.lore-hierarchy-card:hover {
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M4 18h16M12 2L3 7v2h18V7L12 2zM6 9v9M10 9v9M14 9v9M18 9v9"/></svg>
           <span data-tr="Kurumlar &amp; Hukuk ↗" data-en="Institutions &amp; Law ↗">Kurumlar &amp; Hukuk ↗</span>
         </a>
+        <a href="hukumdarlar.html" class="lore-tab-btn lore-hierarchy-nav-link" title="Hükümdarlar Külliyatı — 21 İmparator ve Veraset" data-tr="Hükümdarlar Külliyatı — 21 İmparator ve Veraset" data-en="Rulers Chronicle — 21 Monarchs & Succession" data-i18n-attr="title">
+          <span data-tr="21 Hükümdar ↗" data-en="21 Monarchs ↗">21 Hükümdar ↗</span>
+        </a>
+        <a href="inanc.html" class="lore-tab-btn lore-hierarchy-nav-link" title="Denge Konseyi Dini — Kozmoloji, Ritüel ve Teoloji" data-tr="Denge Konseyi Dini — Kozmoloji, Ritüel ve Teoloji" data-en="Council Faith — Cosmology, Ritual & Theology" data-i18n-attr="title">
+          <span data-tr="İnanç &amp; Teoloji ↗" data-en="Faith &amp; Theology ↗">İnanç &amp; Teoloji ↗</span>
+        </a>
+        <a href="halklar.html" class="lore-tab-btn lore-hierarchy-nav-link" title="Halklar, Türler ve Dünya Kuralları" data-tr="Halklar, Türler ve Dünya Kuralları" data-en="Peoples, Species & World Rules" data-i18n-attr="title">
+          <span data-tr="Halklar &amp; Kurallar ↗" data-en="Peoples &amp; Rules ↗">Halklar &amp; Kurallar ↗</span>
+        </a>
         <a href="lisan.html" class="lore-tab-btn lore-hierarchy-nav-link" title="Ortak Lisan Tam Dilbilgisi, Renkler ve Sözlük" data-tr="Ortak Lisan Tam Dilbilgisi, Renkler ve Sözlük" data-en="Common Tongue Full Grammar, Colors & Dictionary" data-i18n-attr="title">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
           <span data-tr="Lisan Rehberi ↗" data-en="Language Guide ↗">Lisan Rehberi ↗</span>
@@ -1524,6 +1541,14 @@ html[data-theme="light"] .lore-stat-card.lore-hierarchy-card:hover {
           </a>
           <a href="kurumlar.html" class="lhb-cta-btn">
             <span data-tr="Kurumlar, Hukuk &amp; Takvim" data-en="Institutions, Law &amp; Calendar">Kurumlar, Hukuk &amp; Takvim</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a href="hukumdarlar.html" class="lhb-cta-btn">
+            <span data-tr="21 Hükümdar &amp; Veraset" data-en="21 Monarchs &amp; Succession">21 Hükümdar &amp; Veraset</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a href="halklar.html" class="lhb-cta-btn">
+            <span data-tr="Halklar &amp; Dünya Kuralları" data-en="Peoples &amp; World Rules">Halklar &amp; Dünya Kuralları</span>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
           </a>
         </div>
@@ -1604,6 +1629,10 @@ html[data-theme="light"] .lore-stat-card.lore-hierarchy-card:hover {
         <span data-tr="Doktrinler &amp; Yasaklı Mezhepler" data-en="Doctrines &amp; Forbidden Cults">Doktrinler &amp; Yasaklı Mezhepler</span>
       </h2>
       <div class="theology-grid" id="cults-wrap"></div>
+      <div style="margin-top:1.35rem;padding:1rem 1.25rem;background:var(--card);border:1px solid var(--border);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem">
+        <span style="font-size:.88rem;color:var(--parch)" data-tr="Era, Kaos &amp; Ordo, Altı Ezgi, İlahi Eserler, Sessizlik Sorunu, Mabed hiyerarşisi ve Engizisyon kuralları için:" data-en="For Era, Chaos &amp; Ordo, Six Hymns, Divine Artifacts, the Silence Problem, Mabed hierarchy &amp; Inquisition rules:">Era, Kaos &amp; Ordo, Altı Ezgi, İlahi Eserler, Sessizlik Sorunu, Mabed hiyerarşisi ve Engizisyon kuralları için:</span>
+        <a href="inanc.html" class="lhb-cta-btn" data-tr="Denge Konseyi Dini Külliyatı →" data-en="Council Faith Treatise →">Denge Konseyi Dini Külliyatı →</a>
+      </div>
     </div>
 
     <!-- ════════════════════════════════════════════════════════════
@@ -1868,17 +1897,17 @@ function renderGeography() {
         ${cont.silverRoad ? `
           <div class="geo-feat-item">
             <div class="geo-feat-name">${l === 'tr' ? 'Gümüş Yol Denizi' : 'The Silver Way Sea'}</div>
-            <div class="geo-feat-desc">${esc(t(cont.silverRoad))}</div>
+            <div class="geo-feat-desc">${SWRich.para(Lang.html(cont.silverRoad), '')}</div>
           </div>` : ''}
         ${cont.narrowestStrait ? `
           <div class="geo-feat-item">
             <div class="geo-feat-name">${l === 'tr' ? 'En Dar Geçit' : 'The Narrowest Crossing'}</div>
-            <div class="geo-feat-desc">${esc(t(cont.narrowestStrait))}</div>
+            <div class="geo-feat-desc">${SWRich.para(Lang.html(cont.narrowestStrait), '')}</div>
           </div>` : ''}
         ${cont.westOcean ? `
           <div class="geo-feat-item">
             <div class="geo-feat-name">${l === 'tr' ? 'Gamhuyha Dev Denizi' : 'Gamhuyha Great Sea'}</div>
-            <div class="geo-feat-desc">${esc(t(cont.westOcean))}</div>
+            <div class="geo-feat-desc">${SWRich.para(Lang.html(cont.westOcean), '')}</div>
           </div>` : ''}
       </div>
 
@@ -1890,7 +1919,7 @@ function renderGeography() {
         ${rivers.map(r => `
           <div class="geo-feat-item">
             <div class="geo-feat-name">${esc(t(r.name))}</div>
-            <div class="geo-feat-desc">${esc(t(r.desc))}</div>
+            <div class="geo-feat-desc">${SWRich.para(Lang.html(r.desc), '')}</div>
           </div>
         `).join('')}
       </div>
@@ -1903,7 +1932,7 @@ function renderGeography() {
         ${mountains.map(m => `
           <div class="geo-feat-item">
             <div class="geo-feat-name">${esc(t(m.name))}</div>
-            <div class="geo-feat-desc">${esc(t(m.desc))}</div>
+            <div class="geo-feat-desc">${SWRich.para(Lang.html(m.desc), '')}</div>
           </div>
         `).join('')}
       </div>
@@ -1916,7 +1945,7 @@ function renderGeography() {
         ${forests.map(f => `
           <div class="geo-feat-item">
             <div class="geo-feat-name">${esc(t(f.name))}</div>
-            <div class="geo-feat-desc">${esc(t(f.desc))}</div>
+            <div class="geo-feat-desc">${SWRich.para(Lang.html(f.desc), '')}</div>
           </div>
         `).join('')}
       </div>
@@ -1969,25 +1998,25 @@ function renderGeography() {
               ${t(p.cities) ? `
                 <div class="prov-meta-row">
                   <span class="prov-meta-label">${l === 'tr' ? 'Başlıca Şehirler: ' : 'Main Cities: '}</span>
-                  <span>${esc(t(p.cities))}</span>
+                  <span>${SWRich.inline(Lang.html(p.cities))}</span>
                 </div>` : ''}
 
               ${t(p.economy) ? `
                 <div class="prov-meta-row">
                   <span class="prov-meta-label">${l === 'tr' ? 'Geçim &amp; Ticaret: ' : 'Economy &amp; Trade: '}</span>
-                  <span>${esc(t(p.economy))}</span>
+                  <span>${SWRich.inline(Lang.html(p.economy))}</span>
                 </div>` : ''}
 
               ${t(p.neighbors) ? `
                 <div class="prov-meta-row">
                   <span class="prov-meta-label">${l === 'tr' ? 'Komşular: ' : 'Neighbors: '}</span>
-                  <span style="color:var(--parchd)">${esc(t(p.neighbors))}</span>
+                  <span style="color:var(--parchd)">${SWRich.inline(Lang.html(p.neighbors))}</span>
                 </div>` : ''}
 
               ${t(p.flag) ? `
                 <div class="prov-meta-row" style="font-style:italic;color:var(--parchd);font-size:.78rem;margin-top:.4rem;">
                   <span class="prov-meta-label" style="font-style:normal">${l === 'tr' ? 'Sancak: ' : 'Standard: '}</span>
-                  <span>${esc(t(p.flag))}</span>
+                  <span>${SWRich.inline(Lang.html(p.flag))}</span>
                 </div>` : ''}
             </div>
           </div>
@@ -2051,12 +2080,12 @@ function renderGods() {
     if (activeFaction !== 'all') {
       if (activeFaction === 'neutral' && g.faction !== 'neutral') return false;
       if (activeFaction === 'order') {
-        const orderMembers = ['Lidros', 'Brikon', 'Gydor', 'Lomera', 'Veleris', 'Eanhar'];
+        const orderMembers = ['Lidros', 'Brikon', 'Gydor', 'Lomera', 'Veleris', 'Eanhar', 'Raxes'];
         if (g.faction !== 'order' && !orderMembers.includes(g.trueName)) return false;
       }
       if (activeFaction === 'chaos') {
         const chaosMembers = ['Garator', 'Hardir', 'Lodvez', 'Naldor', 'Nazeth', 'Vazmer', 'Zetus'];
-        if (g.faction !== 'chaos' && !chaosMembers.includes(g.trueName)) return false;
+        if (g.faction !== 'kaos' && g.faction !== 'chaos' && !chaosMembers.includes(g.trueName)) return false;
       }
     }
     if (!q) return true;
@@ -2095,7 +2124,7 @@ function renderGods() {
                 </div>
                 <span class="god-card-faction ${esc(g.faction || 'neutral')}">${esc(factionLabel)}</span>
               </div>
-              <p class="god-card-role">${esc(t(g.role))}</p>
+              <div class="god-card-role">${SWRich.para(Lang.html(g.role), '')}</div>
               ${t(g.psychology) ? `
                 <div class="god-card-quote">
                   "${esc(t(g.psychology).substring(0, 150))}${t(g.psychology).length > 150 ? '…' : ''}"
@@ -2126,15 +2155,14 @@ function renderGods() {
       factionsWrap.innerHTML = factions.map(f => `
         <div class="theology-card lc" id="grup-${esc(f.id)}">
           <h3 class="theology-title" style="color:var(--goldb)">${esc(t(f.name))}</h3>
-          <p style="font-size:.88rem;line-height:1.7;color:var(--parch);margin-bottom:.85rem">
-            <strong>${l === 'tr' ? 'Doktrin &amp; İtikat: ' : 'Doctrine &amp; Belief: '}</strong>
-            ${esc(t(f.belief))}
-          </p>
+          <div style="font-size:.88rem;line-height:1.7;color:var(--parch);margin-bottom:.85rem">
+            ${SWRich.para(Lang.html(f.belief), '')}
+          </div>
           ${t(f.imperialTie) ? `
-            <p style="font-size:.82rem;line-height:1.6;color:var(--parchd);border-left:2px solid var(--gold-line);padding-left:.65rem;margin-bottom:.85rem">
+            <div style="font-size:.82rem;line-height:1.6;color:var(--parchd);border-left:2px solid var(--gold-line);padding-left:.65rem;margin-bottom:.85rem">
               <strong style="color:var(--gold)">${l === 'tr' ? 'İmparatorluk Bağlantısı: ' : 'Imperial Tie: '}</strong>
-              ${esc(t(f.imperialTie))}
-            </p>` : ''}
+              ${SWRich.inline(Lang.html(f.imperialTie))}
+            </div>` : ''}
           ${(f.members || []).length ? `
             <div style="font-size:.78rem;color:var(--parchd);font-style:italic">
               <strong style="color:var(--goldd)">${l === 'tr' ? 'Öne Çıkan Üyeler: ' : 'Prominent Members: '}</strong>
@@ -2160,7 +2188,7 @@ function renderGods() {
           <strong>${l === 'tr' ? 'Sembol: ' : 'Symbol: '}</strong>
           ${esc(t(c.symbol))}
         </p>
-        <p style="font-size:.88rem;line-height:1.7;color:var(--parch)">${esc(t(c.desc))}</p>
+        <div style="font-size:.88rem;line-height:1.7;color:var(--parch)">${SWRich.para(Lang.html(c.desc), '')}</div>
       </div>
     `).join('');
 
@@ -2171,15 +2199,16 @@ function renderGods() {
           <strong>${l === 'tr' ? 'Statü: ' : 'Status: '}</strong>
           ${l === 'tr' ? 'Resmî Devlet Dini &amp; İmparatorluk Meşruiyeti' : 'Official State Religion &amp; Imperial Legitimacy'}
         </p>
-        <p style="font-size:.88rem;line-height:1.7;color:var(--parch)">
+        <div style="font-size:.88rem;line-height:1.7;color:var(--parch)">
           ${l === 'tr'
-            ? "Kurucu I. Craes Stallhart'ın ilan ettiği; Stallhart soyunun tanrısal kandan geldiğini ve bu soya ilahi bir yönetme hakkı verdiğini savunan resmî doktrin. Arathen Krallığı bu iddiayı küfür olarak reddeder."
-            : "The doctrine proclaimed by Founder Craes Stallhart I: it holds that the Stallhart bloodline descends from divine blood and that this lineage grants a divine right to rule. The Kingdom of Arathen rejects this claim as blasphemy."}
-        </p>
+            ? '<p style="margin:0 0 .5rem">Kurucu <strong>I. Craes Stallhart</strong>’ın ilan ettiği, Stallhart soyunun <em>tanrısal kandan</em> geldiğini ve bu soya ilahî bir yönetme hakkı verdiğini savunan resmî doktrindir.</p><p style="margin:0">Doğudaki <strong>Arathen Krallığı</strong> bu iddiayı <em>küfür</em> sayarak kesin biçimde reddeder.</p>'
+            : '<p style="margin:0 0 .5rem">Proclaimed by Founder <strong>Craes Stallhart I</strong>, the doctrine holds that House Stallhart descends from <em>divine blood</em> granting a sacred right to rule.</p><p style="margin:0">The eastern <strong>Kingdom of Arathen</strong> formally rejects this claim as <em>blasphemy</em>.</p>'}
+        </div>
       </div>
     `;
 
     cultsWrap.innerHTML = defaultCults + holyBloodCard;
+    if (Wiki.autoLink) Wiki.autoLink(cultsWrap);
     Wiki.Tooltip.scan(cultsWrap);
   }
 }
@@ -2409,6 +2438,7 @@ function renderGlossary() {
           </div>
         </div>
       `).join('');
+      if (Wiki.autoLink) Wiki.autoLink(grid);
       Wiki.Tooltip.scan(grid);
     }
   }
@@ -2427,8 +2457,8 @@ function renderLanguage() {
       <h3 style="font-family:var(--font-display);font-size:1.3rem;color:var(--parchl);margin-bottom:.5rem;">
         ${l === 'tr' ? 'Ortak Lisan Fonetik &amp; Dil Bilgisi' : 'Common Tongue Phonetics &amp; Grammar'}
       </h3>
-      ${g.phonetics ? `<p style="font-size:.88rem;line-height:1.7;color:var(--parch);margin-bottom:.6rem">${esc(t(g.phonetics))}</p>` : ''}
-      ${g.morphology ? `<p style="font-size:.84rem;line-height:1.65;color:var(--parchd)">${esc(t(g.morphology))}</p>` : ''}
+      ${g.phonetics ? `<div style="font-size:.88rem;line-height:1.7;color:var(--parch);margin-bottom:.6rem">${SWRich.para(Lang.html(g.phonetics), '')}</div>` : ''}
+      ${g.morphology ? `<div style="font-size:.84rem;line-height:1.65;color:var(--parchd)">${SWRich.para(Lang.html(g.morphology), '')}</div>` : ''}
       ${(g.templatePhrases && g.templatePhrases.length) ? `
         <div style="margin-top:1rem">
           <div style="font-family:var(--font-display);font-size:.78rem;color:var(--goldd);margin-bottom:.4rem;text-transform:uppercase;letter-spacing:.08em;">

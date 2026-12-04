@@ -32,7 +32,23 @@
   }
 
   function isHtml(s) {
-    return /^\s*<(p|h[1-6]|div|ul|ol|blockquote|table|hr|figure|span|br|img)[\s>\/]/i.test(String(s || ''));
+    return /^\s*<(p|h[1-6]|div|ul|ol|blockquote|table|hr|figure|span|br|img|strong|b|em|i|u|s|del|mark|cite)[\s>\/]/i.test(String(s || ''));
+  }
+
+  function mdInlineSafe(t) {
+    return String(t || '')
+      .replace(/\*\*\*([^\s\n](?:(?!\*\*\*).)*?[^\s\n]|[^\s*\n])\*\*\*/g, '<strong><em>$1</em></strong>')
+      .replace(/\*\*([^\s\n](?:(?!\*\*).)*?[^\s\n]|[^\s*\n])\*\*/g, '<strong>$1</strong>')
+      .replace(/(^|[^*])\*([^\s*\n](?:[^*\n]*?[^\s*\n])?)\*(?=[^*]|$)/g, '$1<em>$2</em>')
+      .replace(/(^|[^*])\*([^\s*\n](?:[^*\n]*?[^\s*\n])?)\*(?=[^*]|$)/g, '$1<em>$2</em>');
+  }
+
+  function stripMd(s) {
+    return String(s == null ? '' : s)
+      .replace(/\*\*\*([^\s\n](?:(?!\*\*\*).)*?[^\s\n]|[^\s*\n])\*\*\*/g, '$1')
+      .replace(/\*\*([^\s\n](?:(?!\*\*).)*?[^\s\n]|[^\s*\n])\*\*/g, '$1')
+      .replace(/(^|[^*])\*([^\s*\n](?:[^*\n]*?[^\s*\n])?)\*(?=[^*]|$)/g, '$1$2')
+      .replace(/(^|[^*])\*([^\s*\n](?:[^*\n]*?[^\s*\n])?)\*(?=[^*]|$)/g, '$1$2');
   }
 
   function cleanStyle(str) {
@@ -142,17 +158,20 @@
   /* Arama / özet / meta açıklaması için düz metin */
   function toPlain(s) {
     s = String(s == null ? '' : s);
-    if (!isHtml(s)) return s;
-    var t = s.replace(/<\/(p|div|h[1-6]|li|tr|blockquote)>|<br\s*\/?>/gi, ' ');
-    var doc = new DOMParser().parseFromString('<!doctype html><body>' + t, 'text/html');
-    doc.querySelectorAll('script,style').forEach(function (n) { n.remove(); });
-    return (doc.body.textContent || '').replace(/\s+/g, ' ').trim();
+    if (isHtml(s)) {
+      var t = s.replace(/<\/(p|div|h[1-6]|li|tr|blockquote)>|<br\s*\/?>/gi, ' ');
+      var doc = new DOMParser().parseFromString('<!doctype html><body>' + t, 'text/html');
+      doc.querySelectorAll('script,style').forEach(function (n) { n.remove(); });
+      s = doc.body.textContent || '';
+    }
+    return stripMd(s).replace(/\s+/g, ' ').trim();
   }
 
-  /* Tek satırlık kullanım (alıntı vb.): dış <p> sarmalarını kaldır */
+  /* Tek satırlık kullanım (alıntı vb.): dış <p> sarmalarını kaldır, kalın/italik markdown uygula */
   function inline(s) {
     s = String(s == null ? '' : s);
-    if (!isHtml(s)) return esc(s);
+    if (!s) return '';
+    if (!isHtml(s)) return mdInlineSafe(esc(s)).replace(/\n+/g, '<br>');
     return sanitize(s).replace(/<\/p>\s*<p[^>]*>/gi, '<br>').replace(/^\s*<p[^>]*>/i, '').replace(/<\/p>\s*$/i, '');
   }
 
@@ -160,12 +179,26 @@
     return '<div class="sw-rich">' + sanitize(s) + '</div>';
   }
 
-  /* Sayfa paragrafı: HTML ise zengin blok, değilse eski <p class=cls>düz metin</p>. Boşsa ''. */
-  function para(v, cls) {
+  /* Sayfa paragrafı: HTML ise zengin blok; değilse \n\n ile paragraflara böler ve kalın/italik uygular. Boşsa ''. */
+  function para(v, cls, suffixHtml) {
     v = String(v == null ? '' : v);
     if (!v.trim()) return '';
-    if (isHtml(v)) return render(v);
-    return '<p class="' + (cls || '') + '">' + esc(v) + '</p>';
+    var suf = suffixHtml ? String(suffixHtml) : '';
+    if (isHtml(v)) {
+      var h = render(v);
+      if (suf) {
+        var idx = h.lastIndexOf('</p>');
+        h = idx >= 0 ? h.slice(0, idx) + suf + h.slice(idx) : (h.slice(0, -6) + suf + '</div>');
+      }
+      return h;
+    }
+    var c = cls ? ' class="' + esc(cls) + '"' : '';
+    var parts = v.replace(/\r\n?/g, '\n').trim().split(/\n\s*\n+/);
+    return parts.map(function (p, i) {
+      var body = mdInlineSafe(esc(p.trim())).replace(/\n/g, '<br>');
+      if (suf && i === parts.length - 1) body += suf;
+      return '<p' + c + '>' + body + '</p>';
+    }).join('');
   }
 
   /* Eski Markdown / düz metin → HTML (yalnızca yönetim panelinde, düzenleme için) */

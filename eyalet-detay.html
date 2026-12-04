@@ -104,6 +104,7 @@ const ALIAS_MAP = {
   'yer-khasinya-khasinia': 'khasinia',
   'pilkkard': 'pilkard',
   'pilkkard-p': 'pilkard',
+  'gumus-yol': 'pilkard',
   'yer-pilkard': 'pilkard',
   'yer-pilkard-pilkkard': 'pilkard',
   'yer-burria': 'burria'
@@ -339,23 +340,23 @@ function render() {
       ${WP.renderToc(tocItems)}
 
       ${WP.renderHeading('cografya', l === 'tr' ? 'Coğrafya, Sınırlar & Doğal İşaretler' : 'Geography, Borders & Landmarks', 2)}
-      ${t(prov.neighbors) ? `<p class="art-p"><strong>${l === 'tr' ? 'Sınırlar ve Komşular:' : 'Borders & Neighbors:'}</strong> ${esc(t(prov.neighbors))}</p>` : ''}
+      ${t(prov.neighbors) ? `<p class="art-p"><strong>${l === 'tr' ? 'Sınırlar ve Komşular:' : 'Borders & Neighbors:'}</strong> ${SWRich.inline(Lang.html(prov.neighbors))}</p>` : ''}
       <div class="wp-table-wrap">
         <table class="wp-compare-table">
           <tbody>
-            ${t(prov.rivers) ? `<tr><th scope="row">${l === 'tr' ? 'Nehirler ve Su Yolları' : 'Rivers & Waterways'}</th><td>${esc(t(prov.rivers))}</td></tr>` : ''}
-            ${t(prov.lake) ? `<tr><th scope="row">${l === 'tr' ? 'Göller ve Havzalar' : 'Lakes & Basins'}</th><td>${esc(t(prov.lake))}</td></tr>` : ''}
-            ${t(prov.mountains) ? `<tr><th scope="row">${l === 'tr' ? 'Dağlar ve Geçitler' : 'Mountains & Passes'}</th><td>${esc(t(prov.mountains))}</td></tr>` : ''}
-            ${t(prov.forests) ? `<tr><th scope="row">${l === 'tr' ? 'Ormanlar' : 'Forests'}</th><td>${esc(t(prov.forests))}</td></tr>` : ''}
+            ${t(prov.rivers) ? `<tr><th scope="row">${l === 'tr' ? 'Nehirler ve Su Yolları' : 'Rivers & Waterways'}</th><td>${SWRich.inline(Lang.html(prov.rivers))}</td></tr>` : ''}
+            ${t(prov.lake) ? `<tr><th scope="row">${l === 'tr' ? 'Göller ve Havzalar' : 'Lakes & Basins'}</th><td>${SWRich.inline(Lang.html(prov.lake))}</td></tr>` : ''}
+            ${t(prov.mountains) ? `<tr><th scope="row">${l === 'tr' ? 'Dağlar ve Geçitler' : 'Mountains & Passes'}</th><td>${SWRich.inline(Lang.html(prov.mountains))}</td></tr>` : ''}
+            ${t(prov.forests) ? `<tr><th scope="row">${l === 'tr' ? 'Ormanlar' : 'Forests'}</th><td>${SWRich.inline(Lang.html(prov.forests))}</td></tr>` : ''}
           </tbody>
         </table>
       </div>
 
       ${WP.renderHeading('yerlesimler', l === 'tr' ? 'Yerleşimler & Şehir Ağı' : 'Settlements & Cities', 2)}
-      ${t(prov.cities) ? `<p class="art-p">${esc(t(prov.cities))}</p>` : `<p class="art-p">${l === 'tr' ? 'Kayıtlı şehir listesi bulunmuyor.' : 'No recorded city directory.'}</p>`}
+      ${SWRich.para(Lang.html(prov.cities), 'art-p') || `<p class="art-p">${l === 'tr' ? 'Kayıtlı şehir listesi bulunmuyor.' : 'No recorded city directory.'}</p>`}
 
       ${WP.renderHeading('ekonomi-ordu', l === 'tr' ? 'Ekonomi, Vergi & Askerî Denge' : 'Economy, Taxation & Military', 2)}
-      ${t(prov.economy) ? `<p class="art-p">${esc(t(prov.economy))}${rArmy}</p>` : ''}
+      ${SWRich.para(Lang.html(prov.economy), 'art-p', rArmy)}
       <div class="wp-table-wrap">
         <table class="wp-compare-table">
           <thead>
@@ -369,14 +370,14 @@ function render() {
             <tr><th>${l === 'tr' ? 'Tahmini Nüfus' : 'Population'}</th><td class="wp-num">${esc(prov.population || '—')}</td></tr>
             <tr><th>${l === 'tr' ? 'Kâğıt Üzerindeki Ordu' : 'Nominal Paper Force'}</th><td class="wp-num">${esc(prov.troopsPaper || '—')}</td></tr>
             <tr><th>${l === 'tr' ? 'Fiilî Hazır Garnizon' : 'Actual Active Garrison'}</th><td class="wp-num">${esc(prov.troopsReal || '—')}</td></tr>
-            ${t(prov.taxExemption) ? `<tr><th>${l === 'tr' ? 'Vergi ve Muafiyet Rejimi' : 'Tax & Exemption Regime'}</th><td>${esc(t(prov.taxExemption))}</td></tr>` : ''}
+            ${t(prov.taxExemption) ? `<tr><th>${l === 'tr' ? 'Vergi ve Muafiyet Rejimi' : 'Tax & Exemption Regime'}</th><td>${SWRich.inline(Lang.html(prov.taxExemption))}</td></tr>` : ''}
           </tbody>
         </table>
       </div>
 
       ${WP.renderHeading('haneler', l === 'tr' ? 'Yönetim ve Soylu Haneler' : 'Governance & Noble Houses', 2)}
-      ${t(prov.governor) ? `<p class="art-p"><strong>${l === 'tr' ? 'Valilik ve İdari Makam:' : 'Governorship & Administration:'}</strong> ${esc(t(prov.governor))}${rHouseRef}</p>` : ''}
-      ${t(prov.houses) ? `<p class="art-p"><strong>${l === 'tr' ? 'Kayıtlı Haneler:' : 'Recorded Houses:'}</strong> ${esc(t(prov.houses))}</p>` : ''}
+      ${t(prov.governor) ? `<p class="art-p"><strong>${l === 'tr' ? 'Valilik ve İdari Makam:' : 'Governorship & Administration:'}</strong> ${SWRich.inline(Lang.html(prov.governor))}${rHouseRef}</p>` : ''}
+      ${t(prov.houses) ? `<p class="art-p"><strong>${l === 'tr' ? 'Kayıtlı Haneler:' : 'Recorded Houses:'}</strong> ${SWRich.inline(Lang.html(prov.houses))}</p>` : ''}
       ${linkedHouses.length ? `
         <div class="prov-houses-grid">
           ${linkedHouses.map(h => {
@@ -393,7 +394,7 @@ function render() {
         </div>` : ''}
 
       ${WP.renderHeading('tarihce', l === 'tr' ? 'Tarihçe & Merkez–Eyalet İlişkileri' : 'History & Center–Province Ties', 2)}
-      ${t(prov.history) ? `<p class="art-p">${esc(t(prov.history))}</p>` : ''}
+      ${SWRich.para(Lang.html(prov.history), 'art-p')}
 
       ${prov.culture ? `
         ${WP.renderHeading('kultur', l === 'tr' ? 'Kültür & Toplum Profili' : 'Culture & Social Profile', 2)}
@@ -429,6 +430,7 @@ function render() {
         <a href="lore.html#/evren/cog">${l === 'tr' ? 'İmparatorluk Coğrafyası' : 'Imperial Geography'}</a>
         · <a href="haneler.html">${l === 'tr' ? 'Eyalet Haneleri' : 'Provincial Houses'}</a>
         · <a href="kurumlar.html">${l === 'tr' ? 'Devlet & Maliye' : 'State & Treasury'}</a>
+        · <a href="halklar.html">${l === 'tr' ? 'Halklar & Dünya Kuralları' : 'Peoples & World Rules'}</a>
         · <span>${esc(pEyebrow)}</span>
       </div>
     </article>`;
@@ -454,6 +456,7 @@ function render() {
     ]
   });
 
+  if (Wiki.autoLink) Wiki.autoLink(document.getElementById('content'));
   Wiki.Tooltip.scan(document.getElementById('content'));
   if (Wiki.Community) Wiki.Community.mountComments('divan-mount', { type: 'lore', id: 'prov-' + prov.id, title: pName });
 }

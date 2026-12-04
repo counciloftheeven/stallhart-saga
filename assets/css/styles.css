@@ -4028,6 +4028,25 @@ p.sw-highlight-jump {
 .sw-pv-text {
   font-size: .92rem; line-height: 1.78; color: var(--parch);
 }
+.sw-pv-text-p + .sw-pv-text-p {
+  margin-top: .78em;
+}
+.modal-bio + .modal-bio {
+  margin-top: -.9rem;
+}
+.lc p + p,
+.cc-desc + .cc-desc,
+.hc-desc + .hc-desc,
+.kc-desc + .kc-desc,
+.tl-item-desc + .tl-item-desc,
+.gls-card-def + .gls-card-def,
+.god-desc + .god-desc,
+.fb2 p + p {
+  margin-top: .72em;
+}
+.fb2 p:has(+ p) {
+  padding-bottom: 0;
+}
 .sw-pv-dl {
   display: grid; grid-template-columns: 1fr 1fr; gap: .65rem 1rem;
   padding-top: .75rem; border-top: 1px solid var(--border);

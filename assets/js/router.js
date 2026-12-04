@@ -113,11 +113,14 @@ var TYPES = {
   'soy-agaci': 'soy-agaci.html',
   kurumlar: 'kurumlar.html',
   lisan: 'lisan.html',
+  hukumdarlar: 'hukumdarlar.html',
+  inanc: 'inanc.html',
+  halklar: 'halklar.html',
   /* liste sayfaları: #/tür (yalnızca paylaşılan kök adreslerin çözülmesi için) */
   karakterler: 'karakterler.html',
   haneler: 'haneler.html',
   tanrilar: 'tanrilar.html',
-  canavarlar: 'canavarlar.html',
+  canavarlar: 'lore.html',
   bolumler: 'bolumler.html',
   sozler: 'sozler.html',
   forum: 'forum.html',
@@ -126,7 +129,7 @@ var TYPES = {
   hiyerarsi: 'hiyerarsi.html',
   ana: 'index.html'
 };
-var HAS_PARTS = { canavar: 1, karakter: 1, devlet: 1, hane: 1, tanri: 1, bolum: 1, olay: 1, eyalet: 1, harita: 1, evren: 1, 'soy-agaci': 1, 'forum-kategori': 1, 'forum-konu': 1, hiyerarsi: 1, kurumlar: 1, lisan: 1 };
+var HAS_PARTS = { canavar: 1, karakter: 1, devlet: 1, hane: 1, tanri: 1, bolum: 1, olay: 1, eyalet: 1, harita: 1, evren: 1, 'soy-agaci': 1, 'forum-kategori': 1, 'forum-konu': 1, hiyerarsi: 1, kurumlar: 1, lisan: 1, hukumdarlar: 1, inanc: 1, halklar: 1 };
 var ENTITY = { canavar: 1, karakter: 1, devlet: 1, hane: 1, tanri: 1, bolum: 1, olay: 1, eyalet: 1 };
 /* Yönlendirme yapılmayan sayfalar: yönetim paneli kendi #görünüm hash'lerini kullanır */
 var NO_REDIRECT = { 'admin.html': 1, '404.html': 1 };
@@ -157,6 +160,7 @@ function href(type) {
     }
     throw new Error('SWRoute: bilinmeyen tür ' + type);
   }
+  if (type === 'canavarlar') return 'lore.html#/evren/canavar';
   var parts = Array.prototype.slice.call(arguments, 1).filter(function (p) { return p !== '' && p != null; });
   if (!HAS_PARTS[type] || !parts.length) return TYPES[type];
   return TYPES[type] + hash.apply(null, [type].concat(parts));
@@ -194,9 +198,13 @@ function fromLegacy(page, search, h) {
     case 'hane-detay.html':      id = qs(search, 'id') || hs; return id ? { type: 'hane', parts: [id], legacy: true } : null;
     case 'tanri-detay.html':     id = qs(search, 'id') || hs; return id ? { type: 'tanri', parts: [id], legacy: true } : null;
     case 'olay-detay.html':      id = qs(search, 'id') || hs; return id ? { type: 'olay', parts: [id], legacy: true } : null;
+    case 'canavar-detay.html':   id = qs(search, 'id') || hs; return id ? { type: 'canavar', parts: [id], legacy: true } : null;
     case 'eyalet-detay.html':    id = qs(search, 'id') || hs; return id ? { type: 'eyalet', parts: [id], legacy: true } : null;
     case 'kurumlar.html':        id = qs(search, 'sec') || hs; return id ? { type: 'kurumlar', parts: [id], legacy: true } : null;
     case 'lisan.html':           id = qs(search, 'sec') || qs(search, 'q') || hs; return id ? { type: 'lisan', parts: [id], legacy: true } : null;
+    case 'hukumdarlar.html':     id = qs(search, 'sec') || hs; return id ? { type: 'hukumdarlar', parts: [id], legacy: true } : null;
+    case 'inanc.html':           id = qs(search, 'sec') || hs; return id ? { type: 'inanc', parts: [id], legacy: true } : null;
+    case 'halklar.html':         id = qs(search, 'sec') || hs; return id ? { type: 'halklar', parts: [id], legacy: true } : null;
     case 'oku.html':
       id = qs(search, 'b') || ((/^bolum-(\d+)$/.exec(hs) || [])[1] || '');
       return id ? { type: 'bolum', parts: [id], legacy: true } : null;
@@ -242,6 +250,11 @@ function mismatch() {
   return want !== pageName() ? want : '';
 }
 function redirect() {
+  var r = parse(location.hash);
+  if (r && r.type === 'canavarlar') {
+    location.replace(siteBase() + 'lore.html#/evren/canavar');
+    return true;
+  }
   var want = mismatch();
   if (!want) return false;
   location.replace(siteBase() + want + location.hash);

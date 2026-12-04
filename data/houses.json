@@ -391,33 +391,6 @@
             "en": "Minor noble house"
           },
           "memberIds": []
-        },
-        {
-          "id": "vardis",
-          "name": "Vardis",
-          "meaning": {
-            "tr": "Hazinelerin Gözcüsü / Vakıf Koruması",
-            "en": "Keeper of Endowments"
-          },
-          "desc": {
-            "tr": "Mabed vakıflarını ve başkent dini bağışlarını sivil taraftan denetleyen saygın Taç Diyarı bürokrat hanesi.",
-            "en": "Respected Crownlands bureaucratic house overseeing the civil audit of Temple endowments."
-          },
-          "origin": {
-            "tr": "Başsancak / Arava",
-            "en": "Başsancak / Arava"
-          },
-          "colors": [
-            "#1E222A",
-            "#C4962A"
-          ],
-          "bannerDesc": {
-            "tr": "Demir çerçeveli altın kantar ve mühür.",
-            "en": "Iron-framed golden balance and seal."
-          },
-          "memberIds": [
-            "lomeya-vardis"
-          ]
         }
       ],
       "flagDesc": {
@@ -934,8 +907,7 @@
           },
           "memberIds": [
             "kalrez-brekfa",
-            "vizeho-brekfa",
-            "lidren-brekfa"
+            "vizeho-brekfa"
           ]
         },
         {
@@ -1214,7 +1186,6 @@
           "memberIds": [
             "cerert-onneva",
             "elglew-onneva",
-            "alfwen",
             "irin-onneva",
             "serme-onneva"
           ]
@@ -1616,9 +1587,7 @@
             "tr": "Gece mavisi zeminde altın terazi ve mühür halkası.",
             "en": "Midnight blue field with golden scales and signet ring."
           },
-          "memberIds": [
-            "vashir-itema"
-          ]
+          "memberIds": []
         }
       ],
       "flagDesc": {
@@ -1634,8 +1603,8 @@
         "en": "Adamen to the north, Z'ela to the northeast, Seltanya to the west, Selya to the south, Onneva to the east via the Silver Way"
       },
       "cities": {
-        "tr": "Plarji (batı kıyısı), Sador, Artien (güneybatı), Velemdal (merkez), Orduların Sığınağı (güneydoğu boğaz kalesi), Faqlar, Albit (kuzey), Liwanhel (Z'ela sınırı), Pearit (kıyı, kale), Sagoe (Seltanya kuzey sınırı), Orhen/Altınpınar (Gümüşyol kıyısı), Garall (kale — Gümüş Yol, Niron ağzı), Wyrmkal, Arden, Anga/Uluçayır (batı)",
-        "en": "Plarji (west coast), Sador, Artien (southwest), Velemdal (center), Armies' Refuge (southeast strait fortress), Faqlar, Albit (north), Liwanhel (Z'ela border), Pearit (coast, fortress), Sagoe (Seltanya northern border), Orhen/Altınpınar (Silver Way coast), Garall (fortress — Silver Way, mouth of the Niron), Wyrmkal, Arden, Anga/Uluçayır (west)"
+        "tr": "Plarji (*batı kıyısı*), Sador, Artien (*güneybatı*), **Velemdal** (*merkez*), **Orduların Sığınağı** (*güneydoğu boğaz kalesi*), Faqlar, Albit (*kuzey*), Liwanhel (*Z'ela sınırı*), Pearit (*kıyı, kale*), Sagoe (*Seltanya kuzey sınırı*), Orhen/Altınpınar (*Gümüşyol kıyısı*), **Garall** (*kale — Gümüş Yol, Niron ağzı*), Wyrmkal, Arden, Anga/Uluçayır (*batı*)",
+        "en": "Plarji (*west coast*), Sador, Artien (*southwest*), **Velemdal** (*center*), **Armies' Refuge** (*southeast strait fortress*), Faqlar, Albit (*north*), Liwanhel (*Z'ela border*), Pearit (*coast, fortress*), Sagoe (*Seltanya northern border*), Orhen/Altınpınar (*Silver Way coast*), **Garall** (*fortress — Silver Way, mouth of the Niron*), Wyrmkal, Arden, Anga/Uluçayır (*west*)"
       }
     },
     {
@@ -1903,31 +1872,6 @@
       "color": "#5A7A95",
       "mapId": "pilkkard",
       "houses": [
-        {
-          "id": "merathar",
-          "name": "Merathar",
-          "meaning": {
-            "tr": "Deniz Kılıcı (Mera + Athor)",
-            "en": "Sea-Sword (Mera + Athor)"
-          },
-          "desc": {
-            "tr": "Lunrye’nin başarısız kuşatmasına direnen hanenin torunları. Gümüş Yol güney girişindeki gümrüğü ve adanın yerel savunma filosunu yönetirler.",
-            "en": "Descendants of the defenders who repelled Lunrye’s siege. Govern Pilkard’s southern sea customs and local defense flotilla."
-          },
-          "origin": {
-            "tr": "Pilkard (Xoma)",
-            "en": "Pilkard (Xoma)"
-          },
-          "colors": [
-            "#2C3E50",
-            "#CBD5E1"
-          ],
-          "bannerDesc": {
-            "tr": "Fırtına laciverti zemin üzerinde sarp kayaya saplı gümüş kılıç.",
-            "en": "Storm-navy field with a silver sword driven into a sea cliff."
-          },
-          "memberIds": []
-        },
         {
           "id": "triala",
           "name": "Triala",
@@ -2383,36 +2327,7 @@
         "tr": "Seltanya (yüksek kayalıkta hisar), Jilan/İlan, Sado, Gado, Aleksanya, Mabed Kapısı",
         "en": "Seltanya (cliffside citadel), Jilan/İlan, Sado, Gado, Aleksanya, Sanctuary Gate"
       },
-      "houses": [
-        {
-          "id": "haldeth",
-          "name": "Haldeth",
-          "meaning": {
-            "tr": "Kadim Yarımada Ocağı",
-            "en": "Ancient Peninsula Hearth"
-          },
-          "desc": {
-            "tr": "Jilan çevresinde köklü yerel Seltan soylu hanesi; İmparatoriçe Meryen Stallhart bu hanenin kızıdır.",
-            "en": "Deep-rooted local Seltan noble house around Jilan; Empress Meryen Stallhart is a daughter of House Haldeth."
-          },
-          "origin": {
-            "tr": "Seltanya (Jilan)",
-            "en": "Seltanya (Jilan)"
-          },
-          "colors": [
-            "#14532D",
-            "#F5E6C8"
-          ],
-          "bannerDesc": {
-            "tr": "Orman yeşili ve krem zeminde altın koç boynuzu.",
-            "en": "Forest green and cream field with a golden ram horn."
-          },
-          "memberIds": [
-            "orrin-haldeth",
-            "meryen"
-          ]
-        }
-      ]
+      "houses": []
     }
   ]
 }

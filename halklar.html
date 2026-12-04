@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title data-tr="Halklar, Türler ve Dünya Kuralları | The Stallhart Saga" data-en="Peoples, Species &amp; World Rules | The Stallhart Saga">Halklar, Türler ve Dünya Kuralları | The Stallhart Saga</title>
+<meta name="description" content="Cüceler (Adamen), Merenler, Zelaina Elfleri, Rethler; kıta ölçeği, Ateş Kuleleri, Büyük Salgın, Toprağa Bağ, Ordu & Barut, Stal & Lougat kredisi, Kadınların alanları ve Dünya Güçleri." data-tr="Cüceler (Adamen), Merenler, Zelaina Elfleri, Rethler; kıta ölçeği, Ateş Kuleleri, Büyük Salgın, Toprağa Bağ, Ordu & Barut, Stal & Lougat kredisi, Kadınların alanları ve Dünya Güçleri." data-en="Dwarves of Adamen, Meren, Zelaina Elves, Reth; imperial scale & beacons, Great Plague & Soil-Binding Edict, army & gunpowder, Stal & Lougat ledger credit, and World Powers." data-i18n-attr="content">
+<meta name="keywords" content="Stallhart halklar, Cüceler Adamen, Razva Paktı, Merenler, Zelaina Elfleri, Rethler, Ateş Kuleleri, Büyük Salgın, Toprağa Bağ Fermanı, Lougat, Defter Makası">
+<meta name="theme-color" content="#0c121f">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Stallhart Saga">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Halklar, Türler ve Dünya Kuralları | The Stallhart Saga">
+<meta property="og:description" content="Kıtadaki halklar ve türler, haberleşme ağı, Büyük Salgın, ordu ve teknoloji, ekonomi ile onaylı eyalet âdetleri.">
+<meta property="og:image" content="assets/images/logo-stallhart.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Halklar, Türler ve Dünya Kuralları | The Stallhart Saga">
+<meta name="twitter:description" content="Türler, kıta ölçeği, salgın ve işgücü, ordu teknolojisi ve Dünya Güçleri.">
+<meta name="twitter:image" content="assets/images/logo-stallhart.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Modern+Antiqua&amp;family=IM+Fell+English:ital@0;1&amp;family=Merriweather:ital,wght@0,400;0,700;1,400&amp;display=swap">
+<link rel="stylesheet" href="assets/css/styles.css?v=3.2">
+<link rel="stylesheet" href="assets/css/wiki-article.css?v=1.0">
+<link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
+<style>
+body{background:var(--bg)}
+.pw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:.85rem;margin:.75rem 0 1.4rem}
+.pw-card{background:var(--surface);border:1px solid var(--border);padding:.9rem 1rem}
+.pw-card-head{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;margin-bottom:.35rem}
+.pw-card-title{font-family:var(--font-display);font-size:.96rem;color:var(--parchl)}
+.pw-card-body{font-size:.84rem;color:var(--parch);line-height:1.6}
+</style>
+<script src="assets/js/router.js?v=3.2"></script>
+<script src="assets/js/icons.js?v=1.0" defer></script>
+</head>
+<body>
+
+<div id="wiki-root" class="wp-page">
+  <div id="content">
+    <div style="color:var(--parchd);font-style:italic;padding:2rem 0">Yükleniyor…</div>
+  </div>
+</div>
+
+<section class="wp-divan-wrap">
+  <div id="divan-mount"></div>
+</section>
+
+<script src="assets/js/config.js?v=3.2"></script>
+<script src="assets/js/patches.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.3"></script>
+<script src="assets/js/community.js?v=3.2"></script>
+<script src="assets/js/wiki-article.js?v=1.0"></script>
+<script>
+'use strict';
+const { Lang, loadData, initWiki, Bookmarks, esc } = Wiki;
+const WP = window.SWWikiArticle;
+
+let loreData = null;
+
+function compassSealSvg() {
+  return `<svg viewBox="0 0 180 110" width="180" height="110" aria-hidden="true" style="display:block;border:1px solid var(--border)">
+    <rect width="180" height="110" fill="var(--deep)"/>
+    <rect x="7" y="7" width="166" height="96" fill="none" stroke="var(--gold-line)" stroke-width="1.1" opacity=".75"/>
+    <circle cx="90" cy="48" r="23" fill="none" stroke="var(--gold-line)" stroke-width="1.3"/>
+    <polygon points="90,22 95,48 90,74 85,48" fill="none" stroke="var(--parchl)" stroke-width="1.1"/>
+    <polygon points="64,48 90,43 116,48 90,53" fill="none" stroke="var(--parchl)" stroke-width="1.1"/>
+    <text x="90" y="93" text-anchor="middle" fill="var(--gold-ink)" font-family="Georgia,serif" font-size="10.5" letter-spacing="1.8">7.800.000 KM² · ~13M</text>
+  </svg>`;
+}
+
+async function init() {
+  try {
+    loreData = await loadData('lore.json');
+    render();
+    const targetSec = SWRoute.id('halklar') || (location.hash && location.hash.replace(/^#/, ''));
+    if (targetSec && !targetSec.startsWith('/')) {
+      setTimeout(() => {
+        const el = document.getElementById(targetSec);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 100);
+    }
+  } catch (err) {
+    console.error('Halklar verileri yüklenemedi:', err);
+    Wiki.renderError('content', err);
+  }
+}
+
+function render() {
+  if (!loreData || !loreData.peoplesAndWorld) return;
+  const l = Lang.get();
+  const t = o => Lang.t(o);
+  const pw = loreData.peoplesAndWorld;
+  const sc = pw.scaleAndComms || {};
+  const pl = pw.plagueAndLabor || {};
+  const ec = pw.economyAndScribes || {};
+  const mt = pw.militaryAndTech || {};
+
+  const titleStr = l === 'tr'
+    ? 'Halklar, Türler ve Dünya Kuralları'
+    : 'Peoples, Species & World Rules';
+  document.title = `${titleStr} | The Stallhart Saga`;
+  document.documentElement.lang = l;
+
+  const refs = WP.createRefManager();
+  const rGeo = refs.add(
+    l === 'tr' ? '12 İmparatorluk Eyaleti ve Burria Coğrafyası' : '12 Imperial Provinces & Burria Geography',
+    'lore.html#/evren/cog'
+  );
+  const rInst = refs.add(
+    l === 'tr' ? 'Devlet, Kurultay, Kâtipler Odası ve Maliye Rehberi' : 'State, Kurultay, Scribes & Fiscal Guide',
+    'kurumlar.html'
+  );
+  const rKingdoms = refs.add(
+    l === 'tr' ? 'Kıta Devletleri ve Dünya Güçleri Cetveli' : 'Continental Kingdoms & World Powers Ledger',
+    'haneler.html'
+  );
+
+  const bmId = 'page_halklar';
+  const headerHTML = WP.renderHeader({
+    title: titleStr,
+    tagline: l === 'tr' ? 'Stallhart Ansiklopedisi, özgür evren arşivi' : 'Stallhart Encyclopedia, the open world archive',
+    verifiedText: l === 'tr' ? 'İmparatorluk Demografi & Dünya Nizamnâmesi' : 'Imperial Demography & World Rules',
+    bookmarkId: bmId,
+    bookmarked: Bookmarks.has(bmId),
+    breadcrumbs: [
+      { label: l === 'tr' ? 'Ana Sayfa' : 'Home', href: 'index.html' },
+      { label: l === 'tr' ? 'Kurumlar' : 'Institutions', href: 'kurumlar.html' },
+      { label: l === 'tr' ? 'Halklar & Dünya Kuralları' : 'Peoples & World Rules' }
+    ]
+  });
+
+  const infoboxHTML = WP.renderInfobox({
+    title: l === 'tr' ? 'Kıta Demografisi & Kuralları' : 'Continental Demography & Rules',
+    subhead: l === 'tr' ? 'KS 1491 Resmî Ölçütleri' : 'KS 1491 Official Benchmarks',
+    media: {
+      src: '',
+      alt: titleStr,
+      placeholderHtml: compassSealSvg(),
+      caption: l === 'tr' ? '12 Eyalet + Burria · Yürüyüş: 80 × 60 gün' : '12 Provinces + Burria · March: 80 × 60 days'
+    },
+    sections: [
+      {
+        title: l === 'tr' ? 'Temel Parametreler' : 'Key Benchmarks',
+        rows: [
+          { k: l === 'tr' ? 'Kıta Ölçeği' : 'Scale', v: '<span class="wp-num">7.800.000 km²</span> (80×60 gün)' },
+          { k: l === 'tr' ? 'Nüfus (Salgın Sonrası)' : 'Post-Plague Pop.', v: '<span class="wp-num">~14.4M → ~13M</span> (<span class="wp-num">KS 1470–71</span>)' },
+          { k: l === 'tr' ? 'Saha Ordusu' : 'Field Force', v: '<span class="wp-num">~95.000–105.000</span> (Kâğıt: <span class="wp-num">140.000</span>)' },
+          { k: l === 'tr' ? 'Donanma' : 'Fleet', v: '<span class="wp-num">~120–150</span> ' + (l === 'tr' ? 'savaş gemisi' : 'warships') },
+          { k: l === 'tr' ? 'Para / Kredi' : 'Coin / Credit', v: 'Stal · Lougat (Z’ela)' },
+          { k: l === 'tr' ? 'Takvim / Yas' : 'Calendar / Mourning', v: '<span class="wp-num">14×26+1 = 365</span> · <span class="wp-num">14 / 40 gün</span>' }
+        ]
+      }
+    ],
+    actions: [
+      { label: l === 'tr' ? '12 Eyalet & Garnizon Cetveli' : '12-Province Ledger', href: 'kurumlar.html#eyalet-cetveli' },
+      { label: l === 'tr' ? 'Soylu Haneler & Devletler' : 'Noble Houses & Kingdoms', href: 'haneler.html' },
+      { label: l === 'tr' ? 'İnanç & Büyü Yasağı' : 'Faith & Ban on Sorcery', href: 'inanc.html#engizisyon' }
+    ]
+  });
+
+  const tocItems = [
+    { id: 'turler', num: '1', label: l === 'tr' ? 'Kıtadaki Türler ve Toplumsal Kastlar' : 'Species & Social Castes' },
+    { id: 'olcek', num: '2', label: l === 'tr' ? 'Kıta Ölçeği, Ulaşım ve Haberleşme' : 'Continental Scale, Passes & Comms' },
+    { id: 'salgin', num: '3', label: l === 'tr' ? 'Büyük Salgın, Toprağa Bağ ve Kölelik Hukuku' : 'Great Plague, Soil-Binding & Bondage Law' },
+    { id: 'ordu', num: '4', label: l === 'tr' ? 'Ordu Yapısı ve Savaş Teknolojisi' : 'Military Forces & War Technology' },
+    { id: 'ekonomi', num: '5', label: l === 'tr' ? 'Stal Ekonomisi, Lougat ve Defter Makası' : 'Stal Coinage, Lougat & Ledger Shears' },
+    { id: 'kadin-ve-takvim', num: '6', label: l === 'tr' ? 'Kadınların İdari Alanları ve Takvim Kuralları' : 'Women’s Domains & Calendar Rules' },
+    { id: 'dunya-gucleri', num: '7', label: l === 'tr' ? 'Dünya Güçleri Sıralaması' : 'World Powers Ranking' },
+    { id: 'adetler', num: '8', label: l === 'tr' ? 'Kesinleşmiş Eyalet Âdet ve İmtiyazları' : 'Confirmed Provincial Customs & Charters' },
+    { id: 'kaynakca-baslik', num: '9', label: l === 'tr' ? 'Kaynakça & Notlar' : 'References & Notes' }
+  ];
+
+  const mainHTML = `
+    <article class="wp-article">
+      ${SWRich.para(Lang.html(pw.overview), 'art-p', rGeo + rInst)}
+
+      ${WP.renderToc(tocItems)}
+
+      ${WP.renderHeading('turler', l === 'tr' ? 'Kıtadaki Türler ve Toplumsal Kastlar' : 'Species & Social Castes', 2)}
+      <div class="pw-grid">
+        ${(pw.speciesAndCastes || []).map(sp => `
+          <div class="pw-card">
+            <div class="pw-card-head">
+              <div class="pw-card-title">${esc(t(sp.name))}</div>
+              <span class="wp-status-tag is-muted">${esc(t(sp.kind))}</span>
+            </div>
+            <div class="pw-card-body">${SWRich.para(Lang.html(sp.desc), '')}</div>
+          </div>`).join('')}
+      </div>
+
+      ${WP.renderHeading('olcek', l === 'tr' ? 'Kıta Ölçeği, Ulaşım ve Haberleşme' : 'Continental Scale, Passes & Comms', 2)}
+      <p class="art-p"><strong>${l === 'tr' ? 'Yüzölçümü ve Yürüyüş:' : 'Dimensions & March:'}</strong> ${SWRich.inline(Lang.html(sc.dimensions))}</p>
+      <div class="pw-grid">
+        ${(sc.channels || []).map(ch => `
+          <div class="pw-card">
+            <div class="pw-card-title" style="margin-bottom:.38rem">${esc(t(ch.name))}</div>
+            <div class="pw-card-body">${SWRich.para(Lang.html(ch.desc), '')}</div>
+          </div>`).join('')}
+      </div>
+      <div class="wp-callout">
+        <div class="wp-callout-title">${l === 'tr' ? 'Kış Geçitleri ve Nehir Damarları' : 'Winter Passes & River Arteries'}</div>
+        ${SWRich.para(Lang.html(sc.winterPasses), 'art-p')}
+      </div>
+
+      ${WP.renderHeading('salgin', l === 'tr' ? 'Büyük Salgın, Toprağa Bağ ve Kölelik Hukuku' : 'Great Plague, Soil-Binding & Bondage Law', 2)}
+      <div class="pw-grid">
+        <div class="pw-card">
+          <div class="pw-card-title" style="margin-bottom:.38rem">${l === 'tr' ? 'Büyük Salgın (KS 1470–1471)' : 'The Great Plague (KS 1470–1471)'}</div>
+          <div class="pw-card-body">${SWRich.para(Lang.html(pl.plague), '')}</div>
+        </div>
+        <div class="pw-card">
+          <div class="pw-card-title" style="margin-bottom:.38rem">${l === 'tr' ? 'Toprağa Bağ Fermanı' : 'The Soil-Binding Edict'}</div>
+          <div class="pw-card-body">${SWRich.para(Lang.html(pl.bindingDecree), '')}</div>
+        </div>
+        <div class="pw-card">
+          <div class="pw-card-title" style="margin-bottom:.38rem">${l === 'tr' ? 'Kölelik ve Kefil Statüsü' : 'Slavery & Bonded Labor Law'}</div>
+          <div class="pw-card-body">${SWRich.para(Lang.html(pl.slaveryLaw), '')}</div>
+        </div>
+      </div>
+
+      ${WP.renderHeading('ordu', l === 'tr' ? 'Ordu Yapısı ve Savaş Teknolojisi' : 'Military Forces & War Technology', 2)}
+      <div class="pw-grid">
+        <div class="pw-card">
+          <div class="pw-card-title" style="margin-bottom:.38rem">${l === 'tr' ? 'Kara & Deniz Gücü' : 'Land & Naval Forces'}</div>
+          <div class="pw-card-body">${SWRich.para(Lang.html(mt.forces), '')}</div>
+        </div>
+        <div class="pw-card">
+          <div class="pw-card-title" style="margin-bottom:.38rem">${l === 'tr' ? 'Barut, Topçu ve Mühendislik' : 'Gunpowder, Artillery & Engineering'}</div>
+          <div class="pw-card-body">${SWRich.para(Lang.html(mt.technology), '')}</div>
+        </div>
+      </div>
+
+      ${WP.renderHeading('ekonomi', l === 'tr' ? 'Stal Ekonomisi, Lougat ve Defter Makası' : 'Stal Coinage, Lougat & Ledger Shears', 2)}
+      <div class="pw-grid">
+        <div class="pw-card">
+          <div class="pw-card-title" style="margin-bottom:.38rem">${l === 'tr' ? 'Stal Para Birimi' : 'Stal Currency System'}</div>
+          <div class="pw-card-body">${SWRich.para(Lang.html(ec.currency), '')}</div>
+        </div>
+        <div class="pw-card">
+          <div class="pw-card-title" style="margin-bottom:.38rem">${l === 'tr' ? 'Lougat Kredi Ağı' : 'Lougat Credit Ledger'}</div>
+          <div class="pw-card-body">${SWRich.para(Lang.html(ec.credit), '')}</div>
+        </div>
+        <div class="pw-card">
+          <div class="pw-card-title" style="margin-bottom:.38rem">${l === 'tr' ? 'Defter Makası' : 'The Ledger Gap'}</div>
+          <div class="pw-card-body">${SWRich.para(Lang.html(ec.defterMakasi), '')}</div>
+        </div>
+      </div>
+
+      ${WP.renderHeading('kadin-ve-takvim', l === 'tr' ? 'Kadınların İdari Alanları ve Takvim Kuralları' : 'Women’s Domains & Calendar Rules', 2)}
+      <div class="pw-grid">
+        <div class="pw-card">
+          <div class="pw-card-title" style="margin-bottom:.38rem">${l === 'tr' ? 'Kadınların Devlet Alanları' : 'Women in State Administration'}</div>
+          <div class="pw-card-body">${SWRich.para(Lang.html(pw.womensDomains && pw.womensDomains.rule), '')}</div>
+        </div>
+        <div class="pw-card">
+          <div class="pw-card-title" style="margin-bottom:.38rem">${l === 'tr' ? '365 Günlük Takvim ve Yas' : '365-Day Calendar & Mourning'}</div>
+          <div class="pw-card-body">${SWRich.para(Lang.html(pw.calendarRules && pw.calendarRules.structure), '')}</div>
+        </div>
+      </div>
+
+      ${WP.renderHeading('dunya-gucleri', l === 'tr' ? 'Dünya Güçleri Sıralaması' : 'World Powers Ranking', 2)}
+      <p class="art-p">${l === 'tr'
+        ? `Kıta içi ve kıta ötesi siyasetin güç hiyerarşisi:${rKingdoms}`
+        : `Continental and trans-oceanic balance of power:${rKingdoms}`}</p>
+      <div class="wp-table-wrap">
+        <table class="wp-compare-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>${l === 'tr' ? 'Devlet / Güç' : 'Realm / Power'}</th>
+              <th>${l === 'tr' ? 'Kapasite ve Konum' : 'Capacity & Posture'}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${(pw.worldPowersSummary || []).map(wp => `
+              <tr>
+                <td class="wp-num">${esc(wp.rank)}</td>
+                <th>${esc(t(wp.name))}</th>
+                <td>${SWRich.inline(Lang.html(wp.note))}</td>
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+
+      ${WP.renderHeading('adetler', l === 'tr' ? 'Kesinleşmiş Eyalet Âdet ve İmtiyazları' : 'Confirmed Provincial Customs & Charters', 2)}
+      <div class="wp-table-wrap">
+        <table class="wp-compare-table">
+          <thead>
+            <tr>
+              <th>${l === 'tr' ? 'Eyalet / Eksen' : 'Province / Axis'}</th>
+              <th>${l === 'tr' ? 'Resmî İmtiyaz ve Yerel Düzen' : 'Official Charter & Local Custom'}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${(pw.confirmedCustoms || []).map(cc => `
+              <tr>
+                <th>${esc(t(cc.province))}</th>
+                <td>${SWRich.inline(Lang.html(cc.custom))}</td>
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+
+      ${refs.renderSection()}
+      ${WP.renderNavbox({
+        title: l === 'tr' ? 'Evren Coğrafyası ve Kurumsal Külliyat' : 'World Geography & Institutional Corpus',
+        listHref: 'lore.html',
+        wide: true,
+        items: [
+          { label: l === 'tr' ? 'Halklar & Dünya' : 'Peoples & World', href: 'halklar.html', current: true },
+          { label: l === 'tr' ? 'Devlet & Kurumlar' : 'State & Institutions', href: 'kurumlar.html' },
+          { label: l === 'tr' ? 'Eyalet Rehberi' : 'Provinces Guide', href: SWRoute.href('eyalet', 'bassancak') },
+          { label: l === 'tr' ? 'Soylu Haneler & Devletler' : 'Houses & Kingdoms', href: 'haneler.html' },
+          { label: l === 'tr' ? 'Hükümdarlar Külliyatı' : 'Rulers Chronicle', href: 'hukumdarlar.html' },
+          { label: l === 'tr' ? 'Denge Konseyi Dini' : 'Faith & Doctrine', href: 'inanc.html' }
+        ]
+      })}
+
+      <div class="wp-cat-box">
+        <strong>${l === 'tr' ? 'Kategoriler:' : 'Categories:'}</strong>
+        <a href="kurumlar.html">${l === 'tr' ? 'Devlet & Ekonomi' : 'State & Economy'}</a>
+        · <a href="haneler.html">${l === 'tr' ? 'Devletler & Harita' : 'Realms & Map'}</a>
+        · <a href="inanc.html">${l === 'tr' ? 'Teoloji & Toplum' : 'Theology & Society'}</a>
+      </div>
+    </article>`;
+
+  document.getElementById('content').innerHTML = `
+    ${headerHTML}
+    <div class="wp-body-grid">
+      <div class="wp-main-col">${mainHTML}</div>
+      <div class="wp-side-col">${infoboxHTML}</div>
+    </div>`;
+
+  WP.setContext({
+    type: 'other',
+    suggestType: 'other',
+    id: 'halklar',
+    title: titleStr,
+    bookmarkId: bmId,
+    sourceFile: 'lore.json',
+    historyEntries: [
+      { label: l === 'tr' ? 'Veri Kaynağı' : 'Data Source', detail: 'lore.json › peoplesAndWorld' },
+      { label: l === 'tr' ? 'Kapsam' : 'Coverage', detail: l === 'tr' ? 'Cüceler, Merenler, Elfler, Rethler, Ateş Kuleleri, Büyük Salgın, Ordu, Stal/Lougat ve Dünya Güçleri' : 'Species, Continental Scale, Great Plague, Military Tech, Economy & World Powers' }
+    ]
+  });
+
+  if (Wiki.autoLink) Wiki.autoLink(document.getElementById('content'));
+  Wiki.Tooltip.scan(document.getElementById('content'));
+  if (Wiki.Community) Wiki.Community.mountComments('divan-mount', { type: 'lore', id: 'halklar', title: titleStr });
+}
+
+SWRoute.canonicalize();
+SWRoute.watch();
+initWiki({ onLangChange: render });
+init();
+</script>
+<script src="assets/js/page-editor.js?v=1.0" defer></script>
+</body>
+</html>

@@ -460,12 +460,12 @@ function render() {
 
       ${WP.renderHeading('sec-tarihce', l === 'tr' ? 'Olayın Nedeni & Tarihî Gelişimi' : 'Background & Historical Overview', 2)}
       ${thumbHTML}
-      <p class="art-p">${esc(eventDesc)}${r1}</p>
+      ${SWRich.para(Lang.html(event.desc), 'art-p', r1)}
       <div class="wp-callout">
         <div class="wp-callout-title">${l === 'tr' ? 'Divan Başvakanüvisi Şerhi' : 'Imperial Chronicler Annotation'}</div>
         ${l === 'tr'
-          ? `“${esc(eventName)}”, ${esc(ksYear)} senesinde kıta jeopolitiğinde dengeleri sarsmış ve Stallhart Tahtı ile taşra eyaletleri arasındaki güç dengesini yeniden tayin etmiştir.`
-          : `“${esc(eventName)}” (${esc(ksYear)}) reshaped continental geopolitics and redefined the balance of power between the Stallhart Throne and outlying provinces.`}
+          ? `<em>“${esc(eventName)}”</em>, <strong>${esc(ksYear)}</strong> senesinde kıta jeopolitiğinde dengeleri sarsmış ve <strong>Stallhart Tahtı</strong> ile taşra eyaletleri arasındaki güç dengesini yeniden tayin etmiştir.`
+          : `<em>“${esc(eventName)}”</em> (<strong>${esc(ksYear)}</strong>) reshaped continental geopolitics and redefined the balance of power between the <strong>Stallhart Throne</strong> and outlying provinces.`}
       </div>
       <div style="clear:both"></div>
 

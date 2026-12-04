@@ -1,8 +1,8 @@
 {
   "grammar": {
     "phonetics": {
-      "tr": "Ortak Lisan, sert ünsüz kümeleri ve uzun ünlülerle karakterize edilen sade ama otoriter bir imparatorluk dilidir. \"Dilin temel felsefesi sadeliği ve doğrudan ifadeyi esas alır; gereksiz söz, zayıf iradenin işaretidir.\" 7 temel ünlü (A, E, İ/I, O, U, Ae, Ea) ve anlam sembolizmi taşıyan 4 ünsüz grubu üzerine kuruludur.",
-      "en": "The Common Tongue is a disciplined, austere imperial language built on 7 vowels (A, E, I, O, U, Ae, Ea) and 4 consonant groups tied to semantic symbolism, paired with systematic historical sound laws."
+      "tr": "**Ortak Lisan**, sert ünsüz kümeleri ve uzun ünlülerle karakterize edilen sade ama otoriter bir imparatorluk dilidir. *\"Dilin temel felsefesi sadeliği ve doğrudan ifadeyi esas alır; gereksiz söz, zayıf iradenin işaretidir.\"*\n\nSistem **7 temel ünlü** (*A, E, İ/I, O, U, Ae, Ea*) ve anlam sembolizmi taşıyan **4 ünsüz grubu** üzerine kuruludur.",
+      "en": "The **Common Tongue** is a disciplined, austere imperial language built around direct authority and acoustic clarity.\n\nIts phonology rests on **7 vowels** (*A, E, I, O, U, Ae, Ea*) and **4 consonant groups** tied to semantic symbolism, paired with systematic historical sound laws."
     },
     "consonantGroups": [
       {
@@ -39,8 +39,8 @@
       }
     ],
     "syllableAndStress": {
-      "tr": "Temel hece yapısı (C)V(C) biçimindedir. Kelime başında ikili ünsüz gruplarına (br-, cr-, gl-, gh-, tsh-, kh-), kelime sonunda yalnızca -th, -lk, -rn, -nd, -ld gruplarına izin verilir. Vurgu iki heceli kelimelerde ilk hecede (KA-mor), çok hecelilerde sondan bir önceki hecede, kutsal terimlerde son hecededir (E-ra, Li-do-ZES).",
-      "en": "Syllables follow (C)V(C). Initial clusters allow br-, cr-, gl-, gh-, tsh-, kh-; final codas permit -th, -lk, -rn, -nd, -ld. Stress falls on the penultimate syllable except ceremonial words (E-ra, Li-do-ZES)."
+      "tr": "Temel hece yapısı **(C)V(C)** biçimindedir. Kelime başında ikili ünsüz gruplarına (*br-, cr-, gl-, gh-, tsh-, kh-*), kelime sonunda ise yalnızca *-th, -lk, -rn, -nd, -ld* gruplarına izin verilir.\n\n**Vurgu** iki heceli kelimelerde ilk hecede (*KA-mor*), çok hecelilerde sondan bir önceki hecede, kutsal terimlerde ise son hecededir (*E-ra, Li-do-ZES*).",
+      "en": "Syllables follow the **(C)V(C)** structure. Initial clusters allow *br-, cr-, gl-, gh-, tsh-, kh-*; final codas permit *-th, -lk, -rn, -nd, -ld*.\n\n**Stress** falls on the penultimate syllable across ordinary polysyllables, shifting to the final syllable in ceremonial and sacred words (*E-ra, Li-do-ZES*)."
     },
     "soundValues": [
       {
@@ -215,8 +215,8 @@
       }
     ],
     "morphology": {
-      "tr": "Ortak Lisan analitik–zayıf çekimli yapıdadır; ismin yönelme (-e), bulunma (-de) ve ayrılma (-den) halleri bulunmaz, anlam söz dizimi (Özne–Yüklem–Nesne/Mekân) ve sonradan gelen edatlarla kurulur. Çoğul eki \"-ra\", gelecek zaman \"-dor\", geçmiş zaman \"-d\" ekidir.",
-      "en": "Common Tongue is minimally inflected: nouns take no spatial case suffixes, relying on S–V–O/Locative word order and postpositions. Plural is \"-ra\", future tense is \"-dor\", past/completed is \"-d\"."
+      "tr": "Ortak Lisan **analitik–zayıf çekimli** yapıdadır; ismin yönelme (*-e*), bulunma (*-de*) ve ayrılma (*-den*) halleri bulunmaz.\n\nAnlam, **Özne–Yüklem–Nesne/Mekân** söz dizimi ve sonradan gelen edatlarla kurulur. Çoğul eki *-ra*, gelecek zaman *-dor*, geçmiş zaman ise *-d* ekidir.",
+      "en": "The Common Tongue is **analytic and minimally inflected**: nouns take no spatial case suffixes.\n\nGrammatical roles rely on **S–V–O / Locative** word order and postpositions. Plural is marked by *-ra*, future tense by *-dor*, and past or completed action by *-d*."
     },
     "pronouns": [
       {

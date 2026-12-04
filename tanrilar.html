@@ -939,6 +939,12 @@ html[data-theme="light"] .c-faction-card.cult-card .cult-status { color: var(--b
   margin-bottom: .75rem;
   flex-grow: 1;
 }
+.c-faction-p + .c-faction-p { margin-top: -.25rem; }
+.galdra-throne-sub p { margin: 0; }
+.galdra-throne-sub p + p { margin-top: .45rem; }
+.c-faction-p + .c-faction-p { margin-top: -.25rem; }
+.galdra-throne-sub p { margin: 0; }
+.galdra-throne-sub p + p { margin-top: .45rem; }
 
 .c-faction-imperial {
   font-size: .78rem;
@@ -1307,20 +1313,15 @@ html[data-theme="light"] .dir-card-badge.badge-neutral {
       <div class="council-factions-head">
         <h2 class="council-factions-title" data-tr="⚖️ Denge Konseyi Doktrini &amp; Kozmolojisi" data-en="⚖️ Doctrine &amp; Cosmology of the Council of the Even">⚖️ Denge Konseyi Doktrini &amp; Kozmolojisi</h2>
         <p class="council-factions-sub" data-tr="Stallhart evrenini ayakta tutan iki ezeli kutup, yedi kozmik denge ekseni ve tarafsız göksel kubbe." data-en="The two primordial poles, seven cosmic balancing axes, and the neutral celestial vault upholding the Stallhart universe.">Stallhart evrenini ayakta tutan iki ezeli kutup, yedi kozmik denge ekseni ve tarafsız göksel kubbe.</p>
+        <p style="margin-top:.55rem;font-size:.86rem"><a href="inanc.html" style="color:var(--gold-ink);text-decoration:none;border-bottom:1px solid var(--gold-line)" data-tr="📜 Tam Din &amp; Teoloji Külliyatı: Era, Altı Ezgi, İlahi Eserler, Sessizlik Sorunu, Mabed &amp; Ritüeller →" data-en="📜 Full Faith &amp; Theology Treatise: Era, Six Hymns, Divine Artifacts, Silence Problem, Mabed &amp; Rituals →">📜 Tam Din &amp; Teoloji Külliyatı: Era, Altı Ezgi, İlahi Eserler, Sessizlik Sorunu, Mabed &amp; Ritüeller →</a></p>
       </div>
       <div class="council-factions-grid" id="factions-grid"></div>
     </section>
 
-    <p class="council-note" data-tr="&lt;b&gt;Yerleşim mantığı:&lt;/b&gt; on dört tanrı, metinde açıkça anılan denge çiftleri halinde eşleşir (ör. Zeval ↔ Saatçi, Harp ↔ Sükun, Tufan ↔ Mimar, Maraz ↔ Hekim, Desise ↔ Bilge) ve her çift dairenin aynı yüksekliğinde, sınırın iki yakasına yerleştirilir. Kalan iki çift (Hakim ↔ İsyan, Avcı ↔ İhtiras) yedi çifti tamamlamak için editoryal bir varsayımla eklenmiştir — istersen değiştirebiliriz. Sembol görselleri &lt;b&gt;Yönetim Paneli → Tanrılar&lt;/b&gt; bölümünden belirlenir (varsayılan yol: &lt;code&gt;assets/images/gods/&amp;lt;id&amp;gt;.png&lt;/code&gt; veya &lt;code&gt;.jpg&lt;/code&gt;); aynı görsel tanrının kendi sayfasında da kullanılır. Görsel yoksa baş harf rozeti görünür." data-en="&lt;b&gt;Layout logic:&lt;/b&gt; the fourteen gods are paired into the balance-pairs explicitly named in the text (e.g. Oblivion ↔ Watchmaker, Strife ↔ Serenity, Deluge ↔ Architect, Blight ↔ Healer, Deceiver ↔ Sage), and each pair is placed at the same height on the circle, on opposite sides of the divide. The remaining two pairs (Adjudicator ↔ Rebellion, Hunter ↔ Desire) were added by editorial assumption to complete the seven pairs — this can be changed if needed. Symbol images are set from &lt;b&gt;Admin Panel → Gods&lt;/b&gt; (default path: &lt;code&gt;assets/images/gods/&amp;lt;id&amp;gt;.png&lt;/code&gt; or &lt;code&gt;.jpg&lt;/code&gt;); the same image is also used on the god's own page. If no image exists, an initial badge is shown." data-i18n-attr="html">
-      <b>Yerleşim mantığı:</b> on dört tanrı, metinde açıkça anılan denge çiftleri
-      halinde eşleşir (ör. Zeval ↔ Saatçi, Harp ↔ Sükun, Tufan ↔ Mimar, Maraz ↔ Hekim,
-      Desise ↔ Bilge) ve her çift dairenin aynı yüksekliğinde, sınırın iki
-      yakasına yerleştirilir. Kalan iki çift (Hakim ↔ İsyan, Avcı ↔ İhtiras) yedi
-      çifti tamamlamak için editoryal bir varsayımla eklenmiştir — istersen
-      değiştirebiliriz. Sembol görselleri <b>Yönetim Paneli → Tanrılar</b> bölümünden belirlenir
-      (varsayılan yol: <code>assets/images/gods/&lt;id&gt;.png</code> veya <code>.jpg</code>);
-      aynı görsel tanrının kendi sayfasında da kullanılır. Görsel yoksa baş harf rozeti görünür.
-    </p>
+    <div class="council-note" data-tr="&lt;p style=&quot;margin:0 0 .55rem&quot;&gt;&lt;strong&gt;Yerleşim mantığı:&lt;/strong&gt; On dört tanrı, metinde açıkça anılan &lt;em&gt;denge çiftleri&lt;/em&gt; halinde eşleşir (ör. &lt;em&gt;Zeval ↔ Saatçi&lt;/em&gt;, &lt;em&gt;Harp ↔ Sükun&lt;/em&gt;, &lt;em&gt;Tufan ↔ Mimar&lt;/em&gt;, &lt;em&gt;Maraz ↔ Hekim&lt;/em&gt;, &lt;em&gt;Desise ↔ Bilge&lt;/em&gt;) ve her çift dairenin aynı yüksekliğinde, sınırın iki yakasına yerleştirilir. Kalan iki çift (&lt;em&gt;Hakim ↔ İsyan&lt;/em&gt;, &lt;em&gt;Avcı ↔ İhtiras&lt;/em&gt;) yedi denge eksenini tamamlamak için yerleştirilmiştir.&lt;/p&gt;&lt;p style=&quot;margin:0&quot;&gt;Sembol görselleri &lt;strong&gt;Yönetim Paneli → Tanrılar&lt;/strong&gt; bölümünden belirlenir (varsayılan yol: &lt;code&gt;assets/images/gods/&amp;lt;id&amp;gt;.png&lt;/code&gt; veya &lt;code&gt;.jpg&lt;/code&gt;); aynı görsel tanrının kendi sayfasında da kullanılır. Görsel yoksa baş harf rozeti görünür.&lt;/p&gt;" data-en="&lt;p style=&quot;margin:0 0 .55rem&quot;&gt;&lt;strong&gt;Layout logic:&lt;/strong&gt; The fourteen gods are paired into the &lt;em&gt;balance pairs&lt;/em&gt; named in the lore (e.g. &lt;em&gt;Oblivion ↔ Watchmaker&lt;/em&gt;, &lt;em&gt;Strife ↔ Serenity&lt;/em&gt;, &lt;em&gt;Deluge ↔ Architect&lt;/em&gt;, &lt;em&gt;Blight ↔ Healer&lt;/em&gt;, &lt;em&gt;Deceiver ↔ Sage&lt;/em&gt;), and each pair is placed at the same height on opposite sides of the divide. The remaining two pairs (&lt;em&gt;Adjudicator ↔ Rebellion&lt;/em&gt;, &lt;em&gt;Hunter ↔ Desire&lt;/em&gt;) complete the seven cosmic axes.&lt;/p&gt;&lt;p style=&quot;margin:0&quot;&gt;Symbol images are configured from &lt;strong&gt;Admin Panel → Gods&lt;/strong&gt; (default path: &lt;code&gt;assets/images/gods/&amp;lt;id&amp;gt;.png&lt;/code&gt; or &lt;code&gt;.jpg&lt;/code&gt;) and shared on each deity’s dossier page. If no image exists, an initial crest is displayed.&lt;/p&gt;" data-i18n-attr="html">
+      <p style="margin:0 0 .55rem"><strong>Yerleşim mantığı:</strong> On dört tanrı, metinde açıkça anılan <em>denge çiftleri</em> halinde eşleşir (ör. <em>Zeval ↔ Saatçi</em>, <em>Harp ↔ Sükun</em>, <em>Tufan ↔ Mimar</em>, <em>Maraz ↔ Hekim</em>, <em>Desise ↔ Bilge</em>) ve her çift dairenin aynı yüksekliğinde, sınırın iki yakasına yerleştirilir. Kalan iki çift (<em>Hakim ↔ İsyan</em>, <em>Avcı ↔ İhtiras</em>) yedi denge eksenini tamamlamak için yerleştirilmiştir.</p>
+      <p style="margin:0">Sembol görselleri <strong>Yönetim Paneli → Tanrılar</strong> bölümünden belirlenir (varsayılan yol: <code>assets/images/gods/&lt;id&gt;.png</code> veya <code>.jpg</code>); aynı görsel tanrının kendi sayfasında da kullanılır. Görsel yoksa baş harf rozeti görünür.</p>
+    </div>
   </div>
 </section>
 
@@ -1443,7 +1444,7 @@ function renderBalanceAxis() {
         </div>
         <h2 class="galdra-throne-title">${esc(epithet)} <span style="font-size:.85em;opacity:.8;font-style:italic">(${esc(galdra.trueName)})</span></h2>
         <div class="galdra-throne-badge">${subTitle}</div>
-        ${roleText ? `<p class="galdra-throne-sub">${esc(roleText)}</p>` : ''}
+        ${roleText ? `<div class="galdra-throne-sub">${SWRich.para(Lang.html(galdra.role), '')}</div>` : ''}
         ${symbolText ? `<div class="galdra-tenure-badge">🛡️ ${currentLang === 'tr' ? 'Sembol' : 'Symbol'}: ${esc(symbolText)}</div>` : ''}
         ${etymText ? `<div class="galdra-throne-etym" style="font-size:.76rem;color:var(--goldd);margin-top:.35rem;font-style:italic">✨ ${esc(etymText)}</div>` : ''}
       </a>
@@ -1493,7 +1494,7 @@ function renderBalanceAxis() {
             <div class="pair-god-info">
               <div class="pair-god-epithet">${esc(lEpithet)}</div>
               <span class="pair-god-name">${esc(lg.trueName)}</span>
-              ${lRole ? `<p class="pair-god-role">${esc(lRole)}</p>` : ''}
+              ${lRole ? `<p class="pair-god-role">${SWRich.inline(Lang.html(lg.role))}</p>` : ''}
               ${lSymbol ? `<div style="font-size:.72rem;color:var(--parchd);margin-top:.25rem;font-style:italic">✦ ${esc(lSymbol)}</div>` : ''}
             </div>
           </a>
@@ -1512,7 +1513,7 @@ function renderBalanceAxis() {
             <div class="pair-god-info">
               <div class="pair-god-epithet">${esc(dEpithet)}</div>
               <span class="pair-god-name">${esc(dg.trueName)}</span>
-              ${dRole ? `<p class="pair-god-role">${esc(dRole)}</p>` : ''}
+              ${dRole ? `<p class="pair-god-role">${SWRich.inline(Lang.html(dg.role))}</p>` : ''}
               ${dSymbol ? `<div style="font-size:.72rem;color:var(--parchd);margin-top:.25rem;font-style:italic">✦ ${esc(dSymbol)}</div>` : ''}
             </div>
           </a>
@@ -1639,6 +1640,7 @@ function renderDirectory() {
         <p class="dir-card-role">${esc(role.slice(0, 160))}${role.length > 160 ? '…' : ''}</p>
         <div class="dir-card-meta">
           ${sym ? `<span><b>${l === 'tr' ? 'Sembol:' : 'Symbol:'}</b> ${esc(sym)}</span>` : ''}
+          ${g.flaw ? `<span><b>${l === 'tr' ? 'Kusur:' : 'Flaw:'}</b> ${esc(Lang.t(g.flaw).slice(0, 95))}${Lang.t(g.flaw).length > 95 ? '…' : ''}</span>` : ''}
           ${etym ? `<span><b>${l === 'tr' ? 'Köken:' : 'Origin:'}</b> ${esc(etym)}</span>` : ''}
           <span style="color:var(--gold);margin-top:.3rem">${l === 'tr' ? 'Detaylı İncele →' : 'View Full Lore →'}</span>
         </div>
@@ -1666,15 +1668,13 @@ function renderFactionsAndTheology() {
   // 1. Ordo Fraksiyonu
   if (orderF) {
     const title = Lang.t(orderF.name);
-    const belief = Lang.t(orderF.belief);
-    const imperial = Lang.t(orderF.imperialTie);
     const members = (orderF.members || []).join(' · ');
     html += `
       <div class="c-faction-card order-card">
         <h3 class="c-faction-title">⚔️ ${esc(title)}</h3>
         <div class="c-faction-members">🏛️ ${esc(members)}</div>
-        <p class="c-faction-p">${esc(belief)}</p>
-        ${imperial ? `<div class="c-faction-imperial"><b>${l === 'tr' ? 'İmparatorluk Bağı:' : 'Imperial Tie:'}</b> ${esc(imperial)}</div>` : ''}
+        ${SWRich.para(Lang.html(orderF.belief), 'c-faction-p')}
+        ${Lang.t(orderF.imperialTie) ? `<div class="c-faction-imperial"><strong>${l === 'tr' ? 'İmparatorluk Bağı:' : 'Imperial Tie:'}</strong> ${SWRich.inline(Lang.html(orderF.imperialTie))}</div>` : ''}
       </div>
     `;
   }
@@ -1682,15 +1682,13 @@ function renderFactionsAndTheology() {
   // 2. Kaos Fraksiyonu
   if (kaosF) {
     const title = Lang.t(kaosF.name);
-    const belief = Lang.t(kaosF.belief);
-    const imperial = Lang.t(kaosF.imperialTie);
     const members = (kaosF.members || []).join(' · ');
     html += `
       <div class="c-faction-card kaos-card">
         <h3 class="c-faction-title">🔥 ${esc(title)}</h3>
         <div class="c-faction-members">⚡ ${esc(members)}</div>
-        <p class="c-faction-p">${esc(belief)}</p>
-        ${imperial ? `<div class="c-faction-imperial"><b>${l === 'tr' ? 'İmparatorluk Bağı:' : 'Imperial Tie:'}</b> ${esc(imperial)}</div>` : ''}
+        ${SWRich.para(Lang.html(kaosF.belief), 'c-faction-p')}
+        ${Lang.t(kaosF.imperialTie) ? `<div class="c-faction-imperial"><strong>${l === 'tr' ? 'İmparatorluk Bağı:' : 'Imperial Tie:'}</strong> ${SWRich.inline(Lang.html(kaosF.imperialTie))}</div>` : ''}
       </div>
     `;
   }
@@ -1698,14 +1696,12 @@ function renderFactionsAndTheology() {
   // 3. Tarafsız Bekçi — Galdra
   if (neutralF) {
     const title = Lang.t(neutralF.name);
-    const belief = Lang.t(neutralF.belief);
-    const imperial = Lang.t(neutralF.imperialTie);
     html += `
       <div class="c-faction-card neutral-card">
         <h3 class="c-faction-title">⚖️ ${esc(title)}</h3>
         <div class="c-faction-members">🛡️ Muhafız (Galdra)</div>
-        <p class="c-faction-p">${esc(belief)}</p>
-        ${imperial ? `<div class="c-faction-imperial"><b>${l === 'tr' ? 'Kutsal Makam:' : 'Sacred Mantle:'}</b> ${esc(imperial)}</div>` : ''}
+        ${SWRich.para(Lang.html(neutralF.belief), 'c-faction-p')}
+        ${Lang.t(neutralF.imperialTie) ? `<div class="c-faction-imperial"><strong>${l === 'tr' ? 'Kutsal Makam:' : 'Sacred Mantle:'}</strong> ${SWRich.inline(Lang.html(neutralF.imperialTie))}</div>` : ''}
       </div>
     `;
   }
@@ -1713,15 +1709,13 @@ function renderFactionsAndTheology() {
   // 4. Yasak Mezhep: İlk Anne Kültü
   if (cult) {
     const cultName = Lang.t(cult.name);
-    const status = Lang.t(cult.status);
     const sym = Lang.t(cult.symbol);
-    const desc = Lang.t(cult.desc);
     html += `
       <div class="c-faction-card cult-card">
         <h3 class="c-faction-title">🌿 ${esc(cultName)} <span class="cult-badge">${l === 'tr' ? 'Yasak Kült' : 'Forbidden Cult'}</span></h3>
         <div class="c-faction-members">☘️ ${esc(sym)}</div>
-        <p class="c-faction-p">${esc(desc)}</p>
-        ${status ? `<div class="c-faction-imperial cult-status"><b>${l === 'tr' ? 'Yasal Statü:' : 'Legal Status:'}</b> ${esc(status)}</div>` : ''}
+        ${SWRich.para(Lang.html(cult.desc), 'c-faction-p')}
+        ${Lang.t(cult.status) ? `<div class="c-faction-imperial cult-status"><strong>${l === 'tr' ? 'Yasal Statü:' : 'Legal Status:'}</strong> ${SWRich.inline(Lang.html(cult.status))}</div>` : ''}
       </div>
     `;
   }

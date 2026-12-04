@@ -301,8 +301,8 @@
   S.push(T('x-bolum-2', 'bolum', 'KizilCayLejyoneri', 60,
     '“Duvar” ve “Tehdit” bölümleri: Divan toplantısındaki Merkos Dryme–Roya Tavyth sahnesi neden bu kadar gerilimli?',
     'The “Wall” and “Threat” chapters: why is the divan scene with Merkos Dryme and Roya Tavyth so tense?',
-    'Doğu sınırından gelen raporlar, köylerin kaybolan halkı, “gözlerinde mavi alevler” olan Merkos… Dirdar Poenta ise durgun denizden hoşlanmayan bir kaptan. Bu toplantı sadece bir brifing değil, **imparatorluğun sinir sistemi** gibi.\n\nÖzellikle Alfwen’in sözlerini tartarak konuşması ve Wolrez Galet’in “direnen kurt” duruşu etkileyiciydi.',
-    'The reports from the eastern border, villagers vanishing, Merkos with “blue flames in his eyes”… Dirdar Poenta is a captain who dislikes a calm sea. This meeting is not just a briefing but the **nervous system of the empire**.\n\nParticularly Alfwen weighing his words and Wolrez Galet’s “resisting wolf” posture were striking.',
+    'Doğu sınırından gelen raporlar, köylerin kaybolan halkı, “gözlerinde mavi alevler” olan Merkos… Dirdar Poenta ise durgun denizden hoşlanmayan bir kaptan. Bu toplantı sadece bir brifing değil, **imparatorluğun sinir sistemi** gibi.\n\nÖzellikle Onneva temsilcisinin sözlerini tartarak konuşması ve Wolrez Galet’in “direnen kurt” duruşu etkileyiciydi.',
+    'The reports from the eastern border, villagers vanishing, Merkos with “blue flames in his eyes”… Dirdar Poenta is a captain who dislikes a calm sea. This meeting is not just a briefing but the **nervous system of the empire**.\n\nParticularly the Onneva envoy weighing his words and Wolrez Galet’s “resisting wolf” posture were striking.',
     1110, { steel: 28, blood: 9, seal: 36, balance: 41 }, [
       R('HudutBeyi_Kerem', 58, 'Sınır raporlarının üslubu çok gerçekçi. Gerçek hudut komutanları da “yanıyor” demez, “kaybolan köy sayısı arttı” der. **Soğuk dil daha ürkütücü.**',
         'The style of the border reports is very realistic. Real border commanders do not say “burning”, they say “the number of vanished villages rose”. **Cold language is scarier.**', 33),

@@ -430,7 +430,7 @@
           ],
           "box": {
             "name": {
-              "tr": "III. Elron Stallhart",
+              "tr": "Elron Stallhart",
               "en": "Elron Stallhart III"
             },
             "sub": {
@@ -443,7 +443,7 @@
             }
           },
           "name": {
-            "tr": "III. Elron Stallhart",
+            "tr": "Elron Stallhart",
             "en": "Elron Stallhart III"
           },
           "family": {
@@ -690,8 +690,8 @@
               "en": "Empress"
             },
             "note": {
-              "tr": "Haldeth Hanesi · Seltanya",
-              "en": "House Haldeth · Seltanya"
+              "tr": "Seltanya Soylusu · Amadon'un Eşi",
+              "en": "Seltanya Noble · Amadon's Consort"
             }
           },
           "name": {
@@ -716,8 +716,8 @@
             "en": ""
           },
           "desc": {
-            "tr": "İmparator Amadon'un eşi; zarif yüzlü, soluk tenli ve gri gözlü İmparatoriçe. Seltanya'nın kadim Haldeth soyundan gelir.",
-            "en": "Wife of Emperor Amadon; elegant, pale-skinned, gray-eyed Empress descending from Seltanya's ancient House Haldeth."
+            "tr": "İmparator Amadon'un eşi; zarif yüzlü, fildişi tenli ve gri-ela gözlü İmparatoriçe. Seltanya'nın köklü bir soylu soyundan gelir.",
+            "en": "Wife of Emperor Amadon; elegant, ivory-skinned, grey-hazel-eyed Empress from an old noble lineage of Seltanya."
           },
           "characterId": "meryen",
           "fatherId": null,
