@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&amp;family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;display=swap">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.2/src/light/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title data-tr="Denge Konseyi Dini — Kozmoloji, Ritüel ve Teoloji | The Stallhart Saga" data-en="Faith of the Council of the Even — Cosmology, Ritual &amp; Theology | The Stallhart Saga">Denge Konseyi Dini — Kozmoloji, Ritüel ve Teoloji | The Stallhart Saga</title>
+<meta name="description" content="Era, Kaos ve Ordo, Altı Ezgi, İlahi Eserler, Sessizlik Sorunu, Kutsal Kan Doktrini, Mabed hiyerarşisi, Engizisyon ve Din–Devlet kronolojisi." data-tr="Era, Kaos ve Ordo, Altı Ezgi, İlahi Eserler, Sessizlik Sorunu, Kutsal Kan Doktrini, Mabed hiyerarşisi, Engizisyon ve Din–Devlet kronolojisi." data-en="Cosmology of Era, Chaos & Ordo, the Six Hymns, Divine Artifacts, Silence Problem, Holy Blood Doctrine, Mabed hierarchy, Inquisition, and Church–State chronology." data-i18n-attr="content">
+<meta name="keywords" content="Denge Konseyi Dini, Era, Kaos Ordo, Altı Ezgi, Evren Atlası, Kozmik Kum Saati, Mahşer Mekanizması, Sessizlik Sorunu, Kutsal Kan, Mabed, Kül Cüppeliler, İlk Anne Kültü">
+<meta name="theme-color" content="#0c121f">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Stallhart Saga">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Denge Konseyi Dini — Kozmoloji, Ritüel ve Teoloji | The Stallhart Saga">
+<meta property="og:description" content="Era, Kaos ve Ordo, Altı Ezgi, Sessizlik Sorunu, Kutsal Kan, Mabed Eş Başkanlığı, ritüeller ve Din–Devlet kronolojisi.">
+<meta property="og:image" content="assets/images/logo-stallhart.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Denge Konseyi Dini | The Stallhart Saga">
+<meta name="twitter:description" content="Kozmoloji, Altı Ezgi, İlahi Eserler, Kutsal Kan ve Mabed kurumsal düzeni.">
+<meta name="twitter:image" content="assets/images/logo-stallhart.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="stylesheet" href="assets/css/styles.css?v=4.1">
+<link rel="stylesheet" href="assets/css/wiki-article.css?v=1.0">
+<link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
+<style>
+body{background:var(--bg)}
+.rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:.85rem;margin:.75rem 0 1.4rem}
+.rel-card{background:var(--surface);border:1px solid rgba(181, 148, 91, 0.25);padding:.9rem 1rem; border-radius: 2px;}
+.rel-card-head{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;margin-bottom:.35rem}
+.rel-card-title{font-family:var(--font-display);font-size:.96rem;color:var(--parchl)}
+.rel-card-sub{font-size:.77rem;color:var(--gold-ink);margin-bottom:.35rem}
+.rel-card-body{font-size:.84rem;color:var(--parch);line-height:1.6}
+.rel-list{margin:.6rem 0 1.15rem;padding-left:1.25rem;display:flex;flex-direction:column;gap:.45rem;font-size:.87rem;line-height:1.65;color:var(--parch)}
+</style>
+<script src="assets/js/router.js?v=3.2"></script>
+<script src="assets/js/icons.js?v=2.0" defer></script>
+</head>
+<body>
+
+<div id="wiki-root" class="wp-page">
+  <div id="content">
+    <div style="color:var(--parchd);font-style:italic;padding:2rem 0">Yükleniyor…</div>
+  </div>
+</div>
+
+<section class="wp-divan-wrap">
+  <div id="divan-mount"></div>
+</section>
+
+<script src="assets/js/config.js?v=3.2"></script>
+<script src="assets/js/patches.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.4"></script>
+<script src="assets/js/community.js?v=3.2"></script>
+<script src="assets/js/wiki-article.js?v=1.1"></script>
+<script>
+'use strict';
+const { Lang, loadData, initWiki, Bookmarks, esc } = Wiki;
+const WP = window.SWWikiArticle;
+
+let loreData = null;
+
+function faithSealSvg() {
+  return `<svg viewBox="0 0 180 110" width="180" height="110" aria-hidden="true" style="display:block;border:1px solid var(--border)">
+    <rect width="180" height="110" fill="var(--deep)"/>
+    <rect x="7" y="7" width="166" height="96" fill="none" stroke="var(--gold-line)" stroke-width="1.1" opacity=".75"/>
+    <circle cx="90" cy="46" r="24" fill="none" stroke="var(--gold-line)" stroke-width="1.4"/>
+    <line x1="60" y1="46" x2="120" y2="46" stroke="var(--parchl)" stroke-width="1.1"/>
+    <circle cx="90" cy="46" r="4.5" fill="var(--gold-ink)"/>
+    <text x="90" y="92" text-anchor="middle" fill="var(--gold-ink)" font-family="Georgia,serif" font-size="10.5" letter-spacing="2">ERA · KAOS · ORDO</text>
+  </svg>`;
+}
+
+function tagClass(tag) {
+  if (tag === 'Yasak' || tag === 'Forbidden') return 'is-crimson';
+  if (tag === 'Teori' || tag === 'Theory') return 'is-muted';
+  return '';
+}
+
+async function init() {
+  try {
+    loreData = await loadData('lore.json');
+    render();
+    const targetSec = SWRoute.id('inanc') || (location.hash && location.hash.replace(/^#/, ''));
+    if (targetSec && !targetSec.startsWith('/')) {
+      setTimeout(() => {
+        const el = document.getElementById(targetSec);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 100);
+    }
+  } catch (err) {
+    console.error('İnanç verileri yüklenemedi:', err);
+    Wiki.renderError('content', err);
+  }
+}
+
+function render() {
+  if (!loreData || !loreData.religion) return;
+  const l = Lang.get();
+  const t = o => Lang.t(o);
+  const rel = loreData.religion;
+  const gods = loreData.gods || [];
+
+  const titleStr = l === 'tr'
+    ? 'Denge Konseyi Dini — Kozmoloji, Ritüel ve Teoloji'
+    : 'Faith of the Council of the Even — Cosmology, Ritual & Theology';
+  document.title = `${titleStr} | The Stallhart Saga`;
+  document.documentElement.lang = l;
+
+  const refs = WP.createRefManager();
+  const rGods = refs.add(
+    l === 'tr' ? 'On İki Tanrı ve Kutsal Çiftler Panteonu' : 'Pantheon of the Twelve Gods & Sacred Pairs',
+    'tanrilar.html'
+  );
+  const rRulers = refs.add(
+    l === 'tr' ? 'Hükümdarlar Külliyatı ve Kutsal Kan Tahtı' : 'Rulers Chronicle & the Holy Blood Throne',
+    'hukumdarlar.html'
+  );
+  const rLang = refs.add(
+    l === 'tr' ? 'Ortak Konsey Lisanı Etimolojik Sözlüğü (Edor / Edros / Eranya)' : 'Common Council Tongue Etymological Dictionary',
+    'lisan.html'
+  );
+
+  const bmId = 'page_inanc';
+  const headerHTML = WP.renderHeader({
+    title: titleStr,
+    tagline: l === 'tr' ? 'Stallhart Ansiklopedisi, özgür evren arşivi' : 'Stallhart Encyclopedia, the open world archive',
+    verifiedText: l === 'tr' ? 'Mabed Resmî Doktrin & Arşiv Külliyatı' : 'Official Sanctuary Doctrine & Archive',
+    bookmarkId: bmId,
+    bookmarked: Bookmarks.has(bmId),
+    breadcrumbs: [
+      { label: l === 'tr' ? 'Ana Sayfa' : 'Home', href: 'index.html' },
+      { label: l === 'tr' ? 'Denge Konseyi' : 'Council of the Even', href: 'tanrilar.html' },
+      { label: l === 'tr' ? 'İnanç & Teoloji' : 'Faith & Theology' }
+    ]
+  });
+
+  const inst = rel.institutions || {};
+  const hbc = rel.holyBloodAndCalendar || {};
+  const infoboxHTML = WP.renderInfobox({
+    title: l === 'tr' ? 'Denge Konseyi İnancı' : 'Faith of the Council',
+    subhead: l === 'tr' ? 'Evrensel Denge & Devlet Mezhebi' : 'Cosmic Balance & State Creed',
+    media: {
+      src: '',
+      alt: titleStr,
+      placeholderHtml: faithSealSvg(),
+      caption: l === 'tr' ? 'Era merkezli Altı Çift Kozmik Denge' : 'Era-centered Cosmic Balance of Six Pairs'
+    },
+    sections: [
+      {
+        title: l === 'tr' ? 'Kurumsal Künye' : 'Ecclesiastical Profile',
+        rows: [
+          { k: l === 'tr' ? 'Başlangıç Çağı' : 'Epoch', v: l === 'tr' ? '<span class="wp-num">KS 0</span> (Yeni Konsey)' : '<span class="wp-num">KS 0</span> (New Council)' },
+          { k: l === 'tr' ? 'Kutsal Kan' : 'Holy Blood', v: `<span class="wp-num">${esc(hbc.foundedKS || 'KS 1144 (İS 1)')}</span>` },
+          { k: l === 'tr' ? 'Mabed Yüzölçümü' : 'Sanctuary Area', v: `<span class="wp-num">${esc(inst.mabedArea || '330.000 km²')}</span>` },
+          { k: l === 'tr' ? 'Nüfus / Hacı' : 'Pop. / Pilgrims', v: `<span class="wp-num">${esc(inst.mabedPop || '100.000 / 500.000')}</span>` },
+          { k: l === 'tr' ? 'Koruma & Yargı' : 'Guard & Trial', v: esc(inst.templeGuard || '~2.000 Tapınak Muhafızı + Engizisyon') },
+          { k: l === 'tr' ? 'Merkez Tapınaklar' : 'Main Temples', v: 'Ana Centruion · Arava Centruion' }
+        ]
+      }
+    ],
+    actions: [
+      { label: l === 'tr' ? '15 Tanrı Panteonu' : 'Pantheon of 15 Deities', href: 'tanrilar.html' },
+      { label: l === 'tr' ? 'Hükümdarlar & Kutsal Kan' : 'Rulers & Holy Blood', href: 'hukumdarlar.html' },
+      { label: l === 'tr' ? 'Ortak Lisan Sözlüğü' : 'Common Tongue Lexicon', href: 'lisan.html' }
+    ]
+  });
+
+  const tocItems = [
+    { id: 'kozmoloji', num: '1', label: l === 'tr' ? 'Kozmoloji: Era, Kaos & Ordo' : 'Cosmology: Era, Chaos & Ordo' },
+    { id: 'altiezgi', num: '2', label: l === 'tr' ? 'Kutsal Kitap: Altı Ezgi' : 'Sacred Book: The Six Hymns' },
+    { id: 'panteon-kusur', num: '3', label: l === 'tr' ? '15 Tanrı, Kusurlar ve İlahi Bedeller' : '15 Deities, Flaws & Divine Costs' },
+    { id: 'eserler', num: '4', label: l === 'tr' ? 'Üç İlahi Eser' : 'Three Divine Artifacts' },
+    { id: 'sessizlik', num: '5', label: l === 'tr' ? 'Sessizlik Sorunu ve Yasak Parşömenler' : 'The Silence Problem & Forbidden Scrolls' },
+    { id: 'kutsal-kan', num: '6', label: l === 'tr' ? 'Kutsal Kan Doktrini ve KS / İS Takvimi' : 'Holy Blood Doctrine & KS / IS Calendars' },
+    { id: 'mabed', num: '7', label: l === 'tr' ? 'Mabed Kurumsal Yapısı ve Altı Rütbe' : 'Sanctuary Structure & Six Clerical Ranks' },
+    { id: 'engizisyon', num: '7.1', label: l === 'tr' ? 'Engizisyon (Kül Cüppeliler) ve Büyü Yasağı' : 'Inquisition (Ash-Robed) & Ban on Sorcery', sub: true },
+    { id: 'rituel', num: '8', label: l === 'tr' ? 'İbadet, Selamlar ve Hayat Döngüsü Ritüelleri' : 'Liturgy, Salutes & Lifecycle Rites' },
+    { id: 'mezhep', num: '9', label: l === 'tr' ? 'Stallhart–Arathen Doktrin Karşılaştırması' : 'Stallhart vs. Arathen Doctrinal Split' },
+    { id: 'lisan-ilk-anne', num: '10', label: l === 'tr' ? 'Dinî Lisan ve İlk Anne Kültü' : 'Liturgical Language & Cult of the First Mother' },
+    { id: 'kronoloji', num: '11', label: l === 'tr' ? 'Din–Devlet İlişkisi Kronolojisi' : 'Church–State Chronology' },
+    { id: 'kaynakca-baslik', num: '12', label: l === 'tr' ? 'Kaynakça & Notlar' : 'References & Notes' }
+  ];
+
+  const mainHTML = `
+    <article class="wp-article">
+      ${SWRich.para(Lang.html(rel.overview), 'art-p', rGods + rRulers)}
+
+      ${WP.renderToc(tocItems)}
+
+      ${WP.renderHeading('kozmoloji', l === 'tr' ? 'Kozmoloji: Era, Kaos & Ordo' : 'Cosmology: Era, Chaos & Ordo', 2)}
+      <div class="rel-grid">
+        ${(rel.eraTerms || []).map(et => `
+          <div class="rel-card">
+            <div class="rel-card-title">${esc(et.term)}</div>
+            <div class="rel-card-sub">${esc(t(et.role))}</div>
+            <div class="rel-card-body">${SWRich.para(Lang.html(et.desc), '')}</div>
+          </div>`).join('')}
+      </div>
+
+      ${WP.renderHeading('altiezgi', l === 'tr' ? 'Kutsal Kitap: Altı Ezgi' : 'Sacred Book: The Six Hymns', 2)}
+      <div class="wp-table-wrap">
+        <table class="wp-compare-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>${l === 'tr' ? 'Ezgi Başlığı' : 'Hymn Title'}</th>
+              <th>${l === 'tr' ? 'Kanonik İçerik' : 'Canonical Content'}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${(rel.sixHymns || []).map(h => `
+              <tr>
+                <td class="wp-num">${esc(h.num)}</td>
+                <th>${esc(t(h.title))}</th>
+                <td>${SWRich.inline(Lang.html(h.summary))}</td>
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+
+      ${WP.renderHeading('panteon-kusur', l === 'tr' ? '15 Tanrı, Kusurlar ve İlahi Bedeller' : '15 Deities, Flaws & Divine Costs', 2)}
+      <p class="art-p">${l === 'tr'
+        ? 'Denge Konseyi panteonu üç Tarafsız Büyük (Galdra, Aethel, Erebos) ve karşı kutuplarıyla dengelenen On İki Tanrı’dan oluşur. Her ilahi kudret teolojide mutlaka bir kusur (<em>flaw</em>) ve fani/ilahi bedel (<em>cost</em>) taşır.'
+        : 'The Pantheon pairs Three Neutral Primordials (Galdra, Aethel, Erebos) with Twelve Council Gods whose cosmic powers are bound by structural flaws and inescapable costs.'}</p>
+      <div class="wp-table-wrap">
+        <table class="wp-compare-table">
+          <thead>
+            <tr>
+              <th>${l === 'tr' ? 'Tanrı & Sıfat' : 'Deity & Epithet'}</th>
+              <th>${l === 'tr' ? 'Kutup / Görev' : 'Aspect / Domain'}</th>
+              <th>${l === 'tr' ? 'Teolojik Kusur' : 'Theological Flaw'}</th>
+              <th>${l === 'tr' ? 'Bedel' : 'Cost'}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${gods.map(g => `
+              <tr>
+                <th><a href="${SWRoute.href('tanri', g.id)}">${esc(g.trueName)}</a><br><small style="color:var(--parchd);font-weight:400">${esc(t(g.epithet))}</small></th>
+                <td>${esc(t(g.faction))} · ${esc(t(g.role)).substring(0, 95)}${t(g.role).length > 95 ? '…' : ''}</td>
+                <td>${esc(t(g.flaw) || '—')}</td>
+                <td>${esc(t(g.cost) || '—')}</td>
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+
+      ${WP.renderHeading('eserler', l === 'tr' ? 'Üç İlahi Eser' : 'Three Divine Artifacts', 2)}
+      <div class="rel-grid">
+        ${(rel.divineArtifacts || []).map(a => `
+          <div class="rel-card">
+            <div class="rel-card-head">
+              <div class="rel-card-title">${esc(t(a.name))}</div>
+              <span class="wp-status-tag is-muted">${esc(t(a.clearance))}</span>
+            </div>
+            <div class="rel-card-body">${SWRich.para(Lang.html(a.desc), '')}</div>
+          </div>`).join('')}
+      </div>
+
+      ${WP.renderHeading('sessizlik', l === 'tr' ? 'Sessizlik Sorunu ve Yasak Parşömenler' : 'The Silence Problem & Forbidden Scrolls', 2)}
+      <div class="wp-callout" id="yasak-parsomenler">
+        <div class="wp-callout-title">${l === 'tr' ? 'Tanrıların Binlerce Yıllık Sessizliği' : 'Millennia of Divine Silence'}</div>
+        ${SWRich.para(Lang.html(rel.silenceProblem && rel.silenceProblem.fact), 'art-p')}
+      </div>
+      <div class="rel-grid">
+        ${((rel.silenceProblem && rel.silenceProblem.theories) || []).map(th => `
+          <div class="rel-card">
+            <div class="rel-card-head">
+              <div class="rel-card-title">${esc(t(th.title))}</div>
+              <span class="wp-status-tag ${tagClass(th.tag)}">${esc(th.tag)}</span>
+            </div>
+            <div class="rel-card-body">${SWRich.para(Lang.html(th.desc), '')}</div>
+          </div>`).join('')}
+      </div>
+
+      ${WP.renderHeading('kutsal-kan', l === 'tr' ? 'Kutsal Kan Doktrini ve KS / İS Takvimi' : 'Holy Blood Doctrine & KS / IS Calendars', 2)}
+      ${SWRich.para(Lang.html(hbc.ageText), 'art-p')}
+      ${SWRich.para(Lang.html(hbc.ksVsIs), 'art-p')}
+      <div class="rel-grid">
+        ${(hbc.sources || []).map(s => `
+          <div class="rel-card">
+            <div class="rel-card-title" style="margin-bottom:.4rem">${esc(t(s.label))}</div>
+            <div class="rel-card-body">${SWRich.para(Lang.html(s.desc), '')}</div>
+          </div>`).join('')}
+      </div>
+
+      ${WP.renderHeading('mabed', l === 'tr' ? 'Mabed Kurumsal Yapısı ve Altı Rütbe' : 'Sanctuary Structure & Six Clerical Ranks', 2)}
+      ${SWRich.para(Lang.html(inst.centruionContrast), 'art-p')}
+      <div class="wp-table-wrap">
+        <table class="wp-compare-table">
+          <thead>
+            <tr>
+              <th>${l === 'tr' ? 'Rütbe' : 'Rank'}</th>
+              <th>${l === 'tr' ? 'Yetki ve Görev Alanı' : 'Jurisdiction & Duties'}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${(inst.ranks || []).map(rk => `
+              <tr>
+                <th>${esc(t(rk.rank))}</th>
+                <td>${SWRich.inline(Lang.html(rk.desc))}</td>
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+
+      ${WP.renderHeading('engizisyon', l === 'tr' ? 'Engizisyon (Kül Cüppeliler) ve Büyü Yasağı' : 'Inquisition (Ash-Robed) & Ban on Sorcery', 3)}
+      ${SWRich.para(Lang.html(rel.magicBan && rel.magicBan.rule), 'art-p')}
+      ${SWRich.para(Lang.html(rel.magicBan && rel.magicBan.roots), 'art-p', rLang)}
+      <ul class="rel-list">
+        ${((rel.magicBan && rel.magicBan.costs) || []).map(c => `<li>${SWRich.inline(Lang.html(c))}</li>`).join('')}
+      </ul>
+
+      ${WP.renderHeading('rituel', l === 'tr' ? 'İbadet, Selamlar ve Hayat Döngüsü Ritüelleri' : 'Liturgy, Salutes & Lifecycle Rites', 2)}
+      <div class="rel-grid">
+        ${((rel.rituals && rel.rituals.salutes) || []).map(s => `
+          <div class="rel-card">
+            <div class="rel-card-title" style="margin-bottom:.35rem">${esc(t(s.name))}</div>
+            <div class="rel-card-body">${SWRich.para(Lang.html(s.desc), '')}</div>
+          </div>`).join('')}
+      </div>
+      <div class="rel-grid">
+        ${((rel.rituals && rel.rituals.dailyAndLifecycle) || []).map(d => `
+          <div class="rel-card">
+            <div class="rel-card-title" style="margin-bottom:.35rem">${esc(t(d.title))}</div>
+            <div class="rel-card-body">${SWRich.para(Lang.html(d.desc), '')}</div>
+          </div>`).join('')}
+      </div>
+
+      ${WP.renderHeading('mezhep', l === 'tr' ? 'Stallhart–Arathen Doktrin Karşılaştırması' : 'Stallhart vs. Arathen Doctrinal Split', 2)}
+      <div class="wp-table-wrap">
+        <table class="wp-compare-table">
+          <thead>
+            <tr>
+              <th>${l === 'tr' ? 'Teolojik / Hukuki Konu' : 'Doctrinal Topic'}</th>
+              <th>${l === 'tr' ? 'Stallhart Resmî Doktrini' : 'Stallhart Official Dogma'}</th>
+              <th>${l === 'tr' ? 'Arathen İnanç Okuması' : 'Arathen Counter-Reading'}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${(rel.sectarianReadings || []).map(sr => `
+              <tr>
+                <th>${esc(t(sr.topic))}</th>
+                <td>${SWRich.inline(Lang.html(sr.stallhart))}</td>
+                <td>${SWRich.inline(Lang.html(sr.arathen))}</td>
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+
+      ${WP.renderHeading('lisan-ilk-anne', l === 'tr' ? 'Dinî Lisan ve İlk Anne Kültü' : 'Liturgical Language & Cult of the First Mother', 2)}
+      <div class="rel-grid">
+        <div class="rel-card">
+          <div class="rel-card-title" style="margin-bottom:.45rem">${l === 'tr' ? 'Ayin Kalıp İfadeleri' : 'Liturgical Phrases'}</div>
+          <ul class="rel-list" style="margin:0;padding-left:1.1rem">
+            ${(rel.liturgicalPhrases || []).map(lp => `<li><strong>${esc(lp.phrase)}</strong> — ${SWRich.inline(Lang.html(lp.meaning))}</li>`).join('')}
+          </ul>
+        </div>
+        <div class="rel-card">
+          <div class="rel-card-title" style="margin-bottom:.45rem">${l === 'tr' ? 'Temel Teolojik Kökler' : 'Key Theological Terms'}</div>
+          <ul class="rel-list" style="margin:0;padding-left:1.1rem">
+            ${(rel.liturgicalTerms || []).map(lt => `<li><strong>${esc(lt.term)}</strong> — ${SWRich.inline(Lang.html(lt.meaning))}</li>`).join('')}
+          </ul>
+        </div>
+      </div>
+      <div class="wp-callout" id="ilk-anne">
+        <div class="wp-callout-head" style="display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.35rem">
+          <div class="wp-callout-title" style="margin-bottom:0">${l === 'tr' ? 'İlk Anne Kültü — Arşiv Kaydı' : 'Cult of the First Mother — Archival Record'}</div>
+          <span class="wp-status-tag is-crimson">${l === 'tr' ? 'Yasak' : 'Forbidden'}</span>
+        </div>
+        ${l === 'tr'
+          ? '<p class="art-p"><strong>İlk Anne Kültü</strong>, <em>Mabed</em> tarafından sapkınlık sayılarak tüm metinleri toplatılıp yakılmış kadim ve yasaklı bir mezhep akımıdır.</p><p class="art-p" style="margin-bottom:0">Resmî kayıtlara yansıyan kırıntılarda göksel çatışmanın kaynağını <em>yaratılışın ilk annesine</em> bağlayan yorumlardan söz edilir; özgün külliyatın varlığı veya içeriği <strong>Mabed mühürleri</strong> altında kapalıdır.</p>'
+          : '<p class="art-p">The <strong>Cult of the First Mother</strong> is an ancient forbidden sect whose texts were seized and burned by the <em>Mabed</em> as heresy.</p><p class="art-p" style="margin-bottom:0">Surviving archival fragments mention claims linking the primordial schism to a <em>First Mother of creation</em>; full manuscripts remain sealed under <strong>Sanctuary decree</strong>.</p>'}
+      </div>
+
+      ${WP.renderHeading('kronoloji', l === 'tr' ? 'Din–Devlet İlişkisi Kronolojisi' : 'Church–State Chronology', 2)}
+      <div class="wp-table-wrap">
+        <table class="wp-compare-table">
+          <thead>
+            <tr>
+              <th>${l === 'tr' ? 'Tarih' : 'Date'}</th>
+              <th>${l === 'tr' ? 'Dinî ve Siyasi Dönüm Noktası' : 'Religious & Political Milestone'}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${(rel.chronology || []).map(ch => `
+              <tr>
+                <td class="wp-num">${esc(ch.ks)}</td>
+                <td>${SWRich.inline(Lang.html(ch.event))}</td>
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+
+      ${refs.renderSection()}
+      ${WP.renderNavbox({
+        title: l === 'tr' ? 'İnanç, Hukuk ve Devlet Rehberleri' : 'Faith, Law & State Guides',
+        listHref: 'tanrilar.html',
+        wide: true,
+        items: [
+          { label: l === 'tr' ? 'Denge Konseyi Dini' : 'Council Faith', href: 'inanc.html', current: true },
+          { label: l === 'tr' ? 'On İki Tanrı Panteonu' : 'Twelve Gods Pantheon', href: 'tanrilar.html' },
+          { label: l === 'tr' ? 'Hükümdarlar Külliyatı' : 'Rulers Chronicle', href: 'hukumdarlar.html' },
+          { label: l === 'tr' ? 'Ortak Lisan & Sözlük' : 'Common Tongue', href: 'lisan.html' },
+          { label: l === 'tr' ? 'Devlet & Kurumlar' : 'State & Institutions', href: 'kurumlar.html' },
+          { label: l === 'tr' ? 'Halklar & Dünya' : 'Peoples & World', href: 'halklar.html' }
+        ]
+      })}
+
+      <div class="wp-cat-box">
+        <strong>${l === 'tr' ? 'Kategoriler:' : 'Categories:'}</strong>
+        <a href="tanrilar.html">${l === 'tr' ? 'Panteon & Mitoloji' : 'Pantheon & Mythology'}</a>
+        · <a href="lisan.html">${l === 'tr' ? 'Ayin Lisanı' : 'Liturgical Tongue'}</a>
+        · <a href="hukumdarlar.html">${l === 'tr' ? 'Kutsal Kan' : 'Holy Blood'}</a>
+      </div>
+    </article>`;
+
+  document.getElementById('content').innerHTML = `
+    ${headerHTML}
+    <div class="wp-body-grid">
+      <div class="wp-main-col">${mainHTML}</div>
+      <div class="wp-side-col">${infoboxHTML}</div>
+    </div>`;
+
+  WP.setContext({
+    type: 'other',
+    suggestType: 'other',
+    id: 'inanc',
+    title: titleStr,
+    bookmarkId: bmId,
+    sourceFile: 'lore.json',
+    historyEntries: [
+      { label: l === 'tr' ? 'Veri Kaynağı' : 'Data Source', detail: 'lore.json › religion + gods' },
+      { label: l === 'tr' ? 'Kapsam' : 'Coverage', detail: l === 'tr' ? 'Era/Kaos/Ordo, Altı Ezgi, Sessizlik Sorunu, Mabed Eş Başkanlığı, Engizisyon ve Din–Devlet Kronolojisi' : 'Cosmology, Six Hymns, Silence Problem, Sanctuary Ranks, Inquisition & Chronology' }
+    ]
+  });
+
+  if (Wiki.autoLink) Wiki.autoLink(document.getElementById('content'));
+  Wiki.Tooltip.scan(document.getElementById('content'));
+  if (Wiki.Community) Wiki.Community.mountComments('divan-mount', { type: 'lore', id: 'inanc', title: titleStr });
+}
+
+SWRoute.canonicalize();
+SWRoute.watch();
+initWiki({ onLangChange: render });
+init();
+</script>
+<script src="assets/js/page-editor.js?v=1.0" defer></script>
+</body>
+</html>

@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&amp;family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;display=swap">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.2/src/light/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title data-tr="Devlet &amp; Krallık Rehberi · Siyasi Coğrafya | The Stallhart Saga" data-en="State &amp; Realm Guide | The Stallhart Saga">Devlet &amp; Krallık Rehberi · Siyasi Coğrafya | The Stallhart Saga</title>
+<meta name="description" content="Stallhart evrenindeki devletlerin yönetimi, coğrafi sınırları, hanedan ilişkileri ve askeri kuvvetleri. RPG evren tasarımları ve karanlık fantezi siyaseti." data-tr="Stallhart evrenindeki devletlerin yönetimi, coğrafi sınırları, hanedan ilişkileri ve askeri kuvvetleri. RPG evren tasarımları ve karanlık fantezi siyaseti." data-en="The government, borders, diplomatic ties and military forces of realms in the Stallhart universe. RPG worldbuilding guide." data-i18n-attr="content">
+<meta name="keywords" content="karanlık fantezi evren haritası, RPG evren tasarımları, fantastik devletler, feodal krallıklar, Stallhart Destanı, epik fantezi">
+<meta name="theme-color" content="#0c121f">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Stallhart Saga">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Devlet &amp; Krallık Rehberi · Siyasi Coğrafya | The Stallhart Saga">
+<meta property="og:description" content="Stallhart evrenindeki devletlerin yönetimi, coğrafi sınırları, hanedan ilişkileri ve askeri kuvvetleri. RPG evren tasarımları ve karanlık fantezi siyaseti.">
+<meta property="og:image" content="assets/images/logo-stallhart.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Devlet &amp; Krallık Rehberi · Siyasi Coğrafya | The Stallhart Saga">
+<meta name="twitter:description" content="Stallhart evrenindeki devletlerin yönetimi, coğrafi sınırları, hanedan ilişkileri ve askeri kuvvetleri. RPG evren tasarımları ve karanlık fantezi siyaseti.">
+<meta name="twitter:image" content="assets/images/logo-stallhart.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="stylesheet" href="assets/css/styles.css?v=4.1">
+<link rel="stylesheet" href="assets/css/wiki-article.css?v=1.0">
+<link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemPage",
+  "name": "Devlet & Krallık Rehberi — The Stallhart Saga",
+  "description": "Stallhart evrenindeki bir devletin siyasi coğrafyası ve yönetimi."
+}
+</script>
+<style>
+body{background:var(--bg)}
+
+.kg-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.55rem;text-align:center;border:1px dashed var(--borderl);background:rgba(14, 13, 12, .15);color:var(--parchd);font-family:var(--font-display);font-style:italic;font-size:.86rem;padding:1.25rem}
+.kg-ph-map{min-height:200px}
+.kg-ph :is(svg, .ph-light){opacity:.6}
+
+.kg-map{border:1px solid var(--border);background:var(--surface);margin:.65rem 0 1.35rem;overflow:hidden}
+.kg-map img{display:block;width:100%;height:auto;max-height:460px;object-fit:contain;background:var(--deep);cursor:zoom-in}
+.kg-map .kg-ph{border:none;border-bottom:1px dashed var(--borderl)}
+.kg-map-cap{display:flex;justify-content:space-between;align-items:center;gap:.75rem;flex-wrap:wrap;padding:.55rem .95rem;font-size:.76rem;color:var(--parchd);font-style:italic;border-top:1px solid var(--border)}
+.kg-map-cap a{color:var(--gold-ink);text-decoration:none;font-family:var(--font-display);border-bottom:none !important}
+.kg-map-cap a:hover{text-decoration:underline}
+
+.kg-timeline{list-style:none;margin:.5rem 0 1.25rem;padding:0}
+.kg-tl-item{display:flex;gap:1rem;padding:.68rem 0;border-bottom:1px solid color-mix(in srgb,var(--border) 60%,transparent)}
+.kg-tl-item:last-child{border-bottom:none}
+.kg-tl-year{flex-shrink:0;width:88px;font-family:var(--font-display);font-style:italic;font-size:.82rem;color:var(--gold-ink);font-variant-numeric:tabular-nums}
+.kg-tl-body{min-width:0}
+.kg-tl-badge{display:inline-block;margin-right:.45rem;font-family:var(--font-display);font-style:italic;font-size:.7rem;letter-spacing:.04em;color:var(--gold-ink)}
+.kg-tl-war .kg-tl-badge{color:var(--bloodb)}
+.kg-tl-text{font-size:.88rem;color:var(--parch);line-height:1.68}
+
+.kg-power-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.35rem;margin:.6rem 0 1.1rem}
+@media(max-width:560px){.kg-power-grid{grid-template-columns:1fr}}
+.kg-power-h{font-family:var(--font-display);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:.45rem;padding-bottom:.25rem;border-bottom:1px solid var(--border)}
+.kg-list{list-style:none;display:flex;flex-direction:column;gap:.3rem;margin:0;padding:0}
+.kg-list li{font-size:.85rem;color:var(--parch);padding-left:1rem;position:relative;line-height:1.58}
+.kg-list li::before{content:'✦';position:absolute;left:0;color:var(--gold-ink);font-size:.62rem;top:.18rem}
+.kg-list.weak li::before{content:'✧';color:var(--bloodb)}
+
+.kg-rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.75rem;margin:.65rem 0 1.25rem}
+.kg-rel-card{background:var(--surface);border:1px solid rgba(181, 148, 91, 0.25);padding:.75rem .95rem;display:flex;flex-direction:column;gap:.25rem; border-radius: 2px;}
+.kg-rel-name{font-family:var(--font-display);font-size:.9rem;color:var(--parchl)}
+.kg-rel-name a{color:var(--gold-ink);text-decoration:none;border-bottom:none !important}
+.kg-rel-name a:hover{text-decoration:underline}
+.kg-rel-val{font-size:.82rem;color:var(--parchd);line-height:1.48}
+
+.art-p.muted{color:var(--parchd);font-style:italic;font-size:.86rem}
+.not-found{padding:4.5rem 1.5rem;text-align:center}
+.not-found h2{font-family:var(--font-display);font-size:1.6rem;color:var(--parchl);margin-bottom:.75rem}
+.not-found a{color:var(--gold-ink);text-decoration:none;font-family:var(--font-display);font-style:italic}
+</style>
+<script src="assets/js/router.js?v=3.2"></script>
+<script src="assets/js/icons.js?v=2.0" defer></script>
+</head>
+<body>
+
+<div id="wiki-root" class="wp-page">
+  <div id="content">
+    <div style="color:var(--parchd);font-style:italic;padding:2rem 0">Yükleniyor…</div>
+  </div>
+</div>
+
+<section class="wp-divan-wrap">
+  <div id="divan-mount"></div>
+</section>
+
+<script src="assets/js/config.js?v=3.2"></script>
+<script src="assets/js/patches.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.4"></script>
+<script src="assets/js/community.js?v=3.2"></script>
+<script src="assets/js/wiki-article.js?v=1.1"></script>
+<script>
+'use strict';
+const { Lang, loadData, initWiki, Bookmarks, esc } = Wiki;
+const WP = window.SWWikiArticle;
+
+let allKingdoms = {};
+let allKingdomsList = [];
+let allChars = {};
+let allHouses = {};
+
+const TYPE_LABELS = {
+  empire: { tr: 'İmparatorluk', en: 'Empire' },
+  kingdom: { tr: 'Krallık', en: 'Kingdom' },
+  state: { tr: 'Devlet', en: 'State' },
+  'house-state': { tr: 'Hane Devleti', en: 'House State' }
+};
+const STATUS_LABELS = {
+  active: { tr: 'Aktif', en: 'Active' },
+  contested: { tr: 'Çekişmeli', en: 'Contested' },
+  independent: { tr: 'Bağımsız', en: 'Independent' },
+  vassal: { tr: 'Vassal', en: 'Vassal' }
+};
+
+function getKingdomId() {
+  return SWRoute.id('devlet');
+}
+
+async function init() {
+  try {
+    const [kingdomsData, charsData, housesData] = await Promise.all([
+      loadData('kingdoms.json'), loadData('characters.json'), loadData('houses.json')
+    ]);
+    allKingdomsList = kingdomsData?.kingdoms || [];
+    allKingdomsList.forEach(k => { allKingdoms[k.id] = k; });
+    (charsData?.characters || []).forEach(c => { allChars[c.id] = c; });
+    (housesData?.provinces || []).forEach(prov => {
+      (prov.houses || []).forEach(h => { allHouses[h.id] = h; });
+    });
+    render();
+  } catch (err) {
+    console.error('Devlet verisi yüklenemedi:', err);
+    Wiki.renderError('content', err);
+  }
+}
+
+function fmtNum(n, l) {
+  if (n == null || n === '') return null;
+  if (typeof n === 'object') {
+    const s = tx(n);
+    return s ? esc(String(s)) : null;
+  }
+  const num = Number(n);
+  return Number.isFinite(num) ? num.toLocaleString(l === 'tr' ? 'tr-TR' : 'en-US') : esc(String(n));
+}
+
+function tx(o) {
+  const v = Lang.t(o);
+  if (Array.isArray(v)) return v;
+  if (v) return v;
+  return (o && typeof o === 'object') ? (o.tr || o.en || '') : '';
+}
+
+function listOf(v, l, splitComma) {
+  if (Array.isArray(v)) return v;
+  if (typeof v === 'string' && v.trim()) {
+    return v.includes(';') ? v.split(';').map(s => s.trim()).filter(Boolean)
+      : (splitComma ? v.split(',').map(s => s.trim()).filter(Boolean) : [v.trim()]);
+  }
+  if (v && typeof v === 'object') {
+    const pick = [v[l], v.tr, v.en].find(a => Array.isArray(a) && a.length);
+    if (pick) return pick;
+    const str = [v[l], v.tr, v.en].find(a => typeof a === 'string' && a.trim());
+    if (str) {
+      return str.includes(';') ? str.split(';').map(s => s.trim()).filter(Boolean)
+        : (splitComma ? str.split(',').map(s => s.trim()).filter(Boolean) : [str.trim()]);
+    }
+  }
+  return [];
+}
+
+const IMG_OK = /^(data:image\/(png|jpe?g|webp|gif);base64,[A-Za-z0-9+/=]+|(?!\/\/)(?![a-z][a-z0-9+.-]*:)[^\s"'<>]+|https?:\/\/[^\s"'<>]+)$/i;
+function safeImg(src) {
+  src = String(src || '').trim();
+  return src && IMG_OK.test(src) ? src : '';
+}
+
+const HIST_TYPES = {
+  founding: { tr: 'Kuruluş', en: 'Founding' },
+  war:      { tr: 'Savaş',   en: 'War' },
+  treaty:   { tr: 'Anlaşma', en: 'Treaty' },
+  other:    { tr: 'Olay',    en: 'Event' }
+};
+
+function histText(hv) {
+  if (hv == null) return '';
+  if (typeof hv === 'string') return hv;
+  const v = hv.text != null ? tx(hv.text) : tx({ tr: hv.tr, en: hv.en });
+  return typeof v === 'string' ? v : '';
+}
+function histHtml(hv) {
+  if (hv == null) return '';
+  if (typeof hv === 'string') return hv;
+  const v = hv.text != null ? Lang.html(hv.text) : Lang.html({ tr: hv.tr, en: hv.en });
+  return typeof v === 'string' ? v : '';
+}
+
+function mapPlaceholderHTML(l, failed) {
+  const msg = failed
+    ? (l === 'tr' ? 'Harita görseli yüklenemedi' : 'Map image failed to load')
+    : (l === 'tr' ? 'Harita yüklenecek' : 'Map to be uploaded');
+  return `<div class="kg-ph kg-ph-map"><span class="sw-ph ph-light ph-map-trifold" aria-hidden="true" style="font-size:34px"></span><span>${msg}</span></div>`;
+}
+
+function render() {
+  const l = Lang.get(), t = tx;
+  const id = getKingdomId();
+  const k = allKingdoms[id];
+  const container = document.getElementById('content');
+
+  if (!id || !k) {
+    container.innerHTML = `
+      <div class="not-found">
+        <h2>${l === 'tr' ? 'Devlet Bulunamadı' : 'State Not Found'}</h2>
+        <p style="color:var(--parchd);font-style:italic">${l === 'tr' ? 'Aradığın devlet mevcut değil.' : 'The state you are looking for does not exist.'}</p>
+        <br><a href="haneler.html#devletler">← ${l === 'tr' ? 'Tüm Haneler & Devletler' : 'All Houses & States'}</a>
+      </div>`;
+    document.title = '404 · Stallhart Wiki';
+    if (Wiki.Community) Wiki.Community.unmountComments('divan-mount');
+    return;
+  }
+
+  const wrap = document.getElementById('wiki-root');
+  if (wrap) wrap.style.setProperty('--kg-accent', k.color || '#7d4e22');
+
+  const und = l === 'tr' ? 'Henüz belgelenmedi' : 'Not yet documented';
+  const linkedHouse = allHouses[k.id];
+  const typeLabel = (TYPE_LABELS[k.type] || {})[l] || k.type;
+  const statusLabel = (STATUS_LABELS[k.status] || {})[l] || k.status;
+  const flagSrc = safeImg(k.flagImage);
+  const mapSrc = safeImg(k.regionMap);
+  const kName = t(k.name);
+
+  const kTitle = `${kName} (${typeLabel}) · Stallhart Wiki`;
+  document.title = kTitle;
+  document.documentElement.lang = l;
+
+  try {
+    const desc = `${kName}: ${typeLabel}. ${t(k.desc || k.overview || '').slice(0, 140)}... Karanlık fantezi evren haritası ve RPG evren tasarımları siyasi rehberi.`;
+    const descEl = document.querySelector('meta[name="description"]');
+    if (descEl) descEl.content = desc;
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.content = kTitle;
+    const twTitle = document.querySelector('meta[name="twitter:title"]');
+    if (twTitle) twTitle.content = kTitle;
+    const ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc) ogDesc.content = desc;
+    const twDesc = document.querySelector('meta[name="twitter:description"]');
+    if (twDesc) twDesc.content = desc;
+    const img = flagSrc || mapSrc;
+    if (img) {
+      const ogImg = document.querySelector('meta[property="og:image"]');
+      if (ogImg) ogImg.content = img;
+      const twImg = document.querySelector('meta[name="twitter:image"]');
+      if (twImg) twImg.content = img;
+    }
+  } catch (e) {}
+
+  const govText = k.government ? esc(t(k.government)) : null;
+  const popOfficial = k.population && k.population.official != null && k.population.official !== '' ? fmtNum(k.population.official, l) : null;
+  const popActual = k.population && k.population.actual != null && k.population.actual !== '' ? fmtNum(k.population.actual, l) : null;
+  const strengths = listOf(k.strengths, l, true);
+  const weaknesses = listOf(k.weaknesses, l, true);
+  const garrison = listOf(k.garrison, l, false);
+  const exportsList = listOf(k.exports, l, true);
+  const history = Array.isArray(k.history)
+    ? k.history
+    : (k.history && typeof k.history === 'object' && tx(k.history)
+      ? String(tx(k.history)).split(/\s*→\s*/).filter(Boolean).map(step => ({ year: '', text: step }))
+      : []);
+  const rel = k.relations || {};
+  const relScoped = (rel && (rel.tr || rel.en)) ? (rel[l] || rel.tr || rel.en) : rel;
+  const relEntries = (relScoped && typeof relScoped === 'object' && !Array.isArray(relScoped)) ? Object.entries(relScoped) : [];
+
+  /* Dipnotlar */
+  const refs = WP.createRefManager();
+  const rGeo = refs.add(
+    l === 'tr' ? `Siyasi Harita & Kıta Atlası — ${kName}` : `Political Map & Continental Atlas — ${kName}`,
+    SWRoute.href('harita', 'imparatorluk')
+  );
+  const rFlag = t(k.flag)
+    ? refs.add(
+        l === 'tr' ? `Heraldik Sancak Açıklaması: ${t(k.flag).slice(0, 120)}${t(k.flag).length > 120 ? '…' : ''}` : `Heraldic Banner Note: ${t(k.flag).slice(0, 120)}${t(k.flag).length > 120 ? '…' : ''}`,
+        ''
+      )
+    : '';
+  const rRel = relEntries.length
+    ? refs.add(
+        l === 'tr' ? `Divan Hariciye Sicili (${relEntries.length} diplomatik kayıt)` : `Imperial Foreign Registry (${relEntries.length} diplomatic records)`,
+        '#iliskiler'
+      )
+    : '';
+
+  /* Üst Vikipedi Başlık & Sekmeler */
+  const bmId = `kingdom_${k.id}`;
+  const headerHTML = WP.renderHeader({
+    title: kName,
+    tagline: l === 'tr' ? 'Stallhart Ansiklopedisi, özgür evren arşivi' : 'Stallhart Encyclopedia, the open world archive',
+    verifiedText: `${typeLabel} · ${statusLabel}`,
+    bookmarkId: bmId,
+    bookmarked: Bookmarks.has(bmId),
+    breadcrumbs: [
+      { label: l === 'tr' ? 'Ana Sayfa' : 'Home', href: 'index.html' },
+      { label: l === 'tr' ? 'Haneler & Devletler' : 'Houses & States', href: 'haneler.html#devletler' },
+      { label: kName }
+    ]
+  });
+
+  /* Infobox (Sağ Bilgi Kutusu + İki Sütunlu Diplomatik İlişkiler / Güç Özeti) */
+  const ibSections = [
+    {
+      title: l === 'tr' ? 'Devlet & Yönetim Sicili' : 'State & Governance Registry',
+      rows: [
+        { k: l === 'tr' ? 'Tür' : 'Type', v: esc(typeLabel) },
+        { k: l === 'tr' ? 'Başkent' : 'Capital', v: esc(t(k.capital)) || und },
+        { k: l === 'tr' ? 'Yönetim Biçimi' : 'Government', v: govText || `<span style="color:var(--parchd);font-style:italic">${und}</span>` },
+        { k: esc(t(k.rulerTitle)) || (l === 'tr' ? 'Hükümdar' : 'Ruler'), v: k.rulerId && allChars[k.rulerId] ? `<a href="${SWRoute.href('karakter', k.rulerId)}">${esc(t(k.ruler))}</a>` : (esc(t(k.ruler)) || und) },
+        linkedHouse ? { k: l === 'tr' ? 'Hakim Hane' : 'Ruling House', v: `<a href="${SWRoute.href('hane', linkedHouse.id)}">${esc(linkedHouse.name)}</a>` } : null,
+        { k: l === 'tr' ? 'Kuruluş' : 'Founded', v: k.founded ? esc(k.founded) : `<span style="color:var(--parchd);font-style:italic">${und}</span>` },
+        { k: l === 'tr' ? 'Nüfus (Resmî)' : 'Population (Official)', v: popOfficial ? `<span style="font-variant-numeric:tabular-nums">${popOfficial}</span>` : `<span style="color:var(--parchd);font-style:italic">${und}</span>` },
+        { k: l === 'tr' ? 'Nüfus (Fiilî)' : 'Population (Actual)', v: popActual ? `<span style="font-variant-numeric:tabular-nums">${popActual}</span>` : `<span style="color:var(--parchd);font-style:italic">${und}</span>` },
+        { k: l === 'tr' ? 'Yüzölçümü' : 'Area', v: k.area ? `<span style="font-variant-numeric:tabular-nums">${esc(k.area)}</span>` : `<span style="color:var(--parchd);font-style:italic">${und}</span>` },
+        { k: l === 'tr' ? 'Para Birimi' : 'Currency', v: k.currency && tx(k.currency) ? esc(tx(k.currency)) : `<span style="color:var(--parchd);font-style:italic">${und}</span>` },
+        { k: l === 'tr' ? 'Resmî Din' : 'Official Religion', v: esc(t(k.religion)) || und },
+        { k: l === 'tr' ? 'Durum' : 'Status', v: `<span style="color:var(--kg-accent,var(--gold-ink));font-weight:700">${esc(statusLabel)}</span>` }
+      ]
+    }
+  ];
+
+  if (relEntries.length) {
+    const mid = Math.ceil(relEntries.length / 2);
+    const mapRel = ([otherId, val]) => {
+      const ok = allKingdoms[otherId];
+      return {
+        label: ok ? t(ok.name) : otherId.replace(/-/g, ' '),
+        href: ok ? SWRoute.href('devlet', otherId) : '',
+        color: (ok && ok.color) || '#7d4e22',
+        note: String(val).slice(0, 42) + (String(val).length > 42 ? '…' : '')
+      };
+    };
+    ibSections.push({
+      type: 'split',
+      title: l === 'tr' ? 'Dış İlişkiler ve Taraflar' : 'Foreign Relations',
+      left: relEntries.slice(0, mid).map(mapRel),
+      right: relEntries.slice(mid).length
+        ? relEntries.slice(mid).map(mapRel)
+        : [{ label: l === 'tr' ? 'Diğer komşularla denge' : 'Regional balance', color: k.color || '#7d4e22' }]
+    });
+  } else if (strengths.length || weaknesses.length) {
+    ibSections.push({
+      type: 'split',
+      title: l === 'tr' ? 'Askerî & Siyasi Denge' : 'Strategic Balance',
+      left: strengths.slice(0, 3).map(s => ({ label: s, color: k.color || '#b87333' })),
+      right: weaknesses.slice(0, 3).map(s => ({ label: s, color: '#8b0000' }))
+    });
+  }
+
+  const infoboxHTML = WP.renderInfobox({
+    title: kName,
+    subhead: `${typeLabel}${k.founded ? ` · ${k.founded}` : ''}`,
+    media: {
+      src: flagSrc,
+      alt: `${kName} — ${l === 'tr' ? 'Bayrak & Sancak' : 'Flag & Banner'}`,
+      contain: true,
+      placeholder: (kName || '?').trim()[0] || '⚑',
+      caption: t(k.flag) ? `${t(k.flag).slice(0, 120)}${t(k.flag).length > 120 ? '…' : ''}` : (l === 'tr' ? 'Devlet sancağı ve arması' : 'State flag and coat of arms')
+    },
+    sections: ibSections,
+    actions: [
+      { label: l === 'tr' ? '🗺 Tam Siyasi Harita' : '🗺 Full Political Map', href: SWRoute.href('harita', 'imparatorluk') },
+      { label: l === 'tr' ? '← Tüm Haneler & Devletler' : '← All Houses & States', href: 'haneler.html#devletler' }
+    ]
+  });
+
+  /* İçindekiler */
+  const tocItems = [
+    { id: 'genel', num: '1', label: l === 'tr' ? 'Genel Bakış' : 'Overview' },
+    { id: 'tarihce', num: '2', label: l === 'tr' ? 'Tarihçe & Kronoloji' : 'History & Chronology' },
+    { id: 'harita', num: '3', label: l === 'tr' ? 'Bölgesel Harita' : 'Regional Map' },
+    { id: 'guc', num: '4', label: l === 'tr' ? 'Askerî & İktisadi Güç' : 'Military & Economic Power' }
+  ];
+  if (relEntries.length) tocItems.push({ id: 'iliskiler', num: String(tocItems.length + 1), label: l === 'tr' ? 'Dış İlişkiler' : 'Foreign Relations' });
+  tocItems.push({ id: 'kaynakca-baslik', num: String(tocItems.length + 1), label: l === 'tr' ? 'Kaynakça & Notlar' : 'References & Notes' });
+
+  /* Navbox: Kıtanın Tüm Devletleri Türüne Göre Gruplanmış */
+  const groupDefs = [
+    { key: 'empire', label: l === 'tr' ? 'İmparatorluk' : 'Empire' },
+    { key: 'kingdom', label: l === 'tr' ? 'Krallıklar' : 'Kingdoms' },
+    { key: 'state', label: l === 'tr' ? 'Devletler' : 'States' },
+    { key: 'house-state', label: l === 'tr' ? 'Hane Devletleri' : 'House States' }
+  ];
+  const navGroups = groupDefs
+    .map(gd => ({
+      label: gd.label,
+      items: allKingdomsList.filter(ok => ok.type === gd.key).map(ok => ({
+        label: t(ok.name),
+        href: SWRoute.href('devlet', ok.id),
+        current: ok.id === k.id
+      }))
+    }))
+    .filter(g => g.items.length > 0);
+
+  const navboxHTML = WP.renderNavbox({
+    title: l === 'tr' ? 'Stallhart Kıtası Devletleri ve Krallıkları' : 'Realms and States of the Continent of Stallhart',
+    listHref: 'haneler.html#devletler',
+    wide: true,
+    groups: navGroups
+  });
+
+  const leadParagraph = l === 'tr'
+    ? `<strong>${esc(kName)}</strong>${k.founded ? ` (${esc(k.founded)})` : ''}, Stallhart kıtasında konumlanan ${esc(statusLabel.toLowerCase())} statüde bir ${esc(typeLabel.toLowerCase())}tır.${t(k.capital) ? ` Başkenti <strong>${esc(t(k.capital))}</strong> kentidir.` : ''}${t(k.ruler) ? ` Yönetim başında ${k.rulerId && allChars[k.rulerId] ? `<a href="${SWRoute.href('karakter', k.rulerId)}">${esc(t(k.ruler))}</a>` : esc(t(k.ruler))} bulunmaktadır.` : ''}${rFlag}${rGeo}${rRel}`
+    : `<strong>${esc(kName)}</strong>${k.founded ? ` (${esc(k.founded)})` : ''} is a ${esc(statusLabel.toLowerCase())} ${esc(typeLabel.toLowerCase())} on the continent of Stallhart.${t(k.capital) ? ` Its capital is <strong>${esc(t(k.capital))}</strong>.` : ''}${t(k.ruler) ? ` Governed by ${k.rulerId && allChars[k.rulerId] ? `<a href="${SWRoute.href('karakter', k.rulerId)}">${esc(t(k.ruler))}</a>` : esc(t(k.ruler))}.` : ''}${rFlag}${rGeo}${rRel}`;
+
+  const mainHTML = `
+    <article class="wp-article">
+      <p class="art-p">${leadParagraph}</p>
+
+      ${WP.renderToc(tocItems)}
+
+      ${WP.renderHeading('genel', l === 'tr' ? 'Genel Bakış' : 'Overview', 2)}
+      ${SWRich.para(Lang.html(k.desc), 'art-p') || `<p class="art-p">${und}</p>`}
+      ${t(k.flag) ? `
+        <div class="wp-callout">
+          <div class="wp-callout-title">${l === 'tr' ? 'Bayrak & Sancak Açıklaması' : 'Flag & Heraldry'}</div>
+          ${SWRich.para(Lang.html(k.flag), 'art-p')}
+        </div>` : ''}
+
+      ${WP.renderHeading('tarihce', l === 'tr' ? 'Tarihçe & Kronoloji' : 'History & Chronology', 2)}
+      ${history.length ? `
+      <ul class="kg-timeline">
+        ${history.map(hv => {
+          const type = hv && typeof hv === 'object' && HIST_TYPES[hv.type] ? hv.type : '';
+          return `<li class="kg-tl-item${type ? ' kg-tl-' + type : ''}">
+            <span class="kg-tl-year">${esc((hv && hv.year) || '')}</span>
+            <div class="kg-tl-body">${type ? `<span class="kg-tl-badge">[${esc(HIST_TYPES[type][l])}]</span>` : ''}<span class="kg-tl-text">${SWRich.inline(histHtml(hv))}</span></div>
+          </li>`;
+        }).join('')}
+      </ul>` : `<p class="art-p muted">${l === 'tr' ? 'Bu devletin ayrıntılı kronolojisi henüz vakanüvisler tarafından derlenmedi.' : "This state's detailed chronology has not yet been compiled."}</p>`}
+
+      ${WP.renderHeading('harita', l === 'tr' ? 'Bölgesel Harita' : 'Regional Map', 2)}
+      <div class="kg-map">
+        ${mapSrc
+          ? `<img class="kg-img" data-ph="map" data-zoom ${Wiki.imgAttrs(mapSrc,'(max-width:900px) 100vw, 860px')} alt="${esc(kName)} — ${l === 'tr' ? 'bölgesel harita' : 'regional map'}">`
+          : mapPlaceholderHTML(l)}
+        <div class="kg-map-cap">
+          <span>${l === 'tr' ? 'Ülkenin kıta üzerindeki konumu' : "The country's position on the continent"}</span>
+          <a href="${SWRoute.href('harita', 'imparatorluk')}">${l === 'tr' ? 'Tam siyasi haritada görüntüle →' : 'View full political map →'}</a>
+        </div>
+      </div>
+
+      ${WP.renderHeading('guc', l === 'tr' ? 'Askerî & İktisadi Güç' : 'Military & Economic Power', 2)}
+      <div class="kg-power-grid">
+        <div>
+          <div class="kg-power-h">${l === 'tr' ? 'Güçlü Yönler' : 'Strengths'}</div>
+          ${strengths.length ? `<ul class="kg-list">${strengths.map(s => `<li>${esc(s)}</li>`).join('')}</ul>` : `<p class="art-p muted">${und}</p>`}
+        </div>
+        <div>
+          <div class="kg-power-h">${l === 'tr' ? 'Zayıf Yönler' : 'Weaknesses'}</div>
+          ${weaknesses.length ? `<ul class="kg-list weak">${weaknesses.map(s => `<li>${esc(s)}</li>`).join('')}</ul>` : `<p class="art-p muted">${und}</p>`}
+        </div>
+      </div>
+      <div class="kg-power-grid">
+        <div>
+          <div class="kg-power-h">${l === 'tr' ? 'Garnizon & Ordu' : 'Garrison & Army'}</div>
+          ${garrison.length ? `<ul class="kg-list">${garrison.map(s => `<li>${esc(s)}</li>`).join('')}</ul>` : `<p class="art-p muted">${und}</p>`}
+        </div>
+        <div>
+          <div class="kg-power-h">${l === 'tr' ? 'İhraç Ürünleri & Madenler' : 'Exports & Minerals'}</div>
+          ${exportsList.length ? `<ul class="kg-list">${exportsList.map(s => `<li>${esc(s)}</li>`).join('')}</ul>` : `<p class="art-p muted">${und}</p>`}
+        </div>
+      </div>
+
+      ${relEntries.length ? `
+        ${WP.renderHeading('iliskiler', l === 'tr' ? 'Dış İlişkiler & Diplomatik Denge' : 'Foreign Relations', 2)}
+        <div class="kg-rel-grid">
+          ${relEntries.map(([otherId, v]) => `
+            <div class="kg-rel-card">
+              <div class="kg-rel-name">
+                ${allKingdoms[otherId] ? `<a href="${SWRoute.href('devlet', otherId)}">${esc(t(allKingdoms[otherId].name))}</a>` : esc(otherId.replace(/-/g, ' '))}
+              </div>
+              <div class="kg-rel-val">${SWRich.inline(v)}</div>
+            </div>`).join('')}
+        </div>` : ''}
+
+      ${refs.renderSection()}
+      ${navboxHTML}
+
+      <div class="wp-cat-box">
+        <strong>${l === 'tr' ? 'Kategoriler:' : 'Categories:'}</strong>
+        <a href="haneler.html#devletler">${l === 'tr' ? 'Devletler & Krallıklar' : 'States & Kingdoms'}</a>
+        · <span>${esc(typeLabel)}</span>
+        · <span>${esc(statusLabel)}</span>
+        ${linkedHouse ? ` · <a href="${SWRoute.href('hane', linkedHouse.id)}">${esc(linkedHouse.name)}</a>` : ''}
+      </div>
+    </article>`;
+
+  container.innerHTML = `
+    ${headerHTML}
+    <div class="wp-body-grid">
+      <div class="wp-main-col">${mainHTML}</div>
+      <div class="wp-side-col">${infoboxHTML}</div>
+    </div>`;
+
+  WP.setContext({
+    type: 'kingdom',
+    suggestType: 'kingdom',
+    id: k.id,
+    title: kName,
+    bookmarkId: bmId,
+    sourceFile: 'kingdoms.json',
+    historyEntries: [
+      { label: l === 'tr' ? 'Devlet Kimliği' : 'State ID', detail: `kingdoms.json › ${k.id}` },
+      { label: l === 'tr' ? 'Sınıflandırma' : 'Classification', detail: `${typeLabel} · ${statusLabel}` },
+      { label: l === 'tr' ? 'Başkent & Hükümdar' : 'Capital & Ruler', detail: `${t(k.capital) || '-'} · ${t(k.ruler) || '-'}` }
+    ]
+  });
+
+  Wiki.Tooltip.scan(container);
+  if (Wiki.Community) Wiki.Community.mountComments('divan-mount', { type: 'kingdom', id: k.id, title: kName });
+
+  document.querySelectorAll('#content img.kg-img').forEach(img => {
+    img.addEventListener('error', () => {
+      const holder = document.createElement('div');
+      holder.innerHTML = mapPlaceholderHTML(l, true);
+      img.replaceWith(holder.firstChild);
+    }, { once: true });
+  });
+}
+
+SWRoute.canonicalize();
+SWRoute.watch();
+initWiki({ onLangChange: render });
+init();
+</script>
+<script src="assets/js/page-editor.js?v=1.0" defer></script>
+</body>
+</html>

@@ -1,0 +1,3727 @@
+{
+  "houses": [
+    {
+      "id": "stallhart",
+      "label": {
+        "tr": "İmparatorluk Hanedanı",
+        "en": "Imperial Dynasty"
+      },
+      "color": "#C4962A"
+    },
+    {
+      "id": "arhan",
+      "label": {
+        "tr": "Arhan Hanesi",
+        "en": "House Arhan"
+      },
+      "color": "#8B4513"
+    },
+    {
+      "id": "solgar",
+      "label": {
+        "tr": "Solgar Hanesi",
+        "en": "House Solgar"
+      },
+      "color": "#5C1A1A"
+    },
+    {
+      "id": "selya",
+      "label": {
+        "tr": "Selya Hanesi",
+        "en": "House Selya"
+      },
+      "color": "#1A3A5C"
+    },
+    {
+      "id": "rebel",
+      "label": {
+        "tr": "İsyancılar",
+        "en": "Rebels"
+      },
+      "color": "#3A2A1A"
+    },
+    {
+      "id": "court",
+      "label": {
+        "tr": "Saray / Valiler",
+        "en": "Court / Governors"
+      },
+      "color": "#2A3A2A"
+    },
+    {
+      "id": "arathen",
+      "label": {
+        "tr": "Arathen Krallığı",
+        "en": "Arathen Kingdom"
+      },
+      "color": "#1A1A3A"
+    },
+    {
+      "id": "other",
+      "label": {
+        "tr": "Diğer",
+        "en": "Other"
+      },
+      "color": "#3A3A3A"
+    }
+  ],
+  "events": [
+    {
+      "ks": "~0",
+      "type": "ruler",
+      "name": {
+        "tr": "Stallhart Boyları Dönemi",
+        "en": "Era of Stallhart Clans"
+      },
+      "desc": {
+        "tr": "Birleşmemiş bozkır kabileleri. Stallhart atalarının savaş ve ittifak döngüsü.",
+        "en": "Ununited steppe clans. The cycle of war and alliance among Stallhart ancestors."
+      },
+      "id": "ev-0-ruler-0",
+      "tags": [
+        "soylu"
+      ]
+    },
+    {
+      "ks": "1137",
+      "type": "war",
+      "name": {
+        "tr": "Eyyros Seferi: Birleşme ve İlk Fetih",
+        "en": "Eyyros Campaign: Unification and the First Conquest"
+      },
+      "desc": {
+        "tr": "Otorite boşluğunu gören Craes, dağınık beylikleri sancağı altında birleştirmeye başladı. Bu yeni gücün ilk sınavı, gaddar Kral Theron'un yönettiği komşu **Eyyros** Krallığı'ndan geldi.\n\nCraes'in **~7.000 kişilik** Birleşik Beylikler Ordusu, Theron'un **~5.000 kişilik** ordusuyla Gümüş Nehir Geçidi'nde karşılaştı.\n\nTheron, Craes'in ordusunu dar bir geçitte pusuya düşürmeyi planladı; Craes bu planı öngörerek ordusunun küçük bir kısmını yem olarak sürdü ve ana kuvvetiyle kanatlardan saldırarak **Eyyros** ordusunu nehirle kendi kuvvetleri arasında sıkıştırdı. Theron savaş meydanında öldü, **Eyyros** toprakları ilhak edildi.",
+        "en": "Witnessing the regional power vacuum, Craes began uniting the fractured lordships under his banner. The fledgling host met its first true test against the neighboring Kingdom of **Eyyros** under the tyrannical King Theron.\n\nCraes's United Clans army (**~7,000 men**) clashed with Theron's force (**~5,000 men**) at **Silver River Pass**.\n\nTheron attempted an ambush in the narrow defile, but Craes foresaw the trap, deployed a vanguard detachment as bait, and routed the enemy flanks, annexing **Eyyros** into the burgeoning realm."
+      },
+      "id": "ev-eyyros-seferi-birlesme-ve-i-lk-fetih-0",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "I. CRAES STALLHART",
+      "rulerId": "craes"
+    },
+    {
+      "ks": "1139",
+      "type": "war",
+      "name": {
+        "tr": "İlk Nýrdal Savaşı ve Darova Felaketi",
+        "en": "First Nýrdal War and the Darova Disaster"
+      },
+      "desc": {
+        "tr": "Craes'in birleşik gücü, doğudaki **Nýrdal** Krallığı için göz ardı edilemez bir tehdit oldu. **~10.000 kişilik** Stallhart ordusu, **~15.000 kişilik**, ağır zırhlı ve tecrübeli **Nýrdal** ordusuyla Darova'nın çamurlu ovalarında karşılaştı.\n\nSavaşın en kritik anında Craes'in küçük kardeşi, ordunun sol kanadını komuta ederken öldürüldü; bu, o kanadın tamamen çökmesine yol açtı.\n\nStallhart ordusu ezici bir yenilgiye uğradı; kardeşinin cansız bedeninin başında savaşmaya devam eden Craes, kılıcı kırık bir hâlde esir düştü. Beş yıllık esaret (**KS 1139–1144**) boyunca sol gözünü kaybetti.",
+        "en": "Craes's growing union became an undeniable threat to the eastern **Nýrdal** Kingdom. The ~10,000-strong Stallhart army marched against a heavily armored, seasoned host of ~15,000 **Nýrdal** warriors under King Rogan.\n\nAt the **Darova** Plains, the Stallhart light cavalry was overwhelmed by heavy lancers and brutal weather.\n\nCraes suffered a catastrophic defeat: his beloved younger brother fell in combat, Craes lost his left eye, and he was taken captive to spend five harrowing years in King Rogan's subterranean dungeons."
+      },
+      "id": "ev-i-lk-n-rdal-savasi-ve-darova-felaketi-1",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "I. CRAES STALLHART",
+      "rulerId": "craes"
+    },
+    {
+      "ks": "1144",
+      "type": "ruler",
+      "name": {
+        "tr": "İmparatorluğun Kuruluşu",
+        "en": "Founding of the Empire"
+      },
+      "desc": {
+        "tr": "I. Craes Stallhart tüm boyları bir bayrak altında birleştirdi ve imparatorluğu kurdu.",
+        "en": "Craes Stallhart I united all clans under a single banner and founded the empire."
+      },
+      "id": "ev-1144-ruler-1",
+      "tags": [
+        "soylu"
+      ]
+    },
+    {
+      "ks": "1144",
+      "type": "religious",
+      "name": {
+        "tr": "Kutsal Kaçış ve Krallığın Doğuşu",
+        "en": "The Sacred Escape and the Rise of the Kingdom"
+      },
+      "desc": {
+        "tr": "Beş yılın sonunda Craes, tek gözlü ama kırılmamış bir iradeyle geri döndü. Kurtuluşunu \"Tanrılar bana yardım etti; Avcı zindanın yolunu gösterdi\" sözleriyle ilan ederek Stallhart kanının kutsallığını bildiren **Kutsal Kan Doktrini**'ni ortaya koydu.\n\nMuhalifleri ya yeni inanca biat etti ya kılıçla susturuldu. **KS 1144**'te Stallhart Krallığı resmen kuruldu; bu tarih aynı zamanda Kuruluş Senesi (KS) takviminin dönüm noktası sayıldı.",
+        "en": "After five grueling winters, Craes returned with one eye and an unbreakable will. He proclaimed his miraculous liberation: 'The gods guided my hand. The Hunter revealed the dungeon pathway; the Aegis warded my flesh from their blades.'\n\nThis religious aura transformed dispersed clans into a zealous religious-military crusade. With his veterans, he rallied the realm, officially proclaimed the **Kingdom of Stallhart**, and commenced the **Second Nýrdal War**."
+      },
+      "id": "ev-kutsal-kacis-ve-kralligin-dogusu-2",
+      "tags": [
+        "mitolojik"
+      ],
+      "ruler": "I. CRAES STALLHART",
+      "rulerId": "craes"
+    },
+    {
+      "ks": "1145",
+      "type": "religious",
+      "name": {
+        "tr": "Kutsal Kan Doktrini İlanı",
+        "en": "Proclamation of the Holy Blood Doctrine"
+      },
+      "desc": {
+        "tr": "Craes esaretten döndükten sonra Stallhart soyunun ilahi kandan geldiğini ilan etti; hanedanın yönetme hakkını tanrısal zemine oturttu.",
+        "en": "Upon returning from captivity, Craes declared the Stallhart bloodline descends from divine blood, placing the dynasty's right to rule on sacred ground."
+      },
+      "id": "ev-1145-religious-2",
+      "tags": [
+        "mitolojik"
+      ]
+    },
+    {
+      "ks": "1205",
+      "type": "war",
+      "name": {
+        "tr": "Kardeşin Gölgesi Savaşı — Seltanya Seferleri",
+        "en": "War of the Brother's Shadow — The Seltanya Campaigns"
+      },
+      "desc": {
+        "tr": "I. Lun Aldris'in tahta çıkışı üzerine ablası Prenses Zelen rakip **Seltanya** Krallığı'na sığınarak taht üzerinde hak iddia etti. Onlarca yıl süren kanlı sınır çatışmaları, Beyaz Geçit Pususu (**KS 1208**) ve Zelen Kalesi Kuşatması (**KS 1215**) yaşandı.\n\nKarada kesin zafer kazanamayacağını anlayan Lun Aldris, dikkatini kurumsal reformlara ve güçlü bir açık deniz donanması inşa etmeye çevirdi.",
+        "en": "Fought not in a single pitched battle, but through decades of bloody border clashes, fortress sieges, and wars of attrition; no decisive victory was achieved. The Kingdom of **Seltanya**, with its jagged mountain terrain and iron-willed mountain infantry, repelled imperial legions again and again.\n\nLun Aldris transformed this brutal conflict into an imperial proving ground, developing siege engines, professional supply columns, and mountain reconnaissance companies."
+      },
+      "id": "ev-kardesin-golgesi-savasi-seltanya-seferle-9",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "I. LUN ALDRIS STALLHART",
+      "rulerId": "i-lun-aldris-stallhart"
+    },
+    {
+      "ks": "1211",
+      "type": "ruler",
+      "name": {
+        "tr": "Gom Ara'nın İlhakı: Güneye İniş",
+        "en": "Annexation of Gom Ara: The Southern Descent"
+      },
+      "desc": {
+        "tr": "Askeri çıkmazdan bunalan Lun Aldris, güneydeki zengin Gom Ara bölgesini hedef aldı. **~15.000 kişilik** reformlu Stallhart ordusu, casusları sayesinde önceden öğrendiği bir pusu planını boşa çıkararak şafak vakti Yoren Nehri'nin sığ bir geçidinden karşıya geçip **~9.000 kişilik** dağınık Gom Ara beyliklerini birkaç saat içinde dağıttı (Yoren Meydan Muharebesi).\n\nBölge hızla ilhak edildi; bu zafer, yeni başkent Arava'nın inşası için gerekli zenginliği sağladı.",
+        "en": "Exhausted by northern stalemates, Lun Aldris turned his gaze toward the fertile southern realm of Gom Ara. The reformed ~15,000-strong Stallhart army, forewarned by master spies of defense layouts, struck swiftly.\n\nRather than facing devastating trench defenses, imperial shock troops crossed the swift waters by pontoon bridge at night and forced the regional lords into submission, granting the Empire vital granaries."
+      },
+      "id": "ev-gom-ara-nin-i-lhaki-guneye-i-nis-10",
+      "tags": [
+        "soylu"
+      ],
+      "ruler": "I. LUN ALDRIS STALLHART",
+      "rulerId": "i-lun-aldris-stallhart"
+    },
+    {
+      "ks": "1219",
+      "type": "war",
+      "name": {
+        "tr": "Vlaupson Fethi: Şehirlerin Düşüşü",
+        "en": "Conquest of Vlaupson: Fall of the Merchant Cities"
+      },
+      "desc": {
+        "tr": "Batı sınırındaki zengin ama askeri olarak zayıf Vlaupson Şehir Devletleri, **Seltanya** ile sık sık ittifak kuruyordu.\n\nLun Aldris, ilk kez kurduğu mühendislik birliklerini kullanarak en büyük şehir Vlaup Prme'ı kuşattı; kuşatma kuleleri ve mancınıklarla haftalarca dövülen surlarda açılan gedikten yapılan genel taarruzla şehir düştü ve yağmalandı. Vlaupson Şehir Devletleri **KS 1219**'da birer birer fethedildi.",
+        "en": "The wealthy yet militarily vulnerable Vlaupson City-States along the western frontier frequently subsidized anti-imperial pacts with **Seltanya**. Lun Aldris deployed his newly formed corps of siege engineers and sappers.\n\nBreaching fortified stone walls with counterweight catapults and mining galleries, he captured the merchant capitals one by one, incorporating vast banking treasuries into the Crown's direct revenues."
+      },
+      "id": "ev-vlaupson-fethi-sehirlerin-dususu-11",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "I. LUN ALDRIS STALLHART",
+      "rulerId": "i-lun-aldris-stallhart"
+    },
+    {
+      "ks": "1224",
+      "type": "war",
+      "name": {
+        "tr": "Safir Boğazı Deniz Zaferi",
+        "en": "Sapphire Strait Naval Victory"
+      },
+      "desc": {
+        "tr": "I. Lun Aldris **Khasinya**'yı deniz seferiyle boyun eğdirdi.",
+        "en": "Lun Aldris I subdued **Khasinya** through a decisive naval campaign."
+      },
+      "id": "ev-1224-war-3",
+      "tags": [
+        "askeri"
+      ]
+    },
+    {
+      "ks": "1224",
+      "type": "war",
+      "name": {
+        "tr": "Khasinya Deniz Savaşı: Donanmanın Zaferi",
+        "en": "Khasinya Naval Battle: Triumph of the Imperial Fleet"
+      },
+      "desc": {
+        "tr": "Ada devleti **Khasinya**'nın korsanları yeni ticaret yollarını tehdit ediyordu. **~60 parçalık** yeni Stallhart donanması, dar Safir Boğazı'nda kurulan bir pusuyu öngörerek filosunun bir kısmını yem olarak sürdü, ardından ana filo boğazın iki ucunu kapatarak **~100 parçalık** **Khasinya** filosunu sistematik olarak yok etti.\n\nBu ezici zafer, Stallhart İmparatorluğu'nu ilk kez ciddi bir deniz gücü olarak haritaya koydu — reformlarının en büyük başarısı.",
+        "en": "Corsairs from the island principality of **Khasinya** continually preyed upon newly opened maritime merchant routes. The imperial fleet of ~60 galleys and war sloops anticipated an ambush within the narrow **Sapphire Strait**.\n\nBy turning wind and current to their advantage, the flagship line rammed and splintered the pirate armada, securing maritime dominance over the inner straits."
+      },
+      "id": "ev-khasinya-deniz-savasi-donanmanin-zaferi-12",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "I. LUN ALDRIS STALLHART",
+      "rulerId": "i-lun-aldris-stallhart"
+    },
+    {
+      "ks": "1242",
+      "type": "crisis",
+      "name": {
+        "tr": "Taht İçin Yürüyüş: Arava'nın Zaptı",
+        "en": "March on the Throne: Seizure of Arava"
+      },
+      "desc": {
+        "tr": "Babası I. Lun Aldris'in vefatını başkent soylularından önce öğrenen **Onneva** Valisi Prenses Scifella, kendisine sadık disiplinli **Onneva** ordusuyla Arava'ya yıldırım yürüyüşü düzenledi.\n\nHiçbir askerî direnişle karşılaşmadan başkenti kontrol altına aldı ve ilk icraat olarak rakibi kuzenini ve komplocu soyluları ipek kordonlarla boğdurttu. Bu olay, bir Stallhart'ın başka bir Stallhart kanını resmî olarak döktüğü ilk kırılma olarak kayda geçti.",
+        "en": "Without hesitation, Princess Scifella mobilized the disciplined **Onneva** Provincial Host loyal to her command and marched upon the capital Arava with lightning speed.\n\nWhile her courtly rival cousin and factional supporters were still quarreling over ministerial appointments, Scifella surrounded the citadel, forced the palace gates open, executed key conspirators on the marble steps, and had herself crowned Empress by iron right."
+      },
+      "id": "ev-taht-i-cin-yuruyus-arava-nin-zapti-13",
+      "tags": [
+        "soylu"
+      ],
+      "ruler": "SCIFELLA STALLHART",
+      "rulerId": "i-scifella-stallhart"
+    },
+    {
+      "ks": "1248",
+      "type": "war",
+      "name": {
+        "tr": "Seltanya'nın Fethi",
+        "en": "Conquest of Seltanya"
+      },
+      "desc": {
+        "tr": "Scifella güney karaları imparatorluğa kattı; **KS 1249**'a kadar süren sefer tamamlandı.",
+        "en": "Scifella added the southern lands to the empire; the campaign completed by **KS 1249**."
+      },
+      "id": "ev-1248-war-4",
+      "tags": [
+        "askeri"
+      ]
+    },
+    {
+      "ks": "1258",
+      "type": "war",
+      "name": {
+        "tr": "Pilkard'ın Fethi",
+        "en": "Conquest of Pilkard"
+      },
+      "desc": {
+        "tr": "Scifella **Pilkard** adasını ele geçirerek imparatorluk sınırlarını batıya genişletti.",
+        "en": "Scifella captured **Pilkard** island, expanding imperial borders westward."
+      },
+      "id": "ev-1258-war-5",
+      "tags": [
+        "askeri"
+      ]
+    },
+    {
+      "ks": "1275",
+      "type": "war",
+      "name": {
+        "tr": "Kızılçay Muharebesi",
+        "en": "Battle of Kızılçay (The Red River)"
+      },
+      "desc": {
+        "tr": "II. Craes'in büyük oğlu Prens Atrion ve kardeşleri, babalarının katili Gaspçı Mazurekt'e biat etmeyi reddederek Meşruiyet Ordusu'nu topladı. Mazurekt'in **~40.000 kişilik** kuvveti, Atrion'un **~30.000 kişilik** ordusuyla **Kızılçay**'da karşılaştı.\n\nSavaşın kritik anında Mazurekt saflarındaki **Galetsha** birlikleri kutsal kanı akıtan bir gaspçıya hizmet etmenin lanetini daha fazla taşıyamayarak sancak indirip Atrion tarafına geçti; merkez yarıldı ve Mazurekt kesin bozguna uğradı.",
+        "en": "Prince Atrion, eldest son of the murdered II. Craes, refused to bend the knee to the usurper Mazurekt. Rallied under the banner of legitimate blood, loyalist legions met Mazurekt's veteran shock troops along the red clay banks of the **Kızılçay**.\n\nAfter a grueling dawn-to-dusk melee that turned the river scarlet with blood, Atrion's cavalry broke the usurper's center, securing the rightful line of succession."
+      },
+      "id": "ev-kizilcay-muharebesi-18",
+      "tags": [
+        "askeri",
+        "siyasi"
+      ],
+      "ruler": "MAZUREKT STALLHART",
+      "rulerId": "mazurekt-stallhart"
+    },
+    {
+      "ks": "1275",
+      "type": "war",
+      "name": {
+        "tr": "Merhamet Hamlesi: İç Savaşın Küllerini Temizlemek",
+        "en": "Move of Mercy: Cleansing Civil War Ashes"
+      },
+      "desc": {
+        "tr": "Herkesin beklediğinin aksine Atrion, Gaspçı'nın tüm soyunu ve destekçilerini idam etmek yerine affetti. Bu bir zayıflık değil derin bir siyasi zekânın ürünüydü: aynı kanı bir intikam uğruna dökerek Gaspçı'nın günahını tekrarlayamazdı.\n\nDevletin kilit noktalarına iç savaşta omuz omuza savaştığı kardeşlerini ve sadık lordlarını getirerek gücünü kansız pekiştirdi.",
+        "en": "Defying bloodthirsty demands from court hardliners, Emperor Atrion granted conditional pardons to the defeated usurper's kinsmen and auxiliary vassals rather than ordering wholesale executions.\n\nThis was no naive softness but profound statesmanship: by preventing retaliatory vendettas, he bound fractured border houses to the Crown, averting another decade of ruinous civil war."
+      },
+      "id": "ev-merhamet-hamlesi-i-c-savasin-kullerini-t-20",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "I. ATRİON STALLHART",
+      "rulerId": "i-atrion-stallhart"
+    },
+    {
+      "ks": "1285",
+      "type": "war",
+      "name": {
+        "tr": "Büyük Deniz Savaşı: Galantha'nın Diz Çöküşü",
+        "en": "Great Naval Battle: The Submission of Galantha"
+      },
+      "desc": {
+        "tr": "Artan deniz gücü zengin ticaret devleti **Galantha**'yı rahatsız etti; ticaret yolu anlaşmazlığı tarihin en büyük deniz savaşlarından birine dönüştü.\n\n**Galantha**'nın 120'den fazla gemilik ticaret filosu sayısal üstünlüğüyle abordaja (gemiye çıkma) çalışırken, Remal'in **~80 gemilik** ağır zırhlı ve top gücü yüksek donanması Tuzlu Gözyaşı Denizi'nde menzile girmeden ateş açarak **Galantha** filosunun büyük kısmını batırdı ya da teslim aldı. Bu ezici zafer sonrası denizci halklar Remal'e *\"Domkha\"* (Deniz Lordu) unvanını verdi.",
+        "en": "Emperor Remal unleashed the expanded imperial armada against the maritime realm of **Galantha**.\n\nIn a monumental engagement involving hundreds of warships, fire-galleys, and heavy ballista barges, imperial admirals broke the enemy line, burned the opposing flagship, and forced the Grand Duke of **Galantha** to sign an unconditional treaty ceding port duties to the Stallhart Throne."
+      },
+      "id": "ev-buyuk-deniz-savasi-galantha-nin-diz-coku-24",
+      "tags": [
+        "askeri",
+        "siyasi"
+      ],
+      "ruler": "REMAL STALLHART",
+      "rulerId": "domkha-remal-stallhart"
+    },
+    {
+      "ks": "1300",
+      "type": "war",
+      "name": {
+        "tr": "Memanth'ın İlhakı",
+        "en": "Annexation of Memanth"
+      },
+      "desc": {
+        "tr": "Reanloth küçük kademeli seferlerle **Memanth**'ı imparatorluğa kattı.",
+        "en": "Reanloth annexed **Memanth** through patient small campaigns."
+      },
+      "id": "ev-1300-war-6",
+      "tags": [
+        "askeri"
+      ]
+    },
+    {
+      "ks": "1306",
+      "type": "war",
+      "name": {
+        "tr": "Örebas Seferi: İmparatorluğun Zirvesi",
+        "en": "Örebas Campaign: Apex of Empire"
+      },
+      "desc": {
+        "tr": "I. Merethorn, gücünü perçinlemek için komşu Örebas Krallığı'na savaş ilan etti. **~35.000 kişilik** Stallhart ordusu Alyoren Muharebesi'nde sahte geri çekilmeyle Örebas kuvvetlerini çembere alarak ezdi.\n\nİmzalanan Isonwell Antlaşması ile Örebas ağır yıllık haraca ve toprak kaybına mahkûm edildi; Stallhart kıtanın tartışmasız egemeni oldu.",
+        "en": "Commanded in person by Emperor Merethorn I, imperial legions conducted a vast expedition into the mineral-rich mountain fastnesses of Örebas.\n\nOvercoming fierce highland resistance, harsh blizzards, and fortress redoubts, the campaign cemented the Empire's territorial boundaries at their greatest historical extent, bringing lucrative silver veins and marble quarries under direct Crown rule."
+      },
+      "id": "ev-orebas-seferi-i-mparatorlugun-zirvesi-26",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "I. MERETHORN STALLHART",
+      "rulerId": "i-merethorn-stallhart"
+    },
+    {
+      "ks": "1347",
+      "type": "war",
+      "name": {
+        "tr": "İlk Sefer: Megina Vadisi Felaketi",
+        "en": "First Campaign: The Megina Valley Disaster"
+      },
+      "desc": {
+        "tr": "Gümüş Yol Denizi'nin güney kıyısında, **Burria** komşusu **Melerya** Devleti'nin saldırısı üzerine Reanloth **~30.000 kişilik** çıkarma ordusunun başında bizzat sefere çıktı.\n\n**Melerya** savunma güçlerinin dar **Megina Vadisi**'ne döşediği basınçla tetiklenen alkimyasal tuzaklar arasında kalan orduda, komuta tepesinin yakınında gerçekleşen bir patlama İmparator'un kulak zarlarını parçaladı. Reanloth hayatta kaldı ama ömür boyu sağır oldu.",
+        "en": "Youthful and eager to prove his martial courage, Reanloth led his army deep into the treacherous gorges of **Megina Valley**. Hidden enemy archers and rockslides encircled his vanguard.\n\nThe Emperor was struck down, his vocal cords ruptured by a jagged arrow, and the legions routed in disarray—an agonizing defeat that left Reanloth permanently mute and consumed by cold, methodical vengeance."
+      },
+      "id": "ev-i-lk-sefer-megina-vadisi-felaketi-29",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "REANLOTH STALLHART",
+      "rulerId": "reanloth-stallhart"
+    },
+    {
+      "ks": "1356",
+      "type": "war",
+      "name": {
+        "tr": "Arathen Savaşı: Kızılköprü Muharebesi",
+        "en": "Arathen War: Battle of Redbridge"
+      },
+      "desc": {
+        "tr": "Reanloth, ağabeyi Zilas'ın ölümüne neden olan komplonun arkasındaki gölge olduğuna inandığı **Arathen** Krallığı ile yüzleşti.\n\n**~40.000 kişilik** tecrübeli Stallhart ordusu, **~30.000 kişilik** hafif zırhlı **Arathen** akıncılarının Kızılköprü yakınlarında kurduğu pusuyu öngörerek ana kuvvetiyle dağların etrafından dolanıp düşmanı arkadan vurdu; pusu kurmaya çalışan **Arathen** akıncıları iki ateş arasında ezici bir yenilgiye uğradı. Bu, yıllarca sürecek Arathen savaşının ilk ve en önemli zaferiydi.",
+        "en": "Seeking retribution for past humiliations, the mute Emperor Reanloth launched an iron strike against the rival Kingdom of **Arathen**.\n\nAt the strategic crossing of **Redbridge**, imperial pikemen held the narrow stone span against ferocious cavalry charges while concealed archers rained fire from the bluffs, breaking the **Arathen** royal army and dictating harsh vassalage terms."
+      },
+      "id": "ev-arathen-savasi-kizilkopru-muharebesi-31",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "REANLOTH STALLHART",
+      "rulerId": "reanloth-stallhart"
+    },
+    {
+      "ks": "1373",
+      "type": "war",
+      "name": {
+        "tr": "Burria'nın Fethi",
+        "en": "Conquest of Burria"
+      },
+      "desc": {
+        "tr": "II. Lun Aldris **Burria**'yı fethetti; imparatorluk en geniş sınırlarına ulaştı.",
+        "en": "Lun Aldris II conquered **Burria**; the empire reached its maximum territorial extent."
+      },
+      "id": "ev-1373-war-7",
+      "tags": [
+        "askeri"
+      ]
+    },
+    {
+      "ks": "1373",
+      "type": "war",
+      "name": {
+        "tr": "Son Fetih: Burria Seferi",
+        "en": "The Final Conquest: The Burria Campaign"
+      },
+      "desc": {
+        "tr": "İmparatorluğun güneydoğusundaki **Burria** Krallığı, İkili Taht Paktı nedeniyle Kral ile Prens arasında bölünmüştü. II. Lun Aldris **~50.000 kişilik** ordusuyla sefere çıktı.\n\nAjanları aracılığıyla Prens'i tarafsızlığa ikna edip İkiz Tepe Geçidi Muharebesi'nde Kral'ın ordusunu dağıttı, ardından verdiği sözü geçersiz sayarak tüm **Burria**'yı ilhak etti.",
+        "en": "Emperor Lun Aldris II spearheaded the subjugation of the proud southern border principality of **Burria**.\n\nUtilizing overwhelming siege machinery, diplomatic isolation of local lords, and coordinated multi-column advances, the campaign brought the last uncommitted regional province under imperial sovereignty, marking the final major offensive expansion in Stallhart history."
+      },
+      "id": "ev-son-fetih-burria-seferi-32",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "II. LUN ALDRİS STALLHART",
+      "rulerId": "ii-lun-aldris-stallhart"
+    },
+    {
+      "ks": "1388",
+      "type": "war",
+      "name": {
+        "tr": "Flosenkha Seferi ve İhanet",
+        "en": "The Flosenkha Campaign and Betrayal"
+      },
+      "desc": {
+        "tr": "Jega'nın gözü yalnızca savunmada değildi; kendi fetih efsanesini yazmak istiyordu. Tahta çıktıktan beş yıl sonra, batıdaki tampon devlet **Flosenkha** Hanedanlığı'na, **Arathen**'e cüretkâr mesajlar yolladığı gerekçesiyle bir sefer düzenlemeye karar verdi.\n\nTaç Diyarı ve **Galetsha** ordularından oluşan **~40.000 kişilik** bir öncü kuvvetle yola çıkıp Malenia açıklarında ordugâh kurdu; Batı Ordularından (**Selya**, **Seltanya**) ~40.000 asker daha yola çıkmıştı — plan, 90.000'i aşan bir orduyla Flosenkha'yı ezmekti.",
+        "en": "Emperor Jega Cal embarked on a dangerous foreign campaign into the coastal marshes of **Flosenkha**.\n\nWhile engaged with hostiles on the front line, treason struck from behind: his ambitious kinsman Gulon conspired with disaffected field commanders, severing the supply trains and abandoning the Emperor's household guard to slaughter."
+      },
+      "id": "ev-flosenkha-seferi-ve-i-hanet-35",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "I. JEGA CAL STALLHART",
+      "rulerId": "i-jega-cal-stallhart"
+    },
+    {
+      "ks": "~1390",
+      "type": "religious",
+      "name": {
+        "tr": "İlk Anne İnancının Yasaklanması",
+        "en": "Banning of the First Mother Faith"
+      },
+      "desc": {
+        "tr": "Denge Konseyi kararıyla İlk Anne inancı imparatorluk genelinde yasaklandı. İnananlar yeraltına çekildi; Üç Yapraklı Yonca sembolü yasadışı ilan edildi.",
+        "en": "By Denge Konseyi decree, the First Mother faith was banned empire-wide. Believers went underground; the Three-Leafed Clover symbol was declared illegal."
+      },
+      "id": "ev-1390-religious-8",
+      "tags": [
+        "mitolojik"
+      ]
+    },
+    {
+      "ks": "1406",
+      "type": "ruler",
+      "name": {
+        "tr": "II. Remal Tahta Çıktı",
+        "en": "Remal II Ascends"
+      },
+      "desc": {
+        "tr": "Büyük Kan Fermanı'nı çıkardı. **KS 1412**'de tapınak ritüelinin ardından gizemli biçimde hayatını kaybetti — olası zehirlenme.",
+        "en": "Issued the Great Blood Edict. Died mysteriously in **KS 1412** after a temple ritual — possible poisoning."
+      },
+      "id": "ev-1406-ruler-9",
+      "tags": [
+        "soylu"
+      ]
+    },
+    {
+      "ks": "1412",
+      "type": "ruler",
+      "name": {
+        "tr": "Rones Demiryumruk Tahta Çıktı",
+        "en": "Rones Iron Fist Ascends"
+      },
+      "desc": {
+        "tr": "**KS 1412–1441**. Demir disiplin ve mutlak merkeziyetçilik. **Burria**'yı haraca bağladı, **Arathen** sınırını dondurdu.",
+        "en": "**KS 1412–1441**. Iron discipline, absolute centralism. Bound **Burria** in tribute, froze the **Arathen** border."
+      },
+      "id": "ev-1412-ruler-10",
+      "tags": [
+        "soylu"
+      ]
+    },
+    {
+      "ks": "1441",
+      "type": "ruler",
+      "name": {
+        "tr": "Elron Sulhsever Tahta Çıktı",
+        "en": "Elron the Peace-Lover Ascends"
+      },
+      "desc": {
+        "tr": "Eyalet kontrollerini gevşetti, **Burria**'yı kalıcı olarak kaybetti. Taşranın özerkleşmesinin kapılarını araladı. İmloth ve Amadon'un babasıdır.",
+        "en": "Loosened provincial controls, permanently lost **Burria**. Opened the door to provincial autonomy. Father of Imloth and Amadon."
+      },
+      "id": "ev-1441-ruler-11",
+      "tags": [
+        "soylu"
+      ]
+    },
+    {
+      "ks": "~1447",
+      "type": "crisis",
+      "name": {
+        "tr": "Burria'nın Kalıcı Sessiz Kopuşu",
+        "en": "Permanent Silent Secession of Burria"
+      },
+      "desc": {
+        "tr": "Elron döneminde (**KS ~1447**) **Burria** Krallığı İkili Taht Paktı varisleri önderliğinde müzakere masasını terk ederek *\"sessiz kopuş\"*la imparatorluktan kalıcı biçimde ayrıldı; ancak yıllık harç ilişkisi sürdü.",
+        "en": "Around **KS 1447** under Emperor Elron, **Burria** permanently seceded via a *\"silent break\"* led by its Dual Throne heirs, maintaining only an annual tribute treaty."
+      },
+      "id": "ev-1450-crisis-12",
+      "tags": [
+        "soylu"
+      ]
+    },
+    {
+      "ks": "1451",
+      "type": "ruler",
+      "name": {
+        "tr": "İmloth Tahta Çıktı",
+        "en": "Imloth Ascends"
+      },
+      "desc": {
+        "tr": "Elron'un **KS 1451**'de uykusunda vefat etmesinin ardından büyük oğlu Imloth tahta çıktı.\n\n*\"Tembel\"* ve *\"Derin Tuzak\"* lakaplarıyla anılan hükümdar döneminde yönetim danışmanlara ve saray dengelerine kaydı; **KS 1452**'de Eron fermanı çıkarıldı, **KS 1453**'te 17 yaşındaki kardeşi Amadon Seltanya Meliki olarak gönderildi.",
+        "en": "Following Elron's peaceful passing in **KS 1451**, his elder son Imloth ascended the throne.\n\nDuring his reign, statecraft drifted to court ministers; Eron's edict was issued in **KS 1452**, and 17-year-old Amadon was appointed Melik of **Seltanya** in **KS 1453**."
+      },
+      "id": "ev-1452-ruler-13",
+      "tags": [
+        "soylu"
+      ]
+    },
+    {
+      "ks": "1458",
+      "type": "crisis",
+      "name": {
+        "tr": "Zeandor'un Doğumu, Selmira'nın Vefatı ve Karabıçaklar",
+        "en": "Birth of Zeandor, Death of Selmira, and the Black Claws"
+      },
+      "desc": {
+        "tr": "**KS 1458**'de Veliaht Zeandor Stallhart dünyaya geldi, ancak İmparatoriçe Selmira doğum sırasında kan kaybından vefat etti.\n\nAynı dönemde **Seltanya** Meliği olan 22 yaşındaki Amadon, eyalet güvenliği ve istihbaratı için Karabıçaklar örgütünü kurdu.",
+        "en": "In **KS 1458** Prince Zeandor was born, though Empress Selmira perished in childbirth.\n\nIn the same era, 22-year-old Amadon, serving his fifth winter as Melik of **Seltanya**, founded the Black Claws intelligence network."
+      },
+      "id": "ev-1458-crisis-14",
+      "tags": [
+        "soylu"
+      ]
+    },
+    {
+      "ks": "1466",
+      "type": "ruler",
+      "name": {
+        "tr": "Amadon'un Tahta Çıkışı",
+        "en": "Amadon Ascends the Throne"
+      },
+      "desc": {
+        "tr": "**KS 1466**'da İmparator Imloth'un vefatıyla, daha önce Yagbu sıfatıyla Kurultay'ı yöneten kardeşi Amadon *\"Yeğenim Zeandor'un canına dokunmamak\"* şartıyla tahta çıktı.\n\nİlk icraat olarak Celios **Selya**'yı azledip Edun **Solgar**'ı Başvezir, Hiles Vizelar'ı ise Dahiliye Veziri atadı.",
+        "en": "In **KS 1466** upon Imloth's passing, his brother Amadon—who had served as Yagbu—ascended the throne under an oath to spare young Zeandor.\n\nHe dismissed Celios **Selya**, named Edun **Solgar** Grand Vizier, and appointed Hiles Vizelar as Interior Minister."
+      },
+      "id": "ev-1463-ruler-15",
+      "tags": [
+        "soylu"
+      ]
+    },
+    {
+      "ks": "1470–1471",
+      "type": "crisis",
+      "name": {
+        "tr": "Büyük Veba Salgını",
+        "en": "The Great Plague"
+      },
+      "desc": {
+        "tr": "**KS 1470–1471** yıllarında kıta genelini vuran yıkıcı veba salgını imparatorluk nüfusunun yaklaşık %10'unu (14,4 milyondan ~13 milyona) silip süpürdü.\n\nŞehir karantinaları ve erzak darlığı ardından Toprağa Bağ Fermanı'na giden ağır sosyoekonomik kriz doğdu.",
+        "en": "A catastrophic continental plague in **KS 1470–1471** claimed roughly 10% of the imperial population (falling from ~14.4M to ~13M), triggering famine quarantines, labor shortages, and the **Soil-Binding Edict**."
+      },
+      "id": "ev-1465-crisis-16",
+      "tags": [
+        "soylu"
+      ]
+    },
+    {
+      "ks": "1471",
+      "type": "crisis",
+      "name": {
+        "tr": "Şehzade Lunin'in Vebadan Ölümü",
+        "en": "Death of Prince Lunin from Plague"
+      },
+      "desc": {
+        "tr": "Amadon'un büyük oğlu Şehzade Lunin **KS 1470–1471** **Büyük Salgın**ı'nda hayatını kaybetti.\n\nAynı salgında **Memanth** Beyi Kalrez Brekfa ve Maarif Veziri Idler Rikler gibi pek çok devlet adamı da öldü; bu kayıplar Amadon'un yönetimini sertleştirdi.",
+        "en": "Amadon's eldest son Prince Lunin perished in the **KS 1470–1471** **Great Plague** alongside **Memanth** lord Kalrez Brekfa and Education Minister Idler Rikler, hardening Amadon's rule."
+      },
+      "id": "ev-1467-crisis-17",
+      "tags": [
+        "soylu"
+      ]
+    },
+    {
+      "ks": "~1472",
+      "type": "ruler",
+      "name": {
+        "tr": "Şehzade Lun Aldris'in Doğumu",
+        "en": "Birth of Prince Lun Aldris"
+      },
+      "desc": {
+        "tr": "Amadon ile İmparatoriçe Meryen'in küçük oğlu II. Lun Aldris, **Büyük Salgın**'ın hemen ardından dünyaya geldi.",
+        "en": "Amadon and Empress Meryen's younger son, Prince Lun Aldris II, was born in the wake of the **Great Plague**."
+      },
+      "id": "ev-1470-ruler-18",
+      "tags": [
+        "soylu"
+      ]
+    },
+    {
+      "ks": "1467",
+      "type": "crisis",
+      "name": {
+        "tr": "Zeandor'un Selya Melikliği (9 Yaşında)",
+        "en": "Zeandor Appointed Melik of Selya (Age 9)"
+      },
+      "desc": {
+        "tr": "**KS 1467**'de 9 yaşındaki Şehzade Zeandor, eski Başvezir Celios **Selya**'nın gözetiminde **Selya** Meliki olarak atandı.\n\nBaşkentten uzaklaşsa da **Selya**'da halk ve deniz ticareti arasında büyüyerek yönetim tecrübesi kazandı.",
+        "en": "In **KS 1467** nine-year-old Prince Zeandor was sent to **Selya** as Melik-Governor under the mentorship of former Grand Vizier Celios **Selya**, gaining administrative and maritime experience."
+      },
+      "id": "ev-1472-crisis-19",
+      "tags": [
+        "soylu"
+      ]
+    },
+    {
+      "ks": "1476",
+      "type": "war",
+      "name": {
+        "tr": "Olinder Albea Suikastı",
+        "en": "Assassination of Olinder Albea"
+      },
+      "desc": {
+        "tr": "**KS 1476**'da Karagöl Çetesi baskını ve Kont Fihor Arhan'ın idamıyla aynı yıl içinde Başkomutan Olinder Albea, Kılıç Geçidi töreninde suikaste kurban gitti.\n\nYerine Doğu Sınırlarından Aertas Sınglew Başkomutanlığa çağrıldı.",
+        "en": "In **KS 1476**, the same year as the Karagöl raid and Count Fihor Arhan's execution, Supreme Commander Olinder Albea was assassinated during the Sword Pass ceremony.\n\nAertas Sınglew was summoned from the east to replace him."
+      },
+      "id": "ev-1479-war-20",
+      "tags": [
+        "askeri"
+      ]
+    },
+    {
+      "ks": "1477",
+      "type": "war",
+      "name": {
+        "tr": "Erthan'ın İsyanının Başlangıcı",
+        "en": "Beginning of Erthan's Rebellion"
+      },
+      "desc": {
+        "tr": "**KS 1477**'de Erthan ve Edlas Arhan liderliğinde kuzeyde başlayan halk isyanı kısa sürede **Solgar** kuvvetlerini Fısıltı / Bakırsu Vadisi'nde yenilgiye uğrattı.",
+        "en": "In **KS 1477** popular rebellion under Erthan and Edlas Arhan erupted in the north, routing provincial **Solgar** levies in the Whisper/Bakırsu Valley."
+      },
+      "id": "ev-1480-war-21",
+      "tags": [
+        "askeri"
+      ]
+    },
+    {
+      "ks": "1477",
+      "type": "war",
+      "name": {
+        "tr": "Bakırsu Vadisi Pususu",
+        "en": "Bakırsu Valley Ambush"
+      },
+      "desc": {
+        "tr": "**KS 1477**'de Reun **Solgar** komutasındaki eyalet ordusu Bakırsu Vadisi'nde pusuya düşürülerek ağır bozguna uğradı. Ardından **Selya**'dan gelen Zeandor, Erthan ile Bakırsu Uzlaşması'nı yaparak savaşı durdurdu.",
+        "en": "In **KS 1477** Reun **Solgar**'s provincial host suffered a crushing ambush in Bakırsu Valley. Zeandor marched from **Selya** and negotiated the **Bakırsu Accord** with Erthan."
+      },
+      "id": "ev-1481-war-22",
+      "tags": [
+        "askeri"
+      ]
+    },
+    {
+      "ks": "1480",
+      "type": "ruler",
+      "name": {
+        "tr": "Zeandor'un Tahta Çıkışı (KS 1480)",
+        "en": "Zeandor Ascends the Throne (KS 1480)"
+      },
+      "desc": {
+        "tr": "**KS 1480**'de İmparator Amadon'un vefatının ardından açılan mühürlü vasiyetlerle yeğeni Zeandor Stallhart meşru İmparator ilan edildi. Edun **Solgar** sürgüne gönderildi, Rean Certfa Başkomutan atandı.",
+        "en": "In **KS 1480**, following Amadon's death, sealed imperial wills confirmed nephew Zeandor Stallhart as rightful Emperor. Edun **Solgar** was exiled and Rean Certfa became Supreme Marshal."
+      },
+      "id": "ev-1491-ruler-23",
+      "tags": [
+        "soylu"
+      ]
+    },
+    {
+      "ks": "1146-1148",
+      "type": "war",
+      "name": {
+        "tr": "İkinci Nýrdal Savaşı: Kurucu'nun İntikamı",
+        "en": "Second Nýrdal War: The Founder's Vengeance"
+      },
+      "desc": {
+        "tr": "İlk emri intikamdı. **Kutsal Kan Doktrini** ile motive olmuş **~18.000 kişilik** ordusuyla, **Darova**'dan ders çıkararak bu kez vur-kaç taktikleri ve hızlı süvari manevralarıyla **~16.000 kişilik** düşman kuvvetini yordu ve ikmal hatlarını kesti.\n\nHaftalarca süren yıpratma savaşının ardından Aleron Ovası'nda son kez karşılaştılar. Craes, bizzat yönettiği bir süvari hücumuyla **Nýrdal** Kralı'nı öldürdü; **Nýrdal** ordusu tamamen yok edildi ve krallıkları ilhak edildi.\n\nZafer pahalıya mal oldu: ayağından aldığı yara onu hayatının sonuna dek aksak bıraktı.",
+        "en": "Following his miraculous return from captivity, I. Craes reorganized his forces into the first professional Imperial Legions.\n\nOver two years of unrelenting warfare, he battered **Nýrdal**'s outer garrisons, outmaneuvered King Rogan's elite cavalry, captured the ancestral border keeps, and forced **Nýrdal** into a punitive peace treaty that recognized Stallhart primacy across the central plains."
+      },
+      "id": "ev-i-kinci-n-rdalsavasi-kurucu-nun-i-ntikam-3",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "I. CRAES STALLHART",
+      "rulerId": "craes"
+    },
+    {
+      "ks": "1157-1160",
+      "type": "war",
+      "name": {
+        "tr": "Eretay Savunması: Son Direniş",
+        "en": "The Defense of Eretay: The Founder's Last Stand"
+      },
+      "desc": {
+        "tr": "Craes'in yaşlandığı söylentileri üzerine doğudaki **Eretay** Krallığı saldırıya geçti ve ilk meydan muharebelerini kazanarak ilerledi. Stallhart Krallığı, muhtemelen bir kale kuşatması ya da stratejik bir geçitte, son bir direnişle **Eretay** ordusunu ağır kayıplarla geri püskürttü.\n\nBu zafer, Kurucu Kral'ın son gücünü de tüketti. Yıllardır biriktirdiği sayısız muharebe yarasına yenik düşen I. Craes Stallhart, **KS 1160**'ta hayata gözlerini yumdu.",
+        "en": "During the twilight years of the Founder's reign, a massive coalition of dispossessed feudal remnants and barbarian marauders besieged the frontier bastion of **Eretay**.\n\nDespite crippling battle wounds and failing health, the elderly Craes commanded the ramparts in person, holding the perimeter until relief legions arrived to shatter the siege."
+      },
+      "id": "ev-eretay-savunmasi-son-direnis-4",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "I. CRAES STALLHART",
+      "rulerId": "craes"
+    },
+    {
+      "ks": "1161-1163",
+      "type": "war",
+      "name": {
+        "tr": "Nadima-Garnor Sessiz İç Savaşı",
+        "en": "Nadima-Garnor Silent Civil War"
+      },
+      "desc": {
+        "tr": "Zafer, kardeşler arasına barış değil iktidar mücadelesi getirdi. I. Nadima gücünü **Kutsal Kan Doktrini**'nden, halkın barış özleminden ve Dini Kademe'nin desteğinden alıyordu; Prens Garnor ise ordudan, **Memanth** ve **Solgar** gibi askerî eyalet valilerinden ve zaferin şöhretinden.\n\nBu iç savaş meydanlarda değil Kurultay koridorlarında fısıltılar ve kararnamelerle yürütüldü. **KS 1163**'te kırılgan bir güç paylaşımı sağlandı: Prens Garnor Başvezir olarak devleti fiilen yönetti, Nadima ise ruhani ve meşru İmparatoriçe olarak tahtta kaldı.",
+        "en": "Upon the death of I. Craes, a venomous succession dispute erupted between Empress Nadima I and her ambitious brother Prince Garnor.\n\nAvoiding destructive open warfare that would tear the young realm apart, the siblings waged a shadowy war of assassinations, court patronage, and provincial allegiance, culminating in a pragmatic power-sharing concordat."
+      },
+      "id": "ev-nadima-garnor-sessiz-i-c-savasi-5",
+      "tags": [
+        "askeri",
+        "siyasi"
+      ],
+      "ruler": "I. NADİMA STALLHART",
+      "rulerId": "i-nadima-stallhart"
+    },
+    {
+      "ks": "1197-1204",
+      "type": "ruler",
+      "name": {
+        "tr": "Galetsha'nın Bastırılması",
+        "en": "Pacification of Galetsha"
+      },
+      "desc": {
+        "tr": "İlk işi babasının yarım bıraktığı bir hesabı kapatmak oldu: kuzeydeki zengin maden yataklarına sahip asi **Galetsha** bölgesi hâlâ imparatorluğun böğründeki bir dikendi.\n\nGençliğindeki gibi bizzat ordunun başına geçmedi; en güvendiği komutanlarını gönderdi. Xora ve Eksagna beyliklerinin direnişi kısa ve kanlı oldu; **Galetsha**'nın madenleri kısa sürede imparatorluk hazinesine akmaya başladı.",
+        "en": "During the reign of Garnor Stallhart, the powerful northern marcher lordships of **Galetsha** revolted against royal tithes and centralization.\n\nGarnor responded with methodical ruthlessness: seven years of sieges, fort-building, and economic blockades broke the rebel nobility's defiance, establishing hereditary governorships answerable directly to the crown."
+      },
+      "id": "ev-galetsha-nin-bastirilmasi-7",
+      "tags": [
+        "soylu"
+      ],
+      "ruler": "GARNOR STALLHART",
+      "rulerId": "i-garnor-stallhart"
+    },
+    {
+      "ks": "1248-1249",
+      "type": "war",
+      "name": {
+        "tr": "Büyük Savaş: Seltanya'nın Fethi",
+        "en": "The Great War: Conquest of Seltanya"
+      },
+      "desc": {
+        "tr": "Saltanatını kanla sağlamlaştıran Scifella'nın bir zafere ihtiyacı vardı. Gözünü, büyük amcasının kızı Zelen'in soyunun hüküm sürdüğü **Seltanya** Krallığı'na dikti.\n\n**Seltanya** başkentini hem karadan hem de babasının inşa ettirdiği donanmayı kullanarak denizden kuşattı; tam 86 gün süren kuşatmanın ardından **KS 1249** güzünde **Seltanya**'nın son kralı diz çöktü. Bu zaferle imparatorluk ona *\"Fatih\"* unvanını verdi.",
+        "en": "Empress Scifella resolved the centurylong imperial obsession by mounting a colossal invasion of the mountain kingdom of **Seltanya**.\n\nEmploying scorched-earth logistics, elite mountain corps, and relentless winter assaults, Scifella stormed their cliffside capital, dethroned their dynasty, and integrated **Seltanya** as an imperial province under martial law."
+      },
+      "id": "ev-buyuk-savas-seltanya-nin-fethi-14",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "SCIFELLA STALLHART",
+      "rulerId": "i-scifella-stallhart"
+    },
+    {
+      "ks": "1263-1275",
+      "type": "war",
+      "name": {
+        "tr": "Alimin Saltanatı: Barış Dönemi",
+        "en": "Reign of the Scholar: The Era of Peace"
+      },
+      "desc": {
+        "tr": "Metinlerde hükümdarlığı boyunca büyük bir savaş yaşanmadığı açıkça belirtilir. Savaş naraları yerine başkent Arava'nın karşı kıyısında mermer ve bilgelikten oluşan devasa **Büyük Kütüphane**'yi inşa ettirdi.\n\nGenerallerin ve savaş lordlarının yerini himayesindeki sanatçılar, filozoflar ve tarihçiler aldı — sarayı bir kışladan çok bir akademiye dönüştürdü. Ordular yerine ticaret kervanları yola çıktı; zengin **Galantha** Ada Devletleri ile yapılan anlaşmalarla hazine zenginleşti.",
+        "en": "Emperor Craes II, renowned as 'The Scholar' and 'The Peaceful', governed the empire for twelve tranquil winters without initiating an aggressive war.\n\nHe devoted imperial revenues to the construction of the **Great Library** of Arava, legal codified charters, and agricultural canal systems, inaugurating the high imperial civil renaissance."
+      },
+      "id": "ev-alimin-saltanati-baris-donemi-16",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "II. CRAES STALLHART",
+      "rulerId": "ii-craes-stallhart"
+    },
+    {
+      "ks": "1307-1309",
+      "type": "war",
+      "name": {
+        "tr": "Başkent İsyanı: Düzmece Craes Ayaklanması",
+        "en": "Capital Rebellion: The False Craes Uprising"
+      },
+      "desc": {
+        "tr": "İmparatorluk zirvedeyken Arava'nın kalbinde Kurucu Craes'in kayıp soyundan geldiğini öne süren sahte bir Craes din temelli büyük bir ayaklanma başlattı.\n\nİki yıl süren acımasız şehir çatışmalarının en büyük yıkımı, II. Craes'in yaptırdığı **Büyük Kütüphane**'nin fanatiklerce ateşe verilmesi oldu; yüzlerce yıllık yazılı miras küle döndü. Bu olay Merethorn'u acımasız bir tirana çevirdi ve isyan kanlı tasfiyelerle bastırıldı.",
+        "en": "A charismatic demagogue claiming to be the resurrected Founder Craes rallied thousands of urban poor, disenfranchised guilds, and religious zealots in the capital Arava.\n\nEmperor Merethorn I faced a violent insurrection at the palace gates; after days of bloody street fighting, the imperial guard crushed the revolt, and the ringleaders were executed."
+      },
+      "id": "ev-baskent-i-syani-duzmece-craes-ayaklanmas-27",
+      "tags": [
+        "askeri",
+        "siyasi"
+      ],
+      "ruler": "I. MERETHORN STALLHART",
+      "rulerId": "i-merethorn-stallhart"
+    },
+    {
+      "ks": "1470-1471",
+      "type": "ruler",
+      "name": {
+        "tr": "Büyük Salgın / Kıtasal Kıyamet",
+        "en": "The Great Plague / Continental Apocalypse"
+      },
+      "desc": {
+        "tr": "Amadon'un döneminde tüm kıtayı vuran bir veba salgını yaşandı; oğlu Prens Lunin bu salgında hayatını kaybetti.",
+        "en": "During the late reign of Emperor Amadon Stallhart, a catastrophic virulent pestilence swept across the continent.\n\nEntire cities were decimated, trade networks collapsed, and harvest failure plunged the provinces into starvation, fracturing the socio-economic foundations of the Empire and driving the grief-stricken Emperor into severe paranoia."
+      },
+      "id": "ev-buyuk-salgin-kitasal-kiyamet-48",
+      "tags": [
+        "soylu"
+      ],
+      "ruler": "İMPARATOR AMADON STALLHART",
+      "rulerId": "amadon"
+    },
+    {
+      "ks": "?",
+      "type": "war",
+      "name": {
+        "tr": "Dini Reform, Anıt ve Fetihler",
+        "en": "Religious Reforms, Monuments and Consolidations"
+      },
+      "desc": {
+        "tr": "I. Nadima tüm enerjisini inanca yöneltti: Konsey Tanrıları dininin kurallarını standartlaştırdı, eski tapınakları restore ettirip yenilerini inşa ederek Mabed teşkilatını devletin temel direklerinden biri hâline getirdi.\n\nBabası I. Craes için başkentte devasa bir anıt diktirdi. Bu sırada Garnor Başvezir sıfatıyla ordunun başında sefere çıkarak Zela Beyliği gibi direniş noktalarını imparatorluğa kattı; Garnor fethetti, Nadima fetihleri tanrıların iradesi olarak kutsadı.",
+        "en": "Empress Nadima I codified the divine lineage of House Stallhart, instituting state rites honoring the Aegis Galdra and the Council of Balance.\n\nShe financed grand basalt temples, paved imperial highways, and established the Divine Decrees that elevated the monarch from feudal overlord to consecrated living sovereign."
+      },
+      "id": "ev-dini-reform-anit-ve-fetihler-6",
+      "tags": [
+        "askeri",
+        "siyasi"
+      ],
+      "ruler": "I. NADİMA STALLHART",
+      "rulerId": "i-nadima-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "war",
+      "name": {
+        "tr": "Veraset Fermanı",
+        "en": "Imperial Succession Decree of Garnor"
+      },
+      "desc": {
+        "tr": "İmparator Garnor (**KS 1197–1204**), kendi hayatının bir dersi olarak gelecekteki Nadima ve Garnor çekişmelerini —inancın kılıçla savaşmasını— önlemek amacıyla Veraset Fermanı'nı çıkardı.\n\nBuna göre tahtın muhtemel varisleri 16 yaşını aşmış olmalı ve eyalet yönetiminde tecrübe kazanmalıydı; çocuk varislerin tahta oturtulması yasaklandı.",
+        "en": "Determined to eliminate ambiguity in the imperial succession, Emperor Garnor issued a landmark constitutional decree: the throne could pass strictly through verified elder bloodline, prioritizing proven administrative capability and military command, ending tribal election traditions among regional warlords."
+      },
+      "id": "ev-veraset-fermani-8",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "GARNOR STALLHART",
+      "rulerId": "i-garnor-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "war",
+      "name": {
+        "tr": "Diğer Seferler: Genişlemenin Devamı",
+        "en": "Further Expeditions: Expansion Unbound"
+      },
+      "desc": {
+        "tr": "**Selya** Deniz Seferi (**KS 1253**): yeni donanmasıyla **Selya** Eyaleti'ni fethetti, denizlerdeki hakimiyeti pekiştirdi. **Solgar**'ın İlhakı (KS 1254): zengin Solgar Devleti'nin yaşlı lideriyle siyasi bir evlilik yaparak, tek bir ok atmadan Solgar'ı miras yoluyla imparatorluğa kattı — gaddarlığı kadar zekasının da bir kanıtı.\n\n**Pilkard** Adası'nın Zaptı (**KS 1258**): stratejik öneme sahip adayı ele geçirerek ticaret yolları ve donanma üsleri üzerinde tam kontrol sağladı.",
+        "en": "Following the fall of **Seltanya**, Empress Scifella dispatched expeditionary armies to secure outer marches, subdue border raiders, and construct coastal watchtowers, cementing Stallhart supremacy across both slopes of the great divide."
+      },
+      "id": "ev-diger-seferler-genislemenin-devami-15",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "SCIFELLA STALLHART",
+      "rulerId": "i-scifella-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "war",
+      "name": {
+        "tr": "İç Çatışma: Kırık Kalkan",
+        "en": "Internal Clashes: The Broken Shield"
+      },
+      "desc": {
+        "tr": "II. Craes'in karşılaştığı asıl savaş meydanlarda değil Kurultay koridorlarında ve halkın zihnindeydi. Annesi Fatih Scifella'nın Solgarlı bir soyluyla evlenmesi sonucu damarlarında **Solgar** kanı taşıması, muhafazakâr soylular ve Dini Kademe nezdinde *\"yarım kan\"* tartışması yarattı.\n\nAyrıca iktidarı bir babadan değil Fatih İmparatoriçe annesinden devralmış olması askerî kademenin gözünde konumunu sarstı.",
+        "en": "Factions of hawkish generals dissatisfied with Craes II's pacifist policies secretly funded provincial border skirmishes to provoke war.\n\nCraes II dismantled the cabal with quiet judicial tribunals and financial audits rather than public executions, preserving domestic tranquility at the cost of simmering military resentment."
+      },
+      "id": "ev-i-c-catisma-kirik-kalkan-17",
+      "tags": [
+        "askeri",
+        "siyasi"
+      ],
+      "ruler": "II. CRAES STALLHART",
+      "rulerId": "ii-craes-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "war",
+      "name": {
+        "tr": "Arava Kuşatması ve Gaspçı'nın Sonu",
+        "en": "Siege of Arava and End of the Usurper"
+      },
+      "desc": {
+        "tr": "**Kızılçay** zaferinin ardından **Solgar**, **Galetsha** ve **Onneva** orduları Prens Atrion'un sancağı altında Arava'yı kuşattı. Başkent halkının ayaklanmasıyla kaçacak yeri kalmayan Gaspçı Mazurekt gece karanlığında limandan kaçmaya çalışırken denizde yakalandı.\n\nYargılaması kısa sürdü; **Kutsal Kan Doktrini**'ni çiğnediği için kanı dökülmeden bir gemi direğinde boğularak idam edildi.",
+        "en": "Following victory at the Red River, Prince Atrion surrounded the capital Arava where the usurper Mazurekt had fortified himself.\n\nAfter weeks of bombardment and palace infiltration, Mazurekt was cornered in the throne room and slain, restoring the legitimate branch of the dynasty."
+      },
+      "id": "ev-arava-kusatmasi-ve-gaspci-nin-sonu-19",
+      "tags": [
+        "askeri",
+        "siyasi"
+      ],
+      "ruler": "MAZUREKT STALLHART",
+      "rulerId": "mazurekt-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "war",
+      "name": {
+        "tr": "Reform Savaşları: Gelecekteki Krizleri Önlemek",
+        "en": "Wars of Reform: Preempting Dynastic Crises"
+      },
+      "desc": {
+        "tr": "I. Atrion, gelecekteki taht krizlerini kansız biçimde önlemek için iki köklü mekanizma kurdu: Sürgün Fermanı ile taht için potansiyel tehlike sayılan uzak kuzenlerin imparatorluk dışına veya müttefik saraylara gönderilmesini yasalaştırdı; **Altın Kafes Metodu** ile yakın rakipleri başkent çevresindeki konforlu ama sıkı korunan malikanelerde gözetim altına aldı.\n\nBu yasaları ilk olarak affettiği Mazurekt'in soyuna uyguladı.",
+        "en": "Emperor Atrion I reorganized provincial levies into standing regional corps answerable only to the central Divan.\n\nMinor baronial uprisings against central taxation were efficiently suppressed, instituting the **Golden Cage** policy wherein cadet branches were hosted at court as honored guests and subtle hostages."
+      },
+      "id": "ev-reform-savaslari-gelecekteki-krizleri-on-21",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "I. ATRİON STALLHART",
+      "rulerId": "i-atrion-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "war",
+      "name": {
+        "tr": "İnanç Krizinin Bastırılması",
+        "en": "Suppression of the Faith Crisis"
+      },
+      "desc": {
+        "tr": "Gaspçı'nın eylemleri ve II. Craes'in *\"lekeli\"* kanı hakkındaki propaganda, muhafazakâr bölgelerde dini kargaşaya yol açmıştı.\n\nAtrion topyekûn ordu göndermek yerine güç ve diplomasiyi birleştirdi: saygın rahipleri isyancı bölgelere göndererek halkı teskin etti, aynı zamanda bu bölgelerin yakınına sadık bir Lejyon yerleştirerek gözdağı verdi. Bu birleşik strateji isyanların büyük bir savaşa dönüşmeden sona ermesini sağladı.",
+        "en": "Propaganda questioning the theological legitimacy of the throne following the civil war stirred fanatic unrest across traditionalist provinces.\n\nAtrion combined diplomacy and decisive displays of ecclesiastical authority, convening the Synod of Arava to reaffirm the Divine Mandate of House Stallhart."
+      },
+      "id": "ev-i-nanc-krizinin-bastirilmasi-22",
+      "tags": [
+        "askeri",
+        "siyasi"
+      ],
+      "ruler": "I. ATRİON STALLHART",
+      "rulerId": "i-atrion-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "war",
+      "name": {
+        "tr": "Kıyıların Pasifize Edilmesi: Khasinya Ablukası",
+        "en": "Coastal Pacification: Blockade of Khasinya"
+      },
+      "desc": {
+        "tr": "Domkha Remal'in ilk hedefi donanmayı kıyı savunma gücünden açık deniz hâkimiyetine taşımaktı. **Khasinya** adasındaki isyanlara karşı on binlerce asker yerine **~40 gemilik** hızlı abluka filosu ve **~2.000 kişilik** deniz piyadesi gönderdi.\n\nTüm limanları kapatıp isyancı liderleri gece baskınıyla etkisiz hale getirerek adayı Ertae Antlaşması'yla barışa zorladı.",
+        "en": "Emperor Remal transformed the fleet from a seasonal coastguard into a permanent blue-water navy.\n\nQuelling unrest in the maritime marches, imperial squadrons instituted a yearlong naval blockade of the pirate-sheltering roadsteads of **Khasinya**, compelling the islanders to accept imperial naval inspectors."
+      },
+      "id": "ev-kiyilarin-pasifize-edilmesi-khasinya-abl-23",
+      "tags": [
+        "askeri",
+        "siyasi"
+      ],
+      "ruler": "REMAL STALLHART",
+      "rulerId": "domkha-remal-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "war",
+      "name": {
+        "tr": "Aşk ve Tiranlık: İç Cephedeki Savaş",
+        "en": "Love and Tyranny: War on the Domestic Front"
+      },
+      "desc": {
+        "tr": "Domkha Remal'in soylu olmayan bir saray cariyesiyle evlenip oğullarını meşru varis ilan etmesi Dini Kademe'de büyük tepki doğurdu.\n\nRahipler \"**Kutsal Kan Doktrini**\"nin lekelendiğini vaaz etmeye başlayınca Remal, kendisine karşı çıkan dinî otoriteleri **Büyük Tasfiye** ile idam ettirdi ve Mabed'in başına yeni yöneticiler getirterek oğullarının meşruiyetini tasdik eden ferman çıkarttırdı. O günden sonra Mabed üzerinde sivil denetim kalıcılaştı.",
+        "en": "Shattering centuries of dynastic protocol, Emperor Remal married a lowborn palace consort instead of a noble heiress and legitimized their offspring as imperial heirs.\n\nWhen high nobility protested, Remal responded with iron decrees, stripping dissenting councilors of estates and exiling obstinate grandees."
+      },
+      "id": "ev-ask-ve-tiranlik-i-c-cephedeki-savas-25",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "REMAL STALLHART",
+      "rulerId": "domkha-remal-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "crisis",
+      "name": {
+        "tr": "İbretlik Ceza ve Prens Zilas'ın Ölümü",
+        "en": "Exemplary Punishment and the Death of Prince Zilas"
+      },
+      "desc": {
+        "tr": "Merethorn, bir daha kimsenin böyle bir cürette bulunamaması için sahte Craes'in ve yüzlerce isyancının kafasını kestirip başkent surlarına çaktırdı; aylarca orada çürümeye bırakıldı.\n\nSaltanatının ilerleyen döneminde, kendi büyük oğlu Prens Zilas'ı bizzat boğdurarak hanedanın meşruiyetini kendi elleriyle lekeledi.",
+        "en": "To deter future insurrections following the **False Craes** revolt, Merethorn I mounted the severed heads of the conspirators along Arava's outer walls for months.\n\nLater in his reign, when his own son Prince Zilas was implicated in a treasonous court conspiracy, Merethorn demonstrated cold dynastic primacy by enforcing his execution."
+      },
+      "id": "ev-i-bretlik-ceza-ve-prens-zilas-in-olumu-28",
+      "tags": [
+        "soylu",
+        "siyasi"
+      ],
+      "ruler": "I. MERETHORN STALLHART",
+      "rulerId": "i-merethorn-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "war",
+      "name": {
+        "tr": "İntikam Seferleri: Sessizliğin Uyanışı",
+        "en": "Retaliation Campaigns: Awakening of the Silent"
+      },
+      "desc": {
+        "tr": "Sessizlik onu zayıflatmak yerine dikkatini dağıtan tüm sesleri ortadan kaldırdı ve zihnini intikama odakladı. Yıllarını uyum sağlamaya, imparatorluğu yönetmeye ve ordusunu yeniden yapılandırmaya adadı.\n\n**Melerya**'nın Fethi (**KS 1351**): yenilenmiş donanmasıyla geri dönüp bu kez vadiye saldırmak yerine kuzey kıyılarını ablukaya alarak çıkarma harekâtlarıyla fethetti — tuzakları etkisiz hale getirerek düşmanı kendi kurallarıyla yendi.",
+        "en": "Physical silence stripped away all distractions for Emperor Reanloth, sharpening his intellect onto cold strategic vengeance.\n\nHe spent years reforming weapon foundries and logistics, unleashing a wave of punitive expeditions that systematically eradicated the warlords who had laid the trap at **Megina Valley**."
+      },
+      "id": "ev-i-ntikam-seferleri-sessizligin-uyanisi-30",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "REANLOTH STALLHART",
+      "rulerId": "reanloth-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "religious",
+      "name": {
+        "tr": "\"Yeter\" Fermanı ve İmparatorluğun Zirvesi",
+        "en": "The Decree of 'Enough' and the Empire's Zenith"
+      },
+      "desc": {
+        "tr": "II. Lun Aldris, bir imparatorluğun taşıyabileceğinden fazla genişlemenin merkezî otoriteyi çökerteceğini öngörerek *\"Yeter Fermanı\"*nı ilan etti ve fetihleri durdurdu.\n\nBu dönemde imparatorluk 12 eyalet ve merkez Başsancak'tan (ilaveten vergiye bağlı **Burria**) oluşuyordu; kıta ölçeğinde kuzeyden güneye seksen günlük, doğudan batıya altmış günlük bir mesafe, ~7,8 milyon km² yüzölçümü ve 14 milyona yaklaşan bir nüfus tek merkezden yönetiliyordu.",
+        "en": "Gazing upon maps stretching from ocean to ocean, Lun Aldris II felt deep foreboding rather than vanity.\n\nRecognizing that overextension would crush the imperial apparatus, he took an unprecedented step in world history: he officially proclaimed the Decree of 'Enough', halting offensive foreign conquests to focus entirely on governance, culture, and internal stability."
+      },
+      "id": "ev-yeter-fermani-ve-i-mparatorlugun-zirvesi-33",
+      "tags": [
+        "mitolojik"
+      ],
+      "ruler": "II. LUN ALDRİS STALLHART",
+      "rulerId": "ii-lun-aldris-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "ruler",
+      "name": {
+        "tr": "Altın Çağ ve Çöküşün Tohumları",
+        "en": "The Golden Age and the Seeds of Decay"
+      },
+      "desc": {
+        "tr": "II. Lun Aldris saltanatının son yıllarını fetih yerine bilim, edebiyat ve şiire adadı; kendisi de lirik şiirleriyle anıldı.\n\nNe var ki başkentte barış ve kültür yükselirken taşra valileri merkezin zayıflayan denetiminden yararlanarak kendi yerel güçlerini ve vergi defterlerini büyütmeye başladılar.",
+        "en": "Emperor Lun Aldris II spent the remainder of his long reign patronizing arts, architecture, philosophy, and poetry. Arava blossomed with lyric halls and botanical courtyards.\n\nYet peace dulled the military reflexes of the legions, and provincial nobles grew accustomed to luxury, sowing the quiet seeds of future decline."
+      },
+      "id": "ev-altin-cag-ve-cokusun-tohumlari-34",
+      "tags": [
+        "soylu"
+      ],
+      "ruler": "II. LUN ALDRİS STALLHART",
+      "rulerId": "ii-lun-aldris-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "war",
+      "name": {
+        "tr": "Hibas Katliamı ve İmparatorun Düşüşü",
+        "en": "The Hibas Massacre and the Emperor's Downfall"
+      },
+      "desc": {
+        "tr": "Hazırlıksız yakalanan Jega'nın sadık birlikleri ile Gulon'un isyancı ordusu Hibas Köyü yakınlarında kanlı bir çarpışmaya girdi; **~10.000 asker** o gün can verdi.\n\nJega, geriye kalanları toplamak için başkente çekilmeye çalıştı, ancak Gulon'un eniştesi General Kalberan, ordunun bir kanadıyla gizlice ayrılıp geri çekilme yolunu kesmişti. İki ordu arasında sıkışan Jega'nın birlikleri tamamen yok edildi; savaş meydanında I. Jega Cal ve Başveziri katledildi.",
+        "en": "Ambushed by the rebel army of Prince Gulon near the hamlet of Hibas, the loyalist household guard of Emperor Jega Cal was encircled and butchered in an atrocity that claimed ~10,000 lives.\n\nAbandoned by treasonous field marshals, Jega Cal died fighting sword in hand, plunging the realm into dynastic chaos."
+      },
+      "id": "ev-hibas-katliami-ve-i-mparatorun-dususu-36",
+      "tags": [
+        "askeri",
+        "siyasi"
+      ],
+      "ruler": "I. JEGA CAL STALLHART",
+      "rulerId": "i-jega-cal-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "war",
+      "name": {
+        "tr": "Gulon'un Kuşatması ve Sonu",
+        "en": "The Siege of Gulon and His Demise"
+      },
+      "desc": {
+        "tr": "Gulon başkenti kuşattığında, artık yorgun bir orduyla meşru bir imparatoriçenin savunduğu aşılmaz duvarlarla karşılaştı; kuşatma başarısız oldu.\n\nBu sırada doğudaki **Arathen** Krallığı bu iç savaşı tanrıların bir lütfu olarak görüp ordu toplamaya başladı. Gulon bitap düşmüş ordusuyla doğuya kaçtı ama beklediği desteği bulamadı; *\"Hain\"* ilan edilip her yerde arandı.\n\nÖnce Örebas'a, ardından ironik biçimde Jega'nın savaş açtığı **Flosenkha**'ya sığındı. Orada esir hayatı yaşadı ve Nadima'nın tahta çıkışında idam edildi.",
+        "en": "The usurper Gulon marched his mutinous host upon Arava to claim the vacant throne, but was halted by the impenetrable walls defended by Empress Nadima II. As the siege foundered, loyalist reinforcements took Gulon's army in the rear, annihilating his host and executing the traitor before the Golden Gate."
+      },
+      "id": "ev-gulon-un-kusatmasi-ve-sonu-37",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "II. NADİMA STALLHART",
+      "rulerId": "ii-nadima-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "crisis",
+      "name": {
+        "tr": "Kış İmparatoriçesi'nin Mücadelesi",
+        "en": "The Struggle of the Winter Empress"
+      },
+      "desc": {
+        "tr": "Gaspçı kardeşi Gulon'un ihanetini hızla bastırarak Arava tahtını koruyan II. Nadima (**Kış İmparatoriçesi**), on yıllık zorlu saltanatında doğudan gelen **Arathen** akınlarıyla boğuştu.\n\nHanedan istisnası olarak tahtta otursa da askerî kademenin tam desteğini sağlamakta zorlandı ve bu gerilim saltanatı boyunca fısıltılara konu oldu.",
+        "en": "The reign of Nadima II, remembered as the '**Winter Empress**', was beset by unrelenting domestic adversity and external invasions from the eastern kingdom of **Arathen**.\n\nDeprived of unanimous military support due to court misogyny, she nevertheless defended the borders through sheer strategic grit and austere financial stewardship."
+      },
+      "id": "ev-kis-i-mparatoricesi-nin-mucadelesi-38",
+      "tags": [
+        "soylu"
+      ],
+      "ruler": "II. NADİMA STALLHART",
+      "rulerId": "ii-nadima-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "crisis",
+      "name": {
+        "tr": "Selya İsyanları",
+        "en": "The Selya Rebellions"
+      },
+      "desc": {
+        "tr": "Donanmanın kalbi **Selya** Eyaleti'ndeki milliyetçi soylular, meşruiyeti tartışmalı *\"Piç İmparator\"* Lunrye'nin otoritesini tanımayı reddetti.\n\nLunrye ordularını süratle güneye indirip Selys Limanı'ndaki isyan elebaşılarını hızla yakalattı ve idam ettirdi; **Selya**'da düzeni korkuyla tesis etse de halkın gönlünü kazanamadı.",
+        "en": "Refusing to accept the legitimacy of the disputed sovereign, the maritime province of **Selya**—cradle of the imperial navy—revolted in open defiance.\n\nEmperor Lunrye marched forces south, fighting savage counter-insurgency battles along canals, estuary fortresses, and coastal harbors to restore imperial control."
+      },
+      "id": "ev-selya-i-syanlari-39",
+      "tags": [
+        "soylu",
+        "siyasi"
+      ],
+      "ruler": "LUNRYE STALLHART",
+      "rulerId": "lunrye-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "war",
+      "name": {
+        "tr": "Gümüş Yol Denizi'nin Temizliği",
+        "en": "Cleansing of the Silver Way Sea"
+      },
+      "desc": {
+        "tr": "İç savaşın yarattığı otorite boşluğu, Stallhart ile **Melerya** ve **Galantha** arasındaki ana ticaret yolu olan Gümüş Yol Denizi'ni bir korsan cennetine çevirmişti.\n\nLunrye, yıllardır limanlarda çürüyen gemileri yeniden düzenleyerek denize sürdü ve korsanların üs olarak kullandığı küçük adaları tek tek *\"temizleyerek\"* deniz ticaretini yeniden güvenli hâle getirdi — askeri olduğu kadar ekonomik bir zafer.",
+        "en": "Capitalizing on the civil war, pirate cartels turned the vital trade waters between Stallhart, **Melerya**, and **Galantha** into lawless hunting grounds.\n\nEmperor Lunrye refurbished mothballed galleys and personally directed an aggressive maritime sweep that cleared the sealanes and restored imperial tariffs."
+      },
+      "id": "ev-gumus-yol-denizi-nin-temizligi-40",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "LUNRYE STALLHART",
+      "rulerId": "lunrye-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "war",
+      "name": {
+        "tr": "Pilkard Kuşatması (Başarısızlık)",
+        "en": "Siege of Pilkard: An Operational Setback"
+      },
+      "desc": {
+        "tr": "Düzeni sağladıktan sonra gücünü pekiştirmek için stratejik **Pilkard** Adası'nı kuşattı. Ancak bu, askeri dehasının sınırlarını gösteren bir ders oldu: kara savaşının hızlı taktiklerinde usta olan Lunrye, uzun ve yıpratıcı bir deniz kuşatmasında sabrının ve kaynaklarının sınırlarını aştı.\n\n**Pilkard**'ın sarp kayalıkları ve inatçı savunması karşısında ordusu ağır kayıplar verdi; Lunrye saltanatının tek büyük askeri yenilgisini kabul ederek kuşatmayı kaldırmak zorunda kaldı.",
+        "en": "Seeking to project imperial sea power outward, Lunrye laid siege to the fortified island haven of **Pilkard**.\n\nHowever, unfamiliarity with treacherous tidal shoals and seasonal gales crippled the naval siege lines, inflicting a humbling tactical defeat that exposed the limits of imperial naval reach."
+      },
+      "id": "ev-pilkard-kusatmasi-basarisizlik-41",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "LUNRYE STALLHART",
+      "rulerId": "lunrye-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "ruler",
+      "name": {
+        "tr": "Büyük Kan Fermanı (Resmî Anlatı: \"Şüphenin Mührü\")",
+        "en": "The Great Blood Decree (Official Narrative: 'Seal of Suspicion')"
+      },
+      "desc": {
+        "tr": "Resmî İmparatorluk Yıllıkları'na göre II. Remal tahta çıktığı gün Stallhart kanının her dünyevi güçten üstün olduğunu ilan eden Büyük Kan ve *\"Sulanan Kan\"* Fermanı'nı yayımladı: \"Stallhart'ın en cılız damlası yabancı bir tacın en saf ırmağından daha kutsaldır.\"\n\nBöylece meşruiyeti tartışmalı varisler için hukuki bir kalkan oluşturdu ve altı yıllık saltanatında **Arathen** akınlarını **Kızıl Vadi** Çarpışması'nda durdurdu.",
+        "en": "Upon his ascension, II. Remal promulgated the **Great Blood Decree**, declaring that the sacred bloodline of Stallhart stood elevated above every secular title, guild charter, and provincial charter.\n\nHis six-winter reign was defined by merciless tribunals targeting suspected traitors, cementing an atmosphere of paranoid surveillance throughout the imperial bureaucracy."
+      },
+      "id": "ev-buyuk-kan-fermani-resm-anlati-suphenin-m-42",
+      "tags": [
+        "soylu"
+      ],
+      "ruler": "II. REMAL STALLHART",
+      "rulerId": "ii-remal-stallhart"
+    },
+    {
+      "ks": "?",
+      "type": "crisis",
+      "name": {
+        "tr": "Merkezi Otoritenin Zirvesi",
+        "en": "Apex of Central Authority: Iron Grip of Rones"
+      },
+      "desc": {
+        "tr": "Eyalet valilerinin merkeze başkaldırma cüretini kıran, vergileri eksiksiz toplayıp hazineyi altın akçelerle dolduran odur. Onun devrinde ne **Arathen** casusları sınır boylarında sinsi adımlar atabildi ne de **Galetsha**'nın madenlerinde bir işçi isyanı filizlenebildi.\n\nHeybetli varlığı ve tebaasını ezen otoritesi sebebiyle ona *\"Demiryumruk\"* lakabı verildi — gücün tek bir odağa toplandığı nizamın son temsilcisiydi.",
+        "en": "Emperor Rones Alvro dismantled the autonomy of rebellious provincial governors, enforcing strict tax censuses that filled the imperial treasury to overflowing with gold coinage.\n\nDuring his thirty winters, neither foreign spies nor defiant feudal barons dared test the will of the Arava Divan."
+      },
+      "id": "ev-merkezi-otoritenin-zirvesi-43",
+      "tags": [
+        "soylu",
+        "siyasi"
+      ],
+      "ruler": "RONES ALVRO STALLHART",
+      "rulerId": "rones"
+    },
+    {
+      "ks": "?",
+      "type": "religious",
+      "name": {
+        "tr": "Taşranın Bedeli (Lougat Beyi'nin Gizli Notları)",
+        "en": "The Cost of the Provinces (Secret Notes of the Lord of Lougat)"
+      },
+      "desc": {
+        "tr": "Rones *\"Demiryumruk\"* Alvro'nun otuz yıllık saltanatı başkentte ihtişam ve refah olarak anılsa da, Lougat ve diğer taşra defterleri bu nizamın ağır maliyetini belgeledi.\n\nValilerin son otuz yıllık kayıtlarını başkente sunmasını zorunlu kılan Hesap Fermanı ve ağır vergi tahsilatları eyaletleri bunalttı; ölümünün ardından zayıf ellerde çözülmeye açık gergin bir yay bıraktı.",
+        "en": "While court chroniclers lauded Rones's reign as a golden era of order, provinces such as Lougat bore a ruinous burden: harvest requisitioning, forced military levies, and the draining of local coin caused silent desperation and buried resentments that would burst open in subsequent reigns."
+      },
+      "id": "ev-tasranin-bedeli-lougat-beyi-nin-gizli-no-44",
+      "tags": [
+        "mitolojik",
+        "siyasi"
+      ],
+      "ruler": "RONES ALVRO STALLHART",
+      "rulerId": "rones"
+    },
+    {
+      "ks": "?",
+      "type": "ruler",
+      "name": {
+        "tr": "Gevşeyen Dizginler ve Sulh Yanılgısı",
+        "en": "Slackened Reins and the Illusion of Peace"
+      },
+      "desc": {
+        "tr": "Elron'un on yıllık saltanatı boyunca (**KS 1441–1451**) sınır garnizonları boşaltıldı, Hesap Fermanı terk edilip valilerin kendi vergi defterlerini tutmasına göz yumuldu ve **Burria** ~**KS 1447**'de *\"sessiz kopuş\"*la imparatorluktan kalıcı olarak ayrıldı.\n\nBu gevşeklik oğulları Imloth ve Amadon'un devralacağı idari enkazın zeminini hazırladı.",
+        "en": "Throughout his eleven-winter reign, Emperor Elron consistently surrendered imperial prerogatives during border disputes, demobilized garrisons, and confined legions to quarters in pursuit of quietude.\n\nThis perceived weakness emboldened powerful provincial rulers in Adamen and **Galetsha** to disregard imperial authority."
+      },
+      "id": "ev-gevseyen-dizginler-ve-sulh-yanilgisi-45",
+      "tags": [
+        "soylu"
+      ],
+      "ruler": "ELRON STALLHART",
+      "rulerId": "elron"
+    },
+    {
+      "ks": "?",
+      "type": "war",
+      "name": {
+        "tr": "İki Oğlun Zıt Yolu",
+        "en": "Divergent Paths of Two Imperial Sons"
+      },
+      "desc": {
+        "tr": "Babası Elron'un çekingen yönetimi, Arava Sarayı'nda büyüyen iki oğlunu taban tabana zıt yollara itti: büyük oğlu Imloth bürokrasinin kapalı kapıları ardında hareketsiz bir gölge yönetimine yönelirken, küçük oğlu Amadon talim meydanlarında sertleşip halk ve ordu nezdinde itibar kazandı.",
+        "en": "Tired of statecraft and courtly intrigues, Elron sought refuge in poetry and palace gardens, while his two royal sons embarked upon diametrically opposed destinies: one adhering to aristocratic scholasticism, the other embracing martial command and conspiratorial circles in the outer provinces."
+      },
+      "id": "ev-i-ki-oglun-zit-yolu-46",
+      "tags": [
+        "askeri"
+      ],
+      "ruler": "ELRON STALLHART",
+      "rulerId": "elron"
+    },
+    {
+      "ks": "?",
+      "type": "religious",
+      "name": {
+        "tr": "Taşranın Cüreti",
+        "en": "Audacity of the Provinces"
+      },
+      "desc": {
+        "tr": "Elron döneminde merkezi denetimin gevşemesini fırsat bilen Adamen ve **Galetsha** gibi eyaletler surlarını tahkim edip kendi askerî ve mali özerkliklerini genişletmeye başladılar.",
+        "en": "A intercepted covert missive from the Governor of Adamen to the Margrave of **Galetsha** encapsulated the era: 'The Iron Fist is finally in the earth, and Elron who inherited the throne does not cast a tenth of his father's shadow...\n\nThe hour has come for the provinces to reclaim what was stolen.' Feudal tax withholdings and border insubordination surged."
+      },
+      "id": "ev-tasranin-cureti-47",
+      "tags": [
+        "mitolojik"
+      ],
+      "ruler": "ELRON STALLHART",
+      "rulerId": "elron"
+    },
+    {
+      "ks": "?",
+      "type": "crisis",
+      "name": {
+        "tr": "Trajedilerin Birikimi ve Tirana Dönüşüm",
+        "en": "Accumulation of Tragedies and Descent into Tyranny"
+      },
+      "desc": {
+        "tr": "Gençliğinde adil ve sabırlı bir vali olan Amadon, tahta çıktıktan sonra paranoya, hastalık ve art arda gelen trajedilerle (oğlu Lunin'in ölümü, Başkomutan Olinder Albea'nın suikastı, en yakın dostu Hiles Vizelar'ın *\"ihaneti\"* üzerine onu sürgüne göndermesi) yavaş yavaş bir tirana dönüştü.\n\nYeğeni Zeandor'u hem korumak hem bastırmak arasında sürekli gidip geldi.",
+        "en": "Once an equitable and patient governor in his youth, Emperor Amadon was pushed over the brink of madness upon ascending the throne by a cascade of tragedies: the early death of his son Prince Lunin, the assassination of Grand Marshal Olinder Albea, and the exile of his closest friend Hiles Vizelar over alleged treason.\n\nConsumed by suspicion, he instituted reign-of-terror purges across the court."
+      },
+      "id": "ev-trajedilerin-birikimi-ve-tirana-donusum-49",
+      "tags": [
+        "soylu"
+      ],
+      "ruler": "İMPARATOR AMADON STALLHART",
+      "rulerId": "amadon"
+    },
+    {
+      "ks": "?",
+      "type": "crisis",
+      "name": {
+        "tr": "Selya Dönemi ve İlk Askeri Operasyonlar",
+        "en": "The Selya Period and Early Military Operations"
+      },
+      "desc": {
+        "tr": "Karagöl Çetesi Baskını (**KS 1476**), Zeandor'un **Selya**'daki ilk askeri operasyonuydu. Aynı yıl Kont Fihor Arhan'ın idamı (**KS 1476**) ve Olinder Albea'nın suikastı (**KS 1476**) gerçekleşti.",
+        "en": "The raid on the Karagöl Outlaw Band (**KS 1476**) represented Prince Zeandor's first command in **Selya**.\n\nThat same fraught year witnessed the execution of Count Fihor Arhan (**KS 1476**) and the assassination of Grand Marshal Olinder Albea, plunging the coastal marches into volatile instability."
+      },
+      "id": "ev-selya-donemi-ve-i-lk-askeri-operasyonlar-50",
+      "tags": [
+        "soylu"
+      ],
+      "ruler": "İMPARATOR ZEANDOR STALLHART",
+      "rulerId": "zeandor"
+    },
+    {
+      "ks": "1477",
+      "type": "war",
+      "name": {
+        "tr": "Erthan İsyanı ve Bakırsu Uzlaşması",
+        "en": "The Erthan Rebellion and the Bakırsu Concordat"
+      },
+      "desc": {
+        "tr": "**KS 1477**'de **Solgar** ordusunun Fısıltı / Bakırsu Vadisi Pususu'nda yenilgiye uğramasının ardından Erthan *\"Meşru Vali\"* ilan edildi.\n\nZeandor, Bakırsu Uzlaşması (**KS 1477**) ile kan dökülmesini durdursa da daha sonra Amadon'un emriyle Erthan'ı yakalayıp Kurultay'a teslim etmek zorunda kaldı.",
+        "en": "In **KS 1477**, following the **Solgar** defeat at Bakırsu Valley, Erthan was proclaimed lawful leader. Zeandor brokered the **Bakırsu Accord** before later being ordered by Amadon to arrest Erthan for the capital court."
+      },
+      "id": "ev-erthan-i-syani-ve-bakirsu-uzlasmasi-51",
+      "tags": [
+        "askeri",
+        "siyasi"
+      ],
+      "ruler": "İMPARATOR ZEANDOR STALLHART",
+      "rulerId": "zeandor"
+    },
+    {
+      "ks": "1480–1491",
+      "type": "war",
+      "name": {
+        "tr": "Taht ve Sonrası: İmparatorluğun Son Yılları",
+        "en": "The Throne and Beyond: Twilight Years of Empire"
+      },
+      "desc": {
+        "tr": "**KS 1480**'de amcası Amadon'un ardından tahta çıkan Zeandor, *\"Yarının Hükümdarı\"* ve *\"Hak Edilen Prens\"* unvanlarını taşıdı.\n\n**KS 1487**'de **Arathen** Krallığı'nın büyük seferi başladı. Sınır çözülmelerinin ardından **KS 1491**'de Stallhart İmparatorluğu resmen yıkıldı ve Moloz Çağı başladı.",
+        "en": "Ascending in **KS 1480**, Emperor Zeandor faced the gathering storm along the eastern march.\n\nIn **KS 1487** the Kingdom of **Arathen** launched its major invasion; by **KS 1491** the Empire dissolved, ushering in the Age of Rubble."
+      },
+      "id": "ev-taht-ve-sonrasi-i-mparatorlugun-son-yill-52",
+      "tags": [
+        "askeri",
+        "siyasi"
+      ],
+      "ruler": "İMPARATOR ZEANDOR STALLHART",
+      "rulerId": "zeandor"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "bakırsu-vadisi",
+      "type": "geo",
+      "term": {
+        "tr": "Bakırsu Vadisi",
+        "en": "Bakırsu Valley"
+      },
+      "def": {
+        "tr": "Kuzeyde stratejik değeri yüksek vadi. Reun Solgar ordusunun pusuya düşürüldüğü yer.",
+        "en": "A strategically vital valley in the north. Site of Reun Solgar's catastrophic ambush."
+      }
+    },
+    {
+      "id": "baskomutan",
+      "type": "military",
+      "term": {
+        "tr": "Başkomutan",
+        "en": "Supreme Commander"
+      },
+      "def": {
+        "tr": "İmparatorluk ordularının en üst komutanı. Olinder Albea bu unvanı taşıyan son büyük komutandır.",
+        "en": "The highest commander of imperial armies. Olinder Albea was the last great holder of this title."
+      }
+    },
+    {
+      "id": "bassancak",
+      "type": "geo",
+      "term": {
+        "tr": "Başsancak",
+        "en": "Başsancak"
+      },
+      "def": {
+        "tr": "İmparatorluğun başkent eyaleti. İmparatorluk sarayı ve tüm yönetim merkezi burada yer alır.",
+        "en": "The empire's capital province. The imperial palace and all administrative centers are located here."
+      }
+    },
+    {
+      "id": "basvezir",
+      "type": "title",
+      "term": {
+        "tr": "Başvezir",
+        "en": "Grand Vizier"
+      },
+      "def": {
+        "tr": "İmparatorun birinci yardımcısı ve sarayın en yetkili sivil ismi.",
+        "en": "The emperor's first aide and the most authoritative civilian figure at court."
+      }
+    },
+    {
+      "id": "denge-konseyi",
+      "type": "religious",
+      "term": {
+        "tr": "Denge Konseyi",
+        "en": "Council of Balance"
+      },
+      "def": {
+        "tr": "Stallhart İmparatorluğu'nun resmî dinî kurumu. Kaos ve Düzen arasındaki dengeyi koruma ilkesine dayanır.",
+        "en": "The official religious institution of the Stallhart Empire. Based on the principle of preserving balance between Chaos and Order."
+      }
+    },
+    {
+      "id": "eyalet",
+      "type": "political",
+      "term": {
+        "tr": "Eyalet",
+        "en": "Province"
+      },
+      "def": {
+        "tr": "İmparatorluğun idari bölünme birimi. Her eyalet bir Melik, Vali ya da Kont tarafından yönetilir.",
+        "en": "The administrative unit of the empire. Each province is governed by a Melik, Vali, or Count."
+      }
+    },
+    {
+      "id": "galetsha",
+      "type": "geo",
+      "term": {
+        "tr": "Galetsha",
+        "en": "Galetsha"
+      },
+      "def": {
+        "tr": "Kuzeydoğu eyaleti. Galet/Galetsha Hanesi'nin hâkim olduğu stratejik bölge. Dağlık, sarp geçitler.",
+        "en": "The northeastern province. Strategic region dominated by House Galet/Galetsha. Mountainous, with treacherous passes."
+      }
+    },
+    {
+      "id": "gylian-sihri",
+      "type": "magic",
+      "term": {
+        "tr": "Gylian Sihrî",
+        "en": "Gylian Magic"
+      },
+      "def": {
+        "tr": "Kaos tanrılarından ilham alan, yıkım ve düzensizlik güçlerine çağrı yapan en tehlikeli sihir dalı. Kesinlikle yasaktır.",
+        "en": "The most dangerous branch of magic, invoking forces of destruction inspired by the Chaos gods. Strictly forbidden."
+      }
+    },
+    {
+      "id": "gumus-yol-bogazi",
+      "type": "geo",
+      "term": {
+        "tr": "Gümüş Yol Denizi",
+        "en": "Silver Road Sea"
+      },
+      "def": {
+        "tr": "Stallhart kıtası ile güney karşı kıyısındaki Melerya ve denizci Galantha arasında uzanan geniş güney denizi.\n\nNiron Nehri'nin güney kolu Başsancak'ın ardından Z'ela sınırındaki Garall ile Todfa arasından geçerek bu denize açılır; güney çıkışı Pilkard Adası ile korunur.",
+        "en": "The wide southern sea separating the Stallhart continent from Melerya and maritime Galantha. The main southern arm of the Niron River flows past Garall and Todfa into this sea, guarded at its southern exit by Pilkard Island."
+      }
+    },
+    {
+      "id": "ilk-anne",
+      "type": "religious",
+      "term": {
+        "tr": "İlk Anne",
+        "en": "First Mother"
+      },
+      "def": {
+        "tr": "İmparatorluk tarafından yasaklanmış kadim inanç sistemi. Üç Yapraklı Yonca sembolüyle tanınır; madenlerde ve gizli el yazmalarıyla yaşamaya devam eder.",
+        "en": "Ancient belief system banned by the empire. Recognized by the Three-Leafed Clover symbol; continues in mines and secret manuscripts."
+      }
+    },
+    {
+      "id": "karabicaklar",
+      "type": "political",
+      "term": {
+        "tr": "Karabıçaklar",
+        "en": "Black Claws"
+      },
+      "def": {
+        "tr": "Amadon Stallhart'ın kurduğu imparatorluk gizli polis teşkilatı. Muhalifleri, sihir kullanıcılarını ve yasak inanç mensuplarını takip eder.",
+        "en": "The imperial secret police founded by Amadon Stallhart. Tracks dissidents, magic users, and members of banned faiths."
+      }
+    },
+    {
+      "id": "khasinya",
+      "type": "geo",
+      "term": {
+        "tr": "Khasinya",
+        "en": "Khasinya"
+      },
+      "def": {
+        "tr": "Doğu adası. Güçlü deniz kültürü ve isyan tarihiyle bilinen eyalet. Khasin Hanesi hâkimdir.",
+        "en": "Eastern island province. Known for its strong maritime culture and history of rebellion. Dominated by House Khasin."
+      }
+    },
+    {
+      "id": "khaan",
+      "type": "magic",
+      "term": {
+        "tr": "Khaan",
+        "en": "Khaan"
+      },
+      "def": {
+        "tr": "En eski bilinen sihir biçimi. Ruhsal enerjiyi doğrudan bedenden çekerek güce dönüştürür; uygulayıcının bedenini tüketen yasak sihir.",
+        "en": "The oldest known form of magic. Converts spiritual energy drawn directly from the body into power; forbidden magic that gradually consumes the practitioner."
+      }
+    },
+    {
+      "id": "ks-takvimi",
+      "type": "political",
+      "term": {
+        "tr": "KS Takvimi",
+        "en": "KS Calendar"
+      },
+      "def": {
+        "tr": "\"Kuruluş Senesi\" anlamına gelir. I. Craes'in imparatorluğu kurduğu yıl sıfır kabul edilir. Tüm olaylar bu takvime göre tarihlendirilir.",
+        "en": "Stands for \"Founding Year.\" The year Craes I founded the empire is taken as year zero. All events are dated by this calendar."
+      }
+    },
+    {
+      "id": "kutsal-kan-doktrini",
+      "type": "religious",
+      "term": {
+        "tr": "Kutsal Kan Doktrini",
+        "en": "Holy Blood Doctrine"
+      },
+      "def": {
+        "tr": "I. Craes tarafından ilan edilen ilke: Stallhart soyu tanrısal bir kandan gelmektedir. Bu soy ilahi bir yönetme hakkına sahiptir.",
+        "en": "The doctrine proclaimed by Craes I: the Stallhart bloodline descends from divine blood and holds a sacred right to rule."
+      }
+    },
+    {
+      "id": "loth-sihri",
+      "type": "magic",
+      "term": {
+        "tr": "Loth Sihrî",
+        "en": "Loth Magic"
+      },
+      "def": {
+        "tr": "Algıyı ve gerçekliğin görünümünü manipüle eden illüzyon ve gizleme sihrî. Yasak olmasına rağmen en sık izlerde rastlanan türdür.",
+        "en": "Illusion and concealment magic manipulating perception and the appearance of reality. Despite being forbidden, it is the most commonly encountered type in the field."
+      }
+    },
+    {
+      "id": "melik",
+      "type": "title",
+      "term": {
+        "tr": "Melik",
+        "en": "Melik"
+      },
+      "def": {
+        "tr": "Eyalet düzeyindeki yönetici unvanı. İmparatora bağlı en üst taşra yöneticisi.",
+        "en": "A governing title at the provincial level. The highest provincial administrator reporting directly to the emperor."
+      }
+    },
+    {
+      "id": "selrin",
+      "type": "military",
+      "term": {
+        "tr": "Selrin",
+        "en": "Selrin"
+      },
+      "def": {
+        "tr": "Erthan'ın taşıdığı aile yadigârı kılıç. Liandryl soyundan gelen ve babası Almonth'tan devralınan heirloom silah.",
+        "en": "The heirloom sword carried by Erthan. Passed down through the Liandryl lineage, inherited from his father Almonth."
+      }
+    },
+    {
+      "id": "selya",
+      "type": "geo",
+      "term": {
+        "tr": "Selya",
+        "en": "Selya"
+      },
+      "def": {
+        "tr": "Batı adası. Bilge vali Celios Selya'nın yönetiminde yarı özerk bir yapı sürdürür. Zeandor'un büyüdüğü toprak.",
+        "en": "The western island province. Maintains a semi-autonomous structure under the wise lord Celios Selya. The land where Zeandor came of age."
+      }
+    },
+    {
+      "id": "seltanya",
+      "type": "geo",
+      "term": {
+        "tr": "Seltanya",
+        "en": "Seltanya"
+      },
+      "def": {
+        "tr": "İmparatorluğun güney eyaleti. Amadon'un Melik olarak yönettiği ve iktidarını pekiştirdiği topraklar.",
+        "en": "The empire's southern province. The land where Amadon ruled as Melik and consolidated his power base."
+      }
+    },
+    {
+      "id": "solgar",
+      "type": "geo",
+      "term": {
+        "tr": "Solgar",
+        "en": "Solgar"
+      },
+      "def": {
+        "tr": "Güneydoğu eyaleti. Edun Solgar'ın Zeandor tarafından sürgün edildiği toprak.",
+        "en": "The southeastern province. The land to which Edun Solgar was exiled by Zeandor."
+      }
+    },
+    {
+      "id": "uc-yaprakli-yonca",
+      "type": "religious",
+      "term": {
+        "tr": "Üç Yapraklı Yonca",
+        "en": "Three-Leafed Clover"
+      },
+      "def": {
+        "tr": "İlk Anne inancının sembolü. Gizlice taşınan ya da el yazmalarına saklanan bu işaret, yasak inancın simgesidir.",
+        "en": "The symbol of the First Mother faith. Secretly carried or hidden in manuscripts, this mark is the sign of the forbidden belief."
+      }
+    },
+    {
+      "id": "zela",
+      "type": "geo",
+      "term": {
+        "tr": "Z'ela",
+        "en": "Z'ela"
+      },
+      "def": {
+        "tr": "Batı eyaleti (~770.000 km², ~800.000 nüfus).\n\nNiron Nehri'nin güneybatı yakasında ormanlık ve verimli topraklara sahiptir; önemli kervan kavşağı Lougat ile sınır kapısı Garall bu eyalettedir.",
+        "en": "Western province (~770,000 km², ~800,000 pop.) along the southwestern bank of the Niron River, encompassing the forested lands, the Garall river crossing, and the trade hub of Lougat."
+      }
+    },
+    {
+      "id": "harbiye-baskomutani",
+      "type": "political",
+      "term": {
+        "tr": "Harbiye Başkomutanı (Savaş Veziri)",
+        "en": "Supreme Commander of War (Marshal of War)"
+      },
+      "def": {
+        "tr": "Kâğıt üzerinde ~140.000 (fiilî sahada ~95.000–105.000) kişilik imparatorluk ordusunun, bronz sahra topçularının ve Seferberlik Fermanı ile eyalet kuvvetlerinin başkomutanı.\n\nBarışta Merkez Ordusu'nu yönetir; savaşta Kurultay'a çağrılır.",
+        "en": "Supreme Marshal commanding the Central Army in peacetime and all mobilized provincial legions (~140,000 paper / ~95,000–105,000 active) during war."
+      }
+    },
+    {
+      "id": "hazine-veziri",
+      "type": "political",
+      "term": {
+        "tr": "Hazine / Maliye Veziri",
+        "en": "Vizier of the Treasury / Finance"
+      },
+      "def": {
+        "tr": "Vergi toplama, maden imtiyazları, ekonomik denge ve devlet hazinesinin yönetiminden sorumludur; savaşların finansmanına ve eyalet vergilerine karar verir.",
+        "en": "Responsible for tax collection, mining concessions, economic balance and the management of the state treasury; decides on the financing of wars and provincial taxes."
+      }
+    },
+    {
+      "id": "hariciye-veziri",
+      "type": "political",
+      "term": {
+        "tr": "Hariciye Veziri",
+        "en": "Vizier of Foreign Affairs"
+      },
+      "def": {
+        "tr": "Dış ilişkiler, yabancı elçiler, diplomatik temaslar, antlaşmalar ve ittifaklardan sorumludur; küçük tampon krallıkları altın veya tehditle imparatorluğa bağlar.",
+        "en": "Responsible for foreign relations, foreign envoys, diplomatic contacts, treaties and alliances; binds small buffer kingdoms to the empire with gold or threats."
+      }
+    },
+    {
+      "id": "dahiliye-veziri",
+      "type": "political",
+      "term": {
+        "tr": "Dahiliye Veziri",
+        "en": "Vizier of Interior Affairs"
+      },
+      "def": {
+        "tr": "Eyaletlerin iç işleyişi, valilerin sadakati ve eyalet yönetimleriyle koordineli iç güvenlikten sorumludur; şehir muhafızlarını ve altyapı ağlarını yönetir.",
+        "en": "Responsible for the internal workings of the provinces, the loyalty of governors and internal security in coordination with provincial administrations; manages the city guards and infrastructure networks."
+      }
+    },
+    {
+      "id": "adliye-veziri",
+      "type": "political",
+      "term": {
+        "tr": "Adliye Veziri (İmparatorluk Başyargıcı)",
+        "en": "Vizier of Justice (Imperial Chief Justice)"
+      },
+      "def": {
+        "tr": "İmparatorluk Başyargıcı; Kefil hukuku davalarına, yüksek mahkemelere ve soylu yargılamalarına bakar.\n\nErthan İsyanı'nda öldürülen Todkal Kalpear sonrasında makam Brekfa Hanesi temsilcisine geçmiştir.",
+        "en": "Imperial Chief Justice presiding over High Courts and Guarantor law tribunals; entrusted to a representative of House Brekfa following Todkal Kalpear's death in Erthan's uprising."
+      }
+    },
+    {
+      "id": "istihbarat-veziri",
+      "type": "political",
+      "term": {
+        "tr": "İstihbarat Veziri (Gölge Veziri)",
+        "en": "Vizier of Intelligence (Shadow Vizier)"
+      },
+      "def": {
+        "tr": "İç ve dış casusluk, sabotaj, şantaj ve fısıltı ağının yöneticisi; olası isyanları raporlar, yabancı devletleri izler.",
+        "en": "Director of domestic and foreign espionage, sabotage, blackmail and the network of whispers; reports possible rebellions and monitors foreign states."
+      }
+    },
+    {
+      "id": "tarim-lojistik-veziri",
+      "type": "political",
+      "term": {
+        "tr": "Tarım ve Lojistik Veziri",
+        "en": "Vizier of Agriculture and Logistics"
+      },
+      "def": {
+        "tr": "Tarımsal üretim, hasat mevsimleri, erzak ambarları ve köylülerin mahsul dağıtımının yönetiminden sorumludur; ordunun erzak ihtiyacını karşılar.",
+        "en": "Responsible for agricultural production, harvest seasons, grain stores and the distribution of crops to peasants; meets the army's provisioning needs."
+      }
+    },
+    {
+      "id": "ilk-anne-kultu-gls",
+      "type": "religious",
+      "term": {
+        "tr": "İlk Anne Kültü",
+        "en": "First Mother Cult"
+      },
+      "def": {
+        "tr": "Konsey tanrılarını reddetmeyen ama \"tanrılardan önceki\" bir ilahi anneye odaklanan yasak yeraltı dini. Sembolü üç yapraklı yoncadır.",
+        "en": "A forbidden underground religion that does not reject the Council gods but focuses on a divine mother “before the gods”. Its symbol is the three-leaf clover."
+      }
+    },
+    {
+      "id": "ordo-fraksiyonu",
+      "type": "religious",
+      "term": {
+        "tr": "Ordo (Mutlak Düzen)",
+        "en": "Ordo (Absolute Order)"
+      },
+      "def": {
+        "tr": "Resmî teolojide Era'nın mutlak düzen yüzünü ve yedi Düzen tanrısını (Saatçi, Hakim, Hekim, Bilge, Sükun, Avcı, Mimar) ifade eder; onu 'Demir Yumruk' adlı savaşçı bir fraksiyon gibi sunan anlatı kanıtsız sapkınlık sayılır.",
+        "en": "In official theology, Era's primordial face of absolute order uniting the seven Order deities; depicting it as a militant 'Iron Fist' faction belongs solely to unproven heresy."
+      }
+    },
+    {
+      "id": "kaos-fraksiyonu",
+      "type": "religious",
+      "term": {
+        "tr": "Kaos (Zincirsiz Potansiyel)",
+        "en": "Chaos (Unchained Potential)"
+      },
+      "def": {
+        "tr": "Resmî teolojide Era'nın zincirsiz potansiyel yüzünü ve yedi Kaos tanrısını (Desise, İsyan, Zeval, Harp, İhtiras, Maraz, Tufan) ifade eder; donmuş tiranlığa karşı doğal denge kutbudur.",
+        "en": "In official theology, Era's primordial face of unchained potential uniting the seven Chaos deities—the essential cosmic counterweight to stagnation."
+      }
+    },
+    {
+      "id": "stal",
+      "term": {
+        "tr": "Stal (Para Birimi)",
+        "en": "Stal (Currency)"
+      },
+      "def": {
+        "tr": "Stallhart İmparatorluğu'nun resmî para birimi. Bakır/pirinç, gümüş ve altın sikkeler halinde darphanelerde basılır.",
+        "en": "Official currency of the Stallhart Empire, minted in brass/copper, silver, and gold."
+      }
+    },
+    {
+      "id": "hesap-fermani",
+      "term": {
+        "tr": "Hesap Fermanı",
+        "en": "Edict of Ledgers (Hesap Fermanı)"
+      },
+      "def": {
+        "tr": "**Rones \"Demiryumruk\" Alvro** tarafından çıkarılan ve eyalet valilerinin 30 yıllık vergi/servet defterlerini başkente sunmasını emreden fermandır.\n\n**Elron** döneminde terk edilmiş; valilerin gelir ve asker sayılarını gizlemesinin önünü açmıştır.",
+        "en": "Decree issued by Rones Alvro forcing governors to audit 30-year ledgers in Arava; abandoned under Elron, enabling provincial tax evasion and ghost-troop padding."
+      }
+    },
+    {
+      "id": "topraga-bag-fermani",
+      "term": {
+        "tr": "Toprağa Bağ Fermanı",
+        "en": "Soil-Binding Edict"
+      },
+      "def": {
+        "tr": "Büyük Salgın (KS 1470–1471) sonrası işgücü açığını kapatmak ve tarımsal üretimi sabit tutmak amacıyla köylülerin topraklarını terk etmesini yasaklayan sert imparatorluk kararnamesi.",
+        "en": "Strict decree binding rural peasants to their farmland to stem acute labor shortages after the Great Plague (KS 1470–1471)."
+      }
+    },
+    {
+      "id": "kul-cuppeliler",
+      "term": {
+        "tr": "Kül Cüppeliler (Engizisyon)",
+        "en": "Ash-Robed Inquisitors"
+      },
+      "def": {
+        "tr": "Büyük Salgın sonrası güçlenen Maraz rahiplerinden oluşan engizisyon odağı.\n\nÖlüm döşeğindeki itirafları toplar, yasak büyü ve İlk Anne Kültü izlerini sürer; iki Yüce Rahip'ten bağımsız hareket edebilirler.",
+        "en": "Priests of Maraz who gained inquisitorial authority after the Great Plague, hearing deathbed confessions and hunting forbidden sorcery independently of the High Pontiffs."
+      }
+    },
+    {
+      "id": "elit-dirilis-enstitusu",
+      "term": {
+        "tr": "Elit Diriliş Enstitüsü",
+        "en": "Elite Revival Institute"
+      },
+      "def": {
+        "tr": "Başkent Arava'da bulunan, hanedan ve yüksek soylu çocuklarını 2.000 kişilik seçkin \"Stall\" Elit Birliği'ne subay olarak hazırlayan seçkin askerî akademi.",
+        "en": "Prestigious officer academy in Arava training noble and royal youth for command within the 2,000-strong Stall Elite Guard."
+      }
+    },
+    {
+      "id": "kefil-hukuku",
+      "term": {
+        "tr": "Kefil Hukuku",
+        "en": "Guarantor Law (Kefil)"
+      },
+      "def": {
+        "tr": "Soylu bir kefilin mührünün bir avamın sözünden ve kellesinden ağır sayıldığı imparatorluk yargı ilkesi.\n\nMühür bozulduğunda kefil de suça ortak sayılır; kefil belgeleri Arava'daki Adliye Divanı'na sunulur.",
+        "en": "Judicial rule under which a noble guarantor's seal outweighs a commoner's life, yet implicates the guarantor if broken; verified in Arava."
+      }
+    },
+    {
+      "id": "muhafiz-gunu",
+      "term": {
+        "tr": "Muhafız Günü (Takvim)",
+        "en": "Guardian's Day (Calendar)"
+      },
+      "def": {
+        "tr": "14 ay × 26 gün = 364 güne eklenen ve 365 günlük imparatorluk yılını tamamlayan ilk gün. Tarafsız tanrı Galdra (Muhafız) adına kutlanan başlangıç bayramıdır.",
+        "en": "The opening day of the 365-day imperial calendar (14 months × 26 days + 1 day), sacred to the neutral god Galdra the Guardian."
+      }
+    },
+    {
+      "id": "defter-makasi",
+      "term": {
+        "tr": "Defter Makası",
+        "en": "The Ledger Gap (Defter Makası)"
+      },
+      "def": {
+        "tr": "Merkez kâtiplerinin Dahiliye Veziri'ne, eyalet kâtiplerinin ise valilere bağlı olmasından doğan idari açık.\n\nTaşradaki gizlenen vergiler ve kâğıt üstü \"hayalet asker\" farkları bu makastan beslenir.",
+        "en": "Administrative divergence caused by central scribes reporting to the Interior Ministry while local scribes report to governors, hiding ghost troops and unreported tax."
+      }
+    },
+    {
+      "id": "ikili-taht-pakti",
+      "term": {
+        "tr": "İkili Taht Paktı (Burria)",
+        "en": "Dual Throne Pact (Burria)"
+      },
+      "def": {
+        "tr": "Güneydoğudaki bağımsız Burria Krallığı'nın iki eş hükümdar (Kral ve Prens) tarafından yönetilmesini öngören kadim yönetim düzeni.",
+        "en": "Ancient constitutional system of the southeastern Kingdom of Burria dividing sovereign authority between two co-monarchs."
+      }
+    },
+    {
+      "id": "beryazz-golu",
+      "term": {
+        "tr": "Beryazz Gölü (Behazz)",
+        "en": "Lake Beryazz (Behazz)"
+      },
+      "def": {
+        "tr": "Niron Nehri'nin Başsancak'ın güney ucunda ayrılan kuzeydoğu kolunun beslediği büyük iç göl (Onneva–Başsancak hattında). Örebas ve çevre beylikler için iç su ulaşım kapısıdır.",
+        "en": "Great inland lake along the Onneva frontier fed by the northeastern arm of the Niron River, serving as a vital inland water hub."
+      }
+    },
+    {
+      "id": "era-varolus",
+      "type": "religious",
+      "term": {
+        "tr": "Era / Annor / Eranir / Ernyar",
+        "en": "Era / Annor / Eranir / Ernyar"
+      },
+      "def": {
+        "tr": "Era varoluşun kendisi olan tekil özel addır; Annor 'tanrı' kavramının genel adıdır (An- 'gök').\n\nEranir Era'nın mistik çoğul yüzlerini (tek tanrıcı okuma), Ernyar ise on beş tanrının kolektif toplamını (çok tanrıcı okuma) ifade eder.",
+        "en": "Era is the proper name of Existence itself; Annor is the generic noun 'deity'. Eranir invokes Era's mystical manifold faces (monotheistic reading), whereas Ernyar denotes the fifteen Council gods collectively."
+      }
+    },
+    {
+      "id": "alti-ezgi",
+      "type": "religious",
+      "term": {
+        "tr": "Altı Ezgi (Kutsal Konsey'in Kitabı)",
+        "en": "Six Hymns (Book of the Sacred Council)"
+      },
+      "def": {
+        "tr": "**Denge Konseyi Dini**’nin altı bölümlük kutsal metnidir: Era’nın uyanışı ve Kaos/Ordo ayrımı (*I*), Denge Ağacı (*II*), On Beş Tanrı’nın yükselişi (*III*), Fani Çıpa Koruyucu (*IV*), İnsanın teknolojik kibri ve isyanı (*V*), Tanrıların Gözyaşları (*VI*).",
+        "en": "Six-hymn sacred scripture of the Council faith recounting Era's awakening, the Tree of Balance, the fifteen deities, the mortal Anchor Protector, mortal hubris, and the Tears of the Gods."
+      }
+    },
+    {
+      "id": "kutsal-hancer",
+      "type": "religious",
+      "term": {
+        "tr": "Kutsal Hançer Ritüeli",
+        "en": "Sacred Dagger Ritual"
+      },
+      "def": {
+        "tr": "Taç giyme töreninde Başrahibin hançeri varisin koluna kan akıtmadan bastırdığı kapalı sınama; hançerin geri çekilmesi Mabed onayının reddi ve taç giymenin geçersizliği anlamına gelir.",
+        "en": "Closed coronation trial in which the High Priest presses a blade against the heir's arm without drawing blood; withdrawing the blade voids Mabed sanction."
+      }
+    },
+    {
+      "id": "uc-yemin",
+      "type": "religious",
+      "term": {
+        "tr": "Üçlü Yemin",
+        "en": "The Triple Oath"
+      },
+      "def": {
+        "tr": "'Saatçi'nin gözü önünde' (hafıza), 'Hakim'in terazisinde' (adalet) ve 'Avcı'nın eliyle' (imparatorluk otoritesi) edilen ve bozulması hem dinî hem dünyevi ceza gerektiren en ağır yemin.",
+        "en": "Solemn state and religious vow sworn 'Before the Watchmaker's gaze, upon the Adjudicator's scales, and by the Hunter's hand.'"
+      }
+    },
+    {
+      "id": "evren-atlasi",
+      "type": "religious",
+      "term": {
+        "tr": "Evren Atlası ve Kozmik Kum Saati",
+        "en": "Atlas of the Cosmos & Cosmic Hourglass"
+      },
+      "def": {
+        "tr": "Yalnızca üst kademe rahiplerce bilinen iki kutsal eser: yıldız ışığından dokunmuş canlı harita (Evren Atlası) ile Kaos siyah kumu ve Ordo sarı kristalleriyle dualardan beslenen Kozmik Kum Saati.\n\nİkisi Mahşer Mekanizması'nın iki anahtarını barındırır.",
+        "en": "Two supreme artifacts known only to high pontiffs: the living star-woven Atlas of the Cosmos and the Cosmic Hourglass fed by mortal prayers, together housing the two keys of the Doomsday Mechanism."
+      }
+    }
+  ],
+  "gods": [
+    {
+      "id": "galdra",
+      "epithet": {
+        "tr": "Muhafız",
+        "en": "The Protector"
+      },
+      "trueName": "Galdra",
+      "faction": "neutral",
+      "etymology": {
+        "tr": "Galdor (Kalkan) + Dora (Sonsuzluk) → “Sonsuz Kalkan”",
+        "en": "Galdor (Shield) + Dora (Eternity) → “Eternal Shield”"
+      },
+      "role": {
+        "tr": "Karşıt kutbu bulunmayan tek tarafsız tanrıdır; evrenin çatısı **Crae**’nin bekçisi ve tanrılar arası savaşın dünyayı yok etmesini engelleyen *mutlak savunma gücüdür*.\n\nİnsanlığın koruyucusu olup **Yarı Tanrı, Yarı İnsan** olduğuna inanılır. Tek bir kişi değil bir ünvandır; miyadı dolduğunda Konsey tanrıları yeni bir muhafız seçer.",
+        "en": "The only neutral deity, with no opposing pole; guardian of **Crae**, the cosmic vault, and the *absolute defensive shield* stopping divine war from destroying the world.\n\nRevered as Protector of humanity and believed to be **half-god, half-human**; not a single person but an office renewed by Council election when a term expires."
+      },
+      "psychology": {
+        "tr": "Ne Düzen'e ne Kaos'a meyleder; varlığı bir yargı değil evrensel bir denge noktasıdır. İnananları onu affetmeyen, sadece dayanan mutlak kalkan olarak tarif eder. İlahi kayıtsızlığı bir ceza değil, kozmik varoluşun devamı için zorunlu bir tarafsızlıktır. Savaş meydanlarında ve zırh kuşanırken adına and içilir.",
+        "en": "Leans neither toward Order nor Chaos; existence is not an imperial decree but the unmoving pivot of cosmic balance. Worshippers revere Galdra not as a forgiving savior, but as an unyielding bulwark that endures all strikes. Sworn upon before donning plate for battle."
+      },
+      "ritual": {
+        "tr": "Askeri terminolojide \"Muhafız gibi dur\" tabiri pozisyon bırakmama andıdır. Zırh kuşanırken kalkanın arkasına Crae'nin koruyucu kubbe mührü çizilir. Savaş meydanında düşmeyen son sancaktar Muhafız'ın fani gölgesi sayılır.",
+        "en": "In imperial martial terminology, \"Hold like the Aegis\" is an inviolable oath never to abandon position. When buckling plate, the warding vault seal of Crae is inscribed on the shield's inner boss."
+      },
+      "symbol": {
+        "tr": "Sonsuz Kalkan ve Crae'nin Koruyucu Kubbesi",
+        "en": "The Eternal Shield and Crae's Ward Vault"
+      },
+      "image": "assets/images/gods/galdra.png",
+      "pairId": null,
+      "pairTheme": {
+        "tr": "Tarafsız Kozmik Bekçi",
+        "en": "Neutral Cosmic Sentinel"
+      },
+      "flaw": {
+        "tr": "Kayıtsızlık; yalvarana cevap vermez. Tanrıların Gözyaşları sırasında çatıyı korurken insanlığı yahut tanrıları neden korumadığı teolojide tartışmalıdır (Resmî yanıt: 'tarafsızlık sınavı'; Yasak yorum: 'gördü ve izin verdi').",
+        "en": "Detachment; never answers supplicants. Whether he stood idle during the Tears of the Gods as a test of neutrality (official dogma) or by silent consent (forbidden lore) remains an unresolved theological dispute."
+      },
+      "cost": {
+        "tr": "Dua boşluğa gider; Galdra yalvarmalara değil yalnızca dengenin sürmesine cevap verir.",
+        "en": "Prayers vanish into the void; Galdra answers only the endurance of cosmic balance, never personal pleas."
+      }
+    },
+    {
+      "id": "lodvez",
+      "epithet": {
+        "tr": "Desise",
+        "en": "The Deceiver"
+      },
+      "trueName": "Lodvez",
+      "faction": "kaos",
+      "etymology": {
+        "tr": "Lodal (Tuzak/Hile) + Vezen (Kandıran Zihin) → “Kandıran Zihin”",
+        "en": "Lodal (Trap/Trick) + Vezen (Deceiving Mind) → “Deceiving Mind”"
+      },
+      "role": {
+        "tr": "Zihinsel yanılsamalar, sahte suretler, politik entrika, pusular ve yasak Loth büyüsünün tanrısıdır. Yalan, aldatma, ilüzyon.",
+        "en": "God of mental illusions, false likenesses, political intrigue, ambushes and the forbidden Loth sorcery. Lies, deception, illusion."
+      },
+      "psychology": {
+        "tr": "Gölge entrikalarında, casus loncalarında ve saray kulislerinde hüküm sürer. Loth büyüsü kullananlar farkında olmadan onun karanlık mirasını taşır. Resmi panteonda açıkça tapınılmasa da \"yanılsamanın da denge içinde bir yeri vardır\" gerekçesiyle teolojiden silinemez.",
+        "en": "Sovereign of shadow cabals, spymaster guilds, and whispered court intrigues. Weavers of forbidden Loth sorcery unknowingly tread in his footsteps. Though shunned in orthodox fanes, he cannot be severed from the pantheon, for illusion is recognized as an intrinsic polarity of reality."
+      },
+      "ritual": {
+        "tr": "Gölge Veziri'nin odasında ve gizli antlaşmalarda çift yüzlü maske motifi kullanılır; gizlilik yeminleri tütsü dumanına fısıldanarak mühürlenir.",
+        "en": "The two-faced mask is inscribed upon the threshold of the Shadow Vizier; covert covenants are murmured into thick incense smoke to seal secrecy."
+      },
+      "symbol": {
+        "tr": "Çift Yüzlü Suret / Yanılsama Dumanı",
+        "en": "Two-Faced Mask / Smoke of Illusion"
+      },
+      "image": "assets/images/gods/lodvez.png",
+      "pairId": "veleris",
+      "pairTheme": {
+        "tr": "Yanılsama ↔ Hakikat",
+        "en": "Illusion ↔ Truth"
+      },
+      "flaw": {
+        "tr": "Toplumsal ve siyasi güvensizlik üretir.",
+        "en": "Breeds pervasive suspicion and distrust."
+      },
+      "cost": {
+        "tr": "Kendi rahibini ve izleyicisini bile daima şüpheli kılar.",
+        "en": "Renders even his own priests and envoys permanently suspect."
+      }
+    },
+    {
+      "id": "naldor",
+      "epithet": {
+        "tr": "İsyan",
+        "en": "The Defiant"
+      },
+      "trueName": "Naldor",
+      "faction": "kaos",
+      "etymology": {
+        "tr": "Na (Red) + Lido (Hüküm) + Edor (İrade/Güç) → “Hükmü Reddeden”",
+        "en": "Na (Refusal) + Lido (Judgement) + Edor (Will/Power) → “He Who Refuses the Verdict”"
+      },
+      "role": {
+        "tr": "Hiçbir otoriteyi veya tahtı tanımayan kaotik özgürlük, kalkışma ve başkaldırı tanrısıdır. Zincirsizlik.",
+        "en": "God of chaotic freedom, uprising and revolt, who recognises no authority or throne. Unchained-ness."
+      },
+      "psychology": {
+        "tr": "Erthan'ın isyanı gibi kanlı kalkışmalarda ve ezilen halkın fısıltılarında yaşar. Resmi mabetlerde adı anılmaz; ancak Denge Konseyi teolojisinde \"düzenin kokuşmasını ve tiranlığa dönüşmesini önleyen zorunlu kıvılcım\" olarak kabul edilir.",
+        "en": "Echoes in the war cries of peasant rebellions, slave uprisings, and mutinies against sovereign crowns. Treated as taboo by high lords, yet accepted by deep theology as the necessary spark that shatters frozen tyranny."
+      },
+      "ritual": {
+        "tr": "Yeraltı hücrelerinde kırık zincir halkaları öpülür; bir askerin imparatorluk selamını kendisi yaparak meydan okuması \"İsyan Selamı\" adıyla anılır.",
+        "en": "Broken iron links are kissed in midnight rebel cells; an officer rendering the sovereign salute to themself is an open challenge known as the \"Salute of Defiance\"."
+      },
+      "symbol": {
+        "tr": "Kırılmış Demir Halka / Zincirsiz Yumruk",
+        "en": "Broken Iron Link / Unchained Fist"
+      },
+      "image": "assets/images/gods/naldor.webp",
+      "pairId": "lidros",
+      "pairTheme": {
+        "tr": "İsyan ↔ Yasa",
+        "en": "Rebellion ↔ Law"
+      },
+      "flaw": {
+        "tr": "Yıkıcılık; hiçbir düzeni kalıcı kılmaz.",
+        "en": "Pure destructiveness; shatters order without building replacement."
+      },
+      "cost": {
+        "tr": "Rahipliği imparatorlukta fiilen yasaktır.",
+        "en": "Priesthood is de facto outlawed throughout the Empire."
+      }
+    },
+    {
+      "id": "nazeth",
+      "epithet": {
+        "tr": "Zeval",
+        "en": "The Oblivion"
+      },
+      "trueName": "Nazeth",
+      "faction": "kaos",
+      "etymology": {
+        "tr": "Namon (Hiçlik) + Zeth (Ölüm) → “Hiçlik ve Ölüm” / “Ölüm Hiçliği”",
+        "en": "Namon (Nothingness) + Zeth (Death) → “Nothingness and Death” / “Death-Void”"
+      },
+      "role": {
+        "tr": "Mutlak entropi, varlığın çözülüşü, kaçınılmaz son ve anlamsız siliniş tanrısıdır.",
+        "en": "God of absolute entropy, the unravelling of being, the inevitable end and meaningless erasure."
+      },
+      "psychology": {
+        "tr": "Adı anılmadan önce derin bir sessizlik payı bırakılır. Sadece ölümün değil, hafızanın ve medeniyetlerin silinmesinin efendisidir. Evrendeki her varlığın eninde sonunda içine düşeceği kara boşluğu simgeler.",
+        "en": "Uttered only after a solemn hush. Not merely the god of biological death, but the lord of erasure, forgotten ruins, and total cosmic entropy waiting at the end of time."
+      },
+      "ritual": {
+        "tr": "Cenaze törenlerinde adı en son fısıldanır; kül rengi cüppeler giyilir ve tören sonunda kandiller tek tek söndürülür.",
+        "en": "Whispered as the concluding name in funerary litanies; mourners don ash-gray robes and snuff every flame one by one into darkness."
+      },
+      "symbol": {
+        "tr": "Kül Rengi Boşluk / Sönen Kara Kandil",
+        "en": "Ash Void / Extinguished Black Lantern"
+      },
+      "image": "assets/images/gods/nazeth.png",
+      "pairId": "gydor",
+      "pairTheme": {
+        "tr": "Son ↔ Hafıza",
+        "en": "Oblivion ↔ Memory"
+      },
+      "flaw": {
+        "tr": "Anlamsızlık; intihar edenler onun lanetinde sayılır.",
+        "en": "Meaninglessness; suicides are judged under his curse."
+      },
+      "cost": {
+        "tr": "Adı yalnızca derin bir sessizlikle anılır.",
+        "en": "His name may only be spoken framed by solemn silence."
+      }
+    },
+    {
+      "id": "garator",
+      "epithet": {
+        "tr": "Harp",
+        "en": "The Strife"
+      },
+      "trueName": "Garator",
+      "faction": "kaos",
+      "etymology": {
+        "tr": "Ghar (Gazap) + Athor (Kılıç) → “Gazap Kılıcı”",
+        "en": "Ghar (Wrath) + Athor (Sword) → “Sword of Wrath”"
+      },
+      "role": {
+        "tr": "Ordular, fetih ateşi, kan dökümü ve kontrolsüz askerî gazap tanrısıdır (*Çatışma, Kavga, Küfür*).\n\n*Not:* Girilen listedeki “Gorator” yazımı kanonik olarak **Garator**’dur.",
+        "en": "God of armies, the fire of conquest, bloodshed, and uncontrolled military wrath (*Conflict, brawling, cursing*).\n\n*Note:* The spelling “Gorator” in earlier drafts is canonically **Garator**."
+      },
+      "psychology": {
+        "tr": "Sefer öncesi kılıçlar sunağına vurulur; komutanlar fethettiği kalelerde ilk ateşi onun adına yakar. Damarlardaki kör öfkeyi körükleyen, kan dökülmeden yatışmayan vahşi fırtınadır.",
+        "en": "Blades are clashed against his altar stones before war horns sound; conquerors light the first pyre in captured keeps to his name. The untamable bloodlust that rages in combatants' sinews."
+      },
+      "ritual": {
+        "tr": "Kılıç ve kalkan Garator heykeline değdirilir; fethedilen şehirlerde kalkanlar yakılarak göğe kara duman salınır.",
+        "en": "Broadswords and bucklers are struck against Garator's idols; conquered banners and broken shields are fed to soaring pyres of black smoke."
+      },
+      "symbol": {
+        "tr": "Kanlı Çift Ağızlı Kılıç / Gazap Miğferi",
+        "en": "Blood-Streaked Broadsword / Helm of Wrath"
+      },
+      "image": "assets/images/gods/garator0.webp",
+      "pairId": "lomera",
+      "pairTheme": {
+        "tr": "Harp ↔ Sükun",
+        "en": "Strife ↔ Serenity"
+      },
+      "flaw": {
+        "tr": "Kontrolsüz gazap ve kör öfke.",
+        "en": "Unbridled wrath and blind fury."
+      },
+      "cost": {
+        "tr": "Her askerî zafer, ölenlerin ardından bir dua çalar.",
+        "en": "Every martial triumph steals prayers that belonged to peace."
+      }
+    },
+    {
+      "id": "hardir",
+      "epithet": {
+        "tr": "İhtiras",
+        "en": "The Desire"
+      },
+      "trueName": "Hardir",
+      "faction": "kaos",
+      "etymology": {
+        "tr": "Harten (Ateş) + Fira (Kıvılcım/Tutku) → “Yakan Arzu”",
+        "en": "Harten (Fire) + Fira (Spark/Passion) → “Burning Desire”"
+      },
+      "role": {
+        "tr": "Doyumsuzluk, güce açlık, iktidar hırsı ve insanı tüketen yakıcı arzu tanrısıdır. Aşk, Arzu, Haz.",
+        "en": "God of insatiability, hunger for power, lust for rule and the burning desire that consumes a person. Love, desire, pleasure."
+      },
+      "psychology": {
+        "tr": "Sarayın entrika dolu koridorlarında ve gizli kadehlerde hüküm sürer. \"Hardir'in pençesi\" tabiri, hırsına ve arzusuna yenik düşüp kendini tüketen faniler için söylenir.",
+        "en": "Reigns in gilded halls of statecraft, velvet alcoves, and late-night draughts of spiced wine. The phrase \"Hardir's talon\" denotes a mortal devoured by their own ruthless ambitions."
+      },
+      "ritual": {
+        "tr": "Saray şarap mahzenlerinde ve gizli buluşmalarda adı fısıldanır; kor ateşe nar taneleri atılarak adak sunulur.",
+        "en": "Whispered in palace wine vaults and clandestine meetings; pomegranate seeds are cast onto glowing coals as a private offering."
+      },
+      "symbol": {
+        "tr": "Alev Alan Nar / Kor Kıvılcım",
+        "en": "Flaming Pomegranate / Glowing Ember"
+      },
+      "image": "assets/images/gods/hardir.png",
+      "pairId": "raxes",
+      "pairTheme": {
+        "tr": "İhtiras ↔ Yetki",
+        "en": "Desire ↔ Authority"
+      },
+      "flaw": {
+        "tr": "İnsanı içten tüketen doyumsuzluk.",
+        "en": "Insatiability that devours the vessel."
+      },
+      "cost": {
+        "tr": "Saray entrikalarını besler; adı resmi duada açıkça anılmaz.",
+        "en": "Fuels court intrigue; his name is omitted from orthodox public prayer."
+      }
+    },
+    {
+      "id": "zetus",
+      "epithet": {
+        "tr": "Maraz",
+        "en": "The Blight"
+      },
+      "trueName": "Zetus",
+      "faction": "kaos",
+      "etymology": {
+        "tr": "Zeth (Ölüm) + Tudes (Hastalık) → “Ölümcül Hastalık”",
+        "en": "Zeth (Death) + Tudes (Disease) → “Deadly Disease”"
+      },
+      "role": {
+        "tr": "Biyolojik çürüme, veba salgınları, etin kokuşması ve fânilik tanrısıdır.",
+        "en": "God of biological decay, plague epidemics, the rotting of flesh and mortality."
+      },
+      "psychology": {
+        "tr": "Kül rengi cüppeli rahipleri ölüm döşeklerinde eşlik eder; veba dönemlerinde tapınakları dolar. Doğal döngüde etin ve kemiğin toprağa dönmesi için kaçınılmaz kabul edilen acılı çözülüştür.",
+        "en": "His ash-robed acolytes tend the dying in quarantined lazarettos; during pestilences, crowds flood his shrines in terror and propitiation. The agonizing decomposition that returns all living tissue to dust."
+      },
+      "ritual": {
+        "tr": "Salgın karantinalarının sınırına kireç çizgisi çekilir; cesetler kükürt buhuru ve dualarla toprağa verilir.",
+        "en": "Boundaries of quicklime are traced around plague-struck quarters; corpses are interred with sulfur censers and protective apotropaic chants."
+      },
+      "symbol": {
+        "tr": "Kokuşmuş Kemik / Veba Kuzgunu Maskesi",
+        "en": "Rotting Bone / Plague Raven Mask"
+      },
+      "image": "assets/images/gods/zetus.png",
+      "pairId": "eanhar",
+      "pairTheme": {
+        "tr": "Maraz ↔ Şifa",
+        "en": "Pestilence ↔ Healing"
+      },
+      "flaw": {
+        "tr": "Mutlak merhametsizlik.",
+        "en": "Utter pitilessness toward suffering flesh."
+      },
+      "cost": {
+        "tr": "Salgın dönemlerinin korku ve itiraf toplayan gölge tanrısı olmak (Kül Cüppeliler).",
+        "en": "Patron of plague tides and deathbed confessions (Ash-Robed Inquisitors)."
+      }
+    },
+    {
+      "id": "vazmer",
+      "epithet": {
+        "tr": "Tufan",
+        "en": "The Deluge"
+      },
+      "trueName": "Vazmer",
+      "faction": "kaos",
+      "etymology": {
+        "tr": "Vash (Dalga/Rüzgar) + Mera (Öfke/Gazap) → “Denizin Gazabı”",
+        "en": "Vash (Wave/Wind) + Mera (Fury/Wrath) → “Wrath of the Sea”"
+      },
+      "role": {
+        "tr": "Deniz fırtınaları, seller, yerkabuğunu çatlatan depremler ve yıkıcı doğal afet tanrısıdır.",
+        "en": "God of sea storms, floods, earthquakes that crack the earth's crust and destructive natural disaster."
+      },
+      "psychology": {
+        "tr": "Denizcilerin en çok korktuğu ilahi kudrettir. Merenler'in kadim su altı felaketiyle özdeşleştirilir. Fırtınada batan gemilerden kurtulanlar \"Tufan'ın bağışladığı canlar\" sayılır.",
+        "en": "The greatest dread of deep-water mariners. Associated with the ancient oceanic catastrophe of the Meren deeps. Those who survive shipwrecks are termed \"lives spared by the Deluge\"."
+      },
+      "ritual": {
+        "tr": "Açık denize yelken açmadan önce dalgalara mavi mendil ve tuz atılır; fırtına dinmesi için kurbanlık şarap denize dökülür.",
+        "en": "A blue cloth and salt crystals are cast into breakers before open-sea voyages; spiced red wine is poured into surging tides to appease the squall."
+      },
+      "symbol": {
+        "tr": "Köpüren Fırtına Dalgası / Çatlayan Yerkabuğu",
+        "en": "Churning Storm Wave / Cleaved Earth Crust"
+      },
+      "image": "assets/images/gods/vazmer.png",
+      "pairId": "brikon",
+      "pairTheme": {
+        "tr": "Yıkım ↔ İnşa",
+        "en": "Deluge ↔ Creation"
+      },
+      "flaw": {
+        "tr": "Cezalandırıcı ve ayırt etmeyen afet gazabı.",
+        "en": "Punitive, indiscriminate natural cataclysm."
+      },
+      "cost": {
+        "tr": "Açık deniz ve fırtına için sürekli kurban ve adak talep eder.",
+        "en": "Demands continual propitiation and offerings before sea voyages."
+      }
+    },
+    {
+      "id": "gydor",
+      "epithet": {
+        "tr": "Saatçi",
+        "en": "The Watchmaker"
+      },
+      "trueName": "Gydor",
+      "faction": "order",
+      "etymology": {
+        "tr": "Gy (Döngü) + Dora (Zaman) → “Zamanın Döngüsü” / “Döngüsel Zaman”",
+        "en": "Gy (Cycle) + Dora (Time) → “Cycle of Time” / “Cyclical Time”"
+      },
+      "role": {
+        "tr": "Zamanı koruyan, tarihi kayıt altına alan, zamanı yöneten.",
+        "en": "The one who guards time, records history and governs time."
+      },
+      "psychology": {
+        "tr": "Vakayinamecilerin ve tarihçilerin koruyucusudur; unutmayı günah, kaydetmeyi kutsal sayar. Zeval'in getirdiği silinişe karşı bilginin ve tarihin bekçisidir.",
+        "en": "Patron deity of chroniclers and court archivists; regards forgetting as decay and historical recording as holy worship. The bulwark against oblivion."
+      },
+      "ritual": {
+        "tr": "Tarih arşivlerinin kapıları açılırken adı anılır; yeminler \"Saatçi'nin gözü önünde\" diye başlar; belgelere kum saati damgası vurulur.",
+        "en": "Invoked when unlocking imperial archives; civil oaths commence with \"Before the Watchmaker's gaze\"; hourglass marks are stamped on state rolls."
+      },
+      "symbol": {
+        "tr": "Küçük Çarklı Kum Saati",
+        "en": "Geared Hourglass"
+      },
+      "image": "assets/images/gods/gydor.png",
+      "pairId": "nazeth",
+      "pairTheme": {
+        "tr": "Hafıza ↔ Son",
+        "en": "Memory ↔ Oblivion"
+      },
+      "flaw": {
+        "tr": "Unutmayı günah sayar; yasın dinmesine engel olur.",
+        "en": "Counts forgetting as sin, denying mourning its natural closure."
+      },
+      "cost": {
+        "tr": "Belgeleri durmaksızın yazma ve kaydetme zorunluluğu.",
+        "en": "Unceasing duty to record, chronicle, and preserve every ledger."
+      }
+    },
+    {
+      "id": "lidros",
+      "epithet": {
+        "tr": "Hakim",
+        "en": "The Adjudicator"
+      },
+      "trueName": "Lidros",
+      "faction": "order",
+      "etymology": {
+        "tr": "Lido (Hüküm) + Edros (Kudret) → “Adaletin Kudreti”",
+        "en": "Lido (Judgement) + Edros (Might) → “Might of Justice”"
+      },
+      "role": {
+        "tr": "Yasa, yargı, yazılı nizam, adalet terazisi ve toplumsal düzen tanrısıdır.",
+        "en": "God of law, judgement, written order, the scales of justice and social order."
+      },
+      "psychology": {
+        "tr": "Mahkeme yeminlerinde adı geçer. Kutsal Kan Doktrini'nin meşruiyetinde atıfta bulunulur; Arathen Krallığı'nda ise zengin ile yoksulun yasa önünde eşitliğini simgeler.",
+        "en": "Echoes through judicial oaths across every high tribunal. Invoked in Stallhart for statutory legitimacy, and in Arathen as the guarantor of equal civic justice."
+      },
+      "ritual": {
+        "tr": "Yargılamalar öncesinde heykeline mühürlü kanun tomarları sunulur; mahkeme tavanlarına adalet terazisi freski çizilir.",
+        "en": "Sealed rolls of statute are laid before his altar before trials open; frescoes of brass scales are painted upon courthouse ceilings."
+      },
+      "symbol": {
+        "tr": "Demir Adalet Terazisi / Kanun Tomarı",
+        "en": "Iron Scales of Justice / Sealed Statute Roll"
+      },
+      "image": "assets/images/gods/lidros.png",
+      "pairId": "naldor",
+      "pairTheme": {
+        "tr": "Yasa ↔ İsyan",
+        "en": "Law ↔ Rebellion"
+      },
+      "flaw": {
+        "tr": "Eşitsizliği ve toplumsal hiyerarşiyi kutsar (resmî yorum; Arathen yorumu ise tam tersine eşitlikçi anayasaya yaslanır).",
+        "en": "Sanctifies social hierarchy and inequality (official Stallhart reading; Arathen conversely invokes him for civic equality)."
+      },
+      "cost": {
+        "tr": "Hükmün ağırlığı doğrudan yargıcın vicdanına yüklenir.",
+        "en": "The moral burden of every verdict rests upon the judge's conscience."
+      }
+    },
+    {
+      "id": "eanhar",
+      "epithet": {
+        "tr": "Hekim",
+        "en": "The Healer"
+      },
+      "trueName": "Eanhar",
+      "faction": "order",
+      "etymology": {
+        "tr": "Eana (Su/Can) + Hanar (Kök/Kan) → “Can Suyu”",
+        "en": "Eana (Water/Life) + Hanar (Root/Blood) → “Water of Life”"
+      },
+      "role": {
+        "tr": "Şifa, doğum, canlılık, dokuların onarılması ve yaşam döngüsü tanrısıdır.",
+        "en": "God of healing, birth, vitality, the repair of tissues and the life cycle."
+      },
+      "psychology": {
+        "tr": "Ebelerin, saray hekimlerinin ve cerrahların duasıdır; Maraz'ın biyolojik çürümesine karşı yaşamın yenilenme gücüdür. Doğum odalarında ilk ona dua edilir.",
+        "en": "The patron of midwives, palace physicians, and herbal chirurgeons; the regenerative spring that defies pestilential necrosis and restores living flesh."
+      },
+      "ritual": {
+        "tr": "Şifahane odalarının kapılarına damlayan su sembolü çizilir; hekimler mesleğe başlarken Eanhar pınarı üzerine yemin eder.",
+        "en": "The droplet symbol is etched onto infirmary lintels; healers swear solemn medical oaths over sanctified springwater before practicing."
+      },
+      "symbol": {
+        "tr": "Damlayan Gümüş Su Damlası",
+        "en": "Dripping Silver Water Droplet"
+      },
+      "image": "assets/images/gods/eanhar.png",
+      "pairId": "zetus",
+      "pairTheme": {
+        "tr": "Şifa ↔ Maraz",
+        "en": "Healing ↔ Pestilence"
+      },
+      "flaw": {
+        "tr": "Halk inancında 'her şifa bir başkasının ölümüdür' dengesiyle anılır.",
+        "en": "Folk belief holds that 'every healing draws life-debt elsewhere.'"
+      },
+      "cost": {
+        "tr": "Ömür boyu yeminli şifacı disiplini.",
+        "en": "Binding sacred oaths laid upon practicing healers."
+      }
+    },
+    {
+      "id": "veleris",
+      "epithet": {
+        "tr": "Bilge",
+        "en": "The Luminary"
+      },
+      "trueName": "Veleris",
+      "faction": "order",
+      "etymology": {
+        "tr": "Vez (Akıl) + Leren (Işık) + -is → “Bilginin Işığı”",
+        "en": "Vez (Reason) + Leren (Light) + -is → “Light of Knowledge”"
+      },
+      "role": {
+        "tr": "Hakikati arayan analitik akıl, ilim, kütüphaneler ve bilgelik tanrısıdır.",
+        "en": "God of analytic reason seeking truth, learning, libraries and wisdom."
+      },
+      "psychology": {
+        "tr": "Desise'nin kurduğu yanılsama ve yalan ağlarını analitik zekayla çözen aydınlıktır. Büyük Kütüphane'nin yangınlardan sonra yeniden inşasında manevi rehber olmuştur.",
+        "en": "The penetrating intellect that cuts through deception and illusion. The spiritual beacon guiding the reconstruction of the Great Library after cataclysms."
+      },
+      "ritual": {
+        "tr": "Alimler çalışmaya başlarken Veleris mumu yakar; kütüphane kapılarında heykeli durur; tanıklar mahkemede onun ışığı önünde and içer.",
+        "en": "Scholars light special oil wicks to invoke Veleris before embarking on treatises; students touch his bust at academy porticos for insight."
+      },
+      "symbol": {
+        "tr": "Yanan Hakikat Meşalesi / Açık Tomar",
+        "en": "Radiant Torch of Truth / Unrolled Scroll"
+      },
+      "image": "assets/images/gods/veleris.png",
+      "pairId": "lodvez",
+      "pairTheme": {
+        "tr": "Hakikat ↔ Yanılsama",
+        "en": "Truth ↔ Illusion"
+      },
+      "flaw": {
+        "tr": "Merhametsiz, soğuk akıl.",
+        "en": "Cold, unfeeling intellect detached from human warmth."
+      },
+      "cost": {
+        "tr": "Tehlikeli yahut yasak sayılan bilgi yakılır (Büyük Kütüphane yangınları).",
+        "en": "Dangerous knowledge is repeatedly put to the torch (the Great Library fires)."
+      }
+    },
+    {
+      "id": "lomera",
+      "epithet": {
+        "tr": "Sükun",
+        "en": "The Serene"
+      },
+      "trueName": "Lomera",
+      "faction": "order",
+      "etymology": {
+        "tr": "Lomel (Dinginlik) + Era (İlahi) → “İlahi Dinginlik”",
+        "en": "Lomel (Calm) + Era (Divine) → “Divine Calm”"
+      },
+      "role": {
+        "tr": "Savaşı dindiren, kılıçları kınına sokan barış, merhamet ve ilahi dinginlik tanrıçasıdır.",
+        "en": "Goddess of peace, mercy and divine calm who quiets war and sheathes swords."
+      },
+      "psychology": {
+        "tr": "Harp'in gazap ateşini söndüren ilahi dinginliktir. Ateşkes törenlerinde adına kadeh kaldırılır; sürgün edilenlere ve acı çekenlere merhameti dilenir.",
+        "en": "The divine serenity that quenches the fiery fury of war. Libations are poured to her at parley tables; her solace is sought for exiles and the grief-stricken."
+      },
+      "ritual": {
+        "tr": "Ateşkes törenlerinde kılıç kınına sokulup mühürlenir; yas evlerinin kapısına dalgalı sükun çizgisi çizilir.",
+        "en": "Swords are ceremonially sheathed and sealed with wax; wavy serenity lines are drawn upon thresholds of mourning houses."
+      },
+      "symbol": {
+        "tr": "Dalgalı Dinginlik Çizgisi",
+        "en": "Wavy Line of Serenity"
+      },
+      "image": "assets/images/gods/lomera.png",
+      "pairId": "garator",
+      "pairTheme": {
+        "tr": "Sükun ↔ Harp",
+        "en": "Serenity ↔ Strife"
+      },
+      "flaw": {
+        "tr": "Pasiflik ve hareketsizlik.",
+        "en": "Passivity and hesitation in the face of crisis."
+      },
+      "cost": {
+        "tr": "Ateşkes uğruna gereken savaşı geciktirme bedeli.",
+        "en": "Delaying decisive action in pursuit of calm."
+      }
+    },
+    {
+      "id": "raxes",
+      "epithet": {
+        "tr": "Avcı",
+        "en": "The Hunter"
+      },
+      "trueName": "Raxes",
+      "faction": "order",
+      "etymology": {
+        "tr": "Rakosh (Pençe/Av) + Es (İlahi El) → “Yırtıcı El”",
+        "en": "Rakosh (Claw/Prey) + Es (Divine Hand) → “Predatory Hand”"
+      },
+      "role": {
+        "tr": "İz sürme, doğanın vahşi ama kusursuz dengesi, hedefe odaklanan irade ve imparatorluk otoritesi tanrısıdır. Hayvanların ve doğanın tanrısı.",
+        "en": "God of tracking, nature's wild yet flawless balance, target-focused will and imperial authority. God of animals and nature."
+      },
+      "psychology": {
+        "tr": "İmparator selamı ('Tanrıların İşareti') ona yöneliktir; hükümdarın eli onun izini işaret eder. Doğanın vahşi düzenini ve hedefe kilitlenen disiplinli iradeyi temsil eder.",
+        "en": "The imperial salute ('Mark of the Gods') is dedicated to him; the sovereign's raised palm mirrors Raxes' predatory hand. Embodies ruthless focus and natural balance."
+      },
+      "ritual": {
+        "tr": "Av seferleri öncesinde dua edilir; imparatorluk mühründe açık el sembolü kullanılır; resmi fermanların sağ köşesine Raxes işareti basılır.",
+        "en": "Prayers are offered before sovereign hunts; the open-palm seal is affixed to royal writs and high decrees."
+      },
+      "symbol": {
+        "tr": "Açık İlahi El İşareti / Yırtıcı Pençe",
+        "en": "Open Divine Hand Gesture / Predatory Claw"
+      },
+      "image": "assets/images/gods/raxes.png",
+      "pairId": "hardir",
+      "pairTheme": {
+        "tr": "Yetki ↔ İhtiras",
+        "en": "Authority ↔ Desire"
+      },
+      "flaw": {
+        "tr": "İmparatorluk otoritesinin siyasi aracına dönüşmesi.",
+        "en": "Subordination to imperial statecraft as an instrument of sovereignty."
+      },
+      "cost": {
+        "tr": "Doğanın vahşi efendisinden saray protokolünün ve İmparator Selamı'nın tanrısına dönüşme.",
+        "en": "Reduction from wild primal hunter to patron of court salutes and decrees."
+      }
+    },
+    {
+      "id": "brikon",
+      "epithet": {
+        "tr": "Mimar",
+        "en": "The Architect"
+      },
+      "trueName": "Brikon",
+      "faction": "order",
+      "etymology": {
+        "tr": "Brik (Taş/Duvar) + Ron (Demir/Örs) → “Temel İnşası”",
+        "en": "Brik (Stone/Wall) + Ron (Iron/Anvil) → “Laying of Foundations”"
+      },
+      "role": {
+        "tr": "Surlar, kaleler, mukavemet, imar ve dayanıklı temel inşası tanrısıdır. İnşa, ev.",
+        "en": "God of ramparts, fortresses, resilience, construction and the building of durable foundations. Building, home."
+      },
+      "psychology": {
+        "tr": "Kale ustalarının ve Adamen cücelerinin koruyucu piridir. Tufan'ın yıkıcı afetine karşı toprağa kök salan, aşınmayan taş temellerin efendisidir.",
+        "en": "Patron deity of master masons and Adamen delvesmiths. Sovereign of enduring stone that withstands the raging tempests and floods of Vazmer."
+      },
+      "ritual": {
+        "tr": "Yeni bina ve kale yapımlarında temel taşına Brikon çekiç sembolü kazınır; inşaat dualarla başlar.",
+        "en": "The mason's hammer mark is carved into the foundation keystone of every fortress; work commences with solemn prayers to the Architect."
+      },
+      "symbol": {
+        "tr": "Taş Temel / Örs ve Çekiç",
+        "en": "Stone Foundation / Anvil and Hammer"
+      },
+      "image": "assets/images/gods/brikon.png",
+      "pairId": "vazmer",
+      "pairTheme": {
+        "tr": "İnşa ↔ Yıkım",
+        "en": "Creation ↔ Deluge"
+      },
+      "flaw": {
+        "tr": "Değişime dirençli katılık ve donukluk.",
+        "en": "Unbending rigidity resistant to renewal."
+      },
+      "cost": {
+        "tr": "Her yıkımdan sonra temele yeniden dua ve taş koyma mecburiyeti.",
+        "en": "Obligation to lay stones and prayers anew after every collapse."
+      }
+    }
+  ],
+  "factions": [
+    {
+      "id": "order",
+      "name": {
+        "tr": "Ordo (Mutlak Düzen) — Era'nın İki Yüzünden Biri",
+        "en": "Ordo (Absolute Order) — One of Era's Two Faces"
+      },
+      "members": [
+        "Saatçi (Gydor)",
+        "Hakim (Lidros)",
+        "Hekim (Eanhar)",
+        "Bilge (Veleris)",
+        "Sükun (Lomera)",
+        "Avcı (Raxes)",
+        "Mimar (Brikon)"
+      ],
+      "belief": {
+        "tr": "Resmî kozmolojide **Ordo**, Era’nın çocukları değil aynı kaynaksal varlığın *mutlak düzen yüzüdür*.\n\nYasa, yazılı nizam, kayıtlı zaman, şifa, analitik bilgi, sükûn ve muhkem inşayı temsil eder.",
+        "en": "In official cosmology, Ordo is not a rival army but one of Era's two primordial faces—embodying law, recorded time, healing, inquiry, serenity, authority, and masonry."
+      },
+      "imperialTie": {
+        "tr": "*Not:* Hakim, Mimar ve Saatçi’yi **\"Demir Yumruk\"** adlı siyasi bir Ordo fraksiyonu gibi sunan anlatılar yalnızca *Yasak Parşömenler*’de geçer ve resmî teoloji tarafından kanıtsız propaganda kabul edilir.",
+        "en": "Note: Portraying Adjudicator, Architect, and Watchmaker as a militant 'Iron Fist' clique stems strictly from Forbidden Scrolls and is dismissed by official Mabed theology as unproven propaganda."
+      }
+    },
+    {
+      "id": "kaos",
+      "name": {
+        "tr": "Kaos (Zincirsiz Potansiyel) — Era'nın İki Yüzünden Biri",
+        "en": "Chaos (Unchained Potential) — One of Era's Two Faces"
+      },
+      "members": [
+        "Desise (Lodvez)",
+        "İsyan (Naldor)",
+        "Zeval (Nazeth)",
+        "Harp (Garator)",
+        "İhtiras (Hardir)",
+        "Maraz (Zetus)",
+        "Tufan (Vazmer)"
+      ],
+      "belief": {
+        "tr": "Resmî teolojide **Kaos**, Era’nın zincirsiz potansiyelini simgeler.\n\nKonsey’de hiçbir tanrı mutlak iyi ya da mutlak kötü değildir; Kaos kutbundaki yedi tanrı da *evrenin donmasını engelleyen doğal döngünün* parçasıdır.",
+        "en": "In official cosmology, **Chaos** represents Era’s unchained potential.\n\nNo Council deity is purely good or evil; the seven gods of Chaos form the *indispensable counter-weight* preventing cosmic stagnation."
+      },
+      "imperialTie": {
+        "tr": "*Not:* Harp, İhtiras ve Desise’yi **\"Zincirsiz Ateş\"** adlı örgütlü bir Kaos fraksiyonu gibi göstermek resmî panteon öğretisinde yer almaz; yedi çift hiçbir siyasi kamplaşmaya indirgenemez.",
+        "en": "Note: Treating Strife, Desire, and Deceiver as an organized 'Unchained Fire' faction is rejected in official doctrine; the Council operates as seven balancing pairs around Galdra."
+      }
+    },
+    {
+      "id": "neutral",
+      "name": {
+        "tr": "Tarafsız Bekçi — Crae'nin Muhafızı (Galdra)",
+        "en": "Neutral Sentinel — Guardian of Crae (Galdra)"
+      },
+      "members": [
+        "Muhafız (Galdra)"
+      ],
+      "belief": {
+        "tr": "Karşıt kutbu bulunmayan tek tarafsız tanrıdır; evrenin çatısı **Crae**’nin bekçisi ve tanrılar arası savaşın dünyayı yok etmesini engelleyen *mutlak savunma kalkanıdır*.\n\nKayıtsızlık kusuruyla bilinir; yalvarana cevap vermez.",
+        "en": "The sole deity without an opposing counter-pole; sentinel of **Crae**, the cosmic vault, guarding humanity against *divine annihilation*.\n\nMarked by detachment, never answering personal pleas."
+      },
+      "imperialTie": {
+        "tr": "Yarı tanrı, yarı insan sayılan bir ünvandır; miyadı dolduğunda Konsey yeni bir muhafız seçer. İmparatorluk takviminde yılın ilk günü olan Muhafız Günü onun adına tutulur.",
+        "en": "Believed half-god, half-mortal—a mantle renewed when its term expires. Guardian's Day, the opening day of the 365-day imperial calendar, is held in his honor."
+      }
+    }
+  ],
+  "cults": [
+    {
+      "id": "ilk-anne-kultu",
+      "name": {
+        "tr": "İlk Anne Kültü",
+        "en": "Cult of the First Mother"
+      },
+      "status": {
+        "tr": "Yasak sapkınlık (KS 1276–1278 I. Atrion yasağı; yazılı idam hükmü sonraki dönemlerde yerleşti).",
+        "en": "Forbidden heresy (outlawed by Atrion I c. KS 1276–1278 without capital executions; death penalty codified later)."
+      },
+      "symbol": {
+        "tr": "Üç Yapraklı Yonca — Şefkat Kolu (ninni ve türkülerde koruma işareti) ve Kurban Kolu (kan ayini).",
+        "en": "Three-Leafed Clover — Gentle Branch (protective lullaby cipher) and Sacrificial Branch (blood rite)."
+      },
+      "desc": {
+        "tr": "Konsey öncesi bir tanrı değil, insanların **doğa ve kök bağlılığına** dayanan yeraltı koruma kültüdür; Galetsha madencileri, köylüler ve bazı alt kademe novisler arasında görülür.\n\n**Thundar Vadisi**’nde kırk küsur köylünün *kanla yonca çizili* halde ölü bulunduğu vaka, Mabed arşivlerinde tekil \"kült cinayeti\" ve bozulmuş kurban kolunun işi olarak kayda geçmiştir.",
+        "en": "An underground protection cult rooted in **soil and ancestral kin** rather than pre-Council deities, found among Galetsha miners, peasants, and lower novices.\n\nThe **Thundar Valley** slaughter—where over forty villagers were found bled dry around a *blood-drawn clover*—is recorded in Mabed archives as a crime of its corrupted sacrificial branch."
+      }
+    },
+    {
+      "id": "yasak-parsomenler",
+      "name": {
+        "tr": "Yasak Parşömenler",
+        "en": "The Forbidden Scrolls"
+      },
+      "status": {
+        "tr": "Tehlikeli sapkınlık — Bulundurulması idamla cezalandırılır; Mabed mahzeninde saklanır.",
+        "en": "Dangerous heresy — Possession carries the death penalty; locked inside the Mabed vaults."
+      },
+      "symbol": {
+        "tr": "Mühürlü Mahzen Tomarları (yalnızca bir elin parmağından az üst yetkili erişebilir).",
+        "en": "Sealed Vault Scrolls (accessible to fewer than a handful of supreme pontiffs)."
+      },
+      "desc": {
+        "tr": "İmparatorluk arşivlerinde **en ağır sapkınlık** sınıfında yer alan, Mabed’in resmî *\"Altı Ezgi\"* öğretisini reddedip tanrıların **Tanrıların Gözyaşları** sırasında yok olduğu iddiasını işleyen yasak metindir.\n\nHakikati kanıtlanamaz; yalnızca üst düzey ruhbanın sıkı denetimi altında mahzenlerde tutulur.",
+        "en": "Classified under the **gravest heresy** in imperial archives; challenges the Mabed’s official *Six Hymns* and claims the deities perished during the **Tears of the Gods**.\n\nUnprovable and condemned by official dogma, its fragments remain locked deep within Mabed vaults."
+      }
+    }
+  ],
+  "religion": {
+    "overview": {
+      "tr": "**Denge Konseyi Dini** (*Konsey İnancı / Kutsal Konsey İnancı*), Stallhart İmparatorluğu’nun resmî dinidir; merkezinde varoluşun kendisi olan tek ve kaynaksal tanrı **Era** ile onun adına dünyayı gözeten **on beş tanrıdan** oluşan Denge Konseyi yer alır.\n\nKutsal kitabı **Kutsal Konsey’in Kitabı** altı *Ezgi*’den oluşur ve iki ilke üzerine kuruludur: (**1**) Evren Kaos ile Ordo’nun süregelen dengesidir ve insan bu dengenin hem sürdürücüsü hem tehdididir; (**2**) Tanrılar fanilerin dualarıyla beslenir — *dua bir borç, ibadet bir antlaşmadır*.",
+      "en": "The **Faith of the Council of the Even** is the state religion of the Stallhart Empire, centered on **Era** (*Existence itself*) and the **fifteen deities** of the Council of the Even.\n\nIts six-hymn **Book of the Sacred Council** rests on two pillars: the universe endures through the eternal tension of *Chaos and Ordo*, and *prayer is a sacred covenant* nourishing the divine."
+    },
+    "eraTerms": [
+      {
+        "term": "Era",
+        "role": {
+          "tr": "Özel Ad · Varoluş",
+          "en": "Proper Name · Existence"
+        },
+        "desc": {
+          "tr": "Varoluşun kendisi; teolojide tektir. Kaos (zincirsiz potansiyel) ve Ordo (mutlak düzen) onun çocukları değil, aynı özün iki yüzüdür.",
+          "en": "Existence itself, singular in theology. Chaos (unchained potential) and Ordo (absolute order) are not Era's children, but two faces of the same essence."
+        }
+      },
+      {
+        "term": "Annor",
+        "role": {
+          "tr": "Genel Kavram (An- 'gök')",
+          "en": "Generic Noun ('sky' root)"
+        },
+        "desc": {
+          "tr": "Halk dilinde genel 'tanrı' kavramıdır; Era özel adıyla birbirinin yerine geçmez.",
+          "en": "Everyday common noun for 'god' or 'deity'; never interchangeable with Era's proper name."
+        }
+      },
+      {
+        "term": "Eranir",
+        "role": {
+          "tr": "Mistik Çoğul · Günlük Dua",
+          "en": "Mystical Plural · Daily Prayer"
+        },
+        "desc": {
+          "tr": "Tek ilahi varlığın çok yüzünü ifade eder; tek tanrıcı yoruma kapı açar. Mabed iki okumayı da yasaklamaz.",
+          "en": "Era's manifold mystical aspect used in daily worship, opening toward a monotheistic reading tolerated by the Mabed."
+        }
+      },
+      {
+        "term": "Ernyar",
+        "role": {
+          "tr": "Kolektif Ad (Era + Hanar)",
+          "en": "Collective Pantheon Name"
+        },
+        "desc": {
+          "tr": "On beş konsey tanrısının toplu adıdır; yeminlerde ve beddualarda kullanılır, çok tanrıcı okumaya dayanır.",
+          "en": "Collective name for the fifteen Council deities used in oaths and curses, supporting a polytheistic reading."
+        }
+      }
+    ],
+    "sixHymns": [
+      {
+        "num": "I",
+        "title": {
+          "tr": "Sessizlik ve Parçalanma",
+          "en": "Silence and Fracturing"
+        },
+        "summary": {
+          "tr": "Era'nın uyanışı, kendi özünü Kaos ve Ordo olarak ikiye ayırması ve ilk ışığın doğuşu.",
+          "en": "Era's awakening, self-division into Chaos and Ordo, and the birth of light."
+        }
+      },
+      {
+        "num": "II",
+        "title": {
+          "tr": "Denge Ağacı ve İnsanın Kibri",
+          "en": "The Tree of Balance & Mortal Hubris"
+        },
+        "summary": {
+          "tr": "İnsanlığın Denge Ağacı'nı ölçüsüzce sömürmesi karşısında Kaos ve Ordo'nun dehşete düşmesi.",
+          "en": "Mankind exploits the Tree of Balance, filling both Chaos and Ordo with dread."
+        }
+      },
+      {
+        "num": "III",
+        "title": {
+          "tr": "Konsey'in Yükselişi ve Fani Bağ",
+          "en": "Rise of the Council & Mortal Bond"
+        },
+        "summary": {
+          "tr": "Evreni dengelemek üzere on beş tanrının yaratılması ve ilahi kudretlerinin fani dualarına bağlanması.",
+          "en": "Creation of the fifteen deities whose cosmic sustenance becomes tethered to mortal prayers."
+        }
+      },
+      {
+        "num": "IV",
+        "title": {
+          "tr": "Fani Çıpa ve Koruyucu'nun Doğuşu",
+          "en": "Mortal Anchor & Birth of the Protector"
+        },
+        "summary": {
+          "tr": "Tanrıların fanilerden uzaklaşması ve gücü faniliğinde yatan İlk Koruyucu'nun seçilmesi.",
+          "en": "Deities withdraw from mortals; the First Protector is chosen as their mortal anchor."
+        }
+      },
+      {
+        "num": "V",
+        "title": {
+          "tr": "İnsanın Yükselişi ve Koruyucu'nun İhaneti",
+          "en": "Mortal Ascent & Betrayal"
+        },
+        "summary": {
+          "tr": "İnsan teknolojisinin tanrılara meydan okuması ve Koruyucu'nun isyana önderlik etmesi.",
+          "en": "Mortal technology challenges divine sovereignty as the Protector leads rebellion."
+        }
+      },
+      {
+        "num": "VI",
+        "title": {
+          "tr": "Tanrıların Gözyaşları ve Unutulan İsim",
+          "en": "Tears of the Gods & Forgotten Name"
+        },
+        "summary": {
+          "tr": "Koruyucu'nun yakalanıp adının ve varlığının silinmesi; dünyayı sarsan felaket 'Tanrıların Gözyaşları' adını alır.",
+          "en": "The Protector is erased from memory and existence; the resulting cataclysm becomes the Tears of the Gods."
+        }
+      }
+    ],
+    "divineArtifacts": [
+      {
+        "name": {
+          "tr": "Evren Atlası",
+          "en": "Atlas of the Cosmos"
+        },
+        "clearance": {
+          "tr": "Üst Rahip Bilgisi",
+          "en": "High Pontiff Knowledge"
+        },
+        "desc": {
+          "tr": "**Gökyüzündeki Saray**’da Konsey Binası’nın kalbinde durduğuna inanılan, yıldız ışığından dokunmuş canlı haritadır.\n\nAnında yolculuk ve zamana müdahale gücü taşır; **Mahşer’in Birinci Anahtarı**’nı barındırır yahut üretir.",
+          "en": "Living map woven of starlight at the heart of the Celestial Palace, granting spatial and temporal traversal and housing the First Key of Doomsday."
+        }
+      },
+      {
+        "name": {
+          "tr": "Kozmik Kum Saati",
+          "en": "Cosmic Hourglass"
+        },
+        "clearance": {
+          "tr": "Üst Rahip Bilgisi",
+          "en": "High Pontiff Knowledge"
+        },
+        "desc": {
+          "tr": "Üst haznesi **Kaos’un siyah kumuyla**, alt haznesi **Ordo’nun sarı kristalleriyle** dolu ilahi ölçü aletidir.\n\nFanilerin dualarıyla akar, evrenin yönünü gösterir ve **İkinci Anahtar**’ı (*\"kristal kalp\"*) taşır.",
+          "en": "Fed by mortal prayers with black Chaos sand above and yellow Ordo crystals below; charts cosmic direction and holds the Second Key ('crystal heart')."
+        }
+      },
+      {
+        "name": {
+          "tr": "Mahşer Mekanizması",
+          "en": "Doomsday Mechanism"
+        },
+        "clearance": {
+          "tr": "En Korunan Sır",
+          "en": "Highest Ecclesiastical Secret"
+        },
+        "desc": {
+          "tr": "İki anahtar aynı anda ve belirli ritüelle çevrildiğinde evrenin dokusunda onarılamaz yırtık açan **sıfırlama düzeneğidir**.\n\nÜst rahipler varlığını bilir ancak anahtarların çevrilip çevrilmediği *resmen asla yanıtlanmaz*.",
+          "en": "Cosmic reset mechanism triggered by turning both keys simultaneously. High pontiffs acknowledge its existence, yet whether the keys were ever turned remains officially unanswered."
+        }
+      }
+    ],
+    "silenceProblem": {
+      "fact": {
+        "tr": "Antik metinlerde tanrılar krallara, afetlere ve savaşlara doğrudan müdahale ederken, son **bir–iki bin yılda** hiçbir doğrudan müdahale kaydı yoktur.\n\nEvrende tanrıların *varlığı ya da yokluğu* kesinleşmemiştir.",
+        "en": "Whereas ancient chronicles record direct divine intervention, no verifiable intervention has occurred for **one to two millennia**.\n\nNeither divine survival nor extinction can be proven."
+      },
+      "theories": [
+        {
+          "tag": "Resmî",
+          "title": {
+            "tr": "Cezalandırıcı Sessizlik",
+            "en": "Punitive Silence"
+          },
+          "desc": {
+            "tr": "Tanrılar insanlığın kibrine kırgın oldukları için yüzlerini çevirmiştir (Mabed'in birinci öğretisi).",
+            "en": "The deities turned away in wrathful grief at mortal hubris (primary Mabed dogma)."
+          }
+        },
+        {
+          "tag": "Teori",
+          "title": {
+            "tr": "Güç Kaybı Teorisi",
+            "en": "Dual Attrition Theory"
+          },
+          "desc": {
+            "tr": "Dualar azaldığı için tanrılar zayıflamıştır; rahipler bu yorumu ibadeti artırmak için öne sürer.",
+            "en": "Waning prayers weakened the pantheon; invoked by priests to urge pious devotion."
+          }
+        },
+        {
+          "tag": "Teori",
+          "title": {
+            "tr": "Ölüm ve Sızıntı Teorisi",
+            "en": "Death & Residual Seepage Theory"
+          },
+          "desc": {
+            "tr": "Tanrılar ölmüş olsalar bile eserlerinden geride kalan güç yok olmamıştır; büyü ve kâhinlik (Vize) bu artık enerjinin ('tortu') sızıntısıdır. En yaygın bilimsel-felsefi okumadır.",
+            "en": "Most prevalent scholarly reading: if the deities fell, residual divine energy continues to seep into reality near ancient ruins (Khasinia/Galetsha), manifesting as magic and foresight."
+          }
+        },
+        {
+          "tag": "Yasak",
+          "title": {
+            "tr": "Yasak Parşömenler Teorisi",
+            "en": "Forbidden Scrolls Hypothesis"
+          },
+          "desc": {
+            "tr": "Tanrıların Mahşer Mekanizması ile yok edildiğini savunan, Mabed tarafından reddedilmiş kanıtsız sapkın yorum.",
+            "en": "Condemned heresy asserting the pantheon perished when the Doomsday keys were turned; strictly unverified."
+          }
+        },
+        {
+          "tag": "Teori",
+          "title": {
+            "tr": "Hapis Teorisi",
+            "en": "Confinement Theory"
+          },
+          "desc": {
+            "tr": "Tanrıların kendi ilahi eserlerinin içine yahut Gökyüzündeki Saray'a kapandığını öne sürer.",
+            "en": "Proposes the deities locked themselves within their artifacts or Celestial Palace."
+          }
+        },
+        {
+          "tag": "Teori",
+          "title": {
+            "tr": "Yer Değiştirme Teorisi",
+            "en": "Displacement Theory"
+          },
+          "desc": {
+            "tr": "Duaların doğrudan Era'ya ulaştığını, on beş konsey tanrısının ise görevden alınmış aracılar olduğunu savunur.",
+            "en": "Holds that prayers pass straight to Era and the fifteen intermediaries were dismissed."
+          }
+        }
+      ]
+    },
+    "holyBloodAndCalendar": {
+      "foundedKS": "KS 1144 (İS 1)",
+      "ageText": {
+        "tr": "Konsey İnancı ~1491 yıl (KS 0'dan); Kutsal Kan ile birleşmiş devlet dini ~350 yıl (KS 1144'ten, KS 1491 itibarıyla).",
+        "en": "Council faith ~1,491 years (from KS 0); merged with Holy Blood Doctrine ~350 years (from KS 1144 as of KS 1491)."
+      },
+      "ksVsIs": {
+        "tr": "**KS (Kıyametten Sonra)** Yeni Konsey’in kuruluşu ve İlk Koruyucu’nun seçimiyle (**KS 0**) başlar.\n\n**İS (İmparatorluktan Sonra)** ise I. Craes’in krallığı kurduğu **KS 1144**’ü yıl 1 kabul eden siyasi takvimdir.",
+        "en": "KS dates from the founding of the New Council and selection of the First Protector (KS 0); IS is the political calendar anchored to Craes I's kingdom founding in KS 1144."
+      },
+      "sources": [
+        {
+          "label": {
+            "tr": "Resmî / En Güçlü Teori",
+            "en": "Official Doctrine"
+          },
+          "desc": {
+            "tr": "Kutsal kan Avcı (Raxes) kaynaklıdır; Craes KS 1144'te Nýrdal zindanından dönüşünde Avcı'nın kanıyla şifa bulduğunu ilan etti. İmparator selamı ve mührü Avcı'nın elidir.",
+            "en": "Derived from Raxes the Hunter, who healed Craes I in KS 1144; reflected in the Imperial Salute and open-hand seal."
+          }
+        },
+        {
+          "label": {
+            "tr": "Geniş Teolojik Okuma",
+            "en": "Expanded Reading"
+          },
+          "desc": {
+            "tr": "I. Nadima döneminde kurumsallaştırıldığı üzere kanın kaynağı Era'dan Avcı'ya ve oradan hanedana uzanır.",
+            "en": "Standardized under Nadima I, tracing sacred lineage from Era through Raxes to the dynasty."
+          }
+        },
+        {
+          "label": {
+            "tr": "Arathen Karşı İddiası",
+            "en": "Arathen Counter-Claim"
+          },
+          "desc": {
+            "tr": "Hiçbir fani tanrısal kan taşıyamaz; Kutsal Kan KS 1144 öncesi metinlerde yer almayan siyasi bir icattır.",
+            "en": "Denies divine mortal blood altogether, calling it a political invention absent before KS 1144."
+          }
+        }
+      ]
+    },
+    "institutions": {
+      "mabedArea": "330.000 km²",
+      "mabedPop": "100.000 yerleşik / 500.000 hacı zirvesi",
+      "templeGuard": "~2.000 Tapınak Muhafızı + Engizisyon",
+      "centruionContrast": {
+        "tr": "Mabed Eyaleti’ndeki **Ana Centruion** kutsal ve ruhani merkez (*Yüce Lider makamı*) iken, Başkent’teki **Arava Centruion**’u saray ve vakıf ilişkilerini yürüten siyasi merkezdir.\n\nİki tapınak *vakıf gelirleri ve doktrin yorumunda* rekabet halindedir.",
+        "en": "The Grand Centruion in Sanctuary Province serves as the sacred headquarters, whereas Arava Centruion handles court politics and endowments—often vying over revenues and interpretation."
+      },
+      "ranks": [
+        {
+          "rank": {
+            "tr": "Yüce Lider (Eş Başkanlık)",
+            "en": "Dual High Pontiffs"
+          },
+          "desc": {
+            "tr": "Bir kadın (Arava Centruion) ve bir erkek (Ulu Mabed) eş zamanlı görev yapar; Mabed konsili seçer, imparator onaylar (Domkha Remal sonrası düzen).",
+            "en": "Simultaneous male High Priest (Grand Temple) and female High Priestess (Arava Centruion), elected by the Mabed council and ratified by the Emperor."
+          }
+        },
+        {
+          "rank": {
+            "tr": "Başrahip / Başrahibe",
+            "en": "Archpriest / Archpriestess"
+          },
+          "desc": {
+            "tr": "Büyük tapınakların yöneticisi (Centruion, Arava, Memanth).",
+            "en": "Heads of major regional temples (Centruion, Arava, Memanth)."
+          }
+        },
+        {
+          "rank": {
+            "tr": "Kıdemli Rahip",
+            "en": "Senior Priest"
+          },
+          "desc": {
+            "tr": "Doktrin yorum yetkili; sarayda daima hazır bulunur.",
+            "en": "Authorized doctrinal interpreter stationed permanently at court."
+          }
+        },
+        {
+          "rank": {
+            "tr": "Rahip / Rahibe",
+            "en": "Priest / Priestess"
+          },
+          "desc": {
+            "tr": "Günlük ibadet ve halk eğitimi; her köyde en az bir din görevlisi.",
+            "en": "Daily liturgy and parish instruction; at least one in every village."
+          }
+        },
+        {
+          "rank": {
+            "tr": "Novis",
+            "en": "Novice"
+          },
+          "desc": {
+            "tr": "Mabed'de 3 yıl eğitim alan aday; çoğunlukla soylu olmayan ailelerden gelir.",
+            "en": "Initiate undergoing three years of temple training, predominantly common-born."
+          }
+        },
+        {
+          "rank": {
+            "tr": "Din Memuru",
+            "en": "Clerical Registrar"
+          },
+          "desc": {
+            "tr": "Taşrada yerel baronlarla çalışarak doğum, ölüm ve evlilik kayıtlarını tutar.",
+            "en": "Provincial clerk working alongside barons to register births, marriages, and deaths."
+          }
+        }
+      ]
+    },
+    "rituals": {
+      "salutes": [
+        {
+          "name": {
+            "tr": "Halk Selamı (Yürek Yumruğu)",
+            "en": "People's Salute (Heart-Fist)"
+          },
+          "desc": {
+            "tr": "Sol yumruk göğse vurulur: 'Tanrılar tanık olsun.'",
+            "en": "Left fist pressed to chest: 'Let the gods bear witness.'"
+          }
+        },
+        {
+          "name": {
+            "tr": "Biat Selamı",
+            "en": "Salute of Fealty"
+          },
+          "desc": {
+            "tr": "Diz çöküp baş eğme.",
+            "en": "Kneeling with bowed head."
+          }
+        },
+        {
+          "name": {
+            "tr": "İmparator Selamı (Tanrıların İşareti)",
+            "en": "Imperial Salute (Mark of the Gods)"
+          },
+          "desc": {
+            "tr": "Sol yumruk başın üzerinde çevrilir, Avcı (Raxes) eline işaret eder. Yalnızca İmparator yapar.",
+            "en": "Left fist raised and turned above the head invoking Raxes; strictly reserved for the Emperor."
+          }
+        },
+        {
+          "name": {
+            "tr": "İsyan Selamı",
+            "en": "Salute of Rebellion"
+          },
+          "desc": {
+            "tr": "İmparator selamının bir başkasınca yapılması; tahtı gasp ilanı sayılır ve idam sebebidir.",
+            "en": "Anyone else performing the Imperial Salute; open claim of usurpation punishable by death."
+          }
+        }
+      ],
+      "dailyAndLifecycle": [
+        {
+          "title": {
+            "tr": "Günlük Çan ve Dua",
+            "en": "Daily Bells & Prayers"
+          },
+          "desc": {
+            "tr": "Her sabah üç çan çalınır: Saatçi (uyanış), Hekim (minnet), Muhafız (koruma). Akşam duası Sükun (Lomera) adına okunur.",
+            "en": "Three morning bells toll for Watchmaker (awakening), Healer (gratitude), and Protector (warding); evening prayer belongs to Serenity."
+          }
+        },
+        {
+          "title": {
+            "tr": "Üçlü Yemin",
+            "en": "The Triple Oath"
+          },
+          "desc": {
+            "tr": "'Saatçi'nin gözü önünde' (hafıza), 'Hakim'in terazisinde' (adalet) ve 'Avcı'nın eliyle' (imparatorluk otoritesi); ihlali hem dinî hem dünyevi ceza gerektirir.",
+            "en": "Sworn before the Watchmaker's gaze, the Adjudicator's scales, and the Hunter's hand; perjury draws dual punishment."
+          }
+        },
+        {
+          "title": {
+            "tr": "Doğum, Evlilik ve Ölüm",
+            "en": "Birth, Marriage & Death"
+          },
+          "desc": {
+            "tr": "**Doğum** Hekim adına (*erkek için Harp’a, kız için Sükûn’a şükran*); **evlilik** Hakim ve Saatçi adına kıyılır.\n\nÖlümde *\"Maraz dokundu, Nazeth çağırdı, Gydor yazdı\"* denir; Maraz rahipleri bedeni yıkayıp Sükûn adına beyaza sarar: *\"Gema hanar, Era zeana.\"*",
+            "en": "**Birth** under Healer (*thanksgiving to Strife for sons, Serenity for daughters*); **marriage** under Adjudicator and Watchmaker.\n\nAt death, Blight priests wash the body and shroud it in white for Serenity: *\"Gema hanar, Era zeana.\"*"
+          }
+        },
+        {
+          "title": {
+            "tr": "Kutsal Hançer Ritüeli",
+            "en": "Sacred Dagger Trial"
+          },
+          "desc": {
+            "tr": "Taç giymede halka kapalı sınama: Başrahip hançeri varisin koluna kan akıtmadan bastırır. Hançerin geri çekilmesi Mabed onayının kaybı ve taç giymenin geçersizliği sayılır.",
+            "en": "Closed coronation test where the High Priest presses a dagger to the heir's arm without bloodshed; withholding confirmation invalidates the coronation."
+          }
+        }
+      ]
+    },
+    "magicBan": {
+      "rule": {
+        "tr": "Büyü imparatorlukta tamamen yasaktır ve insanın sınırını aşan kibri sayılır; yakalanan büyücüler Gölge ajanları ve Engizisyon tarafından idamla yargılanır.",
+        "en": "Sorcery is strictly outlawed as mortal hubris risking another Tears of the Gods; practitioners face execution by the Inquisition and Shadow agents."
+      },
+      "costs": [
+        {
+          "tr": "Kan: Her büyü kullanıcının yaşam kanından bedel alır.",
+          "en": "Blood: Every working exacts blood from the caster."
+        },
+        {
+          "tr": "Bedensel yıpranma: Doku kaybı, kalıcı duyu/uyuşma hasarı (ör. sağırlık) veya erken yaşlanma.",
+          "en": "Bodily toll: Tissue decay, permanent sensory loss, or premature aging."
+        },
+        {
+          "tr": "Ruhsal yıpranma: Hatıra, ad veya ömür aşınması.",
+          "en": "Spiritual toll: Erasure of memory, name, or lifespan."
+        }
+      ],
+      "roots": {
+        "tr": "Ortak Konsey lisanında fiziksel ve kurumsal kudrete **Edor** (*Edor Xesed*), ruhsal, mistik ve ilahi kudrete **Edros** (*Edros Khaan, Edros Rez*) denir.\n\nKâhinler (**Vize**), *tanrısal artığın insan zihninde yön bulması* olarak yorumlanır.",
+        "en": "Edor denotes physical/institutional might, while Edros marks spiritual/arcane power. Seers (Vize) are seen as minds channeling residual seepage."
+      }
+    },
+    "sectarianReadings": [
+      {
+        "topic": {
+          "tr": "Kutsal Kan",
+          "en": "Holy Blood"
+        },
+        "stallhart": {
+          "tr": "Tanrısal hükümranlık hakkı (Avcı / Era)",
+          "en": "Divine mandate (Raxes / Era)"
+        },
+        "arathen": {
+          "tr": "Craes'in siyasi icadı; hiçbir fani tanrısal kan taşıyamaz",
+          "en": "Political invention of Craes I; no mortal bears divine blood"
+        }
+      },
+      {
+        "topic": {
+          "tr": "Hakim (Lidros)",
+          "en": "The Adjudicator"
+        },
+        "stallhart": {
+          "tr": "Mevcut devlet hiyerarşisini kutsar",
+          "en": "Sanctifies imperial hierarchy"
+        },
+        "arathen": {
+          "tr": "Zengin ile fakiri yasa önünde eşit tutar (anayasal ilke)",
+          "en": "Holds rich and poor equal under constitutional law"
+        }
+      },
+      {
+        "topic": {
+          "tr": "İktidar Kaynağı",
+          "en": "Source of Sovereignty"
+        },
+        "stallhart": {
+          "tr": "Kutsal Kan ve Hanedan veraseti",
+          "en": "Sacred Blood and dynastic succession"
+        },
+        "arathen": {
+          "tr": "Halk onayı ve Hakim eşitliği (kâğıt üzerinde)",
+          "en": "Popular consent and civic equality"
+        }
+      },
+      {
+        "topic": {
+          "tr": "Büyü",
+          "en": "Sorcery"
+        },
+        "stallhart": {
+          "tr": "Mutlak yasak ve Engizisyon suçu",
+          "en": "Capital heresy policed by the Inquisition"
+        },
+        "arathen": {
+          "tr": "Stallhart dayatması sayılarak devlet çıkarında farklı uygulanır",
+          "en": "Treated as imperial dogma and pragmatically adapted by state mages"
+        }
+      }
+    ],
+    "liturgicalPhrases": [
+      {
+        "phrase": "Era Zeana",
+        "meaning": {
+          "tr": "Era'nın ışığı üzerine olsun (tapınak selamı)",
+          "en": "May Era's light rest upon you (temple greeting)"
+        }
+      },
+      {
+        "phrase": "Erahart",
+        "meaning": {
+          "tr": "İnşallah / Era dilerse",
+          "en": "If Era wills it"
+        }
+      },
+      {
+        "phrase": "Erakal",
+        "meaning": {
+          "tr": "Eyvallah / Razılık sözü",
+          "en": "So be it / Word of acceptance"
+        }
+      },
+      {
+        "phrase": "Era zeana va",
+        "meaning": {
+          "tr": "Maşallah / Era'nın nuruyla",
+          "en": "By Era's grace"
+        }
+      },
+      {
+        "phrase": "Sin loth, Era galdor",
+        "meaning": {
+          "tr": "Günah tuzağına karşı Era kalkanı (koruma duası)",
+          "en": "Against the snare of sin, Era's shield (warding prayer)"
+        }
+      },
+      {
+        "phrase": "Gema hanar, Era zeana",
+        "meaning": {
+          "tr": "Cenaze vedası (Toprağa/kana dönüş ve ışık)",
+          "en": "Funerary farewell"
+        }
+      },
+      {
+        "phrase": "Era eana, Ahar cros",
+        "meaning": {
+          "tr": "Kriz anı yakarışı",
+          "en": "Invocation in grave crisis"
+        }
+      },
+      {
+        "phrase": "Ernyar se darezra",
+        "meaning": {
+          "tr": "Kolektif Konsey duası",
+          "en": "Collective Council prayer"
+        }
+      },
+      {
+        "phrase": "Ernyar lidofad",
+        "meaning": {
+          "tr": "Tanrısal yargı bildirisi",
+          "en": "Declaration of divine judgment"
+        }
+      },
+      {
+        "phrase": "Ernyar darad edor ezra",
+        "meaning": {
+          "tr": "Zafer duası",
+          "en": "Hymn of martial victory"
+        }
+      }
+    ],
+    "liturgicalTerms": [
+      {
+        "term": "Eranya",
+        "meaning": {
+          "tr": "Melek / Göksel elçi",
+          "en": "Angel / Celestial envoy"
+        }
+      },
+      {
+        "term": "Erakam",
+        "meaning": {
+          "tr": "Tapınak",
+          "en": "Temple"
+        }
+      },
+      {
+        "term": "Eralith",
+        "meaning": {
+          "tr": "Sunak",
+          "en": "Altar"
+        }
+      }
+    ],
+    "chronology": [
+      {
+        "ks": "KS 0",
+        "event": {
+          "tr": "Yeni Konsey'in kuruluşu ve İlk Koruyucu'nun seçimi (KS takviminin başlangıcı).",
+          "en": "Establishment of the New Council and selection of the First Protector (Epoch of KS)."
+        }
+      },
+      {
+        "ks": "KS 1144",
+        "event": {
+          "tr": "I. Craes Kutsal Kan Doktrini'ni ilan eder (İS 1).",
+          "en": "Craes I proclaims the Holy Blood Doctrine (IS 1)."
+        }
+      },
+      {
+        "ks": "KS 1160–1197",
+        "event": {
+          "tr": "I. Nadima Konsey inancını standartlaştırır ve Mabed'i devlet kurumu hâline getirir.",
+          "en": "Nadima I standardizes Council liturgy and turns the Mabed into a pillar of state."
+        }
+      },
+      {
+        "ks": "KS 1163",
+        "event": {
+          "tr": "Nadima–Garnor Uzlaşması; Mabed tam desteğiyle Nadima'nın yanında yer alır.",
+          "en": "Nadima–Garnor Settlement; the Mabed backs Nadima's spiritual authority."
+        }
+      },
+      {
+        "ks": "KS 1275",
+        "event": {
+          "tr": "II. Craes'in Büyük Kütüphane'de öldürülmesi ve Mazurekt taht krizi.",
+          "en": "Assassination of Craes II in the Great Library and the Mazurekt usurpation crisis."
+        }
+      },
+      {
+        "ks": "KS 1276–1278",
+        "event": {
+          "tr": "I. Atrion İlk Anne Kültü'nü yasaklar; af politikası nedeniyle idam uygulanmaz.",
+          "en": "Atrion I outlaws the First Mother Cult without capital executions."
+        }
+      },
+      {
+        "ks": "KS 1280–1305",
+        "event": {
+          "tr": "Domkha Remal'in Büyük Tasfiyesi: rahipler idam edilir, dinî özerklik kâğıt üstünde kalır ve Yüce Rahip eş başkanlığı kurulur.",
+          "en": "Domkha Remal's Great Purge ends practical clerical autonomy and creates the dual High Priesthood."
+        }
+      },
+      {
+        "ks": "KS 1307",
+        "event": {
+          "tr": "Düzmece Craes ayaklanmasında Büyük Kütüphane yanar.",
+          "en": "The Great Library burns during the False Craes uprising."
+        }
+      },
+      {
+        "ks": "KS 1359–1364",
+        "event": {
+          "tr": "Reanloth Büyük Kütüphane'yi Bilge Veleris adına yeniden inşa ettirir.",
+          "en": "Reanloth rebuilds the Great Library in the name of Veleris."
+        }
+      },
+      {
+        "ks": "KS 1383",
+        "event": {
+          "tr": "II. Lun Aldris 'Yeter' Fermanı'nı yayımlar; din adamları bunu 'Hakim'in sınırları' diye yorumlar.",
+          "en": "Lun Aldris II issues the 'Enough' Edict, hailed by clergy as Lidros's sacred limits."
+        }
+      },
+      {
+        "ks": "KS 1406–1411",
+        "event": {
+          "tr": "II. Remal Büyük Kan Fermanı'nı çıkarır; KS 1411'de Mabed ayini sonrası gizemli ölümü soruşturulmaz.",
+          "en": "Remal II issues the Great Blood Decree; his suspicious death after a Mabed rite in KS 1411 goes uninvestigated."
+        }
+      },
+      {
+        "ks": "KS 1470–1471",
+        "event": {
+          "tr": "Büyük Salgın'da kıta nüfusunun ~%10'u kırılır; Kül Cüppeliler ölüm döşeği itiraflarıyla güç kazanır.",
+          "en": "Great Plague claims ~10% of the continent; the Ash-Robed Inquisition expands authority."
+        }
+      },
+      {
+        "ks": "KS 1480",
+        "event": {
+          "tr": "Amadon'un mühürlü vasiyetini muhafaza eden Mabed, Zeandor'un meşruiyetini onaylar.",
+          "en": "Holding Amadon's sealed will, the Mabed ratifies Zeandor's accession."
+        }
+      },
+      {
+        "ks": "KS 1487",
+        "event": {
+          "tr": "Arathen seferi; teolojik ayrışma ve Kutsal Kan tartışması açık savaşa dönüşür.",
+          "en": "Arathen invasion turns theological rivalry into existential war."
+        }
+      }
+    ]
+  },
+  "peoplesAndWorld": {
+    "overview": {
+      "tr": "**Stallhart kıtası** yalnızca tek tip insan topluluklarından değil; ayrı türlerden, tarihsel kastlardan ve büyük salgın sonrası emeği toprağa bağlayan yasalardan oluşur.\n\nÜç madeni paralı kıta çapında **defter-kredi ağı** ile yüksek zanaat tekelleri kıtanın gerçek güç damarlarını kurar.",
+      "en": "Beyond imperial court politics, the **Stallhart continent** encompasses distinct sentient species, historical human castes, and post-plague labor decrees.\n\nGunpowder metallurgy monopolies and continental **ledger-credit finance** bind the continent’s balance of power."
+    },
+    "speciesAndCastes": [
+      {
+        "name": {
+          "tr": "Cüceler (Adamen)",
+          "en": "Dwarves (Adamen)"
+        },
+        "kind": {
+          "tr": "Ayrı Tür · Özerk Eyalet",
+          "en": "Distinct Species · Autonomous Province"
+        },
+        "desc": {
+          "tr": "Kuzeybatı dağlığı **Adamen**’de (*~700.000 km², ~800.000 nüfus*) yaşayan ayrı bir türdür.\n\nI. Lun Aldris döneminde **Razva Paktı** ile tek damla kan dökülmeden imparatorluğa bağlanmışlardır; iç işlerinde, lonca/maden yasalarında ve altın-çelik döküm merkezlerinde *geniş özerklik* korurlar.",
+          "en": "A distinct species inhabiting northwestern Adamen (~700,000 km², ~800,000 pop.). Joined via Lun Aldris I's bloodless Razva Pact, retaining internal autonomy and unmatched steel/gold metallurgy."
+        }
+      },
+      {
+        "name": {
+          "tr": "Merenler",
+          "en": "Meren"
+        },
+        "kind": {
+          "tr": "Ayrı Tür · Deniz Kadimleri",
+          "en": "Distinct Species · Maritime Ancients"
+        },
+        "desc": {
+          "tr": "İnsan ve cücelerden ayrı bir türdür; teoloji ve denizcilik geleneklerinde Tufan (Vazmer) ve kadim su altı felaketi hatıralarıyla birlikte anılırlar.",
+          "en": "A distinct sentient species remembered alongside oceanic depths and ancient Deluge (Vazmer) legends."
+        }
+      },
+      {
+        "name": {
+          "tr": "Elfler (Zelaina İmparatorluğu)",
+          "en": "Elves (Zelaina Empire)"
+        },
+        "kind": {
+          "tr": "Ayrı Tür · 1. Dünya Gücü (10,00)",
+          "en": "Distinct Species · 1st World Power (10.00)"
+        },
+        "desc": {
+          "tr": "Kuzeydeki izolasyonist **Zelaina Elf İmparatorluğu**’nun halkıdır; dünya güç sıralamasında Stallhart’ın (**9,95**) hemen önünde **1. sıradadır** (**10,00**).\n\nDoğrudan müdahaleden kaçınsa da **Thaelen** gibi elçi-gözcüleri kıta limanlarında dikkatli gözlem yürütür.",
+          "en": "Inhabitants of the isolationist northern Elven Empire of Zelaina (world rank #1, score 10.00 ahead of Stallhart's 9.95), maintaining observant envoys such as Thaelen in coastal cities."
+        }
+      },
+      {
+        "name": {
+          "tr": "Reth ve Ern (İnsan Halkları)",
+          "en": "Reth & Ern (Human Castes)"
+        },
+        "kind": {
+          "tr": "İnsan Kastları · Arathen Gerilimi",
+          "en": "Human Castes · Arathen Divide"
+        },
+        "desc": {
+          "tr": "**Ern** ve **Reth** iki insan halkıdır: *Reth* yönetici ve askerî kastı, *Ern* ise avam ve işgücü tabakasını oluşturur.\n\n**Arathen Krallığı**’nın *\"Hakim önünde eşitlik\"* propagandasına karşın, içeride Reth kastının ayrıcalıklarını ve kukla Hakim Meclisi’ni gizlediği kaydedilir.",
+          "en": "Two distinct human strata: **Reth** forms the ruling/martial caste, whereas **Ern** forms the common folk.\n\nDespite Arathen’s *\"equality under the Adjudicator\"* propaganda, its own Hakims Assembly masks deep Reth privilege."
+        }
+      }
+    ],
+    "scaleAndComms": {
+      "dimensions": {
+        "tr": "7.800.000 km² (12 eyalet; Burria hariç) · Yürüyüş hızı günde ~40 km ile kuzey–güney ~80 gün, doğu–batı ~60 gün.",
+        "en": "7,800,000 km² (12 provinces excluding Burria); ~80 days north–south and ~60 days east–west at ~40 km/day marching pace."
+      },
+      "channels": [
+        {
+          "name": {
+            "tr": "Ateş Kuleleri (Memanth / Kemik Sırtı)",
+            "en": "Fire Signal Towers (Memanth / Bone Ridge)"
+          },
+          "desc": {
+            "tr": "Deli ve Kloga Dağları boyunca uzanan acil tehlike fenerleri; istila ve sınır ihlali uyarısını saatler içinde ulaştırır.",
+            "en": "Beacon towers along the eastern Bone Ridge relaying invasion alerts rapidly across mountain passes."
+          }
+        },
+        {
+          "name": {
+            "tr": "Bakır Ayna Hatları",
+            "en": "Copper Mirror Relays"
+          },
+          "desc": {
+            "tr": "Açık havada Başsancak, Onneva, Solgar ve Z'ela ovaları arasında güneş ışığı yansıtarak şifreli sinyal iletir.",
+            "en": "Heliograph mirror lines flashing coded daylight signals across open central plains."
+          }
+        },
+        {
+          "name": {
+            "tr": "Posta Güvercinleri & Menzil Atlıları",
+            "en": "Carrier Pigeons & Courier Stations"
+          },
+          "desc": {
+            "tr": "Mabed kuşları ile sivil menzil hatları düzenli haber taşır; kıtanın güvercin ağında Arathen kökenli posta kuşları daha dayanıklı ve uzak menzilli sayılır.",
+            "en": "Relay riders cover Arava–Galetsha in 6 days and Arava–Seltanya in 12–14 days, alongside temple and long-range Arathen-bred pigeons."
+          }
+        }
+      ],
+      "winterPasses": {
+        "tr": "Mabed ve Güney Kapısı kış karlarıyla kapanırken, Z'ela–Başsancak nehri, Fısıltı Geçidi ve doğudaki 10 günlük Kemik Sırtı geçidi yılın kritik ulaşım damarlarıdır.",
+        "en": "Sanctuary's mountain gates close under winter snow, leaving river axes, Whisper Pass, and the 10-day Bone Ridge frontier crossing as crucial corridors."
+      }
+    },
+    "plagueAndLabor": {
+      "plague": {
+        "tr": "**KS 1470–1471 Büyük Salgın**’da kıta nüfusu yaklaşık **14,4 milyondan ~13 milyona** (*~%10 kayıp*) geriledi.\n\nResmî kaynaklarda *\"tanrısal lanet\"* ya da dış/büyüsel sabotaj ihtimalleri arasında kesin hüküm verilemedi; kalıntı etkisi olarak ağır işgücü kıtlığı ve **Kül Cüppeliler**’in güçlenmesi doğdu.",
+        "en": "The Great Plague of KS 1470–1471 reduced continental population from ~14.4 million to ~13 million (~10% loss), triggering acute labor shortages and elevating the Ash-Robed Inquisition."
+      },
+      "bindingDecree": {
+        "tr": "Salgın sonrası köylülerin ve ırgatların topraklarını terk etmesini yasaklayan **Toprağa Bağ Fermanı** çıkarıldı.\n\nAncak üretimi artırmaya yetmeyen vergi açıkları valilerce gizlendi; bu da ordu bütçesi kesintilerine (*Amadon dönemi Memanth garnizonları*) ve **KS 1477 Erthan İsyanı**’na zemin hazırladı.",
+        "en": "To halt agrarian collapse, the Soil-Binding Edict tethered peasants to their land—yet falling tax revenues, hidden by provincial governors, forced garrison cuts that sparked Erthan's KS 1477 revolt."
+      },
+      "slaveryLaw": {
+        "tr": "İmparatorluk hukukunda resmî kölelik yasaktır; ancak savaş esirleri ve Kefil borcunu ödeyemeyen köylüler fiilen ağır sözleşmeli ve toprağa bağlı statüde çalıştırılır.",
+        "en": "Formal chattel slavery is outlawed by imperial statute, though war captives and defaulted Guarantor debtors labor under harsh bonded conditions."
+      }
+    },
+    "economyAndScribes": {
+      "currency": {
+        "tr": "Resmî para birimi genel adıyla **Stal** olup **bakır** (*günlük harcama*), **gümüş** (*bölgesel ticaret*) ve **altın** (*devlet ve hazine*) olmak üzere üç kademede basılır.\n\nMaden tekeli ve ana darphane **Başsancak** ile **Galetsha**’dadır.",
+        "en": "The imperial coinage, collectively named Stal, circulates in three tiers—copper (daily use), silver (commerce), and gold (treasury)—under Crown minting control in Başsancak and Galetsha."
+      },
+      "credit": {
+        "tr": "Büyük ölçekli kıta ticaretinde sandıkla sikke taşınmaz; Z'ela'daki Lougat kervan/defter merkezinde kredi defterlenir. Arathen gümüşünün Eraldris kanalıyla ticaret akışı bu defterlerden okunur.",
+        "en": "Major overland trade settles through ledger-credit at Lougat in Z'ela rather than bullion convoys, recording even Arathen silver flowing westward."
+      },
+      "defterMakasi": {
+        "tr": "Merkez kâtipleri **Dahiliye Veziri**’ne, eyalet kâtipleri ise doğrudan **eyalet valisine** bağlıdır.\n\nİki kayıt sistemi arasındaki **\"Defter Makası\"**, yerel gelirlerin ve kâğıt üstündeki *\"hayalet asker\"* farklarının (**140.000 kâğıt / ~95.000–105.000 fiilî**) gizlendiği asıl iktidar alanıdır.",
+        "en": "Central scribes answer to the **Interior Vizier** whereas provincial scribes answer to **local governors**.\n\nThis produces the **\"Ledger Gap\"** where unreported taxes and *phantom soldiers* (**~140,000 paper vs. ~95,000–105,000 real**) reside."
+      }
+    },
+    "militaryAndTech": {
+      "forces": {
+        "tr": "Kâğıt üzerinde **~140.000** (*33.000 Başsancak + 107.000 eyalet*); fiilî saha mevcudu ise **~95.000–105.000 asker** ve **~120–150 savaş gemisidir**.\n\n**2.000 kişilik Stall Elit Birliği** yalnızca Kağan’a, **Garryon** saray muhafızları ise Kurultay’a bağlıdır.",
+        "en": "~140,000 paper troops (~95,000–105,000 active field force) and ~120–150 warships; the 2,000 Stall Elite answer solely to the Khagan while Garryon guards answer to the Kurultay."
+      },
+      "technology": {
+        "tr": "**Saat, cam, gözlük ve barut** kıtada bilinen yüksek teknolojilerdir; barut yalnızca **Stallhart İmparatorluğu** ile **Arathen**’in elindedir.\n\nStallhart sahra ordusu **bronz topçu** kullanırken Arathen **KS 1487** seferinde büyücülerle dövülen daha gelişmiş **demir kuşatma toplarını** sahaya sürmüştür. **Melerya** kıyılarında ise basınçla tetiklenen patlayıcı/alkimyasal tuzaklar bilinir.",
+        "en": "**Clocks, glass, spectacles, and gunpowder** represent high technology; gunpowder belongs exclusively to **Stallhart** and **Arathen**.\n\nWhile Stallhart fields **bronze artillery**, Arathen forged **iron siege cannons** for **KS 1487**; **Melerya** employs pressure-triggered explosive traps."
+      }
+    },
+    "womensDomains": {
+      "rule": {
+        "tr": "İmparatorluk hukukunda katı bir idari alan bölünmesi geçerlidir: kadınlar **Mabed** (*Yüce Rahibelik dâhil*), **Hazine/Ticaret**, **Maarif** ve **Evkaf** kurumlarında en yüksek makamlara çıkabilir.\n\nAncak *ordu komutanlığı* ve *eyalet valiliği* makamları kadınlara yasaktır; tarih boyunca hüküm süren **Üç İmparatoriçe** (*I. Nadima, Scifella, II. Nadima*) **Kutsal Kan** hukukuna dayanan hanedan istisnalarıdır.",
+        "en": "Imperial governance enforces a strict division of domains: women hold high office in the **Mabed**, **Treasury/Commerce**, **Education** (*Maarif*), and **Endowments** (*Evkaf*).\n\nHowever, they are barred from *military command* and *provincial governorships*—leaving the **Three Empresses** (*Nadima I, Scifella, Nadima II*) as rare dynastic exceptions."
+      }
+    },
+    "calendarRules": {
+      "structure": {
+        "tr": "İmparatorluk takvimi **14 ay × 26 gün = 364 güne** yılın ilk günü sayılan **1 Muhafız Günü**’nün eklenmesiyle **365 gündür**; *Muhafız Günü* yılın başlangıcı ve ilk resmî bayramıdır.\n\nResmî yas süresi **14 gün**, **40. gün** anma töreni ise ayrı tutulur.",
+        "en": "The 365-day year consists of 14 months of 26 days plus 1 opening Guardian's Day sacred to Galdra. State mourning lasts 14 days, followed separately by 40th-day memorial rites."
+      }
+    },
+    "worldPowersSummary": [
+      {
+        "rank": "1.",
+        "name": {
+          "tr": "Zelaina Elf İmparatorluğu",
+          "en": "Elven Empire of Zelaina"
+        },
+        "note": {
+          "tr": "Skor 10,00 · İzolasyonist kıta ötesi süper güç ve gözlemci.",
+          "en": "Score 10.00 · Isolationist superpower and continent watcher."
+        }
+      },
+      {
+        "rank": "2.",
+        "name": {
+          "tr": "Stallhart İmparatorluğu",
+          "en": "Stallhart Empire"
+        },
+        "note": {
+          "tr": "Skor 9,95 · 12 eyalet, ~13 milyon nüfus, 7,8 milyon km².",
+          "en": "Score 9.95 · 12 provinces, ~13M population, 7.8M km²."
+        }
+      },
+      {
+        "rank": "3.",
+        "name": {
+          "tr": "Arathen Krallığı",
+          "en": "Kingdom of Arathen"
+        },
+        "note": {
+          "tr": "Doğudaki ana rakip; Reth kast yapısı, dayanıklı posta kuşları ve KS 1487 demir topları.",
+          "en": "Eastern rival; Reth caste order, hardy courier pigeons, and iron siege artillery."
+        }
+      },
+      {
+        "rank": "4–5.",
+        "name": {
+          "tr": "Rei & Galantha Paktı · Gastenia",
+          "en": "Rei–Galantha Pact · Gastenia"
+        },
+        "note": {
+          "tr": "Rei Krallığı (başkenti Otbeit) ile Galantha Ada Devletleri deniz/istihbarat bloku; güney yarımkürede Gastenia.",
+          "en": "Maritime-intelligence bloc of Rei (capital Otbeit) and Galantha; Gastenia in the southern hemisphere."
+        }
+      },
+      {
+        "rank": "6+.",
+        "name": {
+          "tr": "Örebas, Burria & Melerya",
+          "en": "Örebas, Burria & Melerya"
+        },
+        "note": {
+          "tr": "İsonwell haracından Arathen ittifakına kayan Örebas; İkili Taht Paktı ile yönetilen güneydoğu Burria; karşı kıyıda alkimyasal tuzaklarıyla Melerya.",
+          "en": "Örebas shifting toward Arathen; dual-throne Burria in the southeast; trap-fortified coastal Melerya."
+        }
+      }
+    ],
+    "confirmedCustoms": [
+      {
+        "province": {
+          "tr": "Selya",
+          "en": "Selya"
+        },
+        "custom": {
+          "tr": "Çok eşlilik serbesttir (Celios Selya'nın iki eşi — Adelis ve Lysara — ittifak evlilikleri hukukuna dayanır).",
+          "en": "Polygamy is legally recognized (exemplified by Celios Selya's two alliance marriages)."
+        }
+      },
+      {
+        "province": {
+          "tr": "Seltanya",
+          "en": "Seltanya"
+        },
+        "custom": {
+          "tr": "Eski Seltan dili ve eski tanrılara adak sunma hakkı resmen korunmuştur; tersaneleri imparatorluk donanmasının batı omurgasıdır.",
+          "en": "Native Seltan tongue and ancestral offerings remain legally protected; major western naval shipyards."
+        }
+      },
+      {
+        "province": {
+          "tr": "Adamen",
+          "en": "Adamen"
+        },
+        "custom": {
+          "tr": "Cücelerin Razva Paktı uyarınca iç hukuk ve maden/döküm loncası özerkliği vardır.",
+          "en": "Dwarven internal autonomy and foundry guild law secured under the Razva Pact."
+        }
+      },
+      {
+        "province": {
+          "tr": "Mabed",
+          "en": "Sanctuary (Mabed)"
+        },
+        "custom": {
+          "tr": "Vali yerine eş Yüce Rahiplerce yönetilir; hac ekonomisiyle 100.000 yerleşik nüfusu 500.000'e çıkarır, ancak Domkha Remal sonrası maliyesi Evkaf Veziri denetimindedir.",
+          "en": "Governed by Dual High Priests rather than a governor; pilgrimage economy swells population from 100k to 500k under Endowments audit."
+        }
+      },
+      {
+        "province": {
+          "tr": "Galetsha & Onneva & Z'ela",
+          "en": "Galetsha, Onneva & Z'ela"
+        },
+        "custom": {
+          "tr": "İmparatorluğun üç ayaklı iktisat omurgası: Galetsha bakır/kömür/kükürt madenleri, Onneva tahıl ovaları ve Z'ela kereste ile Lougat kervan/defter kredisi.",
+          "en": "Core economic triad: Galetsha copper/sulfur mines, Onneva grain plains, and Z'ela timber alongside Lougat credit ledgers."
+        }
+      }
+    ]
+  }
+}

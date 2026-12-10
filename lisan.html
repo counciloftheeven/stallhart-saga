@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&amp;family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;display=swap">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.2/src/light/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title data-tr="Ortak Lisan: Dilbilgisi, Renkler ve Etimolojik Sözlük | The Stallhart Saga" data-en="Common Tongue: Grammar, Colors &amp; Etymological Dictionary | The Stallhart Saga">Ortak Lisan: Dilbilgisi, Renkler ve Etimolojik Sözlük | The Stallhart Saga</title>
+<meta name="description" content="Stallhart evreninin resmi ortak dili: Ses kuralları, 10 ses yasası, zamirler, zaman ekleri, 36 renk sistemi, sayılar, 24 akrabalık ve 32 gündelik eşya kelimesi ile 596 maddelik etimolojik sözlük." data-tr="Stallhart evreninin resmi ortak dili: Ses kuralları, 10 ses yasası, zamirler, zaman ekleri, 36 renk sistemi, sayılar, 24 akrabalık ve 32 gündelik eşya kelimesi ile 596 maddelik etimolojik sözlük." data-en="Official language of the Stallhart Empire: phonetics, 10 sound laws, pronouns, tenses, 36 colors, numbers, 24 kinship & 32 everyday items, plus 596-entry etymological dictionary." data-i18n-attr="content">
+<meta name="keywords" content="Ortak Lisan, Stallhart dili, Common Tongue, fantastik dil, etimoloji sözlüğü, 36 renk, ses yasaları">
+<meta name="theme-color" content="#0c121f">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Stallhart Saga">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Ortak Lisan: Dilbilgisi, Renkler ve Etimolojik Sözlük | The Stallhart Saga">
+<meta property="og:description" content="Stallhart Ortak Lisan ses yasaları, dilbilgisi tabloları, 36 renk kartelası, sayılar, akrabalık terimleri ve 596 maddelik aranabilir etimolojik sözlük.">
+<meta property="og:image" content="assets/images/logo-stallhart.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ortak Lisan: Dilbilgisi, Renkler ve Etimolojik Sözlük | The Stallhart Saga">
+<meta name="twitter:description" content="Stallhart Ortak Lisan ses yasaları, dilbilgisi tabloları, 36 renk kartelası, sayılar, akrabalık terimleri ve 596 maddelik aranabilir etimolojik sözlük.">
+<meta name="twitter:image" content="assets/images/logo-stallhart.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="stylesheet" href="assets/css/styles.css?v=4.1">
+<link rel="stylesheet" href="assets/css/wiki-article.css?v=1.0">
+<link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
+<style>
+body{background:var(--bg)}
+.phrase-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:.75rem;margin:.75rem 0 1.4rem}
+.phrase-card{background:var(--surface);border:1px solid rgba(181, 148, 91, 0.25);padding:.8rem .95rem; border-radius: 2px;}
+.phrase-cat{font-size:.72rem;color:var(--gold-ink);margin-bottom:.25rem}
+.phrase-text{font-family:var(--font-display);font-size:.96rem;color:var(--parchl);margin-bottom:.3rem}
+.phrase-mean{font-size:.82rem;color:var(--parch);line-height:1.5}
+.dict-meta-line{font-size:.82rem;color:var(--parchd);margin-bottom:.75rem;font-variant-numeric:tabular-nums}
+.dict-more-wrap{text-align:center;margin:1.15rem 0 1.6rem}
+.dict-facets{display:grid;grid-template-columns:5rem minmax(0,1fr);align-items:start;gap:.4rem;margin:.4rem 0}
+.dict-facets>span{font:.76rem var(--font-display);color:var(--gold-ink);padding:.5rem 0}
+.dict-tab-row{display:flex;flex-wrap:nowrap;gap:.35rem;overflow-x:auto;scrollbar-color:var(--gold-line) var(--surface);padding:.16rem .16rem .4rem;margin:0}
+.dict-tab-row button{flex:none;white-space:nowrap;min-height:2.3rem;border-radius:2px}
+.dict-entry-roots{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.35rem}
+.dict-entry-roots:empty{display:none}
+.dict-entry-roots button{padding:.2rem .45rem;min-height:1.65rem}
+</style>
+<script src="assets/js/router.js?v=3.2"></script>
+<script src="assets/js/icons.js?v=2.0" defer></script>
+</head>
+<body>
+
+<div id="wiki-root" class="wp-page">
+  <div id="content">
+    <div style="color:var(--parchd);font-style:italic;padding:2rem 0">Yükleniyor…</div>
+  </div>
+</div>
+
+<section class="wp-divan-wrap">
+  <div id="divan-mount"></div>
+</section>
+
+<script src="assets/js/config.js?v=3.2"></script>
+<script src="assets/js/patches.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.4"></script>
+<script src="assets/js/community.js?v=3.2"></script>
+<script src="assets/js/wiki-article.js?v=1.1"></script>
+<script>
+'use strict';
+const { Lang, loadData, initWiki, Bookmarks, esc } = Wiki;
+const WP = window.SWWikiArticle;
+
+let langData = null;
+let dictQuery = '';
+let dictPos = 'all';
+let dictRoot = 'all';
+const rootLabels = new Map();
+const rootsByEntry = new WeakMap();
+let dictLimit = 60;
+let colorFilter = 'all';
+
+function lisanCrestSvg() {
+  return `<svg viewBox="0 0 180 100" width="180" height="100" aria-hidden="true" style="display:block;border:1px solid var(--border)">
+    <rect width="180" height="100" fill="var(--deep)"/>
+    <rect x="6" y="6" width="168" height="88" fill="none" stroke="var(--gold-line)" stroke-width="1.2" opacity=".7"/>
+    <text x="90" y="47" text-anchor="middle" fill="var(--parchl)" font-family="Georgia,serif" font-size="16" letter-spacing="2">ERA ZEANA VA</text>
+    <text x="90" y="72" text-anchor="middle" fill="var(--gold-ink)" font-family="Georgia,serif" font-size="11" letter-spacing="1.5">ORTAK LİSAN · 596 KÖK</text>
+  </svg>`;
+}
+
+async function init() {
+  try {
+    const qParam = new URLSearchParams(location.search).get('q');
+    if (qParam) dictQuery = qParam;
+    langData = await loadData('language.json');
+    indexDictionaryRoots(langData.dictionary || []);
+    render();
+    Wiki.Fuzzy.load().then(Fuse => { if (Fuse && dictQuery.trim()) updateDictResults(); });
+    const sec = SWRoute.id('lisan');
+    if (sec && sec !== 'lisan' && !sec.startsWith('/')) {
+      setTimeout(() => {
+        const el = document.getElementById(sec);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 100);
+    }
+  } catch (err) {
+    console.error('Dil verisi yüklenemedi:', err);
+    Wiki.renderError('content', err);
+  }
+}
+
+function indexDictionaryRoots(dict) {
+  const stem = word => Wiki.Fuzzy.normalize(String(word).replace(/^-+|-+$/g, ''));
+  dict.filter(d => /kök/iu.test(d.pos || '') && /^-?[\p{L}\p{M}]+-$/u.test(d.word))
+    .forEach(d => rootLabels.set(stem(d.word), d.word));
+  for (const entry of dict) {
+    const origin = entry.origin || entry.origin_en || '';
+    const tokens = origin.match(/(?<![\p{L}\p{M}])\p{Lu}[\p{L}\p{M}]*-?/gu) || [];
+    const roots = new Set([stem(entry.word), ...tokens.map(stem)].filter(key => rootLabels.has(key)));
+    rootsByEntry.set(entry, roots);
+  }
+}
+
+function rootButtons(l) {
+  return [['all', l === 'tr' ? 'Tümü' : 'All'], ...rootLabels].map(([key, label]) =>
+    '<button type="button" class="wp-filter-btn' + (dictRoot === key ? ' is-active' : '') +
+    '" data-droot="' + esc(key) + '" aria-pressed="' + (dictRoot === key) + '">' + esc(label) + '</button>').join('');
+}
+
+function entryRoots(entry) {
+  return Array.from(rootsByEntry.get(entry) || [], key =>
+    '<button type="button" class="wp-filter-btn" data-entry-root="' + esc(key) + '">' + esc(rootLabels.get(key)) + '</button>').join('');
+}
+
+function setDictionaryFacet(group, value) {
+  if (group === 'root') dictRoot = value; else dictPos = value;
+  dictLimit = 60;
+  const dataKey = group === 'root' ? 'droot' : 'dpos';
+  document.querySelectorAll('[data-' + dataKey + ']').forEach(button => {
+    const active = button.dataset[dataKey] === value;
+    button.classList.toggle('is-active', active);
+    button.setAttribute('aria-pressed', String(active));
+  });
+  updateDictResults();
+}
+
+function getFilteredDict() {
+  const dict = (langData && langData.dictionary) || [];
+  const matches = Wiki.Fuzzy.search(dict, dictQuery, d => [
+    d.word, d.meaning, d.meaning_en, d.origin, d.origin_en, d.example, d.example_en,
+    d.pos, d.pos_en, ...Array.from(rootsByEntry.get(d) || [], key => rootLabels.get(key))
+  ]);
+  return matches.filter(d => {
+    if (dictRoot !== 'all' && !rootsByEntry.get(d)?.has(dictRoot)) return false;
+    if (dictPos !== 'all') {
+      const p = (d.pos || '').toLocaleLowerCase('tr');
+      if (dictPos === 'isim' && (!p.includes('isim') || p.includes('özel isim'))) return false;
+      if (dictPos === 'ozel' && !p.includes('özel isim')) return false;
+      if (dictPos === 'fiil' && !p.includes('fiil')) return false;
+      if (dictPos === 'sifat' && !p.includes('sıfat') && !p.includes('zarf')) return false;
+      if (dictPos === 'kok' && !p.includes('kök')) return false;
+      if (dictPos === 'renk' && !p.includes('renk')) return false;
+      if (dictPos === 'akraba' && !/akraba|aile/u.test(p)) return false;
+      if (dictPos === 'kalip' && !p.includes('kalıp') && !p.includes('deyim') && !p.includes('ünlem') && !p.includes('zamir')) return false;
+    }
+    return true;
+  });
+}
+
+function updateDictResults() {
+  const l = Lang.get();
+  const filtered = getFilteredDict();
+  const total = ((langData && langData.dictionary) || []).length;
+  const shown = filtered.slice(0, dictLimit);
+
+  const countEl = document.getElementById('wp-dict-count');
+  if (countEl) {
+    countEl.textContent = l === 'tr'
+      ? `${filtered.length} / ${total} madde eşleşti (gösterilen: ${shown.length})`
+      : `${filtered.length} / ${total} entries matched (showing ${shown.length})`;
+  }
+
+  const gridEl = document.getElementById('wp-dict-grid');
+  if (gridEl) {
+    gridEl.innerHTML = shown.length ? shown.map(d => {
+      const posVal = (l === 'en' && d.pos_en) ? d.pos_en : (d.pos || '');
+      const meanVal = (l === 'en' && d.meaning_en) ? d.meaning_en : (d.meaning || '');
+      const origVal = (l === 'en' && d.origin_en) ? d.origin_en : (d.origin || '');
+      const exVal = (l === 'en' && d.example_en) ? d.example_en : (d.example || '');
+      return `
+        <div class="wp-dict-card">
+          <div class="wp-dict-head">
+            <span class="wp-dict-word">${esc(d.word)}</span>
+            <span class="wp-dict-pos">${esc(posVal)}</span>
+          </div>
+          <div class="wp-dict-meaning">${esc(meanVal)}</div>
+          <div class="dict-entry-roots">${entryRoots(d)}</div>
+          ${origVal ? `<div class="wp-dict-origin"><strong>${l === 'tr' ? 'Köken:' : 'Origin:'}</strong> ${esc(origVal)}</div>` : ''}
+          ${exVal ? `<div class="wp-dict-example">“${esc(exVal)}”</div>` : ''}
+        </div>`;
+    }).join('') : `<p class="art-p" style="grid-column:1/-1;color:var(--parchd);font-style:italic">${l === 'tr' ? 'Arama ölçütünüze uygun sözcük bulunamadı.' : 'No dictionary entries match your search.'}</p>`;
+  }
+
+  const moreBtn = document.getElementById('wp-dict-more');
+  if (moreBtn) {
+    moreBtn.style.display = filtered.length > dictLimit ? 'inline-block' : 'none';
+    moreBtn.textContent = l === 'tr'
+      ? `Daha fazla göster (${filtered.length - dictLimit} madde kaldı)`
+      : `Show more (${filtered.length - dictLimit} remaining)`;
+  }
+}
+
+function updateColorsGrid() {
+  const l = Lang.get();
+  const colors = (langData && langData.colors) || [];
+  const filtered = colorFilter === 'all'
+    ? colors
+    : colors.filter(c => (c.root || '').toLowerCase() === colorFilter);
+  const el = document.getElementById('wp-color-grid');
+  if (!el) return;
+  el.innerHTML = filtered.map(c => `
+    <div class="wp-color-card">
+      <div class="wp-color-swatch" style="background:${esc(c.hex || '#333')}"></div>
+      <div class="wp-color-info">
+        <div class="wp-color-name">${esc(c.name)}</div>
+        <div class="wp-color-meaning">${esc(l === 'en' ? (c.meaning_en || c.meaning_tr) : c.meaning_tr)}</div>
+        <div class="wp-color-rule">${esc(c.rule || '')}</div>
+      </div>
+    </div>`).join('');
+}
+
+function render() {
+  if (!langData) return;
+  const l = Lang.get();
+  const t = o => Lang.t(o);
+  const g = langData.grammar || {};
+  const dictCount = (langData.dictionary || []).length;
+
+  const titleStr = l === 'tr'
+    ? 'Ortak Lisan: Dilbilgisi, Renkler ve Etimolojik Sözlük'
+    : 'Common Tongue: Grammar, Colors & Etymological Dictionary';
+  document.title = `${titleStr} | The Stallhart Saga`;
+  document.documentElement.lang = l;
+
+  const refs = WP.createRefManager();
+  const rLex = refs.add(
+    l === 'tr' ? `Ortak Lisan Etimolojik Sözlük Veritabanı (${dictCount} doğrulanmış madde)` : `Common Tongue Etymological Database (${dictCount} verified entries)`,
+    '#sozluk'
+  );
+  const rInst = refs.add(
+    l === 'tr' ? 'İmparatorluk Kurumları & Resmî Yazışma Dili' : 'Imperial Institutions & Official Record Language',
+    'kurumlar.html'
+  );
+
+  const bmId = 'page_lisan';
+  const headerHTML = WP.renderHeader({
+    title: titleStr,
+    tagline: l === 'tr' ? 'Stallhart Ansiklopedisi, özgür evren arşivi' : 'Stallhart Encyclopedia, the open world archive',
+    verifiedText: l === 'tr' ? `${dictCount} Sözlük Maddesi · Etimolojik Arşiv` : `${dictCount} Lexicon Entries · Verified`,
+    bookmarkId: bmId,
+    bookmarked: Bookmarks.has(bmId),
+    breadcrumbs: [
+      { label: l === 'tr' ? 'Ana Sayfa' : 'Home', href: 'index.html' },
+      { label: l === 'tr' ? 'Evren Ansiklopedisi' : 'World Encyclopedia', href: 'lore.html' },
+      { label: l === 'tr' ? 'Ortak Lisan' : 'Common Tongue' }
+    ]
+  });
+
+  const infoboxHTML = WP.renderInfobox({
+    title: l === 'tr' ? 'Ortak Lisan' : 'Common Tongue',
+    subhead: l === 'tr' ? 'İmparatorluk Resmî Dili' : 'Imperial Lingua Franca',
+    media: {
+      src: '',
+      alt: titleStr,
+      placeholderHtml: lisanCrestSvg(),
+      caption: l === 'tr' ? 'Tapınak, saray ve eyalet yazışma dili' : 'Language of temple, court, and provincial administration'
+    },
+    sections: [
+      {
+        title: l === 'tr' ? 'Dilbilimsel Künye' : 'Linguistic Profile',
+        rows: [
+          { k: l === 'tr' ? 'Konuşulduğu Alan' : 'Spoken Across', v: l === 'tr' ? '12 Eyalet ve Arava Taç Sarayı' : 'All 12 Provinces & Imperial Court' },
+          { k: l === 'tr' ? 'Söz Dizimi' : 'Word Order', v: l === 'tr' ? 'Özne + Yüklem + Nesne' : 'Subject + Verb + Object' },
+          { k: l === 'tr' ? 'Çoğul Kuralı' : 'Pluralization', v: '<code>-er</code> / <code>-ra</code> / <code>-ar</code>' },
+          { k: l === 'tr' ? 'Ses Yasaları' : 'Sound Laws', v: `<span class="wp-num">${(g.soundLaws || []).length}</span> ${l === 'tr' ? 'tarihsel ses değişimi' : 'historical shifts'}` },
+          { k: l === 'tr' ? 'Renk Kartelası' : 'Color System', v: `<span class="wp-num">${(langData.colors || []).length}</span> ${l === 'tr' ? 'renk ve ton eki' : 'shades & tone suffixes'}` },
+          { k: l === 'tr' ? 'Sözlük Varlığı' : 'Lexicon Size', v: `<span class="wp-num">${dictCount}</span> ${l === 'tr' ? 'kayıtlı madde' : 'recorded entries'}` }
+        ]
+      }
+    ],
+    actions: [
+      { label: l === 'tr' ? 'Doğrudan Sözlüğe Atla (596)' : 'Jump to Dictionary (596)', href: '#sozluk' },
+      { label: l === 'tr' ? '36 Renk Kartelasına Git' : 'Jump to 36 Color Swatches', href: '#renkler' },
+      { label: l === 'tr' ? '← Evren Ansiklopedisi' : '← World Encyclopedia', href: 'lore.html' }
+    ]
+  });
+
+  const tocItems = [
+    { id: 'fonetik', num: '1', label: l === 'tr' ? 'Fonetik, Ünsüz Sınıfları & 10 Ses Yasası' : 'Phonetics, Consonants & 10 Sound Laws' },
+    { id: 'dilbilgisi', num: '2', label: l === 'tr' ? 'Dilbilgisi, Zamirler, Zamanlar & Ekler' : 'Morphology, Pronouns, Tenses & Affixes' },
+    { id: 'kaliplar', num: '3', label: l === 'tr' ? 'Resmî İfadeler, Dualar & Savaş Çığlıkları' : 'Official Phrases, Prayers & War Cries' },
+    { id: 'renkler', num: '4', label: l === 'tr' ? 'Renkler ve Ton Sistemi (36 Renk)' : 'Color System (36 Shades)' },
+    { id: 'sayilar-akrabalar', num: '5', label: l === 'tr' ? 'Sayılar, Akrabalık (24) & Gündelik Eşyalar (32)' : 'Numbers, Kinship (24) & Everyday Items (32)' },
+    { id: 'sozluk', num: '6', label: l === 'tr' ? `Etimolojik Sözlük (${dictCount} Madde)` : `Etymological Dictionary (${dictCount} Entries)` },
+    { id: 'kaynakca-baslik', num: '7', label: l === 'tr' ? 'Kaynakça & Notlar' : 'References & Notes' }
+  ];
+
+  const cg = g.consonantGroups || {};
+  const sv = g.soundValues || [];
+  const nums = langData.numbers || {};
+  const colorRoots = Array.from(new Set((langData.colors || []).map(c => (c.root || '').toLowerCase()).filter(Boolean)));
+
+  const mainHTML = `
+    <article class="wp-article">
+      ${l === 'tr'
+        ? `<p class="art-p"><strong>Ortak Lisan</strong>, Stallhart İmparatorluğu’nun resmî yazışma, tapınak, ordu ve saray dilidir.${rInst}</p><p class="art-p">Sert patlayıcı ünsüzleri (<em>“Khaan ve Çelik”</em>), akışkan (<em>“Düş ve Dua”</em>) ve yumuşak/kutsal (<em>“Kutsal ve Ruhani”</em>) ses kümeleri üzerine kurulu üçlü fonetik dengesi, yer adlarının ve soylu hanelerin yüzyıllar içindeki ses dönüşümlerini açıklayan <strong>10 temel ses yasasıyla</strong> korunur.${rLex}</p>`
+        : `<p class="art-p"><strong>The Common Tongue</strong> serves as the official administrative, sacred, martial, and court language of the Stallhart Empire.${rInst}</p><p class="art-p">Structured around hard martial stops, flowing resonant tones, and sacred fricative clusters, its historical evolution across place names and noble lineages follows <strong>ten documented sound laws</strong>.${rLex}</p>`}
+
+      ${WP.renderToc(tocItems)}
+
+      ${WP.renderHeading('fonetik', l === 'tr' ? 'Fonetik, Ünsüz Sınıfları & 10 Ses Yasası' : 'Phonetics, Consonants & 10 Sound Laws', 2)}
+      ${g.phonetics ? SWRich.para(Lang.html(g.phonetics), 'art-p') : ''}
+      ${g.syllableAndStress ? SWRich.para(Lang.html(g.syllableAndStress), 'art-p') : ''}
+
+      <div class="wp-table-wrap">
+        <table class="wp-compare-table">
+          <thead>
+            <tr>
+              <th>${l === 'tr' ? 'Ses Sınıfı' : 'Phonetic Group'}</th>
+              <th>${l === 'tr' ? 'Ünsüz / İşaretler' : 'Consonants & Values'}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${cg.hard ? `<tr><th>${l === 'tr' ? 'Sert Sesler' : 'Hard'}</th><td>${esc(t(cg.hard))}</td></tr>` : ''}
+            ${cg.soft ? `<tr><th>${l === 'tr' ? 'Yumuşak Sesler' : 'Soft'}</th><td>${esc(t(cg.soft))}</td></tr>` : ''}
+            ${cg.flowing ? `<tr><th>${l === 'tr' ? 'Akıcı Sesler' : 'Flowing'}</th><td>${esc(t(cg.flowing))}</td></tr>` : ''}
+            ${sv.length ? sv.map(item => `<tr><th>${esc(item.letter)}</th><td>${esc(t(item.sound))}</td></tr>`).join('') : ''}
+          </tbody>
+        </table>
+      </div>
+
+      ${(g.soundLaws && g.soundLaws.length) ? `
+        <h3 class="wp-h3">${l === 'tr' ? '10 Tarihsel Ses Yasası' : 'The 10 Historical Sound Laws'}</h3>
+        <div class="wp-table-wrap">
+          <table class="wp-compare-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>${l === 'tr' ? 'Kural / Dönüşüm' : 'Rule / Transformation'}</th>
+                <th>${l === 'tr' ? 'Örnekler' : 'Examples'}</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${g.soundLaws.map(law => `
+                <tr>
+                  <td class="wp-num">${esc(law.id)}</td>
+                  <th>${esc(t(law.name))}</th>
+                  <td>${esc(t(law.examples))}</td>
+                </tr>`).join('')}
+            </tbody>
+          </table>
+        </div>` : ''}
+
+      ${WP.renderHeading('dilbilgisi', l === 'tr' ? 'Dilbilgisi, Zamirler, Zamanlar & Ekler' : 'Morphology, Pronouns, Tenses & Affixes', 2)}
+      ${g.morphology ? SWRich.para(Lang.html(g.morphology), 'art-p') : ''}
+
+      ${(g.pronouns && g.pronouns.length) ? `
+        <div class="wp-table-wrap">
+          <table class="wp-compare-table">
+            <thead>
+              <tr>
+                <th>${l === 'tr' ? 'Zamir' : 'Pronoun'}</th>
+                <th>${l === 'tr' ? 'Anlam' : 'Meaning'}</th>
+                <th>${l === 'tr' ? 'Örnek Kullanım' : 'Example'}</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${g.pronouns.map(pr => `
+                <tr>
+                  <th>${esc(pr.word)}</th>
+                  <td>${esc(t(pr.meaning))}</td>
+                  <td><em>${esc(pr.example || '')}</em></td>
+                </tr>`).join('')}
+            </tbody>
+          </table>
+        </div>` : ''}
+
+      ${(g.tenses && g.tenses.length) ? `
+        <div class="wp-table-wrap">
+          <table class="wp-compare-table">
+            <thead>
+              <tr>
+                <th>${l === 'tr' ? 'Zaman / Kip' : 'Tense / Mood'}</th>
+                <th>${l === 'tr' ? 'Yapı & Kural' : 'Structure & Rule'}</th>
+                <th>${l === 'tr' ? 'Örnek' : 'Example'}</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${g.tenses.map(ts => `
+                <tr>
+                  <th>${esc(t(ts.name))}</th>
+                  <td>${esc(t(ts.rule))}</td>
+                  <td><em>${esc(t(ts.example))}</em></td>
+                </tr>`).join('')}
+            </tbody>
+          </table>
+        </div>` : ''}
+
+      <div class="wp-table-wrap">
+        <table class="wp-compare-table">
+          <thead>
+            <tr>
+              <th>${l === 'tr' ? 'Sözcük Türü / Ek' : 'Category / Affix'}</th>
+              <th>${l === 'tr' ? 'Ortak Lisan Karşılıkları' : 'Common Tongue Forms'}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${(g.adverbs && g.adverbs.length) ? `<tr><th>${l === 'tr' ? 'Zarflar' : 'Adverbs'}</th><td>${g.adverbs.map(a => `<strong>${esc(a.word)}</strong> (${esc(t(a.meaning))})`).join(' · ')}</td></tr>` : ''}
+            ${(g.conjunctions && g.conjunctions.length) ? `<tr><th>${l === 'tr' ? 'Bağlaçlar' : 'Conjunctions'}</th><td>${g.conjunctions.map(a => `<strong>${esc(a.word)}</strong> (${esc(t(a.meaning))})`).join(' · ')}</td></tr>` : ''}
+            ${(g.postpositions && g.postpositions.length) ? `<tr><th>${l === 'tr' ? 'Edatlar' : 'Postpositions'}</th><td>${g.postpositions.map(a => `<strong>${esc(a.word)}</strong> (${esc(t(a.meaning))})`).join(' · ')}</td></tr>` : ''}
+            ${(g.interrogatives && g.interrogatives.length) ? `<tr><th>${l === 'tr' ? 'Soru Sözcükleri' : 'Interrogatives'}</th><td>${g.interrogatives.map(a => `<strong>${esc(a.word)}</strong> (${esc(t(a.meaning))})`).join(' · ')}</td></tr>` : ''}
+            ${(g.affixes && g.affixes.length) ? g.affixes.map(ax => `<tr><th><code>${esc(ax.affix)}</code></th><td>${esc(t(ax.function))} — <em>${esc(ax.examples)}</em></td></tr>`).join('') : ''}
+          </tbody>
+        </table>
+      </div>
+
+      ${WP.renderHeading('kaliplar', l === 'tr' ? 'Resmî İfadeler, Dualar & Savaş Çığlıkları' : 'Official Phrases, Prayers & War Cries', 2)}
+      <div class="phrase-grid">
+        ${(g.templatePhrases || []).map(p => `
+          <div class="phrase-card">
+            <div class="phrase-cat">${esc(t(p.category) || '')}</div>
+            <div class="phrase-text">“${esc(p.phrase)}”</div>
+            <div class="phrase-mean">${esc(t(p.meaning))}</div>
+          </div>`).join('')}
+      </div>
+
+      ${WP.renderHeading('renkler', l === 'tr' ? `Renkler ve Ton Sistemi (${(langData.colors || []).length} Renk)` : `Color System (${(langData.colors || []).length} Shades)`, 2)}
+      ${(langData.colorSuffixes && langData.colorSuffixes.length) ? `
+        <div class="wp-table-wrap">
+          <table class="wp-compare-table">
+            <thead>
+              <tr>
+                <th>${l === 'tr' ? 'Ton Eki' : 'Tone Suffix'}</th>
+                <th>${l === 'tr' ? 'Anlam & Nitelik' : 'Meaning & Quality'}</th>
+                <th>${l === 'tr' ? 'Örnek' : 'Example'}</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${langData.colorSuffixes.map(sf => `
+                <tr>
+                  <th><code>${esc(sf.suffix)}</code></th>
+                  <td>${esc(t(sf.meaning))}</td>
+                  <td>${esc(sf.example)}</td>
+                </tr>`).join('')}
+            </tbody>
+          </table>
+        </div>` : ''}
+      <div class="wp-filter-row" id="wp-color-filters">
+        <button type="button" class="wp-filter-btn ${colorFilter === 'all' ? 'is-active' : ''}" data-croot="all">${l === 'tr' ? 'Tümü' : 'All'} (${(langData.colors || []).length})</button>
+        ${colorRoots.map(r => `<button type="button" class="wp-filter-btn ${colorFilter === r ? 'is-active' : ''}" data-croot="${esc(r)}">${esc(r.charAt(0).toUpperCase() + r.slice(1))}</button>`).join('')}
+      </div>
+      <div class="wp-color-grid" id="wp-color-grid"></div>
+
+      ${WP.renderHeading('sayilar-akrabalar', l === 'tr' ? 'Sayılar, Akrabalık (24) & Gündelik Eşyalar (32)' : 'Numbers, Kinship (24) & Everyday Items (32)', 2)}
+      <div class="wp-table-wrap">
+        <table class="wp-compare-table">
+          <thead>
+            <tr>
+              <th>${l === 'tr' ? 'Sayı Değeri' : 'Numeric Value'}</th>
+              <th>${l === 'tr' ? 'Ortak Lisan' : 'Common Tongue'}</th>
+              <th>${l === 'tr' ? 'Sayı Değeri' : 'Numeric Value'}</th>
+              <th>${l === 'tr' ? 'Ortak Lisan' : 'Common Tongue'}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${(nums.units || []).map((u, i) => {
+              const ten = (nums.hundredsAndUp || [])[i];
+              return `<tr>
+                <td class="wp-num">${esc(u.value)}</td>
+                <th>${esc(u.word)}</th>
+                <td class="wp-num">${ten ? esc(ten.value) : ''}</td>
+                <th>${ten ? esc(ten.word) : ''}</th>
+              </tr>`;
+            }).join('')}
+          </tbody>
+        </table>
+      </div>
+      ${nums.teensRule ? SWRich.para(Lang.html(nums.teensRule), 'art-p') : ''}
+      ${nums.tensRule ? SWRich.para(Lang.html(nums.tensRule), 'art-p') : ''}
+
+      <h3 class="wp-h3">${l === 'tr' ? `Akrabalık Terimleri (${(langData.kinship || []).length} Terim)` : `Kinship Terms (${(langData.kinship || []).length} Terms)`}</h3>
+      <div class="wp-table-wrap">
+        <table class="wp-compare-table">
+          <thead>
+            <tr>
+              <th>${l === 'tr' ? 'Kelime' : 'Word'}</th>
+              <th>${l === 'tr' ? 'Anlam' : 'Meaning'}</th>
+              <th>${l === 'tr' ? 'Köken / Not' : 'Origin / Note'}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${(langData.kinship || []).map(k => `
+              <tr>
+                <th>${esc(k.word)}</th>
+                <td>${esc(l === 'en' ? (k.meaning_en || k.meaning_tr) : k.meaning_tr)}</td>
+                <td>${esc(t(k.note) || '—')}</td>
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="wp-h3">${l === 'tr' ? `Gündelik Eşyalar (${(langData.everydayItems || []).length} Kelime)` : `Everyday Items (${(langData.everydayItems || []).length} Words)`}</h3>
+      <div class="wp-table-wrap">
+        <table class="wp-compare-table">
+          <thead>
+            <tr>
+              <th>${l === 'tr' ? 'Kelime' : 'Word'}</th>
+              <th>${l === 'tr' ? 'Anlam' : 'Meaning'}</th>
+              <th>${l === 'tr' ? 'Köken / Not' : 'Origin / Note'}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${(langData.everydayItems || []).map(it => `
+              <tr>
+                <th>${esc(it.word)}</th>
+                <td>${esc(l === 'en' ? (it.meaning_en || it.meaning_tr) : it.meaning_tr)}</td>
+                <td>${esc(t(it.note) || '—')}</td>
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+
+      ${WP.renderHeading('sozluk', l === 'tr' ? `Etimolojik Sözlük (${dictCount} Madde)` : `Etymological Dictionary (${dictCount} Entries)`, 2)}
+      <div class="wp-search-bar">
+        <div class="wp-search-input-box">
+          <input type="search" id="wp-dict-search" value="${esc(dictQuery)}" placeholder="${l === 'tr' ? 'Sözcük, anlam, köken veya örnek ara…' : 'Search word, meaning, origin or example…'}" autocomplete="off">
+          <button type="button" class="wp-search-clear-btn" id="wp-dict-clear" title="${l === 'tr' ? 'Temizle' : 'Clear'}">✕</button>
+        </div>
+      </div>
+      <div class="dict-facets">
+        <span id="dict-category-label">${l === 'tr' ? 'Kategori' : 'Category'}</span>
+        <div class="wp-filter-row dict-tab-row" id="wp-dict-pos-filters" role="group" aria-labelledby="dict-category-label">
+        <button type="button" class="wp-filter-btn ${dictPos === 'all' ? 'is-active' : ''}" aria-pressed="${dictPos === 'all'}" data-dpos="all">${l === 'tr' ? 'Tümü' : 'All'}</button>
+        <button type="button" class="wp-filter-btn ${dictPos === 'isim' ? 'is-active' : ''}" aria-pressed="${dictPos === 'isim'}" data-dpos="isim">${l === 'tr' ? 'İsimler' : 'Nouns'}</button>
+        <button type="button" class="wp-filter-btn ${dictPos === 'fiil' ? 'is-active' : ''}" aria-pressed="${dictPos === 'fiil'}" data-dpos="fiil">${l === 'tr' ? 'Fiiller' : 'Verbs'}</button>
+        <button type="button" class="wp-filter-btn ${dictPos === 'sifat' ? 'is-active' : ''}" aria-pressed="${dictPos === 'sifat'}" data-dpos="sifat">${l === 'tr' ? 'Sıfat & Zarf' : 'Adj. & Adv.'}</button>
+        <button type="button" class="wp-filter-btn ${dictPos === 'ozel' ? 'is-active' : ''}" aria-pressed="${dictPos === 'ozel'}" data-dpos="ozel">${l === 'tr' ? 'Özel İsimler' : 'Proper Nouns'}</button>
+        <button type="button" class="wp-filter-btn ${dictPos === 'kok' ? 'is-active' : ''}" aria-pressed="${dictPos === 'kok'}" data-dpos="kok">${l === 'tr' ? 'Kökler' : 'Roots'}</button>
+        <button type="button" class="wp-filter-btn ${dictPos === 'kalip' ? 'is-active' : ''}" aria-pressed="${dictPos === 'kalip'}" data-dpos="kalip">${l === 'tr' ? 'Kalıp, Ünlem & Zamir' : 'Phrases & Pronouns'}</button>
+        <button type="button" class="wp-filter-btn ${dictPos === 'renk' ? 'is-active' : ''}" data-dpos="renk" aria-pressed="${dictPos === 'renk'}">${l === 'tr' ? 'Renkler' : 'Colors'}</button>
+        <button type="button" class="wp-filter-btn ${dictPos === 'akraba' ? 'is-active' : ''}" data-dpos="akraba" aria-pressed="${dictPos === 'akraba'}">${l === 'tr' ? 'Akrabalık' : 'Kinship'}</button>
+        </div>
+      </div>
+      <div class="dict-facets">
+        <span id="dict-root-label">${l === 'tr' ? 'Kök' : 'Root'}</span>
+        <div class="wp-filter-row dict-tab-row" id="wp-dict-root-filters" role="group" aria-labelledby="dict-root-label">
+          ${rootButtons(l)}
+        </div>
+      </div>
+      <div class="dict-meta-line" id="wp-dict-count" role="status" aria-live="polite"></div>
+      <div class="wp-dict-grid" id="wp-dict-grid"></div>
+      <div class="dict-more-wrap">
+        <button type="button" class="wp-filter-btn" id="wp-dict-more"></button>
+      </div>
+
+      ${refs.renderSection()}
+      ${WP.renderNavbox({
+        title: l === 'tr' ? 'Stallhart Ansiklopedisi Temel Dil ve Kültür Maddeleri' : 'Stallhart Encyclopedia Language & Cultural References',
+        listHref: 'lore.html',
+        wide: true,
+        items: [
+          { label: l === 'tr' ? 'Ortak Lisan Rehberi' : 'Common Tongue Guide', href: 'lisan.html', current: true },
+          { label: l === 'tr' ? 'Denge Konseyi Dini' : 'Faith & Doctrine', href: 'inanc.html' },
+          { label: l === 'tr' ? 'Hükümdarlar Külliyatı' : 'Rulers Chronicle', href: 'hukumdarlar.html' },
+          { label: l === 'tr' ? 'Halklar & Dünya' : 'Peoples & World', href: 'halklar.html' },
+          { label: l === 'tr' ? 'Eyalet Rehberleri' : 'Provinces Guide', href: SWRoute.href('eyalet', 'bassancak') },
+          { label: l === 'tr' ? 'Devlet & Kurumlar' : 'State & Institutions', href: 'kurumlar.html' },
+          { label: l === 'tr' ? 'Denge Konseyi Tanrıları' : 'Council of the Even', href: 'tanrilar.html' },
+          { label: l === 'tr' ? 'Kadim Sözler' : 'Quotes', href: 'sozler.html' }
+        ]
+      })}
+
+      <div class="wp-cat-box">
+        <strong>${l === 'tr' ? 'Kategoriler:' : 'Categories:'}</strong>
+        <a href="lisan.html">${l === 'tr' ? 'Ortak Lisan' : 'Common Tongue'}</a>
+        · <a href="inanc.html">${l === 'tr' ? 'Ayin & İnanç Lisanı' : 'Liturgical Faith'}</a>
+        · <a href="halklar.html">${l === 'tr' ? 'Halklar & Türler' : 'Peoples & Species'}</a>
+        · <a href="kurumlar.html">${l === 'tr' ? 'İmparatorluk Kurumları' : 'Imperial Institutions'}</a>
+      </div>
+    </article>`;
+
+  document.getElementById('content').innerHTML = `
+    ${headerHTML}
+    <div class="wp-body-grid">
+      <div class="wp-main-col">${mainHTML}</div>
+      <div class="wp-side-col">${infoboxHTML}</div>
+    </div>`;
+
+  /* Bind interactive controls */
+  updateColorsGrid();
+  updateDictResults();
+
+  document.getElementById('wp-color-filters')?.addEventListener('click', e => {
+    const btn = e.target.closest('[data-croot]');
+    if (!btn) return;
+    colorFilter = btn.dataset.croot;
+    document.querySelectorAll('#wp-color-filters .wp-filter-btn').forEach(b => b.classList.toggle('is-active', b === btn));
+    updateColorsGrid();
+  });
+
+  const searchInput = document.getElementById('wp-dict-search');
+  searchInput?.addEventListener('input', () => {
+    dictQuery = searchInput.value;
+    dictLimit = 60;
+    updateDictResults();
+  });
+  document.getElementById('wp-dict-clear')?.addEventListener('click', () => {
+    dictQuery = '';
+    dictLimit = 60;
+    if (searchInput) { searchInput.value = ''; searchInput.focus(); }
+    updateDictResults();
+  });
+
+  document.getElementById('wp-dict-pos-filters')?.addEventListener('click', e => {
+    const btn = e.target.closest('[data-dpos]');
+    if (!btn) return;
+    setDictionaryFacet('category', btn.dataset.dpos);
+  });
+
+  document.getElementById('wp-dict-root-filters')?.addEventListener('click', e => {
+    const btn = e.target.closest('[data-droot]');
+    if (btn) setDictionaryFacet('root', btn.dataset.droot);
+  });
+  document.getElementById('wp-dict-grid')?.addEventListener('click', e => {
+    const btn = e.target.closest('[data-entry-root]');
+    if (!btn) return;
+    const rootButton = Array.from(document.querySelectorAll('[data-droot]'))
+      .find(option => option.dataset.droot === btn.dataset.entryRoot);
+    setDictionaryFacet('root', btn.dataset.entryRoot);
+    rootButton?.focus();
+  });
+  document.getElementById('wp-dict-more')?.addEventListener('click', () => {
+    dictLimit += 120;
+    updateDictResults();
+  });
+
+  WP.setContext({
+    type: 'other',
+    suggestType: 'other',
+    id: 'lisan',
+    title: titleStr,
+    bookmarkId: bmId,
+    sourceFile: 'language.json',
+    historyEntries: [
+      { label: l === 'tr' ? 'Veri Kaynağı' : 'Data Source', detail: `language.json (${dictCount} dictionary entries)` },
+      { label: l === 'tr' ? 'Kapsam' : 'Coverage', detail: l === 'tr' ? '10 Ses Yasası, Dilbilgisi, 36 Renk, Sayılar, Akrabalık, Gündelik Eşyalar, 596 Sözlük Maddesi' : '10 Sound Laws, Grammar, 36 Colors, Numbers, Kinship, Everyday Items, 596 Lexicon Entries' }
+    ]
+  });
+
+  if (Wiki.autoLink) Wiki.autoLink(document.getElementById('content'));
+  Wiki.Tooltip.scan(document.getElementById('content'));
+  if (Wiki.Community) Wiki.Community.mountComments('divan-mount', { type: 'lore', id: 'lisan', title: titleStr });
+}
+
+SWRoute.canonicalize();
+SWRoute.watch();
+initWiki({ onLangChange: render });
+init();
+</script>
+<script src="assets/js/page-editor.js?v=1.0" defer></script>
+</body>
+</html>

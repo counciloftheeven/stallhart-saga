@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&amp;family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;display=swap">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.2/src/light/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title data-tr="Hane Detayı &amp; Arması · Feodal Hanedanlar | The Stallhart Saga" data-en="House Details &amp; Heraldry | The Stallhart Saga">Hane Detayı &amp; Arması · Feodal Hanedanlar | The Stallhart Saga</title>
+<meta name="description" content="Stallhart Destanı hanedan rehberi: Tarihçe, sancak arması, hane üyeleri, bağlı eyaletler ve askeri garnizon. RPG evren tasarımları ve Türkçe dark fantasy." data-tr="Stallhart Destanı hanedan rehberi: Tarihçe, sancak arması, hane üyeleri, bağlı eyaletler ve askeri garnizon. RPG evren tasarımları ve Türkçe dark fantasy." data-en="Stallhart Saga house guide: History, heraldic crest, members, holding provinces and military strength." data-i18n-attr="content">
+<meta name="keywords" content="Stallhart haneleri, feodal hanedan armaları, RPG evren tasarımları, karanlık fantezi hanedan savaşları, Türkçe dark fantasy">
+<meta name="theme-color" content="#0c121f">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Stallhart Saga">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Hane Detayı &amp; Arması · Feodal Hanedanlar | The Stallhart Saga">
+<meta property="og:description" content="Stallhart Destanı hanedan rehberi: Tarihçe, sancak arması, hane üyeleri, bağlı eyaletler ve askeri garnizon. RPG evren tasarımları ve Türkçe dark fantasy.">
+<meta property="og:image" content="assets/images/logo-stallhart.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hane Detayı &amp; Arması · Feodal Hanedanlar | The Stallhart Saga">
+<meta name="twitter:description" content="Stallhart Destanı hanedan rehberi: Tarihçe, sancak arması, hane üyeleri, bağlı eyaletler ve askeri garnizon. RPG evren tasarımları ve Türkçe dark fantasy.">
+<meta name="twitter:image" content="assets/images/logo-stallhart.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="stylesheet" href="assets/css/styles.css?v=4.1">
+<link rel="stylesheet" href="assets/css/wiki-article.css?v=1.0">
+<link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemPage",
+  "name": "Hane Detayı — The Stallhart Saga",
+  "description": "Stallhart Destanı feodal hane maddesi ve arması."
+}
+</script>
+<style>
+body{background:var(--bg)}
+
+.sigil{
+  width:132px;height:156px;margin:0 auto .85rem;position:relative;
+  clip-path:polygon(0% 0%, 100% 0%, 100% 55%, 96% 68%, 86% 80%, 70% 91%, 50% 100%, 30% 91%, 14% 80%, 4% 68%, 0% 55%);
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  background:linear-gradient(180deg, rgba(32,24,14,.92) 0%, rgba(12,8,4,.96) 100%);
+  border:2px solid var(--house-accent,var(--gold-line));
+  filter:drop-shadow(0 4px 12px rgba(14, 13, 12, .5));
+  transition:transform .3s ease;
+}
+.sigil:hover{transform:translateY(-2px) scale(1.02)}
+.sigil-inner{padding:.85rem;font-family:var(--font-display);font-size:.78rem;color:var(--parchl);line-height:1.4}
+
+.color-swatches{display:flex;gap:.5rem;margin:.6rem 0 1.25rem;align-items:center}
+.swatch{width:28px;height:28px;border:1px solid var(--border);flex-shrink:0}
+
+.cc-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(245px, 1fr));
+  gap:1rem;
+  margin-top:.75rem;
+}
+.cc-grid .cc{
+  margin:0;
+  text-decoration:none;
+  padding:1.15rem;
+  transition:border-color .18s ease, transform .18s ease;
+}
+.cc-grid .cc:hover{
+  transform:translateY(-2px);
+  border-color:var(--house-accent,var(--gold-line));
+}
+
+.house-history-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(265px, 1fr));
+  gap:1rem;
+  margin-top:.75rem;
+}
+.house-history-card{
+  background:var(--surface);
+  border:1px solid rgba(181, 148, 91, 0.25);
+  padding:1.1rem;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  transition:border-color .18s ease, transform .18s ease; border-radius: 2px;
+}
+.house-history-card:hover{
+  border-color:var(--house-accent,var(--gold-line));
+  transform:translateY(-2px);
+}
+.hh-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.4rem}
+.hh-ks{font-family:var(--font-display);font-size:.86rem;color:var(--gold-ink);font-weight:700;font-variant-numeric:tabular-nums}
+.hh-type{font-family:var(--font-display);font-size:.68rem;color:var(--parchd);font-style:italic}
+.hh-title{font-family:var(--font-display);font-size:1rem;color:var(--parchl);margin-bottom:.25rem;line-height:1.25}
+.hh-ruler{font-size:.76rem;color:var(--gold-ink);font-style:italic;margin-bottom:.45rem}
+.hh-desc{font-size:.83rem;line-height:1.6;color:var(--parch);margin-bottom:.75rem}
+.hh-link{font-family:var(--font-display);font-size:.76rem;color:var(--gold-ink);text-decoration:none;display:inline-flex;align-items:center;gap:.3rem;margin-top:auto}
+.hh-link:hover{color:var(--parchl);text-decoration:underline}
+
+.house-chapters-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(265px, 1fr));
+  gap:1rem;
+  margin-top:.75rem;
+}
+.house-chapter-card{
+  background:var(--surface);
+  border:1px solid rgba(181, 148, 91, 0.25);
+  padding:1.1rem;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  text-decoration:none;
+  transition:border-color .18s ease, transform .18s ease; border-radius: 2px;
+}
+.house-chapter-card:hover{
+  border-color:var(--house-accent,var(--gold-line));
+  transform:translateY(-2px);
+}
+.hch-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.35rem}
+.hch-num{font-family:var(--font-display);font-size:.78rem;color:var(--gold-ink);letter-spacing:.04em}
+.hch-ks{font-size:.72rem;color:var(--parchd);font-style:italic;font-variant-numeric:tabular-nums}
+.hch-title{font-family:var(--font-display);font-size:1.06rem;color:var(--parchl);margin-bottom:.3rem}
+.hch-pov{font-size:.76rem;color:var(--gold-ink);margin-bottom:.45rem;font-style:italic}
+.hch-synopsis{font-size:.82rem;line-height:1.58;color:var(--parchd);margin-bottom:.75rem}
+.hch-cta{font-family:var(--font-display);font-size:.76rem;color:var(--gold-ink);display:inline-flex;align-items:center;gap:.3rem;margin-top:auto}
+
+.house-lore-links{
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(230px, 1fr));
+  gap:.85rem;
+  margin-top:.75rem;
+}
+.house-lore-link-card{
+  background:var(--surface);
+  border:1px solid rgba(181, 148, 91, 0.25);
+  padding:.9rem 1.05rem;
+  text-decoration:none;
+  display:flex;
+  align-items:center;
+  gap:.7rem;
+  transition:border-color .18s ease, transform .18s ease; border-radius: 2px;
+}
+.house-lore-link-card:hover{border-color:var(--gold-line);transform:translateY(-2px)}
+.hl-icon{font-size:1.25rem;flex-shrink:0}
+.hl-title{font-family:var(--font-display);font-size:.88rem;color:var(--parchl);line-height:1.2}
+.hl-sub{font-size:.74rem;color:var(--parchd);font-style:italic;margin-top:.12rem}
+
+.not-found{padding:4.5rem 1.5rem;text-align:center}
+.not-found h2{font-family:var(--font-display);font-size:1.6rem;color:var(--parchl);margin-bottom:.75rem}
+.not-found a{color:var(--gold-ink);text-decoration:none;font-family:var(--font-display);font-style:italic}
+
+html[data-theme="light"] .sigil{
+  background:linear-gradient(180deg, var(--card-grad-a) 0%, var(--card-grad-b) 100%);
+  filter:drop-shadow(0 4px 10px rgba(70,50,25,.16));
+}
+</style>
+<script src="assets/js/router.js?v=3.2"></script>
+<script src="assets/js/icons.js?v=2.0" defer></script>
+</head>
+<body>
+
+<div id="wiki-root" class="wp-page">
+  <div id="content">
+    <div style="color:var(--parchd);font-style:italic;padding:2rem 0">Yükleniyor…</div>
+  </div>
+</div>
+
+<section class="wp-divan-wrap">
+  <div id="divan-mount"></div>
+</section>
+
+<script src="assets/js/config.js?v=3.2"></script>
+<script src="assets/js/patches.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.4"></script>
+<script src="assets/js/community.js?v=3.2"></script>
+<script src="assets/js/wiki-article.js?v=1.1"></script>
+<script>
+'use strict';
+const { Lang, loadData, initWiki, Bookmarks, esc } = Wiki;
+const WP = window.SWWikiArticle;
+
+let allHouses = {};   // id -> {house, province}
+let allProvinces = [];
+let allChars  = {};
+let loreEvents= [];
+let allChapters = [];
+
+const TIER_LABEL = {
+  imperial: { tr: 'İmparatorluk Hanedanı', en: 'Imperial Dynasty' },
+  major:    { tr: 'Büyük Soylu Hane',       en: 'Major Noble House' },
+  minor:    { tr: 'Küçük Soylu Hane',        en: 'Minor Noble House' },
+  client:   { tr: 'Bağımlı Hane',            en: 'Vassal House' },
+};
+
+function getHouseId() {
+  return SWRoute.id('hane');
+}
+
+function yerSlug(name) {
+  if (window.Wiki && Wiki.Book) return Wiki.Book.slug(name);
+  const map = { 'ı':'i','İ':'i','ş':'s','Ş':'s','ğ':'g','Ğ':'g','ü':'u','Ü':'u','ö':'o','Ö':'o','ç':'c','Ç':'c' };
+  return String(name || '').replace(/[ıİşŞğĞüÜöÖçÇ]/g, m => map[m]).toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').substring(0, 60);
+}
+
+async function init() {
+  try {
+    const [housesData, charsData, loreData, chaptersData] = await Promise.all([
+      loadData('houses.json'),
+      loadData('characters.json'),
+      loadData('lore.json').catch(() => ({ events: [] })),
+      loadData('chapters.json').catch(() => ({ chapters: [] }))
+    ]);
+
+    allProvinces = housesData?.provinces || [];
+    allProvinces.forEach(prov => {
+      (prov.houses || []).forEach(h => { allHouses[h.id] = { house: h, province: prov }; });
+    });
+    (charsData?.characters || []).forEach(c => { allChars[c.id] = c; });
+    loreEvents  = (loreData && loreData.events) || [];
+    allChapters = (chaptersData && chaptersData.chapters) || [];
+
+    render();
+  } catch (err) {
+    console.error('Hane verisi yüklenemedi:', err);
+    Wiki.renderError('content', err);
+  }
+}
+
+function render() {
+  const l = Lang.get(), t = o => Lang.t(o);
+  const id = getHouseId();
+  const entry = allHouses[id];
+  const container = document.getElementById('content');
+
+  if (!id || !entry) {
+    container.innerHTML = `
+      <div class="not-found">
+        <h2>${l === 'tr' ? 'Hane Bulunamadı' : 'House Not Found'}</h2>
+        <p style="color:var(--parchd);font-style:italic">${l === 'tr' ? 'Aradığın hane mevcut değil.' : 'The house you are looking for does not exist.'}</p>
+        <br><a href="haneler.html">← ${l === 'tr' ? 'Tüm Haneler' : 'All Houses'}</a>
+      </div>`;
+    document.title = '404 · Stallhart Wiki';
+    if (Wiki.Community) Wiki.Community.unmountComments('divan-mount');
+    return;
+  }
+
+  const h = entry.house, prov = entry.province;
+  const provName = t(prov.name);
+  const accent = (h.colors && h.colors[1]) || (h.colors && h.colors[0]) || '#b87333';
+  const wrap = document.getElementById('wiki-root');
+  if (wrap) wrap.style.setProperty('--house-accent', accent);
+
+  /* Hane Üyeleri */
+  const memberIdSet = new Set(h.memberIds || []);
+  const members = [];
+  (h.memberIds || []).forEach(mid => {
+    if (allChars[mid]) members.push(allChars[mid]);
+  });
+  Object.values(allChars).forEach(c => {
+    if (memberIdSet.has(c.id)) return;
+    const hNameMatch = c.house && (t(c.house).toLowerCase().includes(h.name.toLowerCase()));
+    const grpMatch   = c.group && c.group.toLowerCase() === h.id.toLowerCase();
+    if (hNameMatch || grpMatch) {
+      members.push(c);
+      memberIdSet.add(c.id);
+    }
+  });
+
+  const bannerSrc = Wiki.safeImg(h.banner);
+  const motto = t(h.motto) || (h.motto && typeof h.motto === 'object' ? (h.motto.tr || h.motto.en || '') : '');
+  const tierText = (TIER_LABEL[h.tier] || TIER_LABEL.minor)[l];
+  const houseDisplayTitle = l === 'tr' ? `${h.name} Hanesi` : `House ${h.name}`;
+
+  /* Meta senkronizasyonu */
+  const pageTitle = `${houseDisplayTitle} · Stallhart Wiki`;
+  document.title = pageTitle;
+  document.documentElement.lang = l;
+  const houseDesc = motto
+    ? `${houseDisplayTitle} — “${motto}”. ${t(h.meaning) || t(h.origin) || t(h.desc) || ''}`.trim()
+    : `${houseDisplayTitle}. ${t(h.meaning) || t(h.origin) || t(h.desc) || ''}`.trim();
+
+  const metaDesc = document.querySelector('meta[name="description"]');
+  if (metaDesc) metaDesc.setAttribute('content', houseDesc);
+  const ogTitle = document.querySelector('meta[property="og:title"]');
+  if (ogTitle) ogTitle.setAttribute('content', pageTitle);
+  const ogDesc = document.querySelector('meta[property="og:description"]');
+  if (ogDesc) ogDesc.setAttribute('content', houseDesc);
+  const twTitle = document.querySelector('meta[name="twitter:title"]');
+  if (twTitle) twTitle.setAttribute('content', pageTitle);
+  const twDesc = document.querySelector('meta[name="twitter:description"]');
+  if (twDesc) twDesc.setAttribute('content', houseDesc);
+
+  /* Hane Tarihçesi & Kronikleri */
+  const houseEvents = loreEvents.filter(e => {
+    const r = (e.ruler || '').toLowerCase();
+    const nameTr = (e.name?.tr || '').toLowerCase();
+    const descTr = (e.desc?.tr || '').toLowerCase();
+    const hLow = h.name.toLowerCase();
+    const hIdLow = h.id.toLowerCase();
+
+    if (r.includes(hLow) || nameTr.includes(hLow) || descTr.includes(hLow)) return true;
+    if (hIdLow === 'stallhart' && (e.type === 'ruler' || r.includes('stallhart'))) return true;
+    return members.some(m => {
+      const mName = t(m.name).toLowerCase();
+      return mName.length > 3 && (nameTr.includes(mName) || descTr.includes(mName) || r.includes(mName));
+    });
+  });
+
+  /* İlgili Bölümler */
+  const memberNameSet = members.map(m => t(m.name).toLowerCase());
+  const memberChaptersSet = new Set();
+  members.forEach(m => {
+    (m.chapters || []).forEach(chTitle => memberChaptersSet.add(String(chTitle).toLowerCase()));
+  });
+
+  const relatedChapters = allChapters.filter(ch => {
+    const pov = (t(ch.pov) || '').toLowerCase();
+    const syn = (t(ch.synopsis) || '').toLowerCase();
+    const title = (t(ch.title) || '').toLowerCase();
+    const hLow = h.name.toLowerCase();
+
+    if (pov.includes(hLow) || syn.includes(hLow)) return true;
+    if (memberChaptersSet.has(title) || memberChaptersSet.has('bölüm – ' + title) || memberChaptersSet.has('bölüm - ' + title)) return true;
+    return memberNameSet.some(mn => mn.length > 3 && (pov.includes(mn) || syn.includes(mn)));
+  });
+
+  const typeLabels = {
+    ruler:     l === 'tr' ? 'Hükümdar' : 'Ruler',
+    war:       l === 'tr' ? 'Savaş' : 'War',
+    crisis:    l === 'tr' ? 'Kriz' : 'Crisis',
+    religious: l === 'tr' ? 'Dinî Olay' : 'Religious'
+  };
+
+  /* Dipnotlar */
+  const refs = WP.createRefManager();
+  const provHref = SWRoute.href('eyalet', prov.id || yerSlug(provName));
+  const rProv = refs.add(
+    l === 'tr' ? `Eyalet Coğrafya Kaydı: ${provName}` : `Provincial Geography Registry: ${provName}`,
+    provHref
+  );
+  const rChron = houseEvents.length
+    ? refs.add(
+        l === 'tr' ? `Divan Kronikleri — ${houseDisplayTitle} kayıtları (${houseEvents.length} hadise)` : `Divan Chronicles — ${houseDisplayTitle} (${houseEvents.length} records)`,
+        'lore.html#/evren/tarih'
+      )
+    : '';
+  const rBook = relatedChapters.length
+    ? refs.add(
+        l === 'tr' ? `Edebi Arşiv: ${relatedChapters.slice(0, 3).map(ch => t(ch.title)).join(', ')}` : `Literary Archive: ${relatedChapters.slice(0, 3).map(ch => t(ch.title)).join(', ')}`,
+        SWRoute.href('bolum', relatedChapters[0].id)
+      )
+    : '';
+
+  /* Üst Vikipedi Başlık & Sekmeler */
+  const bmId = `house_${h.id}`;
+  const headerHTML = WP.renderHeader({
+    title: houseDisplayTitle,
+    tagline: l === 'tr' ? 'Stallhart Ansiklopedisi, özgür evren arşivi' : 'Stallhart Encyclopedia, the open world archive',
+    verifiedText: tierText,
+    bookmarkId: bmId,
+    bookmarked: Bookmarks.has(bmId),
+    breadcrumbs: [
+      { label: l === 'tr' ? 'Ana Sayfa' : 'Home', href: 'index.html' },
+      { label: l === 'tr' ? 'Haneler' : 'Houses', href: 'haneler.html' },
+      { label: provName, href: provHref },
+      { label: h.name }
+    ]
+  });
+
+  /* Infobox Verileri (Sağ Bilgi Kutusu + İki Sütunlu Mensup / Eyalet Haneleri) */
+  const peerHouses = (prov.houses || []).filter(oh => oh.id !== h.id);
+  const colorSwatchesInline = (h.colors || []).length
+    ? `<span style="display:inline-flex;gap:4px;vertical-align:middle">${h.colors.map(c => `<span title="${esc(c)}" style="display:inline-block;width:13px;height:13px;border:1px solid var(--border);background:${esc(c)}"></span>`).join('')}</span>`
+    : '—';
+
+  const leftCol = members.length
+    ? members.slice(0, 6).map(m => ({
+        label: t(m.name),
+        href: SWRoute.href('karakter', m.id),
+        color: accent,
+        note: t(m.title) ? t(m.title).split('·')[0].trim() : ''
+      }))
+    : [{ label: l === 'tr' ? 'Kayıtlı kilit mensup yok' : 'No key figures recorded', color: accent }];
+
+  const rightCol = peerHouses.length
+    ? peerHouses.slice(0, 6).map(oh => ({
+        label: l === 'tr' ? `${oh.name} Hanesi` : `House ${oh.name}`,
+        href: SWRoute.href('hane', oh.id),
+        color: (oh.colors && (oh.colors[1] || oh.colors[0])) || '#7d4e22'
+      }))
+    : [{ label: provName, href: provHref, color: accent }];
+
+  const infoboxHTML = WP.renderInfobox({
+    title: houseDisplayTitle,
+    subhead: tierText,
+    media: {
+      src: bannerSrc,
+      alt: `${houseDisplayTitle} — ${l === 'tr' ? 'Sancak Arması' : 'Heraldic Banner'}`,
+      contain: true,
+      placeholder: (h.name || '?').trim()[0] || '🛡',
+      caption: t(h.symbol) || (l === 'tr' ? 'Hane sancağı ve arması' : 'House banner and heraldry')
+    },
+    sections: [
+      {
+        title: l === 'tr' ? 'Hanedan Sicili' : 'Dynastic Registry',
+        rows: [
+          { k: l === 'tr' ? 'Eyalet' : 'Province', v: `<a href="${provHref}">${esc(provName)}</a>` },
+          { k: l === 'tr' ? 'Statü' : 'Rank', v: esc(tierText) },
+          { k: l === 'tr' ? 'Anlam' : 'Meaning', v: esc(t(h.meaning) || '—') },
+          { k: l === 'tr' ? 'Sembol' : 'Symbol', v: esc(t(h.symbol) || '—') },
+          motto ? { k: l === 'tr' ? 'Motto' : 'Motto', v: `<em>“${esc(motto)}”</em>` } : null,
+          { k: l === 'tr' ? 'Armadaki Renkler' : 'Colors', v: colorSwatchesInline },
+          { k: l === 'tr' ? 'Kilit Figürler' : 'Key Figures', v: `<span style="font-variant-numeric:tabular-nums">${members.length}</span>` },
+          { k: l === 'tr' ? 'Kronik Olayı' : 'Chronicles', v: `<span style="font-variant-numeric:tabular-nums">${houseEvents.length}</span>` },
+          { k: l === 'tr' ? 'Geçtiği Bölüm' : 'Chapters', v: `<span style="font-variant-numeric:tabular-nums">${relatedChapters.length}</span>` }
+        ]
+      },
+      {
+        type: 'split',
+        title: l === 'tr' ? 'Hane Mensupları ve Eyalet Komşuları' : 'Members & Provincial Peers',
+        left: leftCol,
+        right: rightCol
+      }
+    ],
+    actions: [
+      { label: l === 'tr' ? '🗺 Bölgeyi Haritada Gör' : '🗺 View on Political Map', href: `harita.html#/harita/imparatorluk/${yerSlug(provName)}` },
+      { label: l === 'tr' ? '← Tüm Haneler' : '← All Houses', href: 'haneler.html' }
+    ]
+  });
+
+  /* İçindekiler */
+  const tocItems = [
+    { id: 'koken', num: '1', label: l === 'tr' ? 'Köken & Tarihçe' : 'Origin & History' },
+    { id: 'semboller', num: '2', label: l === 'tr' ? 'Semboller & Renkler' : 'Symbols & Colors' },
+    { id: 'kilit-figurler', num: '3', label: l === 'tr' ? `Kilit Figürler (${members.length})` : `Key Figures (${members.length})` },
+    { id: 'tarihce', num: '4', label: l === 'tr' ? `Hane Tarihçesi & Kronikler (${houseEvents.length})` : `House Chronicles (${houseEvents.length})` },
+    { id: 'bolumler', num: '5', label: l === 'tr' ? `İlgili Bölümler & Kayıtlar (${relatedChapters.length})` : `Related Chapters (${relatedChapters.length})` },
+    { id: 'ansiklopedi', num: '6', label: l === 'tr' ? 'Evren Ansiklopedisi Bağlantısı' : 'World Encyclopedia Links' },
+    { id: 'kaynakca-baslik', num: '7', label: l === 'tr' ? 'Kaynakça & Notlar' : 'References & Notes' }
+  ];
+
+  /* Navbox: Tüm Haneler Eyaletlere Göre Gruplanmış Açılır Kutu */
+  const navboxHTML = WP.renderNavbox({
+    title: l === 'tr' ? 'Stallhart Evreni Soylu Haneleri Dizini' : 'Index of Noble Houses of Stallhart',
+    listHref: 'haneler.html',
+    wide: true,
+    groups: allProvinces.map(p => ({
+      label: t(p.name),
+      items: (p.houses || []).map(oh => ({
+        label: oh.name,
+        href: SWRoute.href('hane', oh.id),
+        current: oh.id === h.id
+      }))
+    }))
+  });
+
+  const leadParagraph = l === 'tr'
+    ? `<strong>${esc(houseDisplayTitle)}</strong>, <a href="${provHref}">${esc(provName)}</a> eyaletinde kök salmış bir ${esc(tierText.toLowerCase())}dir.${t(h.meaning) ? ` Hane adının anlamı <em>“${esc(t(h.meaning))}”</em> olarak kayda geçmiştir.` : ''}${motto ? ` Resmî şiarları <em>“${esc(motto)}”</em> sözüdür.` : ''}${rProv}${rBook}`
+    : `<strong>${esc(houseDisplayTitle)}</strong> is a ${esc(tierText.toLowerCase())} rooted in the province of <a href="${provHref}">${esc(provName)}</a>.${t(h.meaning) ? ` Its house name signifies <em>“${esc(t(h.meaning))}”</em>.` : ''}${motto ? ` Their house motto is <em>“${esc(motto)}”</em>.` : ''}${rProv}${rBook}`;
+
+  const mainHTML = `
+    <article class="wp-article">
+      <p class="art-p">${leadParagraph}</p>
+
+      ${WP.renderToc(tocItems)}
+
+      ${WP.renderHeading('koken', l === 'tr' ? 'Köken & Tarihçe' : 'Origin & History', 2)}
+      ${SWRich.para(Lang.html(h.origin) || Lang.html(h.desc), 'art-p') || `<p class="art-p">${l === 'tr' ? 'Bu hane hakkında ayrıntılı kayıt bulunmuyor.' : 'No detailed record exists for this house.'}</p>`}
+
+      ${WP.renderHeading('semboller', l === 'tr' ? 'Semboller & Renkler' : 'Symbols & Colors', 2)}
+      <div class="sigil">
+        <div class="sigil-inner">${esc(t(h.symbol) || h.name)}</div>
+      </div>
+      <p class="art-p" style="text-align:center;font-style:italic;color:var(--parchd);font-size:.84rem;margin-top:-.35rem">${esc(t(h.symbol))}</p>
+      ${SWRich.para(Lang.html(h.desc), 'art-p')}
+      <div class="color-swatches">
+        ${(h.colors || []).map(c => `<div class="swatch" style="background:${esc(c)}" title="${esc(c)}"></div>`).join('')}
+      </div>
+
+      ${WP.renderHeading('kilit-figurler', l === 'tr' ? `Kilit Figürler (${members.length})` : `Key Figures (${members.length})`, 2)}
+      <p class="art-p" style="font-size:.88rem;color:var(--parchd)">
+        ${l === 'tr'
+          ? `${esc(h.name)} hanedanının kaderini tayin eden, savaşlarda ve saray meclislerinde öne çıkan şahsiyetler:`
+          : `Prominent figures determining the destiny of House ${esc(h.name)} across wars and imperial councils:`}
+      </p>
+
+      ${members.length ? `
+      <div class="cc-grid" id="house-figures-grid">
+        ${members.map(m => {
+          const bio = t(m.bio) || '';
+          return `
+            <a class="cc ${esc(h.id)}" href="${SWRoute.href('karakter', m.id)}" role="article" title="${esc(t(m.name))}">
+              <div class="cc-dot ${esc(m.status || 'alive')}"></div>
+              <p class="cc-house">${esc(t(m.house) || h.name)}</p>
+              <h3 class="cc-name">${esc(t(m.name))}</h3>
+              <p class="cc-role">${esc(t(m.title) || '')}</p>
+              <p class="cc-desc">${esc(bio.substring(0, 130))}${bio.length > 130 ? '…' : ''}</p>
+              ${t(m.epi) ? `<span class="cc-epi">${esc(t(m.epi))}</span>` : ''}
+            </a>`;
+        }).join('')}
+      </div>` : `
+        <div class="wp-callout" style="text-align:center;font-style:italic;color:var(--parchd)">
+          ${l === 'tr' ? 'Bu haneye bağlı doğrudan kayıtlı bir karakter bulunmuyor.' : 'No named characters recorded directly for this house.'}
+        </div>`}
+
+      ${WP.renderHeading('tarihce', l === 'tr' ? `Hane Tarihçesi & Kronikler (${houseEvents.length})` : `House Chronicles (${houseEvents.length})`, 2)}
+      <p class="art-p" style="font-size:.88rem;color:var(--parchd)">
+        ${l === 'tr'
+          ? `Evren Ansiklopedisi kayıtlarında hanenin adı geçen dönüm noktaları, fetihler ve krizler:${rChron}`
+          : `Milestones, conquests and historical crises of this house recorded in the World Encyclopedia:${rChron}`}
+      </p>
+
+      <div class="house-history-grid">
+        ${houseEvents.length ? houseEvents.map(e => `
+          <div class="house-history-card lc ${esc(e.type || '')}">
+            <div>
+              <div class="hh-head">
+                <span class="hh-ks">KS ${esc(e.ks)}</span>
+                <span class="hh-type">${esc(typeLabels[e.type] || e.type)}</span>
+              </div>
+              <h4 class="hh-title">${esc(t(e.name))}</h4>
+              ${e.ruler ? `<div class="hh-ruler">${l === 'tr' ? 'Lider / Hükümdar: ' : 'Ruler / Leader: '} ${esc(e.ruler)}</div>` : ''}
+              ${SWRich.para(Lang.html(e.desc), 'hh-desc')}
+            </div>
+            <a href="${SWRoute.href('olay', e.id)}" class="hh-link">
+              <span>${l === 'tr' ? 'Olay Maddesini Gör' : 'View Event Article'}</span>
+              <span>→</span>
+            </a>
+          </div>
+        `).join('') : `
+          <div class="house-history-card lc" style="grid-column:1/-1">
+            <div class="hh-head">
+              <span class="hh-ks">KS ~1144</span>
+              <span class="hh-type">${l === 'tr' ? 'Arşiv Kaydı' : 'Archive Record'}</span>
+            </div>
+            <h4 class="hh-title">${esc(h.name)} — ${l === 'tr' ? 'Hane Kökeni' : 'House Roots'}</h4>
+            ${SWRich.para(Lang.html(h.origin) || Lang.html(h.desc), 'hh-desc')}
+            <a href="lore.html#/evren/tarih" class="hh-link">
+              <span>${l === 'tr' ? 'İmparatorluk Tarih Çizelgesi' : 'Imperial Timeline'}</span>
+              <span>→</span>
+            </a>
+          </div>
+        `}
+      </div>
+
+      ${WP.renderHeading('bolumler', l === 'tr' ? `İlgili Bölümler & Edebi Kayıtlar (${relatedChapters.length})` : `Related Chapters (${relatedChapters.length})`, 2)}
+      <p class="art-p" style="font-size:.88rem;color:var(--parchd)">
+        ${l === 'tr'
+          ? 'Bu hanenin üyelerinin doğrudan bakış açısı (POV) sunduğu veya olayların merkezinde yer aldığı kitap bölümleri:'
+          : 'Novel chapters where members of this house feature as POV characters or central actors:'}
+      </p>
+
+      <div class="house-chapters-grid">
+        ${relatedChapters.length ? relatedChapters.map(ch => `
+          <a class="house-chapter-card" href="${SWRoute.href('bolum', ch.id)}">
+            <div>
+              <div class="hch-head">
+                <span class="hch-num">${l === 'tr' ? 'Bölüm ' : 'Chapter '} ${esc(ch.num || ch.id)}</span>
+                <span class="hch-ks">${esc(ch.ks || '')}</span>
+              </div>
+              <h4 class="hch-title">${esc(t(ch.title))}</h4>
+              ${t(ch.pov) ? `<div class="hch-pov"><strong>POV:</strong> ${esc(t(ch.pov))}</div>` : ''}
+              <p class="hch-synopsis">${esc(t(ch.synopsis) ? t(ch.synopsis).substring(0, 130) + '…' : '')}</p>
+            </div>
+            <div class="hch-cta">
+              <span>${l === 'tr' ? 'Bölümü Oku' : 'Read Chapter'}</span>
+              <span>→</span>
+            </div>
+          </a>
+        `).join('') : `
+          <div class="wp-callout" style="grid-column:1/-1;text-align:center;font-style:italic;color:var(--parchd)">
+            ${l === 'tr' ? 'Bu hanenin şahsiyetleri henüz açılan ilk cilt bölümlerinde doğrudan odak noktası olmamıştır; gelecek fasıllarda yer alacaktır.' : 'Figures from this house have not yet been the primary POV focus in the first published volume.'}
+          </div>
+        `}
+      </div>
+
+      ${WP.renderHeading('ansiklopedi', l === 'tr' ? 'Evren Ansiklopedisi Bağlantısı' : 'World Encyclopedia Links', 2)}
+      <div class="house-lore-links">
+        <a href="${provHref}" class="house-lore-link-card">
+          <span class="hl-icon">🗺️</span>
+          <div>
+            <div class="hl-title">${esc(provName)}</div>
+            <div class="hl-sub">${l === 'tr' ? 'Eyalet & Kültür Rehberi' : 'Province & Culture Guide'}</div>
+          </div>
+        </a>
+        <a href="lore.html#/evren/dunya" class="house-lore-link-card">
+          <span class="hl-icon">🏛️</span>
+          <div>
+            <div class="hl-title">${l === 'tr' ? 'Dünya Güç Sıralaması' : 'World Power Ranking'}</div>
+            <div class="hl-sub">${l === 'tr' ? 'Askerî & Nüfus Dengesi' : 'Military & Population Balance'}</div>
+          </div>
+        </a>
+        <a href="lore.html#/evren/din" class="house-lore-link-card">
+          <span class="hl-icon">⚖️</span>
+          <div>
+            <div class="hl-title">${l === 'tr' ? 'Denge Konseyi & Din' : 'Council of the Even & Faith'}</div>
+            <div class="hl-sub">${l === 'tr' ? 'İmparatorluk Teolojisi' : 'Imperial Theology'}</div>
+          </div>
+        </a>
+        <a href="harita.html#/harita/imparatorluk/${yerSlug(provName)}" class="house-lore-link-card">
+          <span class="hl-icon">🧭</span>
+          <div>
+            <div class="hl-title">${l === 'tr' ? 'Siyasi Harita' : 'Political Map'}</div>
+            <div class="hl-sub">${esc(provName)} ${l === 'tr' ? 'Konumu' : 'Location'}</div>
+          </div>
+        </a>
+      </div>
+
+      ${refs.renderSection()}
+      ${navboxHTML}
+
+      <div class="wp-cat-box">
+        <strong>${l === 'tr' ? 'Kategoriler:' : 'Categories:'}</strong>
+        <a href="haneler.html">${l === 'tr' ? 'Soylu Haneler' : 'Noble Houses'}</a>
+        · <a href="${provHref}">${esc(provName)}</a>
+        · <span>${esc(tierText)}</span>
+        ${(h.tags || []).map(tg => ` · <span>${esc(tg)}</span>`).join('')}
+      </div>
+    </article>`;
+
+  container.innerHTML = `
+    ${headerHTML}
+    <div class="wp-body-grid">
+      <div class="wp-main-col">${mainHTML}</div>
+      <div class="wp-side-col">${infoboxHTML}</div>
+    </div>`;
+
+  WP.setContext({
+    type: 'house',
+    suggestType: 'house',
+    id: h.id,
+    title: houseDisplayTitle,
+    bookmarkId: bmId,
+    sourceFile: 'houses.json',
+    historyEntries: [
+      { label: l === 'tr' ? 'Hane Kimliği' : 'House ID', detail: `houses.json › ${prov.id || provName} › ${h.id}` },
+      { label: l === 'tr' ? 'Statü & Eyalet' : 'Rank & Province', detail: `${tierText} · ${provName}` },
+      { label: l === 'tr' ? 'Kayıtlı Şahsiyetler' : 'Recorded Figures', detail: members.length ? members.map(m => t(m.name)).join(' · ') : (l === 'tr' ? 'Yok' : 'None') }
+    ]
+  });
+
+  Wiki.Tooltip.scan(container);
+  if (Wiki.Community) Wiki.Community.mountComments('divan-mount', { type: 'house', id: h.id, title: houseDisplayTitle });
+}
+
+SWRoute.canonicalize();
+SWRoute.watch();
+initWiki({ onLangChange: render });
+init();
+</script>
+<script src="assets/js/page-editor.js?v=1.0" defer></script>
+</body>
+</html>

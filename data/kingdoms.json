@@ -1,0 +1,875 @@
+{
+  "kingdoms": [
+    {
+      "id": "stallhart-empire",
+      "type": "empire",
+      "status": "active",
+      "name": {
+        "tr": "Stallhart İmparatorluğu",
+        "en": "Stallhart Empire"
+      },
+      "capital": {
+        "tr": "Arava (Başsancak)",
+        "en": "Arava (Başsancak)"
+      },
+      "ruler": {
+        "tr": "İmparator Zeandor Stallhart",
+        "en": "Emperor Zeandor Stallhart"
+      },
+      "rulerId": "zeandor",
+      "founded": "KS 1144",
+      "government": {
+        "tr": "Mutlak Monarşi — Kağan (Xes), Yüce Kurultay (10 daimî sivil vezir + Yagbu koltuğu) ve 12 Eyalet İdaresi",
+        "en": "Absolute Monarchy — Khagan (Xes), High Kurultay (10 civil viziers + Yagbu seat), and 12 Imperial Provinces"
+      },
+      "population": {
+        "official": {
+          "tr": "~14.400.000 (Salgın öncesi kayıt) / ~17.000.000 (Rones çağı, Burria dahil)",
+          "en": "~14,400,000 (Pre-Plague census) / ~17,000,000 (Rones peak incl. Burria)"
+        },
+        "actual": {
+          "tr": "~13.000.000 (KS 1458 sonrası, ~%10 salgın kaybı)",
+          "en": "~13,000,000 (post-KS 1458, ~10% plague loss)"
+        }
+      },
+      "area": "~7.800.000 km² (12 eyalet)",
+      "currency": {
+        "tr": "Stal (bakır, gümüş, altın) + Lougat Defter-Kredisi",
+        "en": "Stal (copper, silver, gold) + Lougat Ledger-Credit"
+      },
+      "religion": {
+        "tr": "Denge Konseyi",
+        "en": "Council of Balance"
+      },
+      "color": "#C4962A",
+      "flag": {
+        "tr": "Siyah-beyaz dama, ortada altın taçlı kalkan. Meşe dalları ve dikenler.",
+        "en": "Black-white checkerboard, central shield with golden crown. Oak branches and thorns."
+      },
+      "desc": {
+        "tr": "**KS 1144**’te **I. Craes Stallhart** tarafından kurulan, **KS 1161** Eretay fethiyle imparatorluğa yükselen ve **Kutsal Kan Doktrini** ile yönetilen **12 eyaletli** kıta devletidir.\n\nDünya güç sıralamasında **9,95 puanla** 2. sıradadır.",
+        "en": "Continental empire of **12 provinces** founded as a kingdom in **KS 1144** by **Craes Stallhart I**, elevated to an empire in **KS 1161**, and governed under the **Holy Blood Doctrine**.\n\nRanks **2nd worldwide** (*9.95 power score*)."
+      },
+      "strengths": {
+        "tr": [
+          "On iki eyalet",
+          "Karabıçaklar istihbarat örgütü",
+          "Gümüş Yol Denizi kontrolü",
+          "Güçlü süvari orduları"
+        ],
+        "en": [
+          "Twelve provinces",
+          "Black Claws intelligence organization",
+          "Control of Silver Way Sea",
+          "Strong cavalry armies"
+        ]
+      },
+      "weaknesses": {
+        "tr": [
+          "Hanedan iç çatışmaları",
+          "Eyalet özerkleşme eğilimi",
+          "Arathen istihbaratı",
+          "Yasak inanç hareketleri"
+        ],
+        "en": [
+          "Dynastic internal conflicts",
+          "Provincial autonomy tendencies",
+          "Arathen intelligence",
+          "Banned faith movements"
+        ]
+      },
+      "relations": {
+        "tr": {
+          "arathen-kingdom": "Aktif düşmanlık",
+          "zelaina-empire": "Soğuk diplomatik ilişki",
+          "garchar": "Nüfuz mücadelesi"
+        },
+        "en": {
+          "arathen-kingdom": "Active hostility",
+          "zelaina-empire": "Cold diplomatic relations",
+          "garchar": "Influence competition"
+        }
+      },
+      "garrison": {
+        "tr": "Kâğıt üstünde ~140.000 asker (33.000 Başsancak + 107.000 eyalet); fiilî saha gücü ~95.000–105.000; donanma ~120–150 savaş gemisi.",
+        "en": "~140,000 paper troops (33,000 Başsancak + 107,000 provincial); ~95,000–105,000 actual field strength; ~120–150 warships."
+      },
+      "exports": {
+        "tr": "Galetsha bakırı & bronz dökümü, Adamen altını ve çeliği, Z’ela kerestesi, Solgar & Onneva tahılı, Selya & Seltanya gemi yapımı",
+        "en": "Galetsha copper & bronze, Adamen gold & steel, Z’ela timber, Solgar & Onneva grain, Selya & Seltanya shipbuilding"
+      },
+      "history": {
+        "tr": "KS 1144 Stallhart Krallığı → KS 1161 İmparatorluk (I. Nadima) → KS 1248–1258 Scifella fetihleri → KS 1373 Burria ile en geniş sınırlar → KS 1383–1406 Kırık Taç Çağı → KS 1412–1441 Rones Altın Çağı → KS 1451–1491 Son İmparatorlar devri.",
+        "en": "KS 1144 Kingdom → KS 1161 Empire (Nadima I) → KS 1248–1258 Scifella’s conquests → KS 1373 peak borders with Burria → KS 1383–1406 Broken Crown Era → KS 1412–1441 Rones Golden Age → KS 1451–1491 Final Emperors."
+      },
+      "rulerTitle": {
+        "tr": "",
+        "en": ""
+      },
+      "flagImage": "assets/images/kingdoms/stallhart01.png"
+    },
+    {
+      "id": "arathen-kingdom",
+      "type": "kingdom",
+      "status": "active",
+      "name": {
+        "tr": "Arathen Krallığı",
+        "en": "Kingdom of Arathen"
+      },
+      "capital": {
+        "tr": "Kalet",
+        "en": "Kalet"
+      },
+      "ruler": {
+        "tr": "Kral Leno Kridas",
+        "en": "King Leno Kridas"
+      },
+      "rulerId": "leno-kridas",
+      "founded": null,
+      "government": {
+        "tr": "Monarşi & Kast Düzeni — Reth yönetici/askerî kastı, Ern halkı ve sembolik Hakim Meclisi",
+        "en": "Monarchy & Caste System — Reth ruling/military caste, Ern populace, and nominal Judge Assembly"
+      },
+      "population": {
+        "official": {
+          "tr": "~9.500.000",
+          "en": "~9,500,000"
+        },
+        "actual": {
+          "tr": "~9.200.000 (Reth kastı & Ern çoğunluğu)",
+          "en": "~9,200,000 (Reth caste & Ern majority)"
+        }
+      },
+      "area": "~3.900.000 km²",
+      "currency": {
+        "tr": "Arathen Gümüş Sikkesi",
+        "en": "Arathen Silver Coin"
+      },
+      "religion": {
+        "tr": "Kutsal Kan Doktrini'ni küfür kabul eder",
+        "en": "Considers the Holy Blood Doctrine blasphemous"
+      },
+      "color": "#2A2A5C",
+      "flag": {
+        "tr": "Henüz belgelenmedi.",
+        "en": "Not yet documented."
+      },
+      "desc": {
+        "tr": "Kemik Sırtı dağlarının doğusunda, başkenti **Kalet** olan ezeli Stallhart rakibidir; **7,50 puanla** dünya 4. gücüdür.\n\nHızlı güvercin haberleşme ağı ve demir kuşatma toplarıyla tanınır; *\"eşitlik\"* propagandasının ardında **Reth** askerî kastı ile **Ern** halkı arasındaki derin uçurum yatar.",
+        "en": "Arch-rival of Stallhart east of Bone Ridge, ruled from **Kalet**; ranks **4th globally** (*7.50*).\n\nKnown for rapid carrier pigeons and massive iron siege cannons, masking the **Reth** ruling caste’s dominance over the **Ern** commoners beneath official rhetoric of *equality*."
+      },
+      "strengths": {
+        "tr": [
+          "Güçlü istihbarat ağı (Eron Gjin)",
+          "Sabır ve uzun vadeli planlama",
+          "Büyü araştırması (savaş topları)",
+          "İç ajan ağı (Galetsha ittifakı)"
+        ],
+        "en": [
+          "Strong intelligence network (Eron Gjin)",
+          "Patience and long-term planning",
+          "Magic research (siege cannons)",
+          "Internal agent network (Galetsha alliance)"
+        ]
+      },
+      "weaknesses": {
+        "tr": [
+          "Açık savaş gücü belirsiz",
+          "Kral Leno'nun deneyimsizliği (24 yaş)",
+          "Babasının gölgesi"
+        ],
+        "en": [
+          "Open warfare capability uncertain",
+          "King Leno's inexperience (age 24)",
+          "Father's shadow"
+        ]
+      },
+      "relations": {
+        "tr": {
+          "stallhart-empire": "Aktif düşmanlık (gizli)",
+          "zelaina-empire": "Bilinmiyor"
+        },
+        "en": {
+          "stallhart-empire": "Active hostility (covert)",
+          "zelaina-empire": "Unknown"
+        }
+      },
+      "garrison": {
+        "tr": "Sürekli ordu ve devasa demir kuşatma topçusu (büyücü desteğiyle çalışan namlu dökümleri); kıta çapında hızlı güvercin haberleşme ağı.",
+        "en": "Standing army with massive iron siege artillery (requiring mage support against cracking); rapid continent-wide carrier pigeon network."
+      },
+      "exports": {
+        "tr": "Gümüş, demir kuşatma silahları, istihbarat ağları",
+        "en": "Silver bullion, heavy iron siege engines, espionage networks"
+      },
+      "history": [],
+      "rulerTitle": {
+        "tr": "",
+        "en": ""
+      },
+      "flagImage": "assets/images/kingdoms/Arathen.png"
+    },
+    {
+      "id": "zelaina-empire",
+      "type": "empire",
+      "status": "active",
+      "name": {
+        "tr": "Zelaina Elfin İmparatorluğu",
+        "en": "Zelaina Elven Empire"
+      },
+      "capital": {
+        "tr": "Bilinmiyor",
+        "en": "Unknown"
+      },
+      "ruler": {
+        "tr": "Seçimle belirlenen lider (dönemsel)",
+        "en": "Elected leader (periodic)"
+      },
+      "rulerId": null,
+      "founded": null,
+      "government": {
+        "tr": "İzolasyonist Elf İmparatorluğu",
+        "en": "Isolationist Elven Empire"
+      },
+      "population": {
+        "official": {
+          "tr": "10.500.000",
+          "en": "10,500,000"
+        },
+        "actual": {
+          "tr": "~10.500.000",
+          "en": "~10,500,000"
+        }
+      },
+      "area": "~6.200.000 km²",
+      "currency": {
+        "tr": "Kadim Elf Altını / Kredi Mühürleri",
+        "en": "Ancient Elven Gold / Credit Seals"
+      },
+      "religion": {
+        "tr": "Elfin geleneği",
+        "en": "Elven tradition"
+      },
+      "color": "#2E8B57",
+      "flag": {
+        "tr": "Henüz belgelenmedi.",
+        "en": "Not yet documented."
+      },
+      "desc": {
+        "tr": "**10,00 puanla** dünyanın tartışmasız **1. gücüdür**. Kıtanın büyük savaşlarına doğrudan müdahil olmayan *izolasyonist elf devi*; ancak kıtadaki elçileri ve gözcüleriyle dengeleri yakından takip eder.",
+        "en": "Undisputed **#1 world power** (*10.00*). An *isolationist elven colossus* that abstains from human continental wars while monitoring events through quiet observers."
+      },
+      "strengths": {
+        "tr": [
+          "Binyıllık deneyim",
+          "Seçimle meşruiyet",
+          "Elflerin uzun ömrü ve birikimi",
+          "Güçlü büyü geleneği (muhtemelen)"
+        ],
+        "en": [
+          "Millennia of experience",
+          "Democratic legitimacy",
+          "Elven longevity and accumulated knowledge",
+          "Strong magic tradition (presumably)"
+        ]
+      },
+      "weaknesses": {
+        "tr": [
+          "İç siyasi süreçler yavaş",
+          "İnsan devletleriyle sınırlı anlayış"
+        ],
+        "en": [
+          "Slow internal political processes",
+          "Limited understanding of human states"
+        ]
+      },
+      "relations": {
+        "tr": {
+          "stallhart-empire": "Soğuk diplomatik ilişki",
+          "arathen-kingdom": "Bilinmiyor"
+        },
+        "en": {
+          "stallhart-empire": "Cold diplomatic relations",
+          "arathen-kingdom": "Unknown"
+        }
+      },
+      "garrison": {
+        "tr": "~150.000 seçkin elf ordusu ve kadim büyü koruması; kıta siyasetini dışarıdan izler.",
+        "en": "~150,000 elite elven host with ancient arcane wards; observes continental wars from isolation."
+      },
+      "exports": {
+        "tr": "Sınırlı yüksek zanaat ve diplomatik gözlem (Selya’daki elf dil öğretmeni Thaelen gibi)",
+        "en": "Restricted high craft and diplomatic observers (such as Elven tutor Thaelen in Selya)"
+      },
+      "history": []
+    },
+    {
+      "id": "garchar",
+      "type": "state",
+      "status": "contested",
+      "name": {
+        "tr": "Garchar",
+        "en": "Garchar"
+      },
+      "capital": {
+        "tr": "Bilinmiyor",
+        "en": "Unknown"
+      },
+      "ruler": {
+        "tr": "İstikrarsız (çekişmeli)",
+        "en": "Unstable (contested)"
+      },
+      "rulerId": null,
+      "founded": null,
+      "government": null,
+      "population": {
+        "official": null,
+        "actual": null
+      },
+      "area": null,
+      "currency": null,
+      "religion": {
+        "tr": "Bilinmiyor",
+        "en": "Unknown"
+      },
+      "color": "#8B4513",
+      "flag": {
+        "tr": "Henüz belgelenmedi.",
+        "en": "Not yet documented."
+      },
+      "desc": {
+        "tr": "Büyük güçlerin oyuncağına dönmüş küçük devlet; hem **Stallhart**, hem **Arathen** hem de **Zelaina**'nın nüfuz mücadelesinde tampon bölge konumundadır.\n\nSüregelen iç istikrarsızlığı, krallığı dış müdahaleye açık bırakır.",
+        "en": "A small state caught as a pawn among great powers, serving as a buffer zone between **Stallhart**, **Arathen**, and **Zelaina**.\n\nChronic internal instability leaves the realm perpetually exposed to foreign intervention."
+      },
+      "strengths": {
+        "tr": [
+          "Stratejik konum (tampon bölge)"
+        ],
+        "en": [
+          "Strategic location (buffer zone)"
+        ]
+      },
+      "weaknesses": {
+        "tr": [
+          "Süregelen iç istikrarsızlık",
+          "Büyük güçlere bağımlılık"
+        ],
+        "en": [
+          "Persistent internal instability",
+          "Dependency on great powers"
+        ]
+      },
+      "relations": {
+        "tr": {
+          "stallhart-empire": "Nüfuz rekabeti",
+          "arathen-kingdom": "Nüfuz rekabeti",
+          "zelaina-empire": "Nüfuz rekabeti"
+        },
+        "en": {
+          "stallhart-empire": "Influence rivalry",
+          "arathen-kingdom": "Influence rivalry",
+          "zelaina-empire": "Influence rivalry"
+        }
+      },
+      "garrison": [],
+      "exports": [],
+      "history": []
+    },
+    {
+      "id": "orebas",
+      "type": "state",
+      "status": "active",
+      "name": {
+        "tr": "Örebas",
+        "en": "Örebas"
+      },
+      "capital": {
+        "tr": "Bilinmiyor",
+        "en": "Unknown"
+      },
+      "ruler": {
+        "tr": "Bilinmiyor",
+        "en": "Unknown"
+      },
+      "rulerId": null,
+      "founded": null,
+      "government": {
+        "tr": "Krallık (Tampon Devlet)",
+        "en": "Monarchy (Buffer Kingdom)"
+      },
+      "population": {
+        "official": {
+          "tr": "4.100.000",
+          "en": "4,100,000"
+        },
+        "actual": {
+          "tr": "~4.100.000",
+          "en": "~4,100,000"
+        }
+      },
+      "area": "~1.450.000 km²",
+      "currency": {
+        "tr": "Örebas Gümüşü",
+        "en": "Örebas Silver"
+      },
+      "religion": {
+        "tr": "Bilinmiyor",
+        "en": "Unknown"
+      },
+      "color": "#556B2F",
+      "flag": {
+        "tr": "Henüz belgelenmedi.",
+        "en": "Not yet documented."
+      },
+      "desc": {
+        "tr": "Memanth’ın doğusunda, Arathen’in güneybatısında yer alan tampon krallıktır (**5,45 puan**, 15. sıra); denize çıkışı Memanth’taki **Aleron göl-nehir limanı** ve **Niron** hattı üzerindendir.\n\n**Kral Kjizma** döneminde hem Stallhart ticaret paktı hem de Arathen evlilik diplomasisi arasında hassas bir denge yürütür.",
+        "en": "Buffer kingdom east of Memanth and southwest of Arathen (**5.45**, rank 15); maritime trade passes through Memanth’s **Aleron lake-river port** and the **Niron** corridor.\n\nUnder **King Kjizma**, it balances trade pacts with Stallhart against royal diplomacy with Arathen."
+      },
+      "strengths": {
+        "tr": [
+          "Diplomatik denge politikası"
+        ],
+        "en": [
+          "Diplomatic balancing policy"
+        ]
+      },
+      "weaknesses": {
+        "tr": [
+          "Stallhart ile güç dengesi bilinmiyor"
+        ],
+        "en": [
+          "Power balance with Stallhart unknown"
+        ]
+      },
+      "relations": {
+        "tr": {
+          "stallhart-empire": "Aktif diplomasi (temkinli)"
+        },
+        "en": {
+          "stallhart-empire": "Active diplomacy (cautious)"
+        }
+      },
+      "garrison": {
+        "tr": "~40.000 dağlık/vadi ordusu",
+        "en": "~40,000 highland & valley host"
+      },
+      "exports": {
+        "tr": "Gümüş, Memanth’taki Aleron göl-nehir limanı üzerinden transit ticaret",
+        "en": "Silver bullion, transit commerce via Memanth’s Aleron lake-river port"
+      },
+      "history": []
+    },
+    {
+      "id": "burria",
+      "type": "kingdom",
+      "status": "independent",
+      "name": {
+        "tr": "Burria",
+        "en": "Burria"
+      },
+      "capital": {
+        "tr": "İkiz Tepe / Burria Sarayı",
+        "en": "Twin Peaks / Burria Court"
+      },
+      "ruler": {
+        "tr": "İkili Taht Paktı (Kral ve Prens ortak yönetimi)",
+        "en": "Dual-Throne Pact (co-ruling King & Prince)"
+      },
+      "rulerId": null,
+      "founded": null,
+      "government": {
+        "tr": "İkili Taht Paktı — Kral ve Prens ortak krallığı",
+        "en": "Dual-Throne Pact — co-monarchy of King and Prince"
+      },
+      "population": {
+        "official": {
+          "tr": "~4.800.000",
+          "en": "~4,800,000"
+        },
+        "actual": {
+          "tr": "~4.800.000",
+          "en": "~4,800,000"
+        }
+      },
+      "area": "~1.000.000 km²",
+      "currency": {
+        "tr": "Burria Tuz Sikkesi / Harç Gümüşü",
+        "en": "Burrian Salt-Coin / Tribute Silver"
+      },
+      "religion": {
+        "tr": "Bilinmiyor",
+        "en": "Unknown"
+      },
+      "color": "#8B6914",
+      "flag": {
+        "tr": "Bilinmiyor.",
+        "en": "Unknown."
+      },
+      "desc": {
+        "tr": "Onneva’nın güneydoğusunda yaklaşık **1 milyon km²** alana yayılan eski **13. Stallhart eyaletidir**.\n\n**KS 1373**’te II. Lun Aldris tarafından İkiz Tepe’de fethedilmiş, **KS 1419**’da Rones tarafından haraca bağlanmış; **Elron** devrinde (*KS ~1447*) *\"sessiz kopuş\"* ile kalıcı bağımsızlığını geri almıştır.",
+        "en": "Former **13th Imperial province** (*~1,000,000 km²*) southeast of Onneva.\n\nConquered by **Lun Aldris II** in **KS 1373**, made tributary by **Rones** in **KS 1419**, and permanently restored to independence through *\"silent secession\"* during **Elron**’s reign (*~KS 1447*)."
+      },
+      "strengths": {
+        "tr": [
+          "Tam bağımsızlığını kazandı"
+        ],
+        "en": [
+          "Achieved full independence"
+        ]
+      },
+      "weaknesses": {
+        "tr": [
+          "Stallhart yeniden fetih riski (teorik)"
+        ],
+        "en": [
+          "Stallhart reconquest risk (theoretical)"
+        ]
+      },
+      "relations": {
+        "tr": {
+          "stallhart-empire": "Eski bağımlı — şimdi bağımsız"
+        },
+        "en": {
+          "stallhart-empire": "Former dependency — now independent"
+        }
+      },
+      "garrison": {
+        "tr": "55.000 ordu (dünya gücü 5,76 puan, 13. sıra)",
+        "en": "55,000 troops (world power score 5.76, rank 13)"
+      },
+      "exports": {
+        "tr": "Tarım ürünleri, tuz ticareti ve Gümüş Yol kıyı taşımacılığı",
+        "en": "Agricultural produce, salt trade, and Silver Way coastal shipping"
+      },
+      "history": {
+        "tr": "KS 1373 İkiz Tepe Muharebesi ile ilhak → Kırık Taç Çağı’nda kopuş → KS 1419 Rones seferi ile haraç → KS ~1447 Elron döneminde sessiz kopuş ve yıllık haraç müzakereleri.",
+        "en": "KS 1373 annexed at Twin Peaks → broke away in Broken Crown Era → KS 1419 Rones tribute → KS ~1447 silent secession under Elron."
+      }
+    },
+    {
+      "id": "melerya",
+      "type": "kingdom",
+      "status": "independent",
+      "name": {
+        "tr": "Melerya Devleti",
+        "en": "State of Melerya"
+      },
+      "capital": {
+        "tr": "Megina Kıyı Hisarı",
+        "en": "Megina Coastal Keep"
+      },
+      "ruler": {
+        "tr": "Melerya Meclis Yönetimi",
+        "en": "Melerya Council"
+      },
+      "rulerId": null,
+      "founded": "Kadim Dönem",
+      "government": {
+        "tr": "Denizci Savunma Devleti",
+        "en": "Maritime Defense State"
+      },
+      "population": {
+        "official": {
+          "tr": "~3.600.000",
+          "en": "~3,600,000"
+        },
+        "actual": {
+          "tr": "~3.600.000",
+          "en": "~3,600,000"
+        }
+      },
+      "area": "~820.000 km²",
+      "currency": {
+        "tr": "Melerya Bakır Sikkesi",
+        "en": "Meleryan Copper Coin"
+      },
+      "religion": {
+        "tr": "Karşı Kıyı Kültleri & Alkimya Loncaları",
+        "en": "Southern Coast Cults & Alchemical Guilds"
+      },
+      "color": "#994433",
+      "flag": {
+        "tr": "Kızıl bakır zeminde patlayan vadi sembolü.",
+        "en": "Copper-crimson field bearing an erupting valley emblem."
+      },
+      "desc": {
+        "tr": "Gümüş Yol Denizi’nin güney karşı kıyısında, Burria’ya komşu olan ve **5,24 puanla** dünya 16. sırasında yer alan kıyı devletidir.\n\n**KS 1347 Megina Vadisi Muharebesi**’nde imparatorluk ordusunu alkimyasal basınçlı tuzaklarla pusuya düşürerek **İmparator Reanloth**’un sağır kalmasına yol açmıştır. **KS 1351**’de kuzey kıyıları ablukayla fethedilmiş, sonradan yeniden bağımsızlığını kazanmıştır.",
+        "en": "Southern coastal state across the Silver Way Sea bordering Burria, ranking **16th globally** (*5.24*).\n\nInfamous for the **KS 1347 Megina Valley** ambush where alchemical pressure traps deafened **Emperor Reanloth**; conquered by naval blockade in **KS 1351** before later regaining independence."
+      },
+      "strengths": {
+        "tr": [
+          "Alkimyasal basınçlı patlayıcı tuzaklar",
+          "Dağ vadisi savunması",
+          "Deniz ticareti"
+        ],
+        "en": [
+          "Alchemical pressure-triggered traps",
+          "Valley defense",
+          "Maritime trade"
+        ]
+      },
+      "weaknesses": {
+        "tr": [
+          "Kuzey kıyı ablukasına karşı savunmasızlık"
+        ],
+        "en": [
+          "Vulnerability to northern coastal naval blockades"
+        ]
+      },
+      "relations": {
+        "tr": {
+          "burria": "Güney kıyısı komşuluğu",
+          "stallhart-empire": "Tarihsel Megina husumeti"
+        },
+        "en": {
+          "burria": "Southern coast neighbor",
+          "stallhart-empire": "Historic rivalry since Megina Valley"
+        }
+      },
+      "garrison": {
+        "tr": "~35.000 vadi piyadesi ve alkimyasal istihkâm birlikleri",
+        "en": "~35,000 valley infantry and alchemical sappers"
+      },
+      "exports": {
+        "tr": "Alkimyasal tuzak bileşenleri, baharat, güney deniz taşımacılığı",
+        "en": "Alchemical trap compounds, spices, southern maritime freight"
+      },
+      "history": {
+        "tr": "KS 1347 Megina Vadisi Zaferi (Reanloth’un sağırlığı) → KS 1351 kuzey kıyı ablukasıyla Stallhart fethi → Sonraki yüzyılda bağımsızlık restorasyonu.",
+        "en": "KS 1347 Megina Valley victory (deafening Reanloth) → KS 1351 conquered via blockade → Later restoration of independence."
+      }
+    }
+  ],
+  "worldPowers": [
+    {
+      "rank": 1,
+      "name": {
+        "tr": "Zelaina (Elf İmparatorluğu)",
+        "en": "Zelaina (Elven Empire)"
+      },
+      "score": 10,
+      "population": 10500000,
+      "military": 150000
+    },
+    {
+      "rank": 2,
+      "name": {
+        "tr": "Stallhart İmparatorluğu",
+        "en": "Stallhart Empire"
+      },
+      "score": 9.95,
+      "population": 13000000,
+      "military": 101500
+    },
+    {
+      "rank": 3,
+      "name": {
+        "tr": "Rei Krallığı (Otbeind)",
+        "en": "Kingdom of Rei (Otbeind)"
+      },
+      "score": 7.77,
+      "population": 8800000,
+      "military": 85000
+    },
+    {
+      "rank": 4,
+      "name": {
+        "tr": "Arathen Krallığı",
+        "en": "Kingdom of Arathen"
+      },
+      "score": 7.5,
+      "population": 9200000,
+      "military": 110000
+    },
+    {
+      "rank": 5,
+      "name": {
+        "tr": "Gastenia",
+        "en": "Gastenia"
+      },
+      "score": 7.22,
+      "population": 7900000,
+      "military": 72000
+    },
+    {
+      "rank": 6,
+      "name": {
+        "tr": "Selanharla",
+        "en": "Selanharla"
+      },
+      "score": 6.57,
+      "population": 6400000,
+      "military": 60000
+    },
+    {
+      "rank": 7,
+      "name": {
+        "tr": "Esma Yatta",
+        "en": "Esma Yatta"
+      },
+      "score": 6.5,
+      "population": 6100000,
+      "military": 58000
+    },
+    {
+      "rank": 8,
+      "name": {
+        "tr": "Grathen",
+        "en": "Grathen"
+      },
+      "score": 6.5,
+      "population": 6000000,
+      "military": 56000
+    },
+    {
+      "rank": 9,
+      "name": {
+        "tr": "Oushalux",
+        "en": "Oushalux"
+      },
+      "score": 6.5,
+      "population": 5900000,
+      "military": 55000
+    },
+    {
+      "rank": 10,
+      "name": {
+        "tr": "Assigrat",
+        "en": "Assigrat"
+      },
+      "score": 6.44,
+      "population": 5600000,
+      "military": 52000
+    },
+    {
+      "rank": 11,
+      "name": {
+        "tr": "Galantha Ada Devletleri",
+        "en": "Galantha Island States"
+      },
+      "score": 6.23,
+      "population": 4900000,
+      "military": 64000
+    },
+    {
+      "rank": 12,
+      "name": {
+        "tr": "Vox Miysa",
+        "en": "Vox Miysa"
+      },
+      "score": 6,
+      "population": 4500000,
+      "military": 44000
+    },
+    {
+      "rank": 13,
+      "name": {
+        "tr": "Burria Krallığı",
+        "en": "Kingdom of Burria"
+      },
+      "score": 5.76,
+      "population": 4800000,
+      "military": 55000
+    },
+    {
+      "rank": 14,
+      "name": {
+        "tr": "Xyloristan",
+        "en": "Xyloristan"
+      },
+      "score": 5.5,
+      "population": 4200000,
+      "military": 41000
+    },
+    {
+      "rank": 15,
+      "name": {
+        "tr": "Örebas Krallığı",
+        "en": "Kingdom of Örebas"
+      },
+      "score": 5.45,
+      "population": 4100000,
+      "military": 40000
+    },
+    {
+      "rank": 16,
+      "name": {
+        "tr": "Melerya Devleti",
+        "en": "State of Melerya"
+      },
+      "score": 5.24,
+      "population": 3600000,
+      "military": 35000
+    },
+    {
+      "rank": 17,
+      "name": {
+        "tr": "Selmakh",
+        "en": "Selmakh"
+      },
+      "score": 5.2,
+      "population": 3400000,
+      "military": 33000
+    },
+    {
+      "rank": 18,
+      "name": {
+        "tr": "Burria Prensliği",
+        "en": "Principality of Burria"
+      },
+      "score": 5.13,
+      "population": 2100000,
+      "military": 22000
+    },
+    {
+      "rank": 19,
+      "name": {
+        "tr": "Lehm İna",
+        "en": "Lehm Ina"
+      },
+      "score": 4.85,
+      "population": 2800000,
+      "military": 25000
+    },
+    {
+      "rank": 20,
+      "name": {
+        "tr": "Quizei Seha",
+        "en": "Quizei Seha"
+      },
+      "score": 4.6,
+      "population": 2500000,
+      "military": 22000
+    },
+    {
+      "rank": 21,
+      "name": {
+        "tr": "Tgronyz",
+        "en": "Tgronyz"
+      },
+      "score": 4.4,
+      "population": 2200000,
+      "military": 20000
+    },
+    {
+      "rank": 22,
+      "name": {
+        "tr": "Shonya",
+        "en": "Shonya"
+      },
+      "score": 4.15,
+      "population": 1900000,
+      "military": 18000
+    },
+    {
+      "rank": 23,
+      "name": {
+        "tr": "Kalasess",
+        "en": "Kalasess"
+      },
+      "score": 3.9,
+      "population": 1600000,
+      "military": 15000
+    }
+  ]
+}

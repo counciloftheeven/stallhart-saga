@@ -1,0 +1,465 @@
+{
+  "pages": {
+    "404": {
+      "id": "404",
+      "name": "404 Sayfa Bulunamadı",
+      "category": "system",
+      "path": "404.html",
+      "linkedData": "",
+      "title": {
+        "tr": "Yol Kayboldu (404) · Stallhart Wiki",
+        "en": "Path Lost (404) · Stallhart Wiki"
+      },
+      "description": {
+        "tr": "Aradığınız parşömen Kütüphane yangınında kül olmuş veya hiç yazılmamış.",
+        "en": "The scroll you seek has perished in the Great Library fire or was never inked."
+      },
+      "bannerImage": "assets/images/SIYASI_HARITA_onizleme.jpg"
+    },
+    "index": {
+      "id": "index",
+      "name": "Ana Sayfa",
+      "category": "main",
+      "path": "index.html",
+      "linkedData": "book.json",
+      "title": {
+        "tr": "The Stallhart Saga — Son İmparator",
+        "en": "The Stallhart Saga — The Last Emperor"
+      },
+      "description": {
+        "tr": "Stallhart Destanı — Son İmparator, Türkçe dark fantasy epik roman ve evren ansiklopedisi.",
+        "en": "The Stallhart Saga — The Last Emperor, epic dark fantasy chronicle and universe encyclopedia."
+      },
+      "bannerImage": "assets/images/SIYASI_HARITA_onizleme.jpg",
+      "hero": {
+        "eyebrow": {
+          "tr": "İMPARATORLUK KRONİĞİ & EVREN ANSİKLOPEDİSİ",
+          "en": "IMPERIAL CHRONICLE & UNIVERSE ENCYCLOPEDIA"
+        },
+        "quote": {
+          "tr": "Demir soğur, kan kurur, ferman unutulur; fakat Kutsal Örs'ün üzerinde dövülen yeminler bin yıl yankılanır.",
+          "en": "Iron grows cold, blood dries, decrees fade; but vows forged upon the Holy Anvil echo for a thousand years."
+        },
+        "author": "Azad Çelik",
+        "logoImage": "assets/images/logo-stallhart.png",
+        "bannerImage": "assets/images/SIYASI_HARITA_onizleme.jpg"
+      },
+      "announcement": {
+        "active": false,
+        "badge": {
+          "tr": "",
+          "en": ""
+        },
+        "title": {
+          "tr": "",
+          "en": ""
+        },
+        "text": {
+          "tr": "",
+          "en": ""
+        },
+        "link": ""
+      }
+    },
+    "bolumler": {
+      "id": "bolumler",
+      "name": "Bölümler & Kitap",
+      "category": "main",
+      "path": "bolumler.html",
+      "linkedData": "chapters.json",
+      "title": {
+        "tr": "Stallhart Destanı — Bölümler & Okuma Sırası",
+        "en": "The Stallhart Saga — Chapters & Reading Order"
+      },
+      "description": {
+        "tr": "Epik romanın tüm bölümleri, kronolojik okuma sırası, cilt yapısı ve özetleri.",
+        "en": "All story chapters, chronological reading order, volume structure, and chapter synopses."
+      },
+      "bannerImage": "assets/images/SIYASI_HARITA_onizleme.jpg"
+    },
+    "oku": {
+      "id": "oku",
+      "name": "Roman Okuyucu",
+      "category": "main",
+      "path": "oku.html",
+      "linkedData": "book.json",
+      "title": {
+        "tr": "Stallhart Destanı Okuyucu · Son İmparator",
+        "en": "The Stallhart Saga Reader · The Last Emperor"
+      },
+      "description": {
+        "tr": "Dark fantasy epik roman Stallhart Destanı'nı interaktif parşömen okuyucu ile okuyun.",
+        "en": "Read the dark fantasy epic The Stallhart Saga with the immersive interactive reader."
+      },
+      "bannerImage": "assets/images/SIYASI_HARITA_onizleme.jpg"
+    },
+    "karakterler": {
+      "id": "karakterler",
+      "name": "Karakter Arşivi",
+      "category": "archive",
+      "path": "karakterler.html",
+      "linkedData": "characters.json",
+      "title": {
+        "tr": "Karakter Arşivi & Biyografiler",
+        "en": "Character Archives & Biographies"
+      },
+      "description": {
+        "tr": "Stallhart evrenindeki 129 karakterin yaşam öyküleri, unvanları, portreleri ve hane bağları.",
+        "en": "Biographies, titles, portraits, and allegiances of 129 characters in the Stallhart universe."
+      },
+      "bannerImage": "assets/images/characters/zeandor_stallhart01.png"
+    },
+    "karakter-sablon": {
+      "id": "karakter-sablon",
+      "name": "Karakter Detay & Profil",
+      "category": "detail",
+      "path": "karakter-sablon.html",
+      "linkedData": "characters.json",
+      "title": {
+        "tr": "Karakter Dosyası · Stallhart Wiki",
+        "en": "Character Dossier · Stallhart Wiki"
+      },
+      "description": {
+        "tr": "Karakterin tam soyağacı, dahil olduğu hanedan, tarihi rolü ve diyalogları.",
+        "en": "Comprehensive character dossier, lineage, historical role, and dialogues."
+      },
+      "bannerImage": "assets/images/characters/zeandor_stallhart01.png"
+    },
+    "haneler": {
+      "id": "haneler",
+      "name": "Haneler & Devletler",
+      "category": "archive",
+      "path": "haneler.html",
+      "linkedData": "houses.json",
+      "title": {
+        "tr": "Soylu Haneler & Egemen Devletler",
+        "en": "Noble Houses & Sovereign Realms"
+      },
+      "description": {
+        "tr": "İmparatorluk eyaletlerindeki 57 soylu hane, sancaklar, armalar ve komşu bağımsız krallıklar.",
+        "en": "57 noble houses across imperial provinces, heraldic coats of arms, and neighboring sovereign kingdoms."
+      },
+      "bannerImage": "assets/images/SIYASI_HARITA_onizleme.jpg"
+    },
+    "hane-detay": {
+      "id": "hane-detay",
+      "name": "Soylu Hane Detay",
+      "category": "detail",
+      "path": "hane-detay.html",
+      "linkedData": "houses.json",
+      "title": {
+        "tr": "Hane Detayı · Stallhart Wiki",
+        "en": "House Detail · Stallhart Wiki"
+      },
+      "description": {
+        "tr": "Soylu hanenin kökeni, yerleşkesi, vasalları, arması ve hanedan üyeleri.",
+        "en": "Origins, seat, vassals, heraldry, and noble members of the house."
+      },
+      "bannerImage": "assets/images/SIYASI_HARITA_onizleme.jpg"
+    },
+    "krallik-detay": {
+      "id": "krallik-detay",
+      "name": "Devlet & Krallık Detay",
+      "category": "detail",
+      "path": "krallik-detay.html",
+      "linkedData": "kingdoms.json",
+      "title": {
+        "tr": "Devlet & Krallık Dosyası · Stallhart Wiki",
+        "en": "Sovereign Realm Dossier · Stallhart Wiki"
+      },
+      "description": {
+        "tr": "Egemen krallık veya imparatorluğun askeri gücü, nüfusu, ekonomisi ve diplomasi ilişkileri.",
+        "en": "Military strength, population, economy, and foreign diplomatic relations of the realm."
+      },
+      "bannerImage": "assets/images/SIYASI_HARITA_onizleme.jpg"
+    },
+    "tanrilar": {
+      "id": "tanrilar",
+      "name": "Tanrılar & Panteon",
+      "category": "archive",
+      "path": "tanrilar.html",
+      "linkedData": "lore.json",
+      "title": {
+        "tr": "Denge Konseyi Tanrıları & İnançlar",
+        "en": "Gods of the Balance Council & Faiths"
+      },
+      "description": {
+        "tr": "15 kadim tanrı, Denge Panteonu, ilahi alanlar, semboller ve tapınış ritüelleri.",
+        "en": "15 ancient deities, the Balance Pantheon, divine domains, sacred symbols, and worship rites."
+      },
+      "bannerImage": "assets/images/gods/galdra.png"
+    },
+    "tanri-detay": {
+      "id": "tanri-detay",
+      "name": "Tanrı Detay & Kült",
+      "category": "detail",
+      "path": "tanri-detay.html",
+      "linkedData": "lore.json",
+      "title": {
+        "tr": "İlah Detayı & Tapınak Kültü · Stallhart Wiki",
+        "en": "Deity Detail & Temple Cult · Stallhart Wiki"
+      },
+      "description": {
+        "tr": "Tanrının efsaneleri, kutsal günleri, mabetleri ve ruhani doktrinleri.",
+        "en": "Myths, holy festivals, shrines, and sacred doctrines of the deity."
+      },
+      "bannerImage": "assets/images/gods/galdra.png"
+    },
+    "harita": {
+      "id": "harita",
+      "name": "İnteraktif Harita",
+      "category": "tools",
+      "path": "harita.html",
+      "linkedData": "maps.json",
+      "title": {
+        "tr": "Siyasi & Coğrafi İnteraktif Harita",
+        "en": "Interactive Political & Geographic Map"
+      },
+      "description": {
+        "tr": "Kıtanın siyasi sınırları, eyaletleri, kaleleri, nehirleri ve rota hesaplama aracı.",
+        "en": "Political borders, provinces, fortresses, rivers, and regional travel route calculator."
+      },
+      "bannerImage": "assets/images/SIYASI_HARITA.jpg"
+    },
+    "hiyerarsi": {
+      "id": "hiyerarsi",
+      "name": "Yönetim Hiyerarşisi",
+      "category": "tools",
+      "path": "hiyerarsi.html",
+      "linkedData": "hierarchy.json",
+      "title": {
+        "tr": "Yönetici Kademesi & İmparatorluk Hiyerarşisi",
+        "en": "Imperial Hierarchy & Council of Offices"
+      },
+      "description": {
+        "tr": "Stallhart İmparatorluğu teşkilat şeması: Kutsal Kan Doktrini, Siyasi, Askeri ve Dini makamlar.",
+        "en": "Organizational tree of the Stallhart Empire: Holy Blood Doctrine, Political, Military, and Religious offices."
+      },
+      "bannerImage": "assets/images/SIYASI_HARITA_onizleme.jpg"
+    },
+    "soy-agaci": {
+      "id": "soy-agaci",
+      "name": "Soy Ağaçları",
+      "category": "tools",
+      "path": "soy-agaci.html",
+      "linkedData": "familytree.json",
+      "title": {
+        "tr": "Hane Soy Ağaçları & Silsileler",
+        "en": "Family Trees & Dynastic Lineages"
+      },
+      "description": {
+        "tr": "İmparatorluk hanedanı ve soylu ailelerin akrabalık bağları, evlilikleri ve soy silsilesi.",
+        "en": "Genealogies, marital alliances, and lineage charts of the imperial dynasty and noble houses."
+      },
+      "bannerImage": "assets/images/logo-stallhart.png"
+    },
+    "lore": {
+      "id": "lore",
+      "name": "Evren Ansiklopedisi",
+      "category": "archive",
+      "path": "lore.html",
+      "linkedData": "lore.json",
+      "title": {
+        "tr": "Evren Ansiklopedisi: Coğrafya, Tarih, İnanç & Lisan",
+        "en": "World Encyclopedia: Geography, History, Faith & Language"
+      },
+      "description": {
+        "tr": "Stallhart kıtasının bin yıllık tarihi, eyaletleri, kavram sözlüğü ve Ortak Lisan grameri.",
+        "en": "Millennial history, provinces, glossary of terms, and Common Tongue grammar."
+      },
+      "bannerImage": "assets/images/SIYASI_HARITA_onizleme.jpg"
+    },
+    "olay-detay": {
+      "id": "olay-detay",
+      "name": "Önemli Olaylar & Savaşlar",
+      "category": "detail",
+      "path": "olay-detay.html",
+      "linkedData": "lore.json",
+      "title": {
+        "tr": "Önemli Olaylar & Savaşlar Wiki Arşivi",
+        "en": "Historic Events & Wars Wiki Archive"
+      },
+      "description": {
+        "tr": "Stallhart Destanı evrenindeki 77 önemli olay, meydan muharebeleri, barış antlaşmaları ve fermanların detaylı kroniği.",
+        "en": "Detailed chronicle of 77 pivotal events, pitched battles, peace treaties, and imperial decrees."
+      },
+      "bannerImage": "assets/images/SIYASI_HARITA_onizleme.jpg"
+    },
+    "sozler": {
+      "id": "sozler",
+      "name": "Sözler & Alıntılar",
+      "category": "archive",
+      "path": "sozler.html",
+      "linkedData": "quotes.json",
+      "title": {
+        "tr": "Sözler, Aforizmalar & Alıntı Kartları",
+        "en": "Quotes, Sayings & Shareable Cards"
+      },
+      "description": {
+        "tr": "Hükümdarların, bilgelerin ve komutanların tarihe geçen sözleri ve özelleştirilebilir alıntı kartları.",
+        "en": "Historic sayings of emperors, scholars, and commanders with custom shareable quote cards."
+      },
+      "bannerImage": "assets/images/logo-stallhart.png"
+    },
+    "forum": {
+      "id": "forum",
+      "name": "Topluluk & Forum",
+      "category": "community",
+      "path": "forum.html",
+      "linkedData": "config.js",
+      "title": {
+        "tr": "Stallhart Kurultayı · Topluluk Forumu",
+        "en": "Stallhart Kurultay · Community Forum"
+      },
+      "description": {
+        "tr": "Evren tartışmaları, okur teorileri, karakter analizleri ve hane kehanetleri.",
+        "en": "Universe lore discussions, fan theories, character debates, and reader polls."
+      },
+      "bannerImage": "assets/images/logo-stallhart.png"
+    },
+    "forum-kategori": {
+      "id": "forum-kategori",
+      "name": "Forum Kategori",
+      "category": "community",
+      "path": "forum-kategori.html",
+      "linkedData": "config.js",
+      "title": {
+        "tr": "Forum Kategori Görünümü · Stallhart Kurultayı",
+        "en": "Forum Category · Stallhart Kurultay"
+      },
+      "description": {
+        "tr": "Seçili kategorideki tüm tartışma başlıkları, yanıt sayıları ve aktif müzakereler.",
+        "en": "Discussion threads, reply metrics, and active debates in the selected category."
+      },
+      "bannerImage": "assets/images/logo-stallhart.png"
+    },
+    "forum-konu": {
+      "id": "forum-konu",
+      "name": "Forum Tartışma Başlığı",
+      "category": "community",
+      "path": "forum-konu.html",
+      "linkedData": "config.js",
+      "title": {
+        "tr": "Tartışma Başlığı · Stallhart Kurultayı",
+        "en": "Thread Debate · Stallhart Kurultay"
+      },
+      "description": {
+        "tr": "Okur yorumları, analizler, alıntılar ve katılımcı oyları.",
+        "en": "Reader discussions, in-depth analysis, quotes, and community votes."
+      },
+      "bannerImage": "assets/images/logo-stallhart.png"
+    },
+    "admin": {
+      "id": "admin",
+      "name": "Yönetim Paneli",
+      "category": "system",
+      "path": "admin.html",
+      "linkedData": "pages.json",
+      "title": {
+        "tr": "Yönetim Paneli · Stallhart Wiki",
+        "en": "Admin Console · Stallhart Wiki"
+      },
+      "description": {
+        "tr": "Stallhart Destanı içerik, sayfa, evren, görsel ve veri yönetim konsolu.",
+        "en": "Stallhart Saga content, pages, lore, media, and data management console."
+      },
+      "bannerImage": "assets/images/SIYASI_HARITA_onizleme.jpg"
+    },
+    "eyalet-detay": {
+      "id": "eyalet-detay",
+      "name": "Eyalet Ansiklopedisi",
+      "category": "detail",
+      "path": "eyalet-detay.html",
+      "linkedData": "geography.json",
+      "title": {
+        "tr": "Eyalet Ansiklopedisi — The Stallhart Saga",
+        "en": "Provincial Encyclopedia — The Stallhart Saga"
+      },
+      "description": {
+        "tr": "Stallhart İmparatorluğu’nun 12 eyaleti ve eski 13. eyalet Burria hakkında sınırlar, demografi, fiilî ordu, vergi muafiyetleri ve kültür kartları.",
+        "en": "Encyclopedic profiles of the 12 Stallhart provinces and former province Burria: borders, demographics, field forces, tax exemptions, and culture cards."
+      },
+      "bannerImage": "assets/images/SIYASI_HARITA_onizleme.jpg"
+    },
+    "kurumlar": {
+      "id": "kurumlar",
+      "name": "Devlet, Kurumlar, Takvim ve Ekonomi",
+      "category": "archive",
+      "path": "kurumlar.html",
+      "linkedData": "hierarchy.json",
+      "title": {
+        "tr": "Devlet, Kurumlar, Takvim & Ekonomi — The Stallhart Saga",
+        "en": "State, Institutions, Calendar & Economy — The Stallhart Saga"
+      },
+      "description": {
+        "tr": "Yüce Kurultay (Veron), İstihbarat Üçgeni, Kâtip Divanı, Stal para birimi, Lougat defter-kredisi, 14×26+1 takvim, Kefil hukuku ve Kül Cüppeliler rehberi.",
+        "en": "Guide to the High Kurultay (Veron), Intelligence Triangle, Scribes’ Chamber, Stal currency, Lougat credit, 14×26+1 calendar, Guarantor Law, and Ash-Robed Inquisitors."
+      },
+      "bannerImage": "assets/images/SIYASI_HARITA_onizleme.jpg"
+    },
+    "lisan": {
+      "id": "lisan",
+      "name": "Ortak Lisan Dilbilgisi ve Sözlük",
+      "category": "archive",
+      "path": "lisan.html",
+      "linkedData": "language.json",
+      "title": {
+        "tr": "Ortak Lisan Dilbilgisi, Renkler & Sözlük — The Stallhart Saga",
+        "en": "Common Tongue Grammar, Colors & Lexicon — The Stallhart Saga"
+      },
+      "description": {
+        "tr": "İmparatorluk Ortak Lisanı fonetiği, 10 ses evrimi yasası, 36 renk paleti, sayılar, akrabalık terimleri, resmî ferman kalıpları ve 490+ sözcüklü etimolojik sözlük.",
+        "en": "Imperial Common Tongue phonetics, 10 sound laws, 36-color lexicon, numerals, kinship terms, official decree formulas, and 490+ word etymological dictionary."
+      },
+      "bannerImage": "assets/images/SIYASI_HARITA_onizleme.jpg"
+    },
+    "hukumdarlar": {
+      "id": "hukumdarlar",
+      "name": "Hükümdarlar Külliyatı",
+      "category": "archive",
+      "path": "hukumdarlar.html",
+      "linkedData": "rulers.json",
+      "title": {
+        "tr": "Hükümdarlar Külliyatı · 21 İmparator ve Veraset Hukuku",
+        "en": "Rulers Chronicle · 21 Monarchs & Succession Law"
+      },
+      "description": {
+        "tr": "I. Craes'ten Zeandor'a 21 Stallhart hükümdarının silsilesi, Veraset Yasası'nın dört evresi, üç İmparatoriçe ve Arathen karşı-kronolojisi.",
+        "en": "Chronicle of all 21 Stallhart monarchs from Craes I to Zeandor, four succession phases, three Empresses, and Arathen counter-chronology."
+      },
+      "bannerImage": "assets/images/SIYASI_HARITA_onizleme.jpg"
+    },
+    "inanc": {
+      "id": "inanc",
+      "name": "Din ve İnanç Külliyatı",
+      "category": "archive",
+      "path": "inanc.html",
+      "linkedData": "lore.json",
+      "title": {
+        "tr": "Denge Konseyi Dini · Kozmoloji, Ritüel ve Teoloji",
+        "en": "Faith of the Council of the Even · Cosmology & Theology"
+      },
+      "description": {
+        "tr": "Era, Kaos ve Ordo kozmolojisi, Altı Ezgi, İlahi Eserler, Sessizlik Sorunu, Kutsal Kan, Mabed eş başkanlığı, ritüeller, büyü yasağı ve kronoloji.",
+        "en": "Era, Chaos and Ordo cosmology, Six Hymns, Divine Artifacts, the Silence Problem, Holy Blood, Mabed hierarchy, rituals, and magic ban."
+      },
+      "bannerImage": "assets/images/gods/galdra.png"
+    },
+    "halklar": {
+      "id": "halklar",
+      "name": "Halklar ve Dünya Kuralları",
+      "category": "archive",
+      "path": "halklar.html",
+      "linkedData": "lore.json",
+      "title": {
+        "tr": "Halklar, Türler ve Dünya Kuralları · Stallhart Wiki",
+        "en": "Peoples, Species & World Rules · Stallhart Wiki"
+      },
+      "description": {
+        "tr": "Cüce, Meren, Elf ve insan kastları (Reth/Ern), Büyük Salgın, Toprağa Bağ Fermanı, Stal ve Lougat defter-kredisi, kadınların idari alanları ve dünya güçleri.",
+        "en": "Dwarves, Meren, Elves, Reth/Ern castes, Great Plague, Soil-Binding Edict, Stal currency, women's offices, and continental world powers."
+      },
+      "bannerImage": "assets/images/SIYASI_HARITA_onizleme.jpg"
+    }
+  }
+}

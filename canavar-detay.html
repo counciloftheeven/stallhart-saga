@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&amp;family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;display=swap">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.2/src/light/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover">
+<title>Canavar Maddesi · Bestiary | The Stallhart Saga</title>
+<meta name="description" content="Stallhart evreni yaratık maddesi: köken, anlam ve yaşam alanı.">
+<meta name="theme-color" content="#0c121f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Stallhart Saga">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Canavar Maddesi · Bestiary | The Stallhart Saga">
+<meta property="og:description" content="Stallhart evreni yaratık maddesi: köken, anlam ve yaşam alanı.">
+<meta property="og:image" content="assets/images/logo-stallhart.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="stylesheet" href="assets/css/styles.css?v=4.1">
+<link rel="stylesheet" href="assets/css/wiki-article.css?v=1.0">
+<link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
+<script src="assets/js/router.js?v=3.2"></script>
+<script src="assets/js/icons.js?v=2.0" defer></script>
+<style>
+body { background: var(--bg); }
+.not-found { padding: 4.5rem 1.5rem; text-align: center; }
+.not-found h2 { font-family: var(--font-display); font-size: 1.6rem; color: var(--parchl); margin-bottom: .75rem; }
+.not-found a { color: var(--gold-ink); text-decoration: none; font-family: var(--font-display); font-style: italic; }
+</style>
+</head>
+<body>
+
+<div id="wiki-root" class="wp-page">
+  <div id="content">
+    <div style="color:var(--parchd);font-style:italic;padding:2rem 0">Yükleniyor…</div>
+  </div>
+</div>
+
+<section class="wp-divan-wrap">
+  <div id="divan-mount"></div>
+</section>
+
+<script src="assets/js/config.js?v=3.2"></script>
+<script src="assets/js/patches.js?v=3.2"></script>
+<script src="assets/js/wiki.js?v=3.4"></script>
+<script src="assets/js/community.js?v=3.2"></script>
+<script src="assets/js/wiki-article.js?v=1.1"></script>
+<script>
+'use strict';
+const { Lang, loadData, initWiki, Bookmarks, esc } = Wiki;
+const WP = window.SWWikiArticle;
+
+let DATA = { categories: {}, creatures: [] };
+
+const CAT_COLOR = {
+  beast: '#b87333',
+  dragon: '#8b0000',
+  giant: '#4a6a9a',
+  other: '#7d4e22'
+};
+
+function render() {
+  const l = Lang.get(), t = o => Lang.t(o) || '';
+  const container = document.getElementById('content');
+  const id = SWRoute.id('canavar');
+  const c = DATA.creatures.find(x => x.id === id);
+  document.documentElement.lang = l;
+
+  if (!c) {
+    container.innerHTML = `
+      <div class="not-found">
+        <h2>${l === 'tr' ? 'Yaratık Bulunamadı' : 'Creature Not Found'}</h2>
+        <br><a href="lore.html#/evren/canavar">← ${l === 'tr' ? 'Tüm Canavarlar' : 'All Creatures'}</a>
+      </div>`;
+    document.title = '404 · Stallhart Wiki';
+    if (Wiki.Community) Wiki.Community.unmountComments('divan-mount');
+    return;
+  }
+
+  const cName = t(c.name);
+  const cMeaning = t(c.meaning);
+  const cOrigin = t(c.origin);
+  const cHabitat = t(c.habitat);
+  const cExample = t(c.example);
+  const cDesc = t(c.description);
+  const catLabel = t(DATA.categories[c.category] || DATA.categories.other);
+
+  document.title = `${cName} — ${l === 'tr' ? 'Canavarlar & Yaratıklar' : 'Monsters & Creatures'} | Stallhart Wiki`;
+  const md = document.querySelector('meta[name="description"]');
+  if (md) md.content = `${cName}: ${cMeaning}${cHabitat ? ' · ' + cHabitat : ''}`;
+
+  const img = c.image && Wiki.safeImg ? Wiki.safeImg(c.image) : '';
+  const rich = v => {
+    const html = Wiki.renderRichText ? Wiki.renderRichText(v) : String(v).split(/\n\s*\n/).map(p => `<p class="art-p">${esc(p)}</p>`).join('');
+    return html.replace(/<p>/g, '<p class="art-p">');
+  };
+
+  /* Dipnotlar */
+  const refs = WP.createRefManager();
+  const rLex = refs.add(
+    l === 'tr' ? `Ortak Evren Lisanı Sözlüğü — "${cName}" (${cMeaning})` : `Common World Language Dictionary — "${cName}" (${cMeaning})`,
+    'lisan.html'
+  );
+  const rBestiary = refs.add(
+    l === 'tr' ? `Stallhart Bestiari Sicili · ${catLabel}` : `Stallhart Bestiary Registry · ${catLabel}`,
+    'lore.html#/evren/canavar'
+  );
+
+  /* Başlık */
+  const bmId = `creature_${c.id}`;
+  const headerHTML = WP.renderHeader({
+    title: cName,
+    tagline: l === 'tr' ? 'Stallhart Ansiklopedisi, özgür evren arşivi' : 'Stallhart Encyclopedia, the open world archive',
+    verifiedText: c.stub
+      ? `${catLabel} · ${l === 'tr' ? 'Taslak Kayıt' : 'Stub Entry'}`
+      : catLabel,
+    bookmarkId: bmId,
+    bookmarked: Bookmarks.has(bmId),
+    breadcrumbs: [
+      { label: l === 'tr' ? 'Ana Sayfa' : 'Home', href: 'index.html' },
+      { label: l === 'tr' ? 'Evren · Canavarlar' : 'Lore · Creatures', href: 'lore.html#/evren/canavar' },
+      { label: cName }
+    ]
+  });
+
+  /* Infobox */
+  const sameCat = DATA.creatures.filter(x => x.category === c.category && x.id !== c.id);
+  const otherCat = DATA.creatures.filter(x => x.category !== c.category);
+
+  const infoboxHTML = WP.renderInfobox({
+    title: cName,
+    subhead: `${catLabel}${cMeaning ? ` · ${cMeaning}` : ''}`,
+    media: {
+      src: img,
+      alt: cName,
+      placeholder: '🐾',
+      caption: cHabitat || cMeaning
+    },
+    sections: [
+      {
+        title: l === 'tr' ? 'Bestiari Sicili' : 'Bestiary Registry',
+        rows: [
+          { k: l === 'tr' ? 'Tür / Sınıf' : 'Category', v: esc(catLabel) },
+          { k: l === 'tr' ? 'Sözlük Anlamı' : 'Meaning', v: esc(cMeaning) },
+          cHabitat ? { k: l === 'tr' ? 'Yaşam alanı' : 'Habitat', v: esc(cHabitat) } : null,
+          cOrigin ? { k: l === 'tr' ? 'Etimoloji' : 'Etymology', v: esc(cOrigin) } : null,
+          { k: l === 'tr' ? 'Arşiv Durumu' : 'Archive Status', v: c.stub ? (l === 'tr' ? 'Taslak Madde' : 'Stub') : (l === 'tr' ? 'Doğrulanmış Madde' : 'Verified') }
+        ]
+      },
+      {
+        type: 'split',
+        title: l === 'tr' ? 'Yakın Soy ve Diğer Türler' : 'Kindred & Other Creatures',
+        left: sameCat.length
+          ? sameCat.slice(0, 5).map(x => ({
+              label: t(x.name),
+              href: SWRoute.href('canavar', x.id),
+              color: CAT_COLOR[x.category] || '#b87333',
+              note: t(x.meaning)
+            }))
+          : [{ label: l === 'tr' ? 'Bu sınıfta tek kayıt' : 'Sole entry in class', color: CAT_COLOR[c.category] || '#b87333' }],
+        right: otherCat.length
+          ? otherCat.slice(0, 5).map(x => ({
+              label: t(x.name),
+              href: SWRoute.href('canavar', x.id),
+              color: CAT_COLOR[x.category] || '#7d4e22',
+              note: t(x.meaning)
+            }))
+          : [{ label: l === 'tr' ? 'Diğer kayıt yok' : 'None recorded', color: '#7d4e22' }]
+      }
+    ],
+    actions: [
+      { label: l === 'tr' ? '🐾 Tüm Canavarlar' : '🐾 All Creatures', href: 'lore.html#/evren/canavar' },
+      { label: l === 'tr' ? '🔤 Ortak Lisan Sözlüğü' : '🔤 Common Tongue Lexicon', href: 'lisan.html' }
+    ]
+  });
+
+  /* İçindekiler */
+  const tocItems = [];
+  let secIdx = 1;
+  if (cDesc) tocItems.push({ id: 'tanim', num: String(secIdx++), label: l === 'tr' ? 'Tanım & Fizyoloji' : 'Description & Traits' });
+  if (cOrigin) tocItems.push({ id: 'etimoloji', num: String(secIdx++), label: l === 'tr' ? 'Köken & Etimoloji' : 'Origin & Etymology' });
+  if (cHabitat) tocItems.push({ id: 'yasam', num: String(secIdx++), label: l === 'tr' ? 'Yaşam Alanı & Ekoloji' : 'Habitat & Ecology' });
+  tocItems.push({ id: 'kaynakca-baslik', num: String(secIdx++), label: l === 'tr' ? 'Kaynakça & Notlar' : 'References & Notes' });
+
+  /* Navbox: Tüm Bestiari Türlere Göre Gruplanmış */
+  const navGroups = Object.entries(DATA.categories)
+    .map(([catKey, catObj]) => ({
+      label: t(catObj),
+      items: DATA.creatures.filter(x => x.category === catKey).map(x => ({
+        label: `${t(x.name)} (${t(x.meaning)})`,
+        href: SWRoute.href('canavar', x.id),
+        current: x.id === c.id
+      }))
+    }))
+    .filter(g => g.items.length > 0);
+
+  const navboxHTML = WP.renderNavbox({
+    title: l === 'tr' ? 'Stallhart Bestiarisi — Canavarlar ve Yaratıklar Dizini' : 'Stallhart Bestiary — Index of Monsters & Creatures',
+    listHref: 'lore.html#/evren/canavar',
+    wide: true,
+    groups: navGroups
+  });
+
+  const leadParagraph = l === 'tr'
+    ? `<strong>${esc(cName)}</strong> (anlamı: <em>“${esc(cMeaning)}”</em>), Stallhart Bestiarisinde <strong>${esc(catLabel)}</strong> sınıfında yer alan bir yaratıktır.${cHabitat ? ` Başlıca yaşam alanı <strong>${esc(cHabitat)}</strong> bölgesidir.` : ''}${rLex}${rBestiary}`
+    : `<strong>${esc(cName)}</strong> (meaning: <em>“${esc(cMeaning)}”</em>) is a creature classified under <strong>${esc(catLabel)}</strong> in the Stallhart Bestiary.${cHabitat ? ` Primarily inhabits <strong>${esc(cHabitat)}</strong>.` : ''}${rLex}${rBestiary}`;
+
+  const mainHTML = `
+    <article class="wp-article">
+      <p class="art-p">${leadParagraph}</p>
+
+      ${WP.renderToc(tocItems)}
+
+      ${cDesc ? `
+        ${WP.renderHeading('tanim', l === 'tr' ? 'Tanım & Fizyoloji' : 'Description & Traits', 2, '📜')}
+        ${rich(Lang.html(c.description))}
+      ` : ''}
+
+      ${cOrigin ? `
+        ${WP.renderHeading('etimoloji', l === 'tr' ? 'Köken & Etimoloji' : 'Origin & Etymology', 2, '🔤')}
+        ${SWRich.para(Lang.html(c.origin), 'art-p', rLex)}
+        ${cExample ? `
+          <div class="wp-callout">
+            <div class="wp-callout-title">${l === 'tr' ? 'Ortak Lisan Kullanım Örneği' : 'Common Dialect Usage Example'}</div>
+            <em>${SWRich.inline(Lang.html(c.example))}</em>
+          </div>` : ''}
+      ` : ''}
+
+      ${cHabitat ? `
+        ${WP.renderHeading('yasam', l === 'tr' ? 'Yaşam Alanı & Ekoloji' : 'Habitat & Ecology', 2, '🏞️')}
+        ${SWRich.para(Lang.html(c.habitat), 'art-p', rBestiary)}
+      ` : ''}
+
+      ${c.stub ? `
+        <div class="wp-callout">
+          <div class="wp-callout-title">${l === 'tr' ? 'Taslak Madde Notu' : 'Stub Article Notice'}</div>
+          ${l === 'tr'
+            ? 'Bu madde henüz taslaktır ve Evren Dili sözlüğündeki kayıttan derlenmiştir. Yaratığın görünüşü, davranışı ve hikâyedeki rolü genişletildikçe güncellenecektir.'
+            : 'This entry is currently a stub compiled from the language dictionary. Appearance, behaviour, and story role will be expanded over time.'}
+        </div>` : ''}
+
+      ${refs.renderSection()}
+      ${navboxHTML}
+
+      <div class="wp-cat-box">
+        <strong>${l === 'tr' ? 'Kategoriler:' : 'Categories:'}</strong>
+        <a href="lore.html#/evren/canavar">${l === 'tr' ? 'Canavarlar & Yaratıklar' : 'Monsters & Creatures'}</a>
+        · <span>${esc(catLabel)}</span>
+        ${cHabitat ? ` · <span>${esc(cHabitat)}</span>` : ''}
+      </div>
+    </article>`;
+
+  container.innerHTML = `
+    ${headerHTML}
+    <div class="wp-body-grid">
+      <div class="wp-main-col">${mainHTML}</div>
+      <div class="wp-side-col">${infoboxHTML}</div>
+    </div>`;
+
+  WP.setContext({
+    type: 'creature',
+    suggestType: 'other',
+    id: c.id,
+    title: cName,
+    bookmarkId: bmId,
+    sourceFile: 'creatures.json',
+    historyEntries: [
+      { label: l === 'tr' ? 'Bestiari Kimliği' : 'Creature ID', detail: `creatures.json › ${c.id}` },
+      { label: l === 'tr' ? 'Sınıf & Anlam' : 'Category & Meaning', detail: `${catLabel} · ${cMeaning}` },
+      cHabitat ? { label: l === 'tr' ? 'Yaşam Alanı' : 'Habitat', detail: cHabitat } : null
+    ].filter(Boolean)
+  });
+
+  Wiki.Tooltip.scan(container);
+  if (Wiki.Community) Wiki.Community.mountComments('divan-mount', { type: 'creature', id: c.id, title: cName });
+}
+
+async function init() {
+  try {
+    DATA = await loadData('creatures.json');
+    DATA.creatures = DATA.creatures || [];
+    DATA.categories = DATA.categories || {};
+    render();
+  } catch (err) {
+    console.error('Canavar verisi yüklenemedi:', err);
+    Wiki.renderError('content', err);
+  }
+}
+
+SWRoute.canonicalize();
+SWRoute.watch();
+initWiki({ onLangChange: render });
+init();
+</script>
+<script src="assets/js/page-editor.js?v=1.0" defer></script>
+</body>
+</html>
