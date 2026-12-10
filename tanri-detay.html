@@ -136,6 +136,35 @@ body { background: var(--bg); }
 .not-found { padding: 4.5rem 1.5rem; text-align: center; }
 .not-found h2 { font-family: var(--font-display); font-size: 1.7rem; color: var(--parchl); margin-bottom: .75rem; }
 .not-found a { color: var(--gold-ink); text-decoration: none; font-family: var(--font-display); font-style: italic; }
+.g-emblem-wrap-art {
+  display: grid;
+  grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+  border-color: rgba(181, 148, 91, .35);
+  border-radius: 2px;
+}
+.g-emblem-frame {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1;
+  padding: .5rem;
+  border: 1px solid #B5945B;
+  outline: 1px solid rgba(181, 148, 91, .4);
+  outline-offset: -5px;
+  border-radius: 2px;
+  background: #0E0D0C;
+}
+.g-emblem-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  cursor: zoom-in;
+}
+@media (max-width: 560px) {
+  .g-emblem-wrap-art { grid-template-columns: minmax(0, 1fr); gap: .9rem; }
+  .g-emblem-frame { width: min(100%, 14rem); margin-inline: auto; }
+}
 </style>
 <script src="assets/js/router.js?v=3.2"></script>
 <script src="assets/js/icons.js?v=2.0" defer></script>
@@ -162,6 +191,10 @@ body { background: var(--bg); }
 const { Lang, loadData, initWiki, Bookmarks, esc } = Wiki;
 const WP = window.SWWikiArticle;
 
+const GOD_EMBLEMS = new Set([
+  'brikon', 'eanhar', 'galdra', 'gydor', 'hardir', 'lidros', 'lodvez', 'lomera',
+  'naldor', 'nazeth', 'raxes', 'vazmer', 'veleris', 'zetus'
+]);
 const godImg = g => { try { return typeof Wiki.godImgHTML === 'function' ? Wiki.godImgHTML(g) : ''; } catch (e) { return ''; } };
 const wireImgs = el => { try { if (el && typeof Wiki.wireGodImgs === 'function') Wiki.wireGodImgs(el); } catch (e) {} };
 const godSrcList = g => { try { return typeof Wiki.godImgSources === 'function' ? Wiki.godImgSources(g) : []; } catch (e) { return []; } };
@@ -282,6 +315,7 @@ function render() {
   } catch (e) {}
 
   const symbol = t(g.symbol) || '';
+  const emblemArtwork = GOD_EMBLEMS.has(g.id) ? 'assets/images/gods/symbols/' + g.id + '.webp' : '';
   const etymologyText = t(g.etymology) || '';
   const dictMatch = findDictMatch(g.trueName);
 
@@ -452,11 +486,16 @@ function render() {
       ${WP.renderToc(tocItems)}
 
       ${WP.renderHeading('sembol', l === 'tr' ? 'Sembol & İkonografi' : 'Symbol & Iconography', 2, '⚖️')}
-      <div class="g-emblem-wrap">
-        <div class="g-emblem">
-          ${godImg(g)}
-          <span>${esc((g.trueName || '?').trim()[0] || '?')}</span>
-        </div>
+      <div class="g-emblem-wrap${emblemArtwork ? ' g-emblem-wrap-art' : ''}">
+        ${emblemArtwork ? `
+          <div class="g-emblem-frame">
+            <img src="${emblemArtwork}" alt="${esc(l === 'tr' ? currentEpithet + ' — kutsal mühür' : currentEpithet + ' — sacred seal')}"
+                 width="768" height="768" loading="lazy" decoding="async" data-zoom>
+          </div>` : `
+          <div class="g-emblem">
+            ${godImg(g)}
+            <span>${esc((g.trueName || '?').trim()[0] || '?')}</span>
+          </div>`}
         <div class="g-emblem-text">
           <strong>${l === 'tr' ? 'KUTSAL SEMBOL & İKONOGRAFİ' : 'SACRED SYMBOL & ICONOGRAPHY'}</strong>
           ${symbol ? esc(symbol) : und}

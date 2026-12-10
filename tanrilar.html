@@ -1246,6 +1246,95 @@ html[data-theme="light"] .dir-card-badge.badge-neutral {
   color: var(--gold);
   font-style: normal;
 }
+/* Kaos and Ordo share the temple plate, without an enclosing frame. */
+.council-split.is-cosmic {
+  isolation: isolate;
+  color: #D8D0C5;
+  min-height: 100svh;
+  padding-bottom: 1.5rem;
+  background:
+    linear-gradient(180deg, rgba(14,13,12,.6), rgba(14,13,12,.05) 48%, #0E0D0C 100%),
+    url("assets/images/gods/cosmic-sanctuary.webp") center 44% / cover no-repeat,
+    radial-gradient(ellipse at 18% 39%, #38201F, transparent 52%),
+    radial-gradient(ellipse at 80% 27%, #24262A, #0E0D0C 72%);
+}
+.council-split.is-cosmic .side-order,
+.council-split.is-cosmic .side-kaos,
+.council-split.is-cosmic .council-seam,
+.council-split.is-cosmic .council-eye,
+.council-split.is-cosmic .council-sub { display: none; }
+.council-split.is-cosmic .council-hero { padding: clamp(1.2rem, 4vh, 2.4rem) 1rem .6rem; }
+.council-split.is-cosmic .council-title { color: #E8D7B8; text-shadow: 0 2px 14px #0E0D0C; }
+.council-split.is-cosmic .council-view-toggle { margin-bottom: .8rem; }
+.council-split.is-cosmic .cv-tab-btn { color: #D8D0C5; background: rgba(14,13,12,.72); border-color: rgba(181,148,91,.4); }
+.council-split.is-cosmic .cv-tab-btn.active { color: #F1DDAC; border-color: #B5945B; }
+
+.cosmic-wrap { grid-column: 1 / -1; z-index: 4; width: min(100% - 2rem, 84rem); margin-inline: auto; }
+.cosmic-court { display: grid; grid-template-columns: minmax(0, 1fr) minmax(6rem, .48fr) minmax(0, 1fr); align-items: center; gap: clamp(.3rem, 2vw, 1.75rem); }
+.cosmic-kaos { --seal-glow: #B46E52; }
+.cosmic-ordo { --seal-glow: #CFB784; }
+.cosmic-faction h2 {
+  color: #E8D7B8; font: 600 clamp(.95rem, 2.7vw, 1.7rem)/1.1 var(--font-display);
+  text-transform: uppercase; letter-spacing: .16em; text-align: center; margin: 0 0 .65rem;
+}
+.cosmic-members { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .4rem .1rem; justify-items: center; }
+.cosmic-members .cosmic-deity { grid-column: span 2; }
+.cosmic-members .cosmic-deity:nth-child(1), .cosmic-members .cosmic-deity:nth-child(6) { grid-column: 2 / span 2; }
+.cosmic-guardian { display: grid; justify-items: center; --seal-glow: #E8C778; }
+.cosmic-deity {
+  display: grid; justify-items: center; align-content: start; gap: .28rem;
+  width: 100%; min-width: 0; padding: .2rem .05rem .3rem; border: 0;
+  border-radius: 2px; background: transparent; color: #E8D7B8;
+  font: 600 clamp(.65rem, 1.25vw, 1.02rem)/1.2 var(--font-display);
+  text-align: center; text-shadow: 0 1px 5px #0E0D0C; cursor: pointer;
+}
+.cosmic-seal {
+  width: min(100%, clamp(3.25rem, 11.5vh, 7rem)); aspect-ratio: 1; display: grid; place-items: center;
+  border: 1px solid rgba(181,148,91,.35); border-radius: 50%; overflow: hidden;
+  background: #1A1816; transition: filter .18s ease, transform .18s ease, box-shadow .18s ease;
+}
+.cosmic-seal img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.cosmic-harp { display: grid; color: #B5945B; font-size: clamp(1.3rem, 4vw, 2.7rem); }
+.cosmic-harp > span { grid-area: 1 / 1; }
+.cosmic-harp > span + span { transform: scaleX(-1); }
+.cosmic-guardian .cosmic-seal { width: min(100%, clamp(5rem, 22vh, 13.5rem)); }
+.cosmic-guardian .cosmic-name { font-size: clamp(.8rem, 2vw, 1.45rem); }
+.cosmic-guardian-name { font-family: var(--font-body); font-weight: 400; font-style: italic; }
+.cosmic-name { text-transform: uppercase; overflow-wrap: anywhere; }
+.cosmic-deity:focus-visible { outline: 2px solid #E8D7B8; outline-offset: 2px; }
+@media (hover: hover) {
+  .cosmic-deity:hover .cosmic-seal { filter: brightness(1.2); transform: translateY(-2px); box-shadow: 0 0 1rem var(--seal-glow); }
+}
+.cosmic-deity[aria-pressed="true"] .cosmic-seal {
+  outline: 2px solid #E8C778; outline-offset: 2px; filter: brightness(1.15);
+  box-shadow: 0 0 .9rem var(--seal-glow);
+}
+.cosmic-deity[aria-pressed="true"] .cosmic-name { color: #F1DDAC; }
+.cosmic-selection { margin: .75rem auto 0; min-height: 2.4rem; max-width: 38rem; color: #D8D0C5; }
+.cosmic-hint { text-align: center; font: .8rem/1.4 var(--font-body); color: #D8D0C5; }
+.cosmic-detail {
+  display: flex; align-items: center; justify-content: space-between; gap: .5rem 1rem;
+  padding: .55rem .8rem; border: 1px solid rgba(181,148,91,.55);
+  border-radius: 2px; background: rgba(26,24,22,.94); font: .8rem/1.4 var(--font-body);
+}
+.cosmic-detail[hidden] { display: none; }
+.cosmic-detail strong { color: #F1DDAC; font-family: var(--font-display); margin-right: .35rem; }
+.cosmic-detail p { margin: .15rem 0 0; }
+.cosmic-detail a { color: #F1DDAC; white-space: nowrap; text-decoration: underline; text-underline-offset: .18em; }
+@media (max-width: 650px) {
+  .cosmic-wrap { width: min(100% - .9rem, 32rem); }
+  .cosmic-court { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+  .cosmic-guardian { grid-column: 1 / -1; grid-row: 1; }
+  .cosmic-guardian .cosmic-seal { width: min(5rem, 100%); }
+  .cosmic-faction h2 { margin-bottom: .3rem; }
+  .cosmic-members { gap: .4rem 0; }
+  .cosmic-members .cosmic-seal { width: min(100%, 3.3rem); }
+  .cosmic-detail { flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cosmic-seal { transition: none; }
+  .cosmic-deity:hover .cosmic-seal { transform: none; }
+}
 </style>
 <script src="assets/js/router.js?v=3.2"></script>
 <link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
@@ -1254,7 +1343,7 @@ html[data-theme="light"] .dir-card-badge.badge-neutral {
 <body>
 
 <section id="council-sec">
-  <div class="council-split">
+  <div class="council-split is-cosmic">
     <div class="side-order"><span class="side-label" data-tr="Düzen · Aydınlık" data-en="Order · Light">Düzen · Aydınlık</span><div class="side-faction-name" id="order-faction"></div></div>
     <div class="side-kaos"><span class="side-label" data-tr="Kaos · Karanlık" data-en="Chaos · Darkness">Kaos · Karanlık</span><div class="side-faction-name" id="kaos-faction"></div></div>
     <div class="council-seam"></div>
@@ -1272,7 +1361,10 @@ html[data-theme="light"] .dir-card-badge.badge-neutral {
 
     <!-- Görünüm Seçici (View Toggle) -->
     <div class="council-view-toggle" role="tablist" aria-label="Görünüm Seçimi" data-aria-label-en="View Selection">
-      <button type="button" class="cv-tab-btn active" id="btn-view-balance" role="tab" aria-selected="true">
+      <button type="button" class="cv-tab-btn active" id="btn-view-cosmic" role="tab" aria-selected="true" aria-controls="cosmic-wrap">
+        <span class="cv-tab-label" data-tr="Panteon" data-en="Pantheon">Panteon</span>
+      </button>
+      <button type="button" class="cv-tab-btn" id="btn-view-balance" role="tab" aria-selected="false">
         <span class="cv-tab-icon"><span class="sw-ic"><span class="ph-light ph-scales" aria-hidden="true"></span><span class="sw-ic-t">⚖️</span></span></span>
         <span class="cv-tab-label" data-tr="Denge Terazisi (Karşıt Çiftler)" data-en="Balance Axis (Opposing Pairs)">Denge Terazisi (Karşıt Çiftler)</span>
       </button>
@@ -1287,7 +1379,14 @@ html[data-theme="light"] .dir-card-badge.badge-neutral {
     </div>
 
     <!-- 1. Denge Terazisi / Karşıt Çiftler Akışı (Telefon ve Mobil için Optimize Edilmiş Eksen) -->
-    <div class="balance-wrap" id="balance-wrap" role="tabpanel" aria-labelledby="btn-view-balance"></div>
+    <div class="cosmic-wrap" id="cosmic-wrap" role="tabpanel" aria-labelledby="btn-view-cosmic">
+      <div class="cosmic-court" id="cosmic-court"></div>
+      <div class="cosmic-selection" id="cosmic-selected" aria-live="polite">
+        <p class="cosmic-hint" id="cosmic-hint"></p>
+        <div class="cosmic-detail" id="cosmic-detail" hidden></div>
+      </div>
+    </div>
+    <div class="balance-wrap is-hidden" id="balance-wrap" role="tabpanel" aria-labelledby="btn-view-balance"></div>
 
     <!-- 2. Kadim Çember Şeması -->
     <div class="circle-wrap is-hidden" id="circle-wrap" role="tabpanel" aria-labelledby="btn-view-circle">
@@ -1357,7 +1456,69 @@ const R = 40; /* dairenin yarıçapı, kap yüzdesi */
 
 let godsById = {};
 let currentLang = 'tr';
-let activeView = 'balance';
+let activeView = 'cosmic';
+
+const COSMIC_FACTIONS = [
+  { side: 'kaos', label: 'Kaos', ids: ['lodvez', 'naldor', 'nazeth', 'garator', 'hardir', 'zetus', 'vazmer'] },
+  { side: 'ordo', label: 'Ordo', ids: ['gydor', 'lidros', 'eanhar', 'veleris', 'lomera', 'raxes', 'brikon'] }
+];
+let selectedDeity = null;
+
+function cosmicSeal(id) {
+  const god = godsById[id];
+  if (!god) return '';
+  const label = Lang.t(god.epithet) || god.trueName;
+  const art = id === 'garator'
+    ? '<span class="cosmic-harp" aria-hidden="true"><span class="ph-light ph-sword"></span><span class="ph-light ph-sword"></span></span>'
+    : '<img src="assets/images/gods/symbols/' + id + '.webp" width="768" height="768" alt="" decoding="async">';
+  return `<button type="button" class="cosmic-deity" data-cosmic-god="${id}"
+               aria-pressed="${selectedDeity === id}" aria-controls="cosmic-selected">
+    <span class="cosmic-seal">${art}</span>
+    <span class="cosmic-name">${esc(label)}</span>
+    ${id === 'galdra' ? '<span class="cosmic-guardian-name">' + esc(god.trueName) + '</span>' : ''}
+  </button>`;
+}
+
+function renderCosmicCourt() {
+  const court = document.getElementById('cosmic-court');
+  const factionMarkup = faction => `
+    <section class="cosmic-faction cosmic-${faction.side}" aria-labelledby="cosmic-title-${faction.side}">
+      <h2 id="cosmic-title-${faction.side}">${faction.label}</h2>
+      <div class="cosmic-members">${faction.ids.map(cosmicSeal).join('')}</div>
+    </section>`;
+  court.innerHTML = factionMarkup(COSMIC_FACTIONS[0]) +
+    '<div class="cosmic-guardian">' + cosmicSeal('galdra') + '</div>' +
+    factionMarkup(COSMIC_FACTIONS[1]);
+  updateCosmicSelection();
+}
+
+function updateCosmicSelection() {
+  const tr = currentLang === 'tr';
+  const god = godsById[selectedDeity];
+  document.querySelectorAll('[data-cosmic-god]').forEach(button =>
+    button.setAttribute('aria-pressed', String(button.dataset.cosmicGod === selectedDeity)));
+  const panel = document.getElementById('cosmic-detail');
+  const hint = document.getElementById('cosmic-hint');
+  panel.hidden = !god;
+  hint.hidden = !!god;
+  hint.textContent = tr ? 'Ayrıntıları görmek için bir mühür seçin.' : 'Select a seal to see its details.';
+  if (!god) {
+    panel.replaceChildren();
+    return;
+  }
+  panel.innerHTML = `<div><strong>${esc(Lang.t(god.epithet) || god.trueName)}</strong>
+    <span>${esc(god.trueName)}</span>
+    ${god.symbol ? '<p>' + esc(Lang.t(god.symbol)) + '</p>' : ''}</div>
+    <a href="${esc(SWRoute.href('tanri', god.id))}">${tr ? 'Tanrı sayfasını aç' : 'Open deity page'} <span aria-hidden="true">→</span></a>`;
+}
+
+document.getElementById('cosmic-court').addEventListener('click', event => {
+  const button = event.target.closest('[data-cosmic-god]');
+  if (!button) return;
+  selectedDeity = selectedDeity === button.dataset.cosmicGod ? null : button.dataset.cosmicGod;
+  updateCosmicSelection();
+});
+
 
 function initials(name) {
   return (name || '').trim().slice(0, 1).toUpperCase();
@@ -1735,36 +1896,46 @@ function setViewMode(mode) {
   const wrapCircle = document.getElementById('circle-wrap');
   const wrapDir = document.getElementById('directory-wrap');
 
-  [btnBalance, btnCircle, btnDir].forEach(b => { if (b) { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); } });
-  [wrapBalance, wrapCircle, wrapDir].forEach(w => { if (w) w.classList.add('is-hidden'); });
+  const btnCosmic = document.getElementById('btn-view-cosmic');
+  const wrapCosmic = document.getElementById('cosmic-wrap');
+  document.querySelector('.council-split').classList.toggle('is-cosmic', mode === 'cosmic');
+  [btnCosmic, btnBalance, btnCircle, btnDir].forEach(b => { if (b) { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); } });
+  [wrapCosmic, wrapBalance, wrapCircle, wrapDir].forEach(w => { if (w) w.classList.add('is-hidden'); });
 
-  if (mode === 'circle') {
+  if (mode === 'cosmic') {
+    btnCosmic.classList.add('active');
+    btnCosmic.setAttribute('aria-selected', 'true');
+    wrapCosmic.classList.remove('is-hidden');
+    try { localStorage.setItem('sw-council-view-v2', 'cosmic'); } catch (e) {}
+    renderCosmicCourt();
+  } else if (mode === 'circle') {
     if (btnCircle) { btnCircle.classList.add('active'); btnCircle.setAttribute('aria-selected', 'true'); }
     if (wrapCircle) wrapCircle.classList.remove('is-hidden');
-    try { localStorage.setItem('sw-council-view', 'circle'); } catch(e){}
+    try { localStorage.setItem('sw-council-view-v2', 'circle'); } catch(e){}
     layout();
   } else if (mode === 'directory') {
     if (btnDir) { btnDir.classList.add('active'); btnDir.setAttribute('aria-selected', 'true'); }
     if (wrapDir) wrapDir.classList.remove('is-hidden');
-    try { localStorage.setItem('sw-council-view', 'directory'); } catch(e){}
+    try { localStorage.setItem('sw-council-view-v2', 'directory'); } catch(e){}
     renderDirectory();
   } else {
     if (btnBalance) { btnBalance.classList.add('active'); btnBalance.setAttribute('aria-selected', 'true'); }
     if (wrapBalance) wrapBalance.classList.remove('is-hidden');
-    try { localStorage.setItem('sw-council-view', 'balance'); } catch(e){}
+    try { localStorage.setItem('sw-council-view-v2', 'balance'); } catch(e){}
     renderBalanceAxis();
   }
 }
 
 function getInitialViewMode() {
   try {
-    const saved = localStorage.getItem('sw-council-view');
+    const saved = localStorage.getItem('sw-council-view-v2');
     if (saved === 'balance' || saved === 'circle' || saved === 'directory') return saved;
   } catch(e){}
-  return 'balance';
+  return 'cosmic';
 }
 
 function bindViewToggle() {
+  document.getElementById('btn-view-cosmic').addEventListener('click', () => setViewMode('cosmic'));
   const btnBalance = document.getElementById('btn-view-balance');
   const btnCircle = document.getElementById('btn-view-circle');
   const btnDir = document.getElementById('btn-view-directory');
@@ -1813,7 +1984,7 @@ async function init() {
     setViewMode(mode);
   } catch (err) {
     console.error('lore.json yüklenemedi:', err);
-    Wiki.renderError('circle-wrap', err);
+    Wiki.renderError(activeView === 'cosmic' ? 'cosmic-court' : activeView + '-wrap', err);
   }
 }
 
@@ -1830,6 +2001,7 @@ function applyLang(l) {
     renderBalanceAxis();
     renderFactionsAndTheology();
     renderDirectory();
+    renderCosmicCourt();
   }
 }
 
