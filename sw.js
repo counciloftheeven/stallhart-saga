@@ -6,7 +6,7 @@
    ═══════════════════════════════════════════════════════════════ */
 'use strict';
 
-const CACHE_NAME = 'stallhart-v24';
+const CACHE_NAME = 'stallhart-v27';
 const MAX_CACHE_ENTRIES = 140;
 
 // Önbellek üst sınırı koruması (Cache Eviction / FIFO)
@@ -65,9 +65,9 @@ const PRECACHE_ASSETS = [
   '/gizlilik-politikasi.html',
   '/404.html',
   '/assets/css/styles.css',
-  '/assets/css/styles.css?v=4.1',
+  '/assets/css/styles.css?v=4.3',
   '/assets/css/wiki-article.css',
-  '/assets/css/wiki-article.css?v=1.0',
+  '/assets/css/wiki-article.css?v=1.3',
   '/assets/css/kurultay.css',
   '/assets/css/kurultay.css?v=3.2',
   '/assets/css/community.css',
@@ -83,9 +83,9 @@ const PRECACHE_ASSETS = [
   '/assets/js/patches.js',
   '/assets/js/patches.js?v=3.2',
   '/assets/js/wiki.js',
-  '/assets/js/wiki.js?v=3.4',
+  '/assets/js/wiki.js?v=3.5',
   '/assets/js/wiki-article.js',
-  '/assets/js/wiki-article.js?v=1.1',
+  '/assets/js/wiki-article.js?v=1.3',
   '/assets/js/sw-rich.js',
   '/assets/js/sw-rich.js?v=1.0',
   '/assets/js/icons.js',

@@ -28,8 +28,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link rel="stylesheet" href="assets/css/styles.css?v=4.1">
-<link rel="stylesheet" href="assets/css/wiki-article.css?v=1.0">
+<link rel="stylesheet" href="assets/css/styles.css?v=4.3">
+<link rel="stylesheet" href="assets/css/wiki-article.css?v=1.3">
 <link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
 <script type="application/ld+json">
 {
@@ -108,9 +108,9 @@ body { background: var(--bg); color: var(--parch); }
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.4"></script>
+<script src="assets/js/wiki.js?v=3.5"></script>
 <script src="assets/js/community.js?v=3.2"></script>
-<script src="assets/js/wiki-article.js?v=1.1"></script>
+<script src="assets/js/wiki-article.js?v=1.3"></script>
 <script>
 'use strict';
 
@@ -452,6 +452,19 @@ function render() {
     { id: 'kaynakca-baslik', num: '4', label: l === 'tr' ? 'Kaynakça & Notlar' : 'References & Notes' }
   ];
 
+  const relatedRuler = (charsData.characters || charsData).find(person => person.id === event.rulerId) || rulerChar;
+  const relatedPerson = matchedChars.find(person => person.id !== relatedRuler?.id);
+  const relatedProvince = (geographyData?.provinces || []).find(province => WP.provinceMentionedInTitle(province, event.name));
+  const relatedHouse = matchedHouses[0];
+  const relatedKingdom = matchedKingdoms[0];
+  const relatedHTML = WP.renderRelated([
+    relatedRuler && { label: t(relatedRuler.name), href: SWRoute.href('karakter', relatedRuler.id), context: l === 'tr' ? 'Dönemin hükümdarı' : 'Ruler at the time' },
+    relatedProvince && { label: t(relatedProvince.name), href: SWRoute.href('eyalet', relatedProvince.id), context: l === 'tr' ? 'Olay başlığında geçen yer' : 'Place named in the title' },
+    relatedPerson && { label: t(relatedPerson.name), href: SWRoute.href('karakter', relatedPerson.id), context: l === 'tr' ? 'Metinde geçen karakter' : 'Character mentioned' },
+    relatedHouse && { label: t(relatedHouse.name), href: SWRoute.href('hane', relatedHouse.id), context: l === 'tr' ? 'Metinde geçen hane' : 'House mentioned' },
+    relatedKingdom && { label: t(relatedKingdom.name), href: SWRoute.href('devlet', relatedKingdom.id), context: l === 'tr' ? 'Metinde geçen devlet' : 'State mentioned' }
+  ].filter(Boolean).slice(0, 4));
+
   const mainHTML = `
     <article class="wp-article">
       <p class="art-p">
@@ -511,6 +524,7 @@ function render() {
       </div>
 
       ${refs.renderSection()}
+      ${relatedHTML}
       ${fullNavboxHTML}
 
       <div class="wp-cat-box">

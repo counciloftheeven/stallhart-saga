@@ -1365,9 +1365,7 @@ function loadCDNScript(src) {
 }
 
 const Search = (() => {
-  let index = [], fuse = null, loaded = false, building = null, focusIdx = -1, gen = 0;
-
-  function push(o) { index.push(o); }
+  let records = [], fuse = null, loaded = false, building = null, focusIdx = -1, gen = 0;
 
   async function buildIndex() {
     if (loaded) return;
@@ -1384,6 +1382,7 @@ const Search = (() => {
           name: Lang.t(c.name),
           sub: [Lang.t(c.house), Lang.t(c.title)].filter(Boolean).join(' · '),
           bio: Lang.t(c.bio),
+          aliases: [Lang.t(c.title), Lang.t(c.epi), c.title?.tr, c.title?.en, c.epi?.tr, c.epi?.en],
           extra: [Lang.t(c.alleg), Lang.t(c.birth), Lang.t(c.weapon)],
           url: base + R.href('karakter', c.id)
         }))],
@@ -1396,7 +1395,7 @@ const Search = (() => {
           url: base + (ch.free ? R.href('bolum', ch.id) : 'bolumler.html#bolum-' + ch.id)
         }))],
         ['lore.json', d => (d.glossary || []).forEach(g => push({
-          type: 'sozluk', typeLabel: { tr: 'Sözlük', en: 'Glossary' },
+          type: 'sozluk', typeLabel: { tr: 'Terim', en: 'Term' },
           id: g.id,
           name: Lang.t(g.term),
           sub: String(g.type || ''),
@@ -1413,6 +1412,14 @@ const Search = (() => {
           extra: [Lang.t(h.origin)],
           url: base + R.href('hane', h.id)
         })))],
+        ['lore.json', d => (d.events || []).filter(event => event.id).forEach(event => push({
+          type: 'olay', typeLabel: { tr: 'Olay', en: 'Event' },
+          id: event.id,
+          name: Lang.t(event.name),
+          sub: event.ks == null || event.ks === '?' ? '' : 'KS ' + event.ks,
+          bio: Lang.t(event.desc),
+          url: base + R.href('olay', event.id)
+        }))],
         ['quotes.json', d => (d.quotes || []).forEach((q, i) => push({
           type: 'alinti', typeLabel: { tr: 'Alıntı', en: 'Quote' },
           id: 'q' + i,
@@ -1633,24 +1640,24 @@ const Search = (() => {
         catch (e) { console.warn('Arama indeksi:', file, e && e.message); }
       }
 
-      await Fuzzy.load();
       if (myGen !== gen) return;            /* dil değişti: bu kurulum eskimiş, atılır */
-      index = idx;
+      records = idx.map(item => ({
+        item,
+        name: Fuzzy.normalize(item.searchName || item.name),
+        aliases: (item.aliases || []).map(Fuzzy.normalize),
+        sub: Fuzzy.normalize(item.sub),
+        bio: Fuzzy.normalize(item.bio),
+        extra: (item.extra || []).map(Fuzzy.normalize)
+      }));
       loaded = true;
-      fuse = null;
-      if (window.Fuse) {
-        const records = index.map(item => ({
-          item,
-          name: Fuzzy.normalize(item.searchName || item.name),
-          sub: Fuzzy.normalize(item.sub),
-          bio: Fuzzy.normalize(item.bio),
-          extra: (item.extra || []).map(Fuzzy.normalize)
-        }));
-        fuse = new window.Fuse(records, {
-          keys: [{ name: 'name', weight: .60 }, { name: 'sub', weight: .18 }, { name: 'bio', weight: .14 }, { name: 'extra', weight: .08 }],
+      Fuzzy.load().then(Fuse => {
+        if (!Fuse || myGen !== gen) return;
+        fuse = new Fuse(records, {
+          keys: [{ name: 'name', weight: .46 }, { name: 'aliases', weight: .24 }, { name: 'sub', weight: .14 }, { name: 'bio', weight: .10 }, { name: 'extra', weight: .06 }],
           threshold: .35, ignoreLocation: true
         });
-      }
+        document.dispatchEvent(new Event('sw-search-fuzzy-ready'));
+      });
     })();
     return building;
   }
@@ -1684,11 +1691,14 @@ const Search = (() => {
     if (!q || q.length < 2) return [];
     const qNormalized = Fuzzy.normalize(q);
     if (!qNormalized) return [];
-    const type = item => activeType === 'all' || item.type === activeType;
-    if (fuse) return fuse.search(qNormalized).map(result => result.item.item).filter(type).slice(0, 20);
-    return index.filter(item => type(item) &&
-      [item.name, item.sub, item.bio, ...(item.extra || [])].some(text =>
-        Fuzzy.normalize(text).includes(qNormalized))).slice(0, 20);
+    const matchesType = record => activeType === 'all' || record.item.type === activeType;
+    const literal = records.filter(record => matchesType(record) &&
+      [record.name, ...record.aliases].some(text => text.includes(qNormalized)));
+    const other = fuse
+      ? fuse.search(qNormalized).map(result => result.item).filter(matchesType)
+      : records.filter(record => matchesType(record) &&
+        [record.sub, record.bio, ...record.extra].some(text => text.includes(qNormalized)));
+    return Array.from(new Set([...literal, ...other]), record => record.item).slice(0, 20);
   }
 
   function highlight(text, q) {
@@ -1702,7 +1712,7 @@ const Search = (() => {
       esc(text.slice(idx + q.length));
   }
 
-  const TYPE_ICON = { karakter: '👤', bolum: '📖', sozluk: '📜', hane: '🛡️', alinti: '❝', tanri: '⚖️', makam: '👑', kurultay: '⚔️', eyalet: '🗺️' };
+  const TYPE_ICON = { karakter: '👤', bolum: '📖', sozluk: '📜', hane: '🛡️', alinti: '❝', tanri: '⚖️', makam: '👑', kurultay: '⚔️', eyalet: '🗺️', olay: '🕒' };
 
   let openFn = null, closeFn = null;
 
@@ -1719,6 +1729,13 @@ const Search = (() => {
     const input   = document.getElementById('search-input');
     const results = document.getElementById('search-results');
     const tabsWrap = document.getElementById('search-tabs');
+    const status = document.getElementById('search-status');
+    let returnFocus;
+    const renderCurrent = () => {
+      if (!overlay.classList.contains('open')) return;
+      const q = input.value.trim();
+      render(q, query(q));
+    };
     if (!overlay || !input || !results) return;
 
     function bindRecentListeners() {
@@ -1750,13 +1767,18 @@ const Search = (() => {
         const btn = e.target.closest('.search-tab');
         if (!btn) return;
         activeType = btn.dataset.type || 'all';
-        tabsWrap.querySelectorAll('.search-tab').forEach(b => b.classList.toggle('on', b === btn));
+        tabsWrap.querySelectorAll('.search-tab').forEach(b => {
+          b.classList.toggle('on', b === btn);
+          b.setAttribute('aria-pressed', String(b === btn));
+        });
         const q = input.value.trim();
         render(q, query(q));
       });
     }
 
     openFn = function (initialQ) {
+      if (!overlay.classList.contains('open')) returnFocus = document.activeElement;
+      overlay.inert = false;
       overlay.classList.add('open');
       if (typeof initialQ === 'string') {
         input.value = initialQ;
@@ -1764,19 +1786,23 @@ const Search = (() => {
       input.focus();
       const curQ = input.value.trim();
       render(curQ, query(curQ));
-      buildIndex().then(() => {
-        const q = input.value.trim();
-        if (q) render(q, query(q));
-      });
+      buildIndex().then(renderCurrent);
     };
     closeFn = function () {
+      if (!overlay.classList.contains('open')) return;
       overlay.classList.remove('open');
+      overlay.inert = true;
+      returnFocus?.focus();
       input.value = '';
       results.innerHTML = '';
       focusIdx = -1;
+      status.textContent = '';
     };
+    document.getElementById('search-close-kbd').addEventListener('click', close);
     function render(q, items) {
       const l = Lang.get();
+      focusIdx = -1;
+      status.textContent = '';
       if (!q) {
         const recents = getRecents();
         if (recents.length > 0) {
@@ -1801,24 +1827,34 @@ const Search = (() => {
           return;
         }
         results.innerHTML = '<p class="search-empty">' +
-          (l === 'tr' ? 'Karakter, bölüm, hane veya Kurultay konusu ara…'
-                      : 'Search characters, chapters, houses or Kurultay topics…') + '</p>';
+          (l === 'tr' ? 'Karakter, yer, olay veya terim ara…'
+                      : 'Search characters, places, events or terms…') + '</p>';
         return;
       }
 
+      if (!loaded || q.length < 2) {
+        const message = q.length < 2
+          ? (l === 'tr' ? 'En az iki karakter yaz.' : 'Enter at least two characters.')
+          : (l === 'tr' ? 'Arama dizini hazırlanıyor…' : 'Preparing the search index…');
+        results.innerHTML = '<p class="search-empty">' + esc(message) + '</p>';
+        status.textContent = message;
+        return;
+      }
       const filtered = items.slice(0, 12);
 
       if (!filtered.length) {
+        status.textContent = l === 'tr' ? 'Sonuç bulunamadı.' : 'No results.';
         results.innerHTML = '<p class="search-empty">' +
           (l === 'tr' ? 'Sonuç bulunamadı: ' : 'No results for: ') + esc(q) + '</p>';
         return;
       }
+      status.textContent = l === 'tr' ? filtered.length + ' sonuç gösteriliyor.' : 'Showing ' + filtered.length + ' results.';
       results.innerHTML = filtered.map((item, i) =>
         '<a class="sr-item" href="' + esc(item.url) + '" data-idx="' + i + '" data-q="' + esc(q) + '">' +
         '<div class="sr-icon">' + (TYPE_ICON[item.type] || '?') + '</div>' +
-        '<div><div class="sr-name">' + highlight(item.name, q) + '</div>' +
-        '<div class="sr-meta">' + highlight(item.sub, q) + '</div></div>' +
-        '<div class="sr-type">' + esc(Lang.t(item.typeLabel)) + '</div></a>'
+        '<div class="sr-copy"><div class="sr-type">' + esc(Lang.t(item.typeLabel)) + '</div>' +
+        '<div class="sr-name">' + highlight(item.name, q) + '</div>' +
+        '<div class="sr-meta">' + highlight(item.sub, q) + '</div></div></a>'
       ).join('');
       focusIdx = -1;
 
@@ -1844,16 +1880,17 @@ const Search = (() => {
     });
 
     input.addEventListener('input', () => {
-      const q = input.value.trim();
-      buildIndex().then(() => render(q, query(q)));
+      renderCurrent();
+      if (!loaded) buildIndex().then(renderCurrent);
     });
 
     /* Dil değişince indeks (adlar/özetler dile göre yazılıyor) yeniden kurulur. */
     document.addEventListener('langchange', () => {
-      gen++; loaded = false; building = null; fuse = null; index = [];
+      gen++; loaded = false; building = null; fuse = null; records = [];
+      input.setAttribute('aria-label', Lang.get() === 'tr' ? 'Arama sorgusu' : 'Search query');
       if (overlay.classList.contains('open')) {
-        const q = input.value.trim();
-        buildIndex().then(() => render(q, query(q)));
+        renderCurrent();
+        buildIndex().then(renderCurrent);
       }
     });
 
@@ -1865,7 +1902,18 @@ const Search = (() => {
       }
       if (e.key === 'Escape' && overlay.classList.contains('open')) close();
     });
+    document.addEventListener('sw-search-fuzzy-ready', () => {
+      if (!results.contains(document.activeElement) && focusIdx < 0) renderCurrent();
+    });
     overlay.addEventListener('click', e => { if (e.target === overlay) close(); });
+    overlay.addEventListener('keydown', e => {
+      if (e.key !== 'Tab') return;
+      const controls = [...overlay.querySelectorAll('a[href], button, input')].filter(el => el.getClientRects().length);
+      const edge = e.shiftKey ? controls[0] : controls.at(-1);
+      if (document.activeElement !== edge) return;
+      e.preventDefault();
+      (e.shiftKey ? controls.at(-1) : controls[0]).focus();
+    });
   }
 
   return { init, buildIndex, open, close, query };
@@ -1983,22 +2031,25 @@ function injectSearchOverlay() {
   if (document.getElementById('search-overlay')) return;
   const l = Lang.get();
   document.body.insertAdjacentHTML('beforeend',
-    '<div class="search-overlay" id="search-overlay" role="dialog" data-tr="Arama" data-en="Search" data-i18n-attr="aria-label" aria-label="' + (l === 'tr' ? 'Arama' : 'Search') + '">' +
+    '<div class="search-overlay" id="search-overlay" role="dialog" aria-modal="true" inert data-tr="Arama" data-en="Search" data-i18n-attr="aria-label" aria-label="' + (l === 'tr' ? 'Arama' : 'Search') + '">' +
     '<div class="search-box" role="search"><div class="search-input-wrap">' +
     '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">' +
     '<circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>' +
-    '<input type="search" id="search-input" data-tr="Karakter, bölüm, hane, terim…" data-en="Character, chapter, house, term…" data-i18n-attr="placeholder" placeholder="' +
+    '<input type="search" id="search-input" aria-label="' + (l === 'tr' ? 'Arama sorgusu' : 'Search query') + '" data-tr="Karakter, bölüm, hane, terim…" data-en="Character, chapter, house, term…" data-i18n-attr="placeholder" placeholder="' +
     (l === 'tr' ? 'Karakter, bölüm, hane, terim…' : 'Character, chapter, house, term…') + '" autocomplete="off" spellcheck="false">' +
-    '<kbd id="search-close-kbd">Esc</kbd></div>' +
-    '<div class="search-tabs" id="search-tabs" role="tablist">' +
-    '<button type="button" class="search-tab on" data-type="all">' + (l === 'tr' ? 'Tümü' : 'All') + '</button>' +
-    '<button type="button" class="search-tab" data-type="karakter">' + (l === 'tr' ? '👤 Karakterler' : '👤 Characters') + '</button>' +
-    '<button type="button" class="search-tab" data-type="bolum">' + (l === 'tr' ? '📖 Bölümler' : '📖 Chapters') + '</button>' +
-    '<button type="button" class="search-tab" data-type="hane">' + (l === 'tr' ? '🛡️ Haneler' : '🛡️ Houses') + '</button>' +
-    '<button type="button" class="search-tab" data-type="tanri">' + (l === 'tr' ? '⚖️ Tanrılar' : '⚖️ Gods') + '</button>' +
-    '<button type="button" class="search-tab" data-type="kurultay">' + (l === 'tr' ? '⚔️ Kurultay' : '⚔️ Kurultay') + '</button>' +
-    '</div>' +
-    '<div id="search-results"></div>' +
+    '<button type="button" id="search-close-kbd" data-tr="Aramayı kapat" data-en="Close search" data-i18n-attr="aria-label" aria-label="' +
+    (l === 'tr' ? 'Aramayı kapat' : 'Close search') + '"><span aria-hidden="true">×</span></button></div>' +
+    '<div class="search-tabs" id="search-tabs" role="group" data-tr="Sonuç türü" data-en="Result type" data-i18n-attr="aria-label" aria-label="' +
+    (l === 'tr' ? 'Sonuç türü' : 'Result type') + '">' +
+    [
+      ['all', 'Tümü', 'All'], ['karakter', 'Karakterler', 'Characters'], ['hane', 'Haneler', 'Houses'],
+      ['eyalet', 'Eyaletler', 'Provinces'], ['olay', 'Olaylar', 'Events'], ['sozluk', 'Sözlük', 'Glossary'],
+      ['bolum', 'Bölümler', 'Chapters'], ['tanri', 'Tanrılar', 'Gods'], ['kurultay', 'Kurultay', 'Kurultay']
+    ].map(([type, tr, en]) =>
+      '<button type="button" class="search-tab' + (type === 'all' ? ' on' : '') + '" data-type="' + type +
+      '" data-tr="' + tr + '" data-en="' + en + '" aria-pressed="' + (type === 'all') + '">' + (l === 'tr' ? tr : en) + '</button>'
+    ).join('') + '</div>' +
+    '<div id="search-status" class="sr-only" role="status"></div><div id="search-results"></div>' +
     '<div class="search-footer">' +
     '<span data-tr="↑↓ Gezin" data-en="↑↓ Navigate">' + (l === 'tr' ? '↑↓ Gezin' : '↑↓ Navigate') + '</span>' +
     '<span data-tr="↵ Git" data-en="↵ Go">' + (l === 'tr' ? '↵ Git' : '↵ Go') + '</span>' +

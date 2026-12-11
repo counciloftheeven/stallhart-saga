@@ -34,26 +34,27 @@
   --blood-red: #7A2021;   /* kan kırmızısı      */
   --rust:      #B5945B;   /* pas rengi          */
 
-  /* ── Arka planlar (göz yormayan koyu lacivert türevleri) ── */
-  --bg:      #0E0D0C;
-  --deep:    #0E0D0C;
-  --surface: #1A1816;
-  --card:    #1A1816;
+  /* ── Arka planlar ── */
+  color-scheme: dark;
+  --bg:      #141311;
+  --deep:    #100f0e;
+  --surface: #211e1a;
+  --card:    #211e1a;
 
   /* ── Kenarlıklar (pas tonuna çalan) ── */
-  --border:  rgba(181, 148, 91, 0.25);
-  --borderl: #B5945B;
+  --border:  rgba(210, 172, 113, .24);
+  --borderl: #9f8054;
 
   /* ── Vurgu: pas rengi ── */
-  --gold:    #B5945B;
-  --goldb:   #B5945B;
-  --goldd:   #B5945B;
+  --gold:    #d3ad73;
+  --goldb:   #e4c18c;
+  --goldd:   #c1a078;
 
   /* ── Metin: parşömen türevleri (koyu modda belirginlik için
      açık tonlar biraz daha parlatıldı) ── */
-  --parch:   #D8D0C5;
-  --parchl:  #D8D0C5;
-  --parchd:  #8C8275;
+  --parch:   #e0d6c7;
+  --parchl:  #f5ead7;
+  --parchd:  #b4a696;
 
   /* ── Kan kırmızısı ── */
   --blood:   #7A2021;
@@ -62,30 +63,30 @@
   /* ── Kriz / dini olay (zaman çizelgesi) ── */
   --crisis:     #3A2A1A;
   --crisisb:    #6A4A2A;
-  --crisist:    #9A7A4A;
+  --crisist:    #c9a575;
   --religious:  #1A2A3A;
   --religiousb: #2A4A6A;
-  --religioust: #4A7A9A;
+  --religioust: #9ab7d1;
 
   /* ── Kod/teknik metin zemini (dosya yolu, komut vb.) ── */
   --code-bg: rgba(14, 13, 12, .35);
 
   /* ── Üst menü zemini (v17: ışık temasında da okunaklı olsun diye değişken) ── */
-  --nav-bg: rgba(14, 13, 12, .95);
-  --nav-link:       #D8D0C5;   /* üst menü pasif bağlantı */
-  --nav-link-hover: #B5945B;
-  --nav-underline:  #B5945B;   /* etkin sayfa alt çizgisi (parlak altın: yalnızca çizgi) */
+  --nav-bg: rgba(20, 19, 17, .96);
+  --nav-link:       #e0d6c7;   /* üst menü pasif bağlantı */
+  --nav-link-hover: #e4c18c;
+  --nav-underline:  #d3ad73;   /* etkin sayfa alt çizgisi (parlak altın: yalnızca çizgi) */
 
-  /* ── Altın: METİN ve ÇİZGİ ayrımı ──
-     --gold-ink  : #B5945B;
-  --gold-line: #B5945B;
+  /* ── Altın: metin ve çizgi ayrımı ── */
+  --gold-ink: #dabb8d;
+  --gold-line: #af8c5e;
 
   /* ── Semantik Yüzey, Vurgu, Gölge & Kontrast Tokenları ── */
-  --panel-glass:    rgba(26, 24, 22, .96);
-  --panel-soft:     rgba(26, 24, 22, .84);
+  --panel-glass:    rgba(33, 30, 26, .97);
+  --panel-soft:     rgba(33, 30, 26, .88);
   --overlay-bg:     rgba(14, 13, 12, .80);
-  --card-grad-a:    #1A1816;
-  --card-grad-b:    #1A1816;
+  --card-grad-a:    #26221d;
+  --card-grad-b:    #1b1916;
   --tint-copper:    rgba(181, 148, 91, .12);
   --tint-copper-md: rgba(181, 148, 91, .22);
   --tint-copper-hi: rgba(181, 148, 91, .35);
@@ -93,14 +94,21 @@
   --tint-blood-md:  rgba(122, 32, 33, .28);
   --shadow-soft:    none;
   --shadow-elevated: none;
-  --on-accent:      #D8D0C5;
-  --on-gold:        #0E0D0C;
+  --on-accent:      #f5ead7;
+  --on-gold:        #18130e;
 
   /* ── Tipografi ──
      Gövde: Lora
      Başlık: Cinzel */
   --font-body:    'Lora', Georgia, 'Times New Roman', serif;
   --font-display: 'Cinzel', Georgia, serif;
+
+  /* ── Yerleşim ve geçişler ── */
+  --page-width: 74rem;
+  --page-gutter: clamp(1rem, 3.2vw, 2.5rem);
+  --section-space: clamp(3.5rem, 6vw, 6rem);
+  --reading-width: 65ch;
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
 
   /* ── Yazı boyutu ölçeği (kullanıcı ayarı) ──
      JS (FontSize modülü) bu değişkeni satır-içi stil ile ezer;
@@ -124,49 +132,50 @@
    palet felsefesi (parşömen/kömür/kan/pas) korunur, yalnızca zemin ve
    şekil yer değiştirir. */
 html[data-theme="light"] {
-  --bg:      #f4ecd8;
-  --deep:    #e9dbb8;
-  --surface: #fbf5e6;
-  --card:    rgba(255,252,244,.88);
+  color-scheme: light;
+  --bg:      #f5efe3;
+  --deep:    #eee4d2;
+  --surface: #fcf8ef;
+  --card:    #fcf8ef;
 
-  --border:  #cbb587;
-  --borderl: #a8894f;
+  --border:  #d3c1a1;
+  --borderl: #9d7c47;
 
-  --gold:    #8a5a1e;
-  --goldb:   #6b4415;
-  --goldd:   #7a4f12;
+  --gold:    #80531e;
+  --goldb:   #694118;
+  --goldd:   #775022;
 
-  --parch:   #3a2f22;
-  --parchl:  #1c150e;
-  --parchd:  #6b5c45;
+  --parch:   #3b3026;
+  --parchl:  #231a13;
+  --parchd:  #675742;
 
   --blood:   #a33232;
   --bloodb:  #7a1010;
 
   --crisis:     #b8874a;
   --crisisb:    #8a5a1e;
-  --crisist:    #6b4415;
+  --crisist:    #694118;
   --religious:  #4a6a9a;
   --religiousb: #2a4a6c;
   --religioust: #2a4a6c;
 
   --code-bg: rgba(70, 50, 25, .07);
-  --nav-bg:  rgba(251,245,230,.96);
-  --nav-link:       #4a3520;   /* koyu kahve: krem zeminde ~9:1 */
-  --nav-link-hover: #6b4415;
-  --nav-underline:  #ad7a34;
+  --nav-bg:  rgba(252, 248, 239, .96);
+  --nav-link:       #493729;   /* koyu kahve: krem zeminde ~9:1 */
+  --nav-link-hover: #694118;
+  --nav-underline:  #91672f;
 
   /* Açık temada altın METİN koyu bakıra çekildi (≥6:1);
      parlak altın yalnızca çizgi/süs için --gold-line'da kalır. */
-  --gold-ink:  #7a4f12;
-  --gold-line: #ad7a34;
+  --gold-ink:  #775022;
+  --gold-line: #91672f;
 
   /* ── Işık Modu Semantik Yüzey, Vurgu, Gölge & Kontrast Tokenları ── */
-  --panel-glass:    rgba(251, 245, 230, .96);
-  --panel-soft:     rgba(233, 219, 184, .58);
+  --panel-glass:    rgba(252, 248, 239, .97);
+  --panel-soft:     rgba(238, 228, 210, .60);
   --overlay-bg:     rgba(28, 21, 14, .46);
-  --card-grad-a:    #fffdf8;
-  --card-grad-b:    #efe2c4;
+  --card-grad-a:    #fdf9f1;
+  --card-grad-b:    #efe6d5;
   --tint-copper:    rgba(138, 90, 30, .10);
   --tint-copper-md: rgba(138, 90, 30, .18);
   --tint-copper-hi: rgba(138, 90, 30, .28);
@@ -174,8 +183,8 @@ html[data-theme="light"] {
   --tint-blood-md:  rgba(122, 16, 16, .18);
   --shadow-soft:    none;
   --shadow-elevated: none;
-  --on-accent:      #fbf5e6;
-  --on-gold:        #fbf5e6;
+  --on-accent:      #fff9ed;
+  --on-gold:        #fff9ed;
 }
 
 
@@ -197,6 +206,7 @@ html[data-theme="light"] {
 }
 html {
   scroll-behavior: smooth;
+  scroll-padding-block-start: calc(var(--nav-h) + .75rem);
   overflow-x: clip;
   /* Kullanıcı yazı boyutu ayarı: rem tabanlı tüm ölçüler buradan
      ölçeklenir (bkz. nav'daki A- / A+ düğmeleri, FontSize modülü). */
@@ -206,13 +216,7 @@ html {
 body {
   overflow-x: clip;
   background-color: var(--bg);
-  background-image:
-    radial-gradient(circle at 50% 12%, rgba(181, 148, 91, .045) 0%, transparent 65%),
-    radial-gradient(ellipse 90% 65% at 15% 15%, rgba(92,26,26,.10) 0%, transparent 100%),
-    radial-gradient(ellipse 70% 85% at 85% 85%, rgba(181, 148, 91, .06) 0%, transparent 100%),
-    radial-gradient(ellipse 80% 50% at 50% 95%, rgba(14,12,18,.92) 0%, transparent 100%),
-    radial-gradient(circle at center, transparent 35%, rgba(26, 24, 22, .55) 100%);
-  background-attachment: fixed;
+  background-image: radial-gradient(ellipse at 16% 0%, var(--tint-copper), transparent 46rem);
   color: var(--parch);
   font-family: var(--font-body);
   font-size: calc(19px * var(--font-scale, 1));      /* +2 punto — v10: okunabilirlik için tabanı 17px'ten büyütüldü */
@@ -222,15 +226,6 @@ body {
   transition: background-color var(--theme-transition-duration) ease,
               color var(--theme-transition-duration) ease,
               font-size .2s ease;
-}
-html:not([data-theme="light"]) body {
-  letter-spacing: 0.008em;
-}
-html[data-theme="light"] body {
-  background-image:
-    radial-gradient(ellipse 80% 60% at 15% 15%, rgba(122, 32, 33, .05) 0%, transparent 100%),
-    radial-gradient(ellipse 60% 80% at 85% 85%, rgba(138,90,30,.06) 0%, transparent 100%),
-    radial-gradient(circle at center, transparent 55%, rgba(138,90,30,.08) 100%);
 }
 
 /* ── CANLI PARŞÖMEN & KADİM DOKU KANVASI (Ambient Living Texture) ── */
@@ -288,6 +283,7 @@ html[data-theme="light"] body::before {
    gecikmesi hissedilir bir gecikme yaratmasın diye devre dışı bırakılır. */
 .map-inner, .map-wrap, #inner, .dragging * { transition: none !important; }
 @media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
 ::-webkit-scrollbar-track { background: var(--deep); }
@@ -678,12 +674,13 @@ html[data-theme="light"] body::before {
   position: fixed; inset: 0; z-index: 500;
   background: var(--overlay-bg); backdrop-filter: blur(8px);
   display: flex; align-items: flex-start; justify-content: center;
-  padding-top: 11vh;
+  padding-block: clamp(.75rem, 9vh, 4rem);
   opacity: 0; pointer-events: none; transition: opacity .18s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .search-overlay.open { opacity: 1; pointer-events: auto; }
 .search-box {
-  width: 100%; max-width: 680px; margin: 0 1rem;
+  width: 100%; min-width: 0; max-width: 680px; max-height: 100%; margin: 0 1rem;
+  display: flex; flex-direction: column; overflow: hidden;
   background: var(--surface); border: 1px solid var(--borderl);
   box-shadow: none;
 }
@@ -693,18 +690,13 @@ html[data-theme="light"] body::before {
 }
 .search-input-wrap :is(svg, .sw-ph) { flex-shrink: 0; stroke: var(--gold-line); fill: none; stroke-width: 1.8; stroke-linecap: round; }
 #search-input {
-  flex: 1; background: none; border: none; outline: none;
-  font-family: var(--font-display); font-size: 1.04rem;
+  flex: 1; min-width: 0; background: none; border: none;
+  font-family: var(--font-body); font-size: 1rem;
   color: var(--parchl); caret-color: var(--gold);
 }
 #search-input::placeholder { color: var(--parchd); }
-.search-input-wrap kbd {
-  font-size: .72rem; color: var(--parchd);
-  background: var(--deep); border: 1px solid var(--border);
-  border-radius: 2px; padding: 2px 6px; cursor: pointer; flex-shrink: 0;
-  font-variant-numeric: tabular-nums;
-}
-#search-results { max-height: 380px; overflow-y: auto; }
+.search-input-wrap, .search-tabs, .search-footer { flex-shrink: 0; }
+#search-results { max-height: 380px; overflow-y: auto; overscroll-behavior: contain; }
 .search-empty {
   padding: 1.75rem 1.35rem;
   font-family: var(--font-display); font-style: italic;
@@ -729,11 +721,18 @@ html[data-theme="light"] body::before {
   color: var(--parchl); margin-bottom: .15rem;
 }
 .sr-meta { font-size: .78rem; color: var(--parchd); font-style: italic; }
+.sr-copy { min-width: 0; overflow-wrap: anywhere; }
 .sr-type {
-  margin-left: auto; font-size: .7rem; color: var(--gold-ink);
-  font-family: var(--font-display); font-style: italic;
-  flex-shrink: 0; padding-top: 3px; white-space: nowrap;
+  font: 600 .72rem/1.4 var(--font-body);
+  color: var(--gold-ink);
+  margin-bottom: .15rem;
 }
+#search-close-kbd {
+  min-width: 44px; min-height: 44px;
+  border: 1px solid var(--border); background: var(--deep);
+  color: var(--parchl); font: 1.35rem/1 var(--font-body); cursor: pointer;
+}
+#search-close-kbd:hover { border-color: var(--gold-line); }
 .search-footer {
   padding: .65rem 1.35rem; border-top: 1px solid var(--border);
   display: flex; gap: 1.25rem;
@@ -747,23 +746,24 @@ html[data-theme="light"] body::before {
   padding: 0 1.1rem;
   border-bottom: 1px solid var(--border);
   overflow-x: auto;
-  scrollbar-width: none;
+  scrollbar-width: thin;
   background: var(--deep);
 }
-.search-tabs::-webkit-scrollbar { display: none; }
 .search-tab {
   background: none;
   border: none;
   border-bottom: 2px solid transparent;
   color: var(--parchd);
-  font-family: var(--font-display);
-  font-size: .78rem;
+  font-family: var(--font-body);
+  font-size: .85rem;
+  min-height: 44px;
   padding: .6rem .85rem;
   cursor: pointer;
   white-space: nowrap;
   flex-shrink: 0;
   transition: color .15s cubic-bezier(0.16, 1, 0.3, 1), border-color .15s cubic-bezier(0.16, 1, 0.3, 1);
 }
+.search-tab:focus-visible { outline-offset: -3px; }
 .search-tab:hover {
   color: var(--parchl);
 }
@@ -871,9 +871,9 @@ html[data-theme="light"] body::before {
 }
 
 /* ── ORTAK BÖLÜM STİLLERİ ───────────────────────────── */
-section { padding: clamp(4.5rem, 8vw, 7.5rem) 2rem; }
-.inn { max-width: 1180px; margin: 0 auto; width: 100%; }
-.sec-h { margin-bottom: 3rem; }
+section { padding: var(--section-space) var(--page-gutter); }
+.inn { max-width: var(--page-width); margin: 0 auto; width: 100%; }
+.sec-h { margin-bottom: clamp(1.75rem, 4vw, 3rem); }
 .sec-t {
   font-family: var(--font-display);
   font-size: clamp(1.75rem, 3vw, 2.45rem);
@@ -891,8 +891,6 @@ section { padding: clamp(4.5rem, 8vw, 7.5rem) 2rem; }
   margin: 1rem 0 0;
 }
 @media (max-width: 640px) {
-  section { padding: 3.5rem 1.1rem; }
-  .sec-h { margin-bottom: 1.85rem; }
   .rule { margin-top: .75rem; }
 }
 
@@ -962,6 +960,14 @@ section { padding: clamp(4.5rem, 8vw, 7.5rem) 2rem; }
   display: inline-flex; align-items: center; justify-content: center; gap: .45rem;
 }
 .btn-o:hover { border-color: var(--gold); color: var(--parchl); transform: translateY(-1px); }
+:is(.btn-g, .btn-o):active { transform: translateY(1px); }
+:where(a, button, input, select, textarea, summary):focus-visible {
+  outline: 2px solid var(--gold-ink);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.btn-g, .btn-o):is(:hover, :active) { transform: none; }
+}
 
 /* ── FOOTER ─────────────────────────────────────────── */
 footer#site-footer, footer {
@@ -1313,26 +1319,25 @@ html[data-theme="light"] .ann-desc {
 
 /* ── SAYFA BAŞLIĞI (İç Sayfalar) ───────────────────── */
 .page-hero {
-  padding: 7rem 2rem 3rem;
-  background: var(--deep); border-bottom: 1px solid var(--border);
+  padding: calc(var(--nav-h) + clamp(2.5rem, 5vw, 4.5rem)) var(--page-gutter) clamp(2rem, 5vw, 3.5rem);
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
   text-align: center;
 }
 .page-hero-eye {
-  font-family: var(--font-display); font-style: italic;
-  font-size: .78rem; letter-spacing: .2em; color: var(--goldd); margin-bottom: 1rem;
+  font-family: var(--font-display);
+  font-size: .78rem; font-weight: 600; letter-spacing: .13em;
+  color: var(--gold-ink); margin-bottom: .75rem;
 }
 .page-hero-title {
   font-family: var(--font-display);
-  font-size: clamp(2rem, 4vw, 3.2rem);
-  color: var(--parchl); line-height: 1.2; margin-bottom: .75rem;
+  font-size: clamp(1.85rem, 1.15rem + 3vw, 3.5rem);
+  font-weight: 500; line-height: 1.16; text-wrap: balance;
+  color: var(--parchl); margin-bottom: .75rem;
 }
 .page-hero-sub {
-  font-size: .95rem; font-style: italic;
-  color: var(--parchd); max-width: 500px; margin: 0 auto;
-}
-@media (max-width: 640px) {
-  .page-hero { padding: 4.8rem 1rem 2.2rem; }
-  .page-hero-title { font-size: clamp(1.6rem, 6.5vw, 2.3rem); }
+  font-size: 1rem; line-height: 1.65;
+  color: var(--parchd); max-width: 54ch; margin: 0 auto;
 }
 
 /* ── FILTER BAR ─────────────────────────────────────── */

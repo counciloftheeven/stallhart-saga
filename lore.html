@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link rel="stylesheet" href="assets/css/styles.css?v=4.1">
+<link rel="stylesheet" href="assets/css/styles.css?v=4.3">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -43,30 +43,48 @@
 <style>
 /* ── EVREN ANSİKLOPEDİSİ MODERN STİL SİSTEMİ ─────────── */
 #lore-sec { background: var(--bg); min-height: 100vh; padding: 0; }
-#lore-sec .inn { padding: 2rem 1.5rem 6rem; max-width: 1200px; margin: 0 auto; }
+#lore-sec .inn {
+  max-width: calc(var(--page-width) + 2 * var(--page-gutter));
+  padding: clamp(1.5rem, 4vw, 3rem) var(--page-gutter) var(--section-space);
+}
+#lore-sec .page-hero {
+  padding-inline: max(var(--page-gutter), calc((100% - var(--page-width)) / 2));
+  text-align: start;
+}
+#lore-sec .page-hero-title { max-width: 19ch; }
+#lore-sec .page-hero-sub { max-width: 43ch; margin-inline: 0; text-wrap: pretty; }
+@media (min-width: 769px) {
+  #lore-sec .page-hero {
+    background-image: linear-gradient(to right, var(--surface) 43%, transparent 96%),
+      linear-gradient(color-mix(in srgb, var(--surface) 38%, transparent), color-mix(in srgb, var(--surface) 38%, transparent)),
+      url("assets/images/SIYASI_HARITA_onizleme-960w.webp");
+    background-position: center, center, right center;
+    background-repeat: no-repeat;
+    background-size: auto, auto, min(67%, 60rem) auto;
+  }
+}
+
 
 /* ── METRİK ÖZET ÇUBUĞU (Hero altı) ───────────────── */
 .lore-summary-strip {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 1rem;
-  margin: -1rem 0 2.5rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .75rem;
+  margin: 0 0 clamp(1.5rem, 4vw, 3rem);
 }
 .lore-stat-card {
   background: var(--surface);
-  border: 1px solid rgba(181, 148, 91, 0.25);
-  padding: 1rem 1.25rem;
-  border-radius: 2px;
+  border: 1px solid var(--border);
+  padding: clamp(.8rem, 2vw, 1.35rem);
   cursor: pointer;
   position: relative;
   overflow: hidden;
-  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+  transition: transform .18s var(--ease-out), border-color .18s var(--ease-out);
 }
-.lore-stat-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--gold-line);
-  box-shadow: none;
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .lore-stat-card:hover { transform: translateY(-2px); }
 }
+.lore-stat-card:is(:hover, :focus-visible) { border-color: var(--gold-line); }
 .lore-stat-card::after {
   content: '';
   position: absolute;
@@ -81,12 +99,13 @@
 }
 .lore-stat-card.active {
   border-color: var(--gold);
-  background: rgba(181, 148, 91, .08); border-radius: 2px; border: 1px solid rgba(181, 148, 91, 0.25);
+  background: var(--tint-copper);
 }
 .lore-stat-num {
   font-family: var(--font-display);
-  font-size: 1.6rem;
-  color: var(--goldb);
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--gold-ink);
   line-height: 1.1;
   margin-bottom: .25rem;
 }
@@ -97,10 +116,10 @@
   letter-spacing: .03em;
 }
 .lore-stat-sub {
-  font-size: .72rem;
+  font-size: .83rem;
+  line-height: 1.5;
   color: var(--parchd);
-  font-style: italic;
-  margin-top: .15rem;
+  margin-top: .3rem;
 }
 
 /* ── SEKMELER (MODERN SEGMENTED NAV) ───────────────── */
@@ -114,6 +133,7 @@
   padding: .65rem 0;
   transition: box-shadow .2s ease;
 }
+.lore-sections-toggle { display: none; }
 .lore-nav-bar {
   display: flex;
   align-items: center;
@@ -137,13 +157,15 @@
   background: var(--surface);
   border: 1px solid var(--border);
   color: var(--parchd);
-  font-family: var(--font-display);
-  font-size: .88rem;
-  padding: .65rem 1.25rem;
-  border-radius: 4px;
+  font-family: var(--font-body);
+  font-size: .875rem;
+  font-weight: 600;
+  min-height: 44px;
+  padding: .55rem 1rem;
+  border-radius: 2px;
   cursor: pointer;
   white-space: nowrap;
-  transition: all .2s ease;
+  transition: color .18s var(--ease-out), border-color .18s var(--ease-out), background-color .18s var(--ease-out);
 }
 .lore-tab-btn:hover {
   color: var(--parchl);
@@ -153,9 +175,10 @@
 .lore-tab-btn.on {
   color: var(--parchl);
   border-color: var(--gold);
-  background: linear-gradient(180deg, rgba(181, 148, 91, .15) 0%, rgba(181, 148, 91, .05) 100%);
-  box-shadow: none;
+  background: var(--tint-copper);
+  box-shadow: inset 0 -2px var(--gold-line);
 }
+.lore-tab-btn:focus-visible { outline-offset: -3px; }
 .lore-tab-btn :is(svg, .ph-light) {
   width: 16px;
   height: 16px;
@@ -168,6 +191,12 @@
 /* Tab Paneller */
 .tab-p { display: none; }
 .tab-p.on { display: block; animation: tabFade .25s ease-out; }
+.tab-p { scroll-margin-block-start: 3rem; }
+@media (max-width: 768px) { .tab-p { scroll-margin-block-start: 7rem; } }
+@media (prefers-reduced-motion: reduce) {
+  .tab-p.on { animation: none; }
+  .lore-nav-bar { scroll-behavior: auto; }
+}
 @keyframes tabFade {
   from { opacity: 0; transform: translateY(6px); }
   to   { opacity: 1; transform: translateY(0); }
@@ -1265,8 +1294,23 @@
 
 /* ── MOBİL UYUMLULUK VE TAŞMA ENGELLEME ───────────────── */
 @media (max-width: 768px) {
-  #lore-sec .inn { padding: 1.25rem 1rem 4rem; }
-  .lore-summary-strip { grid-template-columns: repeat(2, 1fr); gap: .75rem; margin-top: .5rem; }
+  .lore-nav-container { margin-bottom: 1.25rem; }
+  .lore-sections-toggle {
+    display: flex; align-items: center; gap: .55rem; width: 100%; min-height: 44px;
+    padding: .55rem .7rem; margin-bottom: .35rem;
+    background: var(--surface); border: 1px solid var(--border);
+    color: var(--gold-ink); font: 600 .88rem/1.35 var(--font-body);
+    text-align: start; cursor: pointer;
+  }
+  .lore-sections-current { color: var(--parchl); margin-inline-end: auto; min-width: 0; }
+  .lore-sections-toggle[aria-expanded="true"] .ph-caret-down { rotate: 180deg; }
+  .lore-sections-toggle[aria-expanded="true"] + .lore-nav-bar {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+    align-items: stretch; max-height: min(50dvh, 21rem); overflow: auto; mask-image: none;
+    scrollbar-width: thin;
+  }
+  .lore-sections-toggle[aria-expanded="true"] + .lore-nav-bar .lore-tab-btn { white-space: normal; text-align: start; }
+  .lore-summary-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .lore-toolbar { flex-direction: column; align-items: stretch; gap: .75rem; }
   .lore-search-box { max-width: 100%; min-width: 0; width: 100%; }
   .lore-filter-chips { overflow-x: auto; flex-wrap: nowrap; padding-bottom: .3rem; -webkit-overflow-scrolling: touch; }
@@ -1281,7 +1325,6 @@
   .wp-table th, .wp-table td { padding: .55rem .75rem; font-size: .8rem; }
 }
 @media (max-width: 480px) {
-  .lore-summary-strip { grid-template-columns: 1fr; }
   .lore-tab-btn { padding: .5rem .85rem; font-size: .82rem; }
 }
 
@@ -1317,7 +1360,6 @@ html[data-theme="light"] .tl-modern-item:hover {
   box-shadow: none;
 }
 html[data-theme="light"] .lore-stat-card.active,
-html[data-theme="light"] .lore-tab-btn.on,
 html[data-theme="light"] .f-chip.on,
 html[data-theme="light"] .e-chip.on,
 html[data-theme="light"] .alpha-btn.on,
@@ -1430,42 +1472,13 @@ html[data-theme="light"] .lore-stat-card.lore-hierarchy-card:hover {
   </div>
 
   <div class="inn">
-    <!-- ── METRİK ÖZET ÇUBUĞU ── -->
-    <div class="lore-summary-strip" id="lore-summary-strip">
-      <div class="lore-stat-card active" data-tab-target="cog">
-        <div class="lore-stat-num" id="stat-provinces">12+1</div>
-        <div class="lore-stat-title" data-tr="Eyalet &amp; Dünya" data-en="Provinces &amp; World">Eyalet &amp; Dünya</div>
-        <div class="lore-stat-sub" data-tr="12 Eyalet &amp; Eski Burria" data-en="12 Provinces &amp; Burria">12 Eyalet &amp; Eski Burria</div>
-      </div>
-      <div class="lore-stat-card" data-tab-target="din">
-        <div class="lore-stat-num" id="stat-gods">15</div>
-        <div class="lore-stat-title" data-tr="Denge Panteonu" data-en="Pantheon of the Even">Denge Panteonu</div>
-        <div class="lore-stat-sub" data-tr="Düzen, Kaos ve Muhafız" data-en="Order, Chaos &amp; Protector">Düzen, Kaos ve Muhafız</div>
-      </div>
-      <div class="lore-stat-card" data-tab-target="tarih">
-        <div class="lore-stat-num" id="stat-events">77</div>
-        <div class="lore-stat-title" data-tr="Önemli Olaylar" data-en="Historic Events">Önemli Olaylar</div>
-        <div class="lore-stat-sub" data-tr="Savaşlar, Antlaşmalar &amp; Fermanlar" data-en="Wars, Treaties &amp; Decrees">Savaşlar, Antlaşmalar &amp; Fermanlar</div>
-      </div>
-      <div class="lore-stat-card" data-tab-target="soz">
-        <div class="lore-stat-num" id="stat-glossary">50+</div>
-        <div class="lore-stat-title" data-tr="Kavram Sözlüğü" data-en="Lore Glossary">Kavram Sözlüğü</div>
-        <div class="lore-stat-sub" data-tr="Unvanlar, sihir ve terimler" data-en="Titles, magic &amp; terms">Unvanlar, sihir ve terimler</div>
-      </div>
-      <div class="lore-stat-card" data-tab-target="dil">
-        <div class="lore-stat-num" id="stat-lang">596</div>
-        <div class="lore-stat-title" data-tr="Ortak Lisan" data-en="Common Tongue">Ortak Lisan</div>
-        <div class="lore-stat-sub" data-tr="Kadim sözcük hazinesi" data-en="Ancient vocabulary">Kadim sözcük hazinesi</div>
-      </div>
-      <a href="hiyerarsi.html" class="lore-stat-card lore-hierarchy-card" style="text-decoration:none;" title="İmparatorluk Yönetim Hiyerarşisi ve Teşkilat Şeması" data-tr="İmparatorluk Yönetim Hiyerarşisi ve Teşkilat Şeması" data-en="Imperial Governance Hierarchy and Organization Chart" data-i18n-attr="title">
-        <div class="lore-stat-num" style="color:var(--goldb)"><span class="sw-ic"><span class="ph-light ph-crown" aria-hidden="true"></span><span class="sw-ic-t">👑</span></span> 3 Kol</div>
-        <div class="lore-stat-title" data-tr="Yönetici Kademesi" data-en="Imperial Hierarchy">Yönetici Kademesi</div>
-        <div class="lore-stat-sub" data-tr="Siyasi, Askeri &amp; Dini ➔" data-en="Civil, Military &amp; Faith ➔">Siyasi, Askeri &amp; Dini ➔</div>
-      </a>
-    </div>
-
     <!-- ── NAVİGASYON SEKMELERİ ── -->
     <div class="lore-nav-container" id="lore-nav-container">
+      <button type="button" class="lore-sections-toggle" id="lore-sections-toggle" aria-controls="lore-tabs" aria-expanded="false">
+        <span class="lore-sections-current" id="lore-current-section" aria-hidden="true"></span>
+        <span data-tr="Bölümler" data-en="Sections">Bölümler</span>
+        <span class="sw-ph ph-light ph-caret-down" aria-hidden="true"></span>
+      </button>
       <nav class="lore-nav-bar" id="lore-tabs" aria-label="Ansiklopedi Bölümleri" data-tr="Ansiklopedi Bölümleri" data-en="Encyclopedia Sections" data-i18n-attr="aria-label">
         <button class="lore-tab-btn on" id="tb-cog" data-tab="cog">
           <span class="sw-ph ph-light ph-map-trifold" aria-hidden="true"></span>
@@ -1513,6 +1526,40 @@ html[data-theme="light"] .lore-stat-card.lore-hierarchy-card:hover {
           <span data-tr="Lisan Rehberi ↗" data-en="Language Guide ↗">Lisan Rehberi <span class="sw-ic"><span class="ph-light ph-arrow-up-right" aria-hidden="true"></span><span class="sw-ic-t">↗</span></span></span>
         </a>
       </nav>
+    </div>
+
+    <!-- ── METRİK ÖZET ÇUBUĞU ── -->
+    <div class="lore-summary-strip" id="lore-summary-strip">
+      <div class="lore-stat-card active" data-tab-target="cog">
+        <div class="lore-stat-num" id="stat-provinces">12+1</div>
+        <div class="lore-stat-title" data-tr="Eyalet &amp; Dünya" data-en="Provinces &amp; World">Eyalet &amp; Dünya</div>
+        <div class="lore-stat-sub" data-tr="12 Eyalet &amp; Eski Burria" data-en="12 Provinces &amp; Burria">12 Eyalet &amp; Eski Burria</div>
+      </div>
+      <div class="lore-stat-card" data-tab-target="din">
+        <div class="lore-stat-num" id="stat-gods">15</div>
+        <div class="lore-stat-title" data-tr="Denge Panteonu" data-en="Pantheon of the Even">Denge Panteonu</div>
+        <div class="lore-stat-sub" data-tr="Düzen, Kaos ve Muhafız" data-en="Order, Chaos &amp; Protector">Düzen, Kaos ve Muhafız</div>
+      </div>
+      <div class="lore-stat-card" data-tab-target="tarih">
+        <div class="lore-stat-num" id="stat-events">77</div>
+        <div class="lore-stat-title" data-tr="Önemli Olaylar" data-en="Historic Events">Önemli Olaylar</div>
+        <div class="lore-stat-sub" data-tr="Savaşlar, Antlaşmalar &amp; Fermanlar" data-en="Wars, Treaties &amp; Decrees">Savaşlar, Antlaşmalar &amp; Fermanlar</div>
+      </div>
+      <div class="lore-stat-card" data-tab-target="soz">
+        <div class="lore-stat-num" id="stat-glossary">50+</div>
+        <div class="lore-stat-title" data-tr="Kavram Sözlüğü" data-en="Lore Glossary">Kavram Sözlüğü</div>
+        <div class="lore-stat-sub" data-tr="Unvanlar, sihir ve terimler" data-en="Titles, magic &amp; terms">Unvanlar, sihir ve terimler</div>
+      </div>
+      <div class="lore-stat-card" data-tab-target="dil">
+        <div class="lore-stat-num" id="stat-lang">596</div>
+        <div class="lore-stat-title" data-tr="Ortak Lisan" data-en="Common Tongue">Ortak Lisan</div>
+        <div class="lore-stat-sub" data-tr="Kadim sözcük hazinesi" data-en="Ancient vocabulary">Kadim sözcük hazinesi</div>
+      </div>
+      <a href="hiyerarsi.html" class="lore-stat-card lore-hierarchy-card" style="text-decoration:none;" title="İmparatorluk Yönetim Hiyerarşisi ve Teşkilat Şeması" data-tr="İmparatorluk Yönetim Hiyerarşisi ve Teşkilat Şeması" data-en="Imperial Governance Hierarchy and Organization Chart" data-i18n-attr="title">
+        <div class="lore-stat-num" style="color:var(--goldb)"><span class="sw-ic"><span class="ph-light ph-crown" aria-hidden="true"></span><span class="sw-ic-t">👑</span></span> 3 Kol</div>
+        <div class="lore-stat-title" data-tr="Yönetici Kademesi" data-en="Imperial Hierarchy">Yönetici Kademesi</div>
+        <div class="lore-stat-sub" data-tr="Siyasi, Askeri &amp; Dini ➔" data-en="Civil, Military &amp; Faith ➔">Siyasi, Askeri &amp; Dini ➔</div>
+      </a>
     </div>
 
     <!-- ════════════════════════════════════════════════════════════
@@ -1823,7 +1870,7 @@ html[data-theme="light"] .lore-stat-card.lore-hierarchy-card:hover {
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.4"></script>
+<script src="assets/js/wiki.js?v=3.5"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script src="assets/js/travel-calc.js?v=1.1"></script>
 <script>
@@ -2630,8 +2677,13 @@ function switchTab(id) {
   document.querySelectorAll('.lore-tab-btn').forEach(b => {
     const isTarget = b.dataset.tab === id;
     b.classList.toggle('on', isTarget);
+    if (b.dataset.tab) b.setAttribute('aria-pressed', String(isTarget));
     if (isTarget) {
-      try { b.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); } catch (e) {}
+      const label = b.querySelector('[data-tr][data-en]');
+      document.getElementById('lore-current-section').textContent = label?.textContent || '';
+      const bar = b.parentElement;
+      bar.scrollLeft += b.getBoundingClientRect().left - bar.getBoundingClientRect().left -
+        (bar.clientWidth - b.offsetWidth) / 2;
     }
   });
   document.querySelectorAll('.lore-stat-card').forEach(c => {
@@ -2652,11 +2704,27 @@ function switchTab(id) {
 
 /* ── ETKİNLİK BAĞLANTILARI ─────────────────────────── */
 function setupEvents() {
-  /* Tab Bar Tıklamaları */
-  document.querySelectorAll('.lore-tab-btn').forEach(btn => {
-    btn.addEventListener('click', function(e) {
-      if (!this.dataset.tab) return;
-      switchTab(this.dataset.tab);
+  const sectionToggle = document.getElementById('lore-sections-toggle');
+  const nav = document.getElementById('lore-nav-container');
+  const closeSections = () => sectionToggle.setAttribute('aria-expanded', 'false');
+  sectionToggle.addEventListener('click', () => {
+    const open = sectionToggle.getAttribute('aria-expanded') === 'true';
+    sectionToggle.setAttribute('aria-expanded', String(!open));
+  });
+  nav.addEventListener('keydown', e => {
+    if (e.key !== 'Escape' || sectionToggle.getAttribute('aria-expanded') !== 'true') return;
+    closeSections();
+    sectionToggle.focus();
+  });
+  nav.querySelectorAll('button[data-tab]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      closeSections();
+      switchTab(btn.dataset.tab);
+      if (!window.matchMedia('(max-width: 768px)').matches) return;
+      const panel = document.getElementById('tab-' + btn.dataset.tab);
+      panel.setAttribute('tabindex', '-1');
+      panel.focus({ preventScroll: true });
+      panel.scrollIntoView({ block: 'start' });
     });
   });
 
@@ -2908,7 +2976,7 @@ function applyLang(l) {
   Object.entries(tabMap).forEach(([id, lbl]) => {
     const el = document.getElementById(id);
     if (el) {
-      const span = el.querySelector('span');
+      const span = el.querySelector('span[data-tr][data-en]');
       if (span) span.textContent = lbl[l];
     }
   });

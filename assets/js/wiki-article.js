@@ -100,14 +100,14 @@
   }
 
   /* ── 2. İÇİNDEKİLER KUTUSU (AÇILIR/KAPANIR) ───────────────────── */
-  function renderToc(items) {
+  function renderToc(items, { collapsed = false } = {}) {
     if (!items || !items.length) return '';
     const l = getLang();
     return `
-      <nav class="wp-toc" aria-label="${l === 'tr' ? 'İçindekiler' : 'Contents'}">
+      <nav class="wp-toc${collapsed ? ' is-collapsed' : ''}" aria-label="${l === 'tr' ? 'İçindekiler' : 'Contents'}">
         <div class="wp-toc-head">
           <span>${l === 'tr' ? 'İçindekiler' : 'Contents'}</span>
-          <button type="button" class="wp-toc-toggle" data-wp-toc-toggle aria-expanded="true">[${l === 'tr' ? 'gizle' : 'hide'}]</button>
+          <button type="button" class="wp-toc-toggle" data-wp-toc-toggle aria-expanded="${!collapsed}">[${l === 'tr' ? (collapsed ? 'göster' : 'gizle') : (collapsed ? 'show' : 'hide')}]</button>
         </div>
         <ol class="wp-toc-list">
           ${items.map((it, idx) => `
@@ -220,7 +220,7 @@
     const wide = !!cfg.wide;
 
     const renderItems = arr => arr.map((it, idx) => {
-      const sep = idx > 0 ? '<span class="wp-navbox-sep" aria-hidden="true">·</span>' : '';
+      const sep = idx > 0 ? '<span class="wp-navbox-sep" aria-hidden="true">·</span> ' : '';
       if (it.current) {
         return `${sep}<span class="wp-nav-cur">${esc(it.label)}</span>`;
       }
@@ -255,6 +255,40 @@
           <button type="button" class="wp-navbox-toggle" data-wp-navbox-toggle aria-expanded="${!collapsed}">[${collapsed ? (l === 'tr' ? 'Genişlet' : 'Expand') : (l === 'tr' ? 'Daralt' : 'Collapse')}]</button>
         </div>
         <div class="wp-navbox-body">${bodyHTML}</div>
+      </nav>`;
+  }
+
+  function provinceMentionedInTitle(province, title) {
+    const normalizeWords = text => root.Wiki.Fuzzy.normalize(text).replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+    const sourceText = field => typeof field === 'string' ? field : field?.tr || field?.en || '';
+    const titleWords = ' ' + normalizeWords(sourceText(title)) + ' ';
+    return [sourceText(province.name), ...sourceText(province.capital).split('/')].some(value => {
+      const name = normalizeWords(value.replace(/\([^)]*\)/g, ''));
+      return name.length >= 4 && titleWords.includes(' ' + name + ' ');
+    });
+  }
+
+  function renderRelated(entries) {
+    const links = new Map();
+    for (const entry of entries) {
+      if (!entry?.label || !entry.href || links.has(entry.href)) continue;
+      links.set(entry.href, entry);
+    }
+    if (!links.size) return '';
+    const title = getLang() === 'tr' ? 'İlgili maddeler' : 'Related articles';
+    return `
+      <nav class="wp-related" aria-labelledby="wp-related-heading">
+        <h2 id="wp-related-heading">${esc(title)}</h2>
+        <ul class="wp-related-list">
+          ${Array.from(links.values(), entry => `
+            <li><a class="wp-btn-link wp-related-link" href="${esc(entry.href)}">
+              <span class="wp-related-copy">
+                ${entry.context ? `<span class="wp-related-context">${esc(entry.context)}</span>` : ''}
+                <span class="wp-related-label">${esc(entry.label)}</span>
+              </span>
+              <span class="sw-ph ph-light ph-arrow-right" aria-hidden="true"></span>
+            </a></li>`).join('')}
+        </ul>
       </nav>`;
   }
 
@@ -536,6 +570,8 @@
     renderHeading,
     renderInfobox,
     renderNavbox,
+    renderRelated,
+    provinceMentionedInTitle,
     createRefManager,
     openHistoryModal,
     setContext,

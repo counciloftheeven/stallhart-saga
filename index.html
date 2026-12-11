@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link rel="stylesheet" href="assets/css/styles.css?v=4.1">
+<link rel="stylesheet" href="assets/css/styles.css?v=4.3">
 <link rel="stylesheet" href="assets/css/kurultay.css?v=3.2">
 <script type="application/ld+json">
 {
@@ -53,7 +53,7 @@
   min-height: calc(100vh - var(--nav-h));
   display: flex;
   align-items: center;
-  padding: clamp(5.5rem, 9vh, 7.5rem) 2rem clamp(3.5rem, 6vh, 5rem);
+  padding: calc(var(--nav-h) + clamp(2rem, 4vw, 3.5rem)) var(--page-gutter) var(--section-space);
   position: relative;
   overflow: hidden;
 }
@@ -63,7 +63,7 @@
   pointer-events: none;
 }
 .hero-grid {
-  max-width: 1180px;
+  max-width: var(--page-width);
   margin: 0 auto;
   width: 100%;
   display: grid;
@@ -160,7 +160,7 @@ html[data-theme="light"] .hero-logo {
   filter: invert(1) brightness(.92) drop-shadow(0 0 14px rgba(138,90,30,.12));
 }
 .hero-q {
-  max-width: 520px; font-size: 1.02rem; font-style: italic;
+  max-width: 49ch; font-size: 1.05rem; font-style: italic;
   color: var(--parch); line-height: 1.85; margin: 0 0 2rem;
   padding: 1rem 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
   text-align: left;
@@ -193,7 +193,8 @@ html[data-theme="light"] .hero-logo {
 .hero-showcase {
   background: var(--surface);
   border: 1px solid var(--border);
-  padding: 1.55rem 1.65rem;
+  border-top-color: var(--gold-line);
+  padding: clamp(1rem, 2.5vw, 2rem);
   display: flex;
   flex-direction: column;
   gap: 1.15rem;
@@ -306,7 +307,7 @@ html[data-theme="light"] .hero-logo {
 .hs-secondary:hover { color: var(--gold-ink); }
 
 @media (max-width: 960px) {
-  .hero { min-height: auto; padding: 5.25rem 1.25rem 3rem; }
+  .hero { min-height: auto; }
   .hero-grid { grid-template-columns: 1fr; gap: 2.25rem; }
 }
 
@@ -1422,7 +1423,7 @@ html[data-theme="light"] #forum-vitrini .btn-g:hover {
 <!-- wiki.js -->
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.4"></script>
+<script src="assets/js/wiki.js?v=3.5"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script src="assets/js/kurultay-seed.js?v=3.2"></script>
 <script src="assets/js/kurultay.js?v=3.2"></script>

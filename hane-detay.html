@@ -30,8 +30,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link rel="stylesheet" href="assets/css/styles.css?v=4.1">
-<link rel="stylesheet" href="assets/css/wiki-article.css?v=1.0">
+<link rel="stylesheet" href="assets/css/styles.css?v=4.3">
+<link rel="stylesheet" href="assets/css/wiki-article.css?v=1.3">
 <link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
 <script type="application/ld+json">
 {
@@ -179,9 +179,9 @@ html[data-theme="light"] .sigil{
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.4"></script>
+<script src="assets/js/wiki.js?v=3.5"></script>
 <script src="assets/js/community.js?v=3.2"></script>
-<script src="assets/js/wiki-article.js?v=1.1"></script>
+<script src="assets/js/wiki-article.js?v=1.3"></script>
 <script>
 'use strict';
 const { Lang, loadData, initWiki, Bookmarks, esc } = Wiki;
@@ -192,6 +192,7 @@ let allProvinces = [];
 let allChars  = {};
 let loreEvents= [];
 let allChapters = [];
+let geoProvinces = [];
 
 const TIER_LABEL = {
   imperial: { tr: 'İmparatorluk Hanedanı', en: 'Imperial Dynasty' },
@@ -212,14 +213,16 @@ function yerSlug(name) {
 
 async function init() {
   try {
-    const [housesData, charsData, loreData, chaptersData] = await Promise.all([
+    const [housesData, charsData, loreData, chaptersData, geographyData] = await Promise.all([
       loadData('houses.json'),
       loadData('characters.json'),
       loadData('lore.json').catch(() => ({ events: [] })),
-      loadData('chapters.json').catch(() => ({ chapters: [] }))
+      loadData('chapters.json').catch(() => ({ chapters: [] })),
+      loadData('geography.json').catch(() => ({ provinces: [] }))
     ]);
 
     allProvinces = housesData?.provinces || [];
+    geoProvinces = geographyData?.provinces || [];
     allProvinces.forEach(prov => {
       (prov.houses || []).forEach(h => { allHouses[h.id] = { house: h, province: prov }; });
     });
@@ -341,7 +344,9 @@ function render() {
 
   /* Dipnotlar */
   const refs = WP.createRefManager();
-  const provHref = SWRoute.href('eyalet', prov.id || yerSlug(provName));
+  const geoProvince = geoProvinces.find(p => p.houseProvinceId === prov.id);
+  const provHref = SWRoute.href('eyalet', geoProvince?.id || prov.id || yerSlug(provName));
+  const houseMapHref = SWRoute.href('harita', 'imparatorluk', geoProvince?.mapId || yerSlug(provName));
   const rProv = refs.add(
     l === 'tr' ? `Eyalet Coğrafya Kaydı: ${provName}` : `Provincial Geography Registry: ${provName}`,
     provHref
@@ -465,6 +470,14 @@ function render() {
   const leadParagraph = l === 'tr'
     ? `<strong>${esc(houseDisplayTitle)}</strong>, <a href="${provHref}">${esc(provName)}</a> eyaletinde kök salmış bir ${esc(tierText.toLowerCase())}dir.${t(h.meaning) ? ` Hane adının anlamı <em>“${esc(t(h.meaning))}”</em> olarak kayda geçmiştir.` : ''}${motto ? ` Resmî şiarları <em>“${esc(motto)}”</em> sözüdür.` : ''}${rProv}${rBook}`
     : `<strong>${esc(houseDisplayTitle)}</strong> is a ${esc(tierText.toLowerCase())} rooted in the province of <a href="${provHref}">${esc(provName)}</a>.${t(h.meaning) ? ` Its house name signifies <em>“${esc(t(h.meaning))}”</em>.` : ''}${motto ? ` Their house motto is <em>“${esc(motto)}”</em>.` : ''}${rProv}${rBook}`;
+
+  const relatedMember = (h.memberIds || []).map(id => allChars[id]).find(Boolean);
+  const relatedEvent = houseEvents.find(event => event.id);
+  const relatedHTML = WP.renderRelated([
+    { label: t(geoProvince?.name) || provName, href: provHref, context: l === 'tr' ? 'Eyalet' : 'Province' },
+    relatedMember && { label: t(relatedMember.name), href: SWRoute.href('karakter', relatedMember.id), context: l === 'tr' ? 'Hane üyesi' : 'House member' },
+    relatedEvent && { label: t(relatedEvent.name), href: SWRoute.href('olay', relatedEvent.id), context: l === 'tr' ? 'Kronik kaydı' : 'Chronicle entry' }
+  ]);
 
   const mainHTML = `
     <article class="wp-article">
@@ -605,7 +618,7 @@ function render() {
             <div class="hl-sub">${l === 'tr' ? 'İmparatorluk Teolojisi' : 'Imperial Theology'}</div>
           </div>
         </a>
-        <a href="harita.html#/harita/imparatorluk/${yerSlug(provName)}" class="house-lore-link-card">
+        <a href="${esc(houseMapHref)}" class="house-lore-link-card">
           <span class="hl-icon">🧭</span>
           <div>
             <div class="hl-title">${l === 'tr' ? 'Siyasi Harita' : 'Political Map'}</div>
@@ -615,6 +628,7 @@ function render() {
       </div>
 
       ${refs.renderSection()}
+      ${relatedHTML}
       ${navboxHTML}
 
       <div class="wp-cat-box">

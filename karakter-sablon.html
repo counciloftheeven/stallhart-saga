@@ -28,8 +28,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link rel="stylesheet" href="assets/css/styles.css?v=4.1">
-<link rel="stylesheet" href="assets/css/wiki-article.css?v=1.0">
+<link rel="stylesheet" href="assets/css/styles.css?v=4.3">
+<link rel="stylesheet" href="assets/css/wiki-article.css?v=1.3">
 <link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
 <script type="application/ld+json">
 {
@@ -92,9 +92,9 @@ body{background:var(--bg)}
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.4"></script>
+<script src="assets/js/wiki.js?v=3.5"></script>
 <script src="assets/js/community.js?v=3.2"></script>
-<script src="assets/js/wiki-article.js?v=1.1"></script>
+<script src="assets/js/wiki-article.js?v=1.3"></script>
 <script>
 'use strict';
 const { Lang, loadData, initWiki, Bookmarks, esc } = Wiki;
@@ -379,6 +379,16 @@ function render() {
     }
   }
 
+  const relatedAlly = (c.allies || []).map(id => allChars[id]).find(person => person && person.id !== c.id);
+  const relatedOpponent = (c.enemies || []).map(id => allChars[id]).find(person => person && person.id !== c.id);
+  const relatedEvent = empEvents.find(event => event.id && event.rulerId === c.id) || empEvents.find(event => event.id);
+  const relatedHTML = WP.renderRelated([
+    houseObj && { label: houseObj.name, href: houseHref, context: l === 'tr' ? 'Hane' : 'House' },
+    relatedAlly && { label: t(relatedAlly.name), href: SWRoute.href('karakter', relatedAlly.id), context: l === 'tr' ? 'Müttefik' : 'Ally' },
+    relatedOpponent && { label: t(relatedOpponent.name), href: SWRoute.href('karakter', relatedOpponent.id), context: l === 'tr' ? 'Rakip' : 'Rival' },
+    relatedEvent && { label: t(relatedEvent.name), href: SWRoute.href('olay', relatedEvent.id), context: l === 'tr' ? 'Kronik kaydı' : 'Chronicle entry' }
+  ]);
+
   const mainHTML = `
     <article class="wp-article">
       <p class="art-p">${leadParts.join(' ')}${chRef}${eventRef}</p>
@@ -477,6 +487,7 @@ function render() {
 
       ${refs.renderSection()}
 
+      ${relatedHTML}
       ${navboxHTML}
 
       <div class="wp-cat-box">

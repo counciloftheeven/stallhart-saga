@@ -4,21 +4,15 @@
 ═══════════════════════════════════════════════════════════════ */
 
 .wp-page {
-  max-width: 1220px;
+  max-width: calc(var(--page-width) + 2 * var(--page-gutter));
   margin: 0 auto;
-  padding: 5.5rem 1.75rem 5rem;
+  padding: calc(var(--nav-h) + clamp(1.75rem, 4vw, 3.5rem)) var(--page-gutter) var(--section-space);
   color: var(--parch);
-}
-@media (max-width: 860px) {
-  .wp-page { padding: 4.75rem 1.15rem 3.5rem; }
-}
-@media (max-width: 480px) {
-  .wp-page { padding: 4.35rem .8rem 3rem; }
 }
 
 /* ── 1. MAKALE ÜST BAŞLIĞI & SEKME ÇUBUĞU ─────────────────────── */
 .wp-header {
-  margin-bottom: 1.35rem;
+  margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
 }
 
 .wp-title-row {
@@ -26,14 +20,15 @@
   align-items: baseline;
   justify-content: space-between;
   gap: 1rem;
-  padding-bottom: .45rem;
-  border-bottom: 1px solid var(--border);
+  padding-bottom: .75rem;
+  border-bottom: 1px solid var(--gold-line);
 }
 
 .wp-h1 {
   font-family: var(--font-display);
-  font-size: clamp(1.65rem, 3vw, 2.35rem);
-  font-weight: 400;
+  min-width: 0;
+  font-size: clamp(1.7rem, 1.18rem + 2vw, 3rem);
+  font-weight: 500;
   color: var(--parchl);
   line-height: 1.2;
   letter-spacing: .01em;
@@ -211,8 +206,8 @@
 /* ── 2. İKİ SÜTUNLU ANSİKLOPEDİ DÜZENİ ─────────────────────────── */
 .wp-body-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 320px;
-  gap: 2.5rem;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 29%);
+  gap: clamp(1.75rem, 4vw, 3.5rem);
   align-items: start;
 }
 @media (max-width: 880px) {
@@ -234,12 +229,36 @@
   flex-direction: column;
   gap: 1.1rem;
   position: sticky;
-  top: 68px;
+  top: calc(var(--nav-h) + .75rem);
 }
 @media (max-width: 880px) {
   .wp-side-col {
     position: static;
   }
+}
+
+.wp-entry-layout {
+  grid-template-areas: "intro sidebar" "contents sidebar" "body sidebar";
+  row-gap: 1.25rem;
+}
+.wp-entry-layout .wp-entry-intro { grid-area: intro; min-width: 0; }
+.wp-entry-layout .wp-entry-contents { grid-area: contents; min-width: 0; }
+.wp-entry-layout .wp-main-col { grid-area: body; }
+.wp-entry-layout .wp-side-col { grid-area: sidebar; }
+.wp-entry-layout .wp-toc { margin-block: 0; }
+.wp-entry-intro .art-p { max-width: var(--reading-width); }
+.wp-entry-map {
+  display: inline-flex; align-items: center; min-height: 44px;
+  padding: .35rem .85rem; border: 1px solid var(--borderl);
+  color: var(--gold-ink); background: var(--surface);
+  font: 600 .88rem/1.4 var(--font-body); text-decoration: none;
+}
+.wp-entry-map:hover { border-color: var(--gold-line); background: var(--tint-copper); }
+@media (max-width: 880px) {
+  .wp-entry-layout { grid-template-areas: "intro" "contents" "sidebar" "body"; }
+  .wp-entry-layout .wp-side-col { order: 0; }
+  .wp-entry-layout .wp-toc { display: block; }
+  .wp-entry-layout .wp-toc-toggle { min-height: 44px; }
 }
 
 /* ── 3. METİN İŞLEME, BAŞLIKLAR & BAĞLANTILAR ─────────────────── */
@@ -259,14 +278,14 @@
 
 .wp-article .art-p,
 .wp-article p {
-  font-size: .96rem;
-  line-height: 1.85;
+  font-size: 1.0625rem;
+  line-height: 1.78;
   color: var(--parch);
-  margin: 0 0 1rem;
+  margin: 0 0 1.15em;
 }
 .wp-article > .art-p,
 .wp-article > p {
-  max-width: 68ch;
+  max-width: var(--reading-width);
 }
 .wp-article > p.art-p:first-of-type::first-letter,
 .wp-article > p:first-of-type::first-letter {
@@ -308,13 +327,12 @@ html[data-theme="light"] .wp-link-missing {
   flex-wrap: wrap;
   gap: .5rem 1rem;
   font-family: var(--font-display);
-  font-size: 1.32rem;
-  font-weight: 400;
+  font-size: clamp(1.3rem, 1.1rem + .8vw, 1.65rem);
+  font-weight: 500;
   color: var(--parchl);
-  margin: 1.9rem 0 .85rem;
-  padding-bottom: .32rem;
+  margin: clamp(2rem, 4vw, 3rem) 0 1rem;
+  padding-bottom: .5rem;
   border-bottom: 1px solid var(--border);
-  scroll-margin-top: 76px;
 }
 .wp-h2-title {
   display: inline-flex;
@@ -360,12 +378,13 @@ html[data-theme="light"] .wp-link-missing {
 /* İçindekiler Kutusu (Açılır/Kapanır) */
 .wp-toc {
   display: inline-block;
-  min-width: 260px;
+  min-width: min(100%, 17rem);
   max-width: 100%;
   background: var(--surface);
-  border: 1px solid rgba(181, 148, 91, 0.25);
-  padding: .65rem 1rem .75rem;
-  margin: .35rem 0 1.4rem; border-radius: 2px;
+  border: 1px solid var(--border);
+  border-inline-start-color: var(--gold-line);
+  padding: .85rem 1.15rem;
+  margin: .35rem 0 1.65rem;
 }
 .wp-toc-head {
   display: flex;
@@ -382,7 +401,7 @@ html[data-theme="light"] .wp-link-missing {
   border: none;
   padding: 0;
   font-family: var(--font-body);
-  font-size: .72rem;
+  font-size: .82rem;
   color: var(--gold-ink);
   cursor: pointer;
 }
@@ -393,16 +412,16 @@ html[data-theme="light"] .wp-link-missing {
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: .22rem;
+  gap: .35rem;
 }
 .wp-toc.is-collapsed .wp-toc-list { display: none; }
 .wp-toc-list li {
-  font-size: .8rem;
-  line-height: 1.45;
+  font-size: .9rem;
+  line-height: 1.5;
 }
 .wp-toc-list li.is-sub {
-  padding-left: 1rem;
-  font-size: .76rem;
+  padding-inline-start: 1rem;
+  font-size: .85rem;
 }
 .wp-toc-num {
   color: var(--parchd);
@@ -519,11 +538,12 @@ html[data-theme="light"] .wp-link-missing {
 /* ── 4. YAPILANDIRILMIŞ VİKİPEDİ BİLGİ KUTUSU (INFOBOX) ────────── */
 .wp-infobox {
   background: var(--surface);
-  border: 1px solid rgba(181, 148, 91, 0.25);
-  font-size: .8rem;
+  border: 1px solid var(--border);
+  border-top-color: var(--gold-line);
+  font-size: .875rem;
   color: var(--parch);
   width: 100%;
-  overflow: hidden; border-radius: 2px;
+  overflow: hidden;
 }
 
 .wp-ib-title {
@@ -533,9 +553,9 @@ html[data-theme="light"] .wp-link-missing {
   font-size: .98rem;
   font-weight: 700;
   text-align: center;
-  padding: .55rem .75rem;
+  padding: .8rem 1rem;
   border-bottom: 1px solid var(--border);
-  line-height: 1.3;
+  line-height: 1.4;
 }
 
 .wp-ib-subhead {
@@ -739,6 +759,46 @@ html[data-theme="light"] .wp-link-missing {
 }
 
 /* ── 5. AÇILIR KAPANIR SERİ KUTUSU (NAVBOX - Görsel 2) ─────────── */
+.wp-related {
+  padding: 0;
+  margin-block: clamp(2rem, 5vw, 3.5rem) 1.5rem;
+  border-block-start: 1px solid var(--gold-line);
+}
+.wp-related h2 {
+  margin-block: .85rem 1rem;
+  color: var(--parchl);
+  font: 500 clamp(1.2rem, 1.1rem + .65vw, 1.55rem)/1.25 var(--font-display);
+}
+.wp-related-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: .5rem;
+  list-style: none;
+  padding: 0;
+}
+.wp-related-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .75rem;
+  min-height: 52px;
+  height: 100%;
+  padding: .65rem .8rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--gold-ink);
+  text-decoration: none;
+  transition: background-color .18s var(--ease-out), border-color .18s var(--ease-out);
+}
+.wp-related-link:is(:hover, :focus-visible) {
+  background: var(--tint-copper);
+  border-color: var(--gold-line);
+}
+.wp-related-copy { min-width: 0; overflow-wrap: anywhere; }
+.wp-related-context { display: block; color: var(--gold-ink); font-size: .75rem; line-height: 1.4; }
+.wp-related-label { display: block; color: var(--parchl); font: 600 .92rem/1.4 var(--font-body); }
+.wp-related-link > .sw-ph { flex-shrink: 0; font-size: 1rem; }
+
 .wp-navbox {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -841,6 +901,8 @@ html[data-theme="light"] .wp-link-missing {
   color: var(--parchl);
 }
 .wp-navbox-items {
+  min-width: 0;
+  overflow-wrap: anywhere;
   line-height: 1.65;
 }
 .wp-navbox-items a {

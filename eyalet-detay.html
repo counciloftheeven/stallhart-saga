@@ -28,8 +28,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link rel="stylesheet" href="assets/css/styles.css?v=4.1">
-<link rel="stylesheet" href="assets/css/wiki-article.css?v=1.0">
+<link rel="stylesheet" href="assets/css/styles.css?v=4.3">
+<link rel="stylesheet" href="assets/css/wiki-article.css?v=1.3">
 <link rel="stylesheet" href="assets/css/page-editor.css?v=1.0">
 <style>
 body{background:var(--bg)}
@@ -62,14 +62,15 @@ body{background:var(--bg)}
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.4"></script>
+<script src="assets/js/wiki.js?v=3.5"></script>
 <script src="assets/js/community.js?v=3.2"></script>
-<script src="assets/js/wiki-article.js?v=1.1"></script>
+<script src="assets/js/wiki-article.js?v=1.3"></script>
 <script>
 'use strict';
 const { Lang, loadData, initWiki, Bookmarks, esc } = Wiki;
 const WP = window.SWWikiArticle;
 
+let provinceEvents = [];
 let geoData = null;
 let housesData = null;
 
@@ -155,10 +156,12 @@ function bannerSvgHtml(p) {
 
 async function init() {
   try {
-    const [gData, hData] = await Promise.all([
+    const [gData, hData, lData] = await Promise.all([
       loadData('geography.json'),
-      loadData('houses.json').catch(() => ({ provinces: [] }))
+      loadData('houses.json').catch(() => ({ provinces: [] })),
+      loadData('lore.json').catch(() => ({ events: [] }))
     ]);
+    provinceEvents = lData?.events || [];
     geoData = gData;
     housesData = hData;
     render();
@@ -203,7 +206,7 @@ function render() {
   } catch (e) {}
 
   /* Bağlı Soylu Haneler */
-  const houseProvId = HOUSE_PROV_LINK[prov.id];
+  const houseProvId = prov.houseProvinceId || HOUSE_PROV_LINK[prov.id];
   const houseProv = (housesData && housesData.provinces || []).find(hp => hp.id === houseProvId);
   const linkedHouses = (houseProv && houseProv.houses) || [];
 
@@ -290,7 +293,6 @@ function render() {
     },
     sections: ibSections,
     actions: [
-      prov.id !== 'burria' ? { label: l === 'tr' ? 'Siyasi Haritada Odaklan' : 'View on Political Map', href: mapHref } : { label: l === 'tr' ? 'Dünya Haritasını Aç' : 'Open World Map', href: 'harita.html' },
       { label: l === 'tr' ? 'Devlet, Kurumlar & Vergi Cetveli' : 'State Institutions & Tax Table', href: 'kurumlar.html#ekonomi' },
       { label: l === 'tr' ? '← Evren Coğrafyası' : '← World Geography', href: 'lore.html#/evren/cog' }
     ]
@@ -334,12 +336,20 @@ function render() {
     }))
   });
 
-  const mainHTML = `
-    <article class="wp-article">
-      ${jumpBarHTML}
-      <p class="art-p">${leadParagraph}</p>
+  const mapLabel = prov.id === 'burria'
+    ? (l === 'tr' ? 'Dünya haritasını aç' : 'Open world map')
+    : (l === 'tr' ? 'Haritada göster' : 'Show on map');
+  const relatedEvent = provinceEvents.find(event => event.id && WP.provinceMentionedInTitle(prov, event.name));
+  const relatedHTML = WP.renderRelated([
+    ...linkedHouses.slice(0, 2).map(house => ({
+      label: house.name, href: SWRoute.href('hane', house.id), context: l === 'tr' ? 'Eyalet hanesi' : 'Provincial house'
+    })),
+    relatedEvent && { label: t(relatedEvent.name), href: SWRoute.href('olay', relatedEvent.id), context: l === 'tr' ? 'Kronik kaydı' : 'Chronicle entry' },
+    { label: mapLabel, href: mapHref, context: l === 'tr' ? 'Harita' : 'Map' }
+  ]);
 
-      ${WP.renderToc(tocItems)}
+  const mainHTML = `
+      ${jumpBarHTML}
 
       ${WP.renderHeading('cografya', l === 'tr' ? 'Coğrafya, Sınırlar & Doğal İşaretler' : 'Geography, Borders & Landmarks', 2)}
       ${t(prov.neighbors) ? `<p class="art-p"><strong>${l === 'tr' ? 'Sınırlar ve Komşular:' : 'Borders & Neighbors:'}</strong> ${SWRich.inline(Lang.html(prov.neighbors))}</p>` : ''}
@@ -425,6 +435,7 @@ function render() {
       ` : ''}
 
       ${refs.renderSection()}
+      ${relatedHTML}
       ${navboxHTML}
 
       <div class="wp-cat-box">
@@ -435,14 +446,19 @@ function render() {
         · <a href="halklar.html">${l === 'tr' ? 'Halklar & Dünya Kuralları' : 'Peoples & World Rules'}</a>
         · <span>${esc(pEyebrow)}</span>
       </div>
-    </article>`;
+  `;
 
   document.getElementById('content').innerHTML = `
     ${headerHTML}
-    <div class="wp-body-grid">
+    <article class="wp-article wp-body-grid wp-entry-layout">
+      <div class="wp-entry-intro">
+        <p class="art-p">${leadParagraph}</p>
+        <a class="wp-btn-link wp-entry-map" href="${esc(mapHref)}">${esc(mapLabel)}</a>
+      </div>
+      <div class="wp-entry-contents">${WP.renderToc(tocItems, { collapsed: matchMedia('(max-width: 880px)').matches })}</div>
+      <aside class="wp-side-col" aria-label="${l === 'tr' ? 'Eyalet künyesi' : 'Province profile'}">${infoboxHTML}</aside>
       <div class="wp-main-col">${mainHTML}</div>
-      <div class="wp-side-col">${infoboxHTML}</div>
-    </div>`;
+    </article>`;
 
   WP.setContext({
     type: 'other',
