@@ -6,7 +6,7 @@
    ═══════════════════════════════════════════════════════════════ */
 'use strict';
 
-const CACHE_NAME = 'stallhart-v28';
+const CACHE_NAME = 'stallhart-v30';
 const MAX_CACHE_ENTRIES = 140;
 
 // Önbellek üst sınırı koruması (Cache Eviction / FIFO)
@@ -73,7 +73,7 @@ const PRECACHE_ASSETS = [
   '/assets/css/community.css',
   '/assets/css/community.css?v=3.2',
   '/assets/css/harita.css',
-  '/assets/css/harita.css?v=3.8',
+  '/assets/css/harita.css?v=3.9',
   '/assets/css/familytree.css',
   '/assets/css/familytree.css?v=3.3',
   '/assets/js/router.js',
@@ -101,7 +101,7 @@ const PRECACHE_ASSETS = [
   '/assets/js/familytree.js',
   '/assets/js/familytree.js?v=3.3',
   '/assets/js/harita.js',
-  '/assets/js/harita.js?v=3.8',
+  '/assets/js/harita.js?v=3.9',
   '/assets/js/travel-calc.js',
   '/assets/js/travel-calc.js?v=1.1',
   '/data/book.json',

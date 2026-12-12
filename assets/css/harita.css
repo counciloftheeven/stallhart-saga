@@ -432,10 +432,12 @@ html.mp-fixed #site-footer { display: none; }
 .hide-geo .mo-dag,
 .hide-geo .mo-gol,
 .hide-geo .mo-river,
+.hide-geo .mo-river-label,
 .hide-geo .mo-river-label-group {
   display: none !important;
 }
 .hide-labels .mo-label,
+.hide-labels .mo-river-label,
 .hide-labels .mo-river-label-group,
 .hide-labels .mo-region-label-group {
   display: none !important;
@@ -1461,14 +1463,17 @@ html[data-theme="light"] .ruler-pin-text { fill: var(--parchl); }
   padding: 2px 5px;
   border-radius: 2px;
   background: #1A1816;
-  color: #D8D0C5;
-  font: 10px/1.2 var(--font-display);
+  color: #f5ead7;
+  font: 600 11px/1.25 var(--font-body);
   display: none;
 }
-.pins-labeled .map-pin:hover .map-pin-label,
-.map-pin-capital .map-pin-label, .map-pin:focus-visible .map-pin-label, .map-pin.is-active .map-pin-label { display: block; }
+.pins-label-cities .map-pin-sehir .map-pin-label,
+.pins-label-geography :is(.map-pin-dag, .map-pin-gol) .map-pin-label,
+.map-pin-capital .map-pin-label { display: block; }
+.map-pin-label.is-crowded { visibility: hidden; }
+.map-pin:is(:focus-visible, .is-active) .map-pin-label { display: block; visibility: visible; }
 .hide-cities .map-pin-sehir, .hide-geo .map-pin-dag, .hide-geo .map-pin-gol { display: none; }
-.hide-labels .map-pin-label { display: none; }
+.hide-labels .map-pin .map-pin-label { display: none; }
 .is-ruler-mode .map-pin { cursor: crosshair; }
 .map-travel-line { filter: drop-shadow(0 0 1px #0E0D0C); }
 .ruler-times { display:flex; flex-wrap:wrap; gap:.25rem .55rem; }

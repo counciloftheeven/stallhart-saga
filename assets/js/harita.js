@@ -337,6 +337,7 @@ function showMap(map, item) {
 let iw = 0, ih = 0, vs = 1, fitScale = 1, minSc = .1, maxSc = 8;
 let leafletMap = null, bounds = null, mapLayers = null, fitting = false;
 const markerElements = new Map();
+let pinLabelFrame = 0;
 const mapPoint = (x, y) => [-y, x];
 let ready = false, userMoved = false, loadToken = 0, stateKind = null, stateExtra = '', hintTimer = 0;
 
@@ -417,17 +418,46 @@ function smoothPanTo(targetMapX, targetMapY, targetScale, callback) {
   if (callback) callback();
 }
 
+function schedulePinLabels() {
+  if (pinLabelFrame) return;
+  pinLabelFrame = requestAnimationFrame(() => {
+    pinLabelFrame = 0;
+    if (!ready || outer.classList.contains('hide-labels')) return;
+    const viewport = inner.getBoundingClientRect();
+    const visible = [];
+    // Başkentler ve şehirler dar alanlarda coğrafi etiketlerden önce yerleşir.
+    for (const group of ['.map-pin-capital', '.map-pin-sehir:not(.map-pin-capital)', '.map-pin-dag, .map-pin-gol']) {
+      for (const pin of markerElements.values()) {
+        if (!pin.matches(group)) continue;
+        const label = pin.querySelector('.map-pin-label');
+        const rect = label.getBoundingClientRect();
+        if (!rect.width || rect.left < viewport.left || rect.right > viewport.right ||
+            rect.top < viewport.top || rect.bottom > viewport.bottom) {
+          label.classList.add('is-crowded');
+          continue;
+        }
+        const overlaps = visible.some(other => rect.left < other.right + 4 && rect.right > other.left - 4 &&
+          rect.top < other.bottom + 3 && rect.bottom > other.top - 3);
+        label.classList.toggle('is-crowded', overlaps);
+        if (!overlaps) visible.push(rect);
+      }
+    }
+  });
+}
+
 function applyT() {
   if (ready) vs = 2 ** leafletMap.getZoom();
+  const zoomRatio = fitScale ? vs / fitScale : 0;
   if (overlayEl && fitScale) {
-    const zoomRatio = vs / fitScale;
     overlayEl.classList.toggle('lbl-on', zoomRatio >= 1.7);
     overlayEl.classList.toggle('lod-far', zoomRatio < 1.4);
     overlayEl.classList.toggle('lod-mid', zoomRatio >= 1.4 && zoomRatio < 2.0);
     overlayEl.classList.toggle('lod-near', zoomRatio >= 2.0);
   }
   $('zbadge').textContent = fitScale ? (Lang.get() === 'tr' ? '%' + Math.round(vs / fitScale * 100) : Math.round(vs / fitScale * 100) + '%') : '';
-  inner.classList.toggle('pins-labeled', ready && vs / fitScale >= 1.7);
+  inner.classList.toggle('pins-label-cities', ready && zoomRatio >= 1.4 - 1e-6);
+  inner.classList.toggle('pins-label-geography', ready && zoomRatio >= 1.9);
+  schedulePinLabels();
   updateScaleBar();
   updateButtons();
 }
@@ -536,6 +566,7 @@ function loadMapImage(map) {
     LF.imageOverlay(img, bounds).addTo(mapLayers);
     img.hidden = false;
     buildOverlay(map, iw, ih);
+    applyT();
     if (curItem) selectItem(curItem.id);
     setState(null);
     showHint();
@@ -1642,6 +1673,7 @@ async function init() {
         const isHidden = outer.classList.toggle(cls);
         btn.classList.toggle('is-active', !isHidden);
         btn.setAttribute('aria-pressed', !isHidden ? 'true' : 'false');
+        schedulePinLabels();
       });
     }
   };
