@@ -6,7 +6,7 @@
    ═══════════════════════════════════════════════════════════════ */
 'use strict';
 
-const CACHE_NAME = 'stallhart-v27';
+const CACHE_NAME = 'stallhart-v28';
 const MAX_CACHE_ENTRIES = 140;
 
 // Önbellek üst sınırı koruması (Cache Eviction / FIFO)

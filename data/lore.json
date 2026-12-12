@@ -2019,6 +2019,7 @@
         "en": "The Eternal Shield and Crae's Ward Vault"
       },
       "image": "assets/images/gods/galdra.png",
+      "portrait": "assets/images/gods/portraits/galdra.webp",
       "pairId": null,
       "pairTheme": {
         "tr": "Tarafsız Kozmik Bekçi",
@@ -2062,6 +2063,7 @@
         "en": "Two-Faced Mask / Smoke of Illusion"
       },
       "image": "assets/images/gods/lodvez.png",
+      "portrait": "assets/images/gods/portraits/lodvez.webp",
       "pairId": "veleris",
       "pairTheme": {
         "tr": "Yanılsama ↔ Hakikat",
@@ -2105,6 +2107,7 @@
         "en": "Broken Iron Link / Unchained Fist"
       },
       "image": "assets/images/gods/naldor.webp",
+      "portrait": "assets/images/gods/portraits/naldor.webp",
       "pairId": "lidros",
       "pairTheme": {
         "tr": "İsyan ↔ Yasa",
@@ -2148,6 +2151,7 @@
         "en": "Ash Void / Extinguished Black Lantern"
       },
       "image": "assets/images/gods/nazeth.png",
+      "portrait": "assets/images/gods/portraits/nazeth.webp",
       "pairId": "gydor",
       "pairTheme": {
         "tr": "Son ↔ Hafıza",
@@ -2191,6 +2195,7 @@
         "en": "Blood-Streaked Broadsword / Helm of Wrath"
       },
       "image": "assets/images/gods/garator0.webp",
+      "portrait": "assets/images/gods/portraits/garator.webp",
       "pairId": "lomera",
       "pairTheme": {
         "tr": "Harp ↔ Sükun",
@@ -2234,6 +2239,7 @@
         "en": "Flaming Pomegranate / Glowing Ember"
       },
       "image": "assets/images/gods/hardir.png",
+      "portrait": "assets/images/gods/portraits/hardir.webp",
       "pairId": "raxes",
       "pairTheme": {
         "tr": "İhtiras ↔ Yetki",
@@ -2277,6 +2283,7 @@
         "en": "Rotting Bone / Plague Raven Mask"
       },
       "image": "assets/images/gods/zetus.png",
+      "portrait": "assets/images/gods/portraits/zetus.webp",
       "pairId": "eanhar",
       "pairTheme": {
         "tr": "Maraz ↔ Şifa",
@@ -2320,6 +2327,7 @@
         "en": "Churning Storm Wave / Cleaved Earth Crust"
       },
       "image": "assets/images/gods/vazmer.png",
+      "portrait": "assets/images/gods/portraits/vazmer.webp",
       "pairId": "brikon",
       "pairTheme": {
         "tr": "Yıkım ↔ İnşa",
@@ -2363,6 +2371,7 @@
         "en": "Geared Hourglass"
       },
       "image": "assets/images/gods/gydor.png",
+      "portrait": "assets/images/gods/portraits/gydor.webp",
       "pairId": "nazeth",
       "pairTheme": {
         "tr": "Hafıza ↔ Son",
@@ -2406,6 +2415,7 @@
         "en": "Iron Scales of Justice / Sealed Statute Roll"
       },
       "image": "assets/images/gods/lidros.png",
+      "portrait": "assets/images/gods/portraits/lidros.webp",
       "pairId": "naldor",
       "pairTheme": {
         "tr": "Yasa ↔ İsyan",
@@ -2449,6 +2459,7 @@
         "en": "Dripping Silver Water Droplet"
       },
       "image": "assets/images/gods/eanhar.png",
+      "portrait": "assets/images/gods/portraits/eanhar.webp",
       "pairId": "zetus",
       "pairTheme": {
         "tr": "Şifa ↔ Maraz",
@@ -2492,6 +2503,7 @@
         "en": "Radiant Torch of Truth / Unrolled Scroll"
       },
       "image": "assets/images/gods/veleris.png",
+      "portrait": "assets/images/gods/portraits/veleris.webp",
       "pairId": "lodvez",
       "pairTheme": {
         "tr": "Hakikat ↔ Yanılsama",
@@ -2535,6 +2547,7 @@
         "en": "Wavy Line of Serenity"
       },
       "image": "assets/images/gods/lomera.png",
+      "portrait": "assets/images/gods/portraits/lomera.webp",
       "pairId": "garator",
       "pairTheme": {
         "tr": "Sükun ↔ Harp",
@@ -2578,6 +2591,7 @@
         "en": "Open Divine Hand Gesture / Predatory Claw"
       },
       "image": "assets/images/gods/raxes.png",
+      "portrait": "assets/images/gods/portraits/raxes.webp",
       "pairId": "hardir",
       "pairTheme": {
         "tr": "Yetki ↔ İhtiras",
@@ -2621,6 +2635,7 @@
         "en": "Stone Foundation / Anvil and Hammer"
       },
       "image": "assets/images/gods/brikon.png",
+      "portrait": "assets/images/gods/portraits/brikon.webp",
       "pairId": "vazmer",
       "pairTheme": {
         "tr": "İnşa ↔ Yıkım",

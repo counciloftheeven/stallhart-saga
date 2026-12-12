@@ -42,6 +42,17 @@
 <style>
 body { background: var(--bg); }
 
+.g-profile-side .wp-ib-media-frame {
+  max-width: 22rem;
+  margin-inline: auto;
+}
+.g-profile-side .wp-ib-media-frame img {
+  aspect-ratio: 2 / 3;
+  max-height: none;
+  object-fit: contain;
+  object-position: center;
+}
+
 .g-emblem-wrap {
   display: flex;
   align-items: center;
@@ -363,7 +374,8 @@ function render() {
   });
 
   /* Infobox (Sağ Kutuda Tanrı Tasviri + Sicil + İki Sütunlu Kozmik Terazi) */
-  const srcCandidates = godSrcList(g);
+  const portrait = Wiki.safeImg(g.portrait);
+  const srcCandidates = [...new Set([portrait, ...godSrcList(g)].filter(Boolean))];
   const firstGodImg = srcCandidates[0] || '';
 
   const splitSection = partner ? {
@@ -402,7 +414,7 @@ function render() {
       src: firstGodImg,
       alt: `${currentEpithet} (${g.trueName})`,
       placeholder: (g.trueName || '?').trim()[0] || '⚖',
-      caption: symbol || factionLabel
+      caption: portrait ? '' : (symbol || factionLabel)
     },
     sections: [
       {
@@ -620,7 +632,7 @@ function render() {
     ${headerHTML}
     <div class="wp-body-grid">
       <div class="wp-main-col">${mainHTML}</div>
-      <div class="wp-side-col">${infoboxHTML}</div>
+      <div class="wp-side-col g-profile-side">${infoboxHTML}</div>
     </div>`;
 
   /* Infobox ana portresi için godImgSources yedek zinciri */
