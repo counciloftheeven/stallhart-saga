@@ -725,8 +725,8 @@
         "en": "The gods did not abandon us. We abandoned them — through laws."
       },
       "bio": {
-        "tr": "**Galetsha** kökenli efsanevi asker Kont Fihor Arhan'ın küçük oğludur. Savaşçılıktan ziyade felsefe, hukuk ve ilimlere yatkınlığıyla öne çıkar; babasının sert askerî beklentilerine karşılık devlet içi düzenlemeleri ve kayıtları yakından izler.\n\nErthan'ı zindandan kurtarıp can borcu karşılığında onunla derin bir ortaklık kurdu; isyanın ve halk hareketinin *\"akıl\"* tarafını oluşturdu.",
-        "en": "Younger son of the legendary warrior Count Fihor Arhan of **Galetsha**.\n\nInclined toward scholarship, law, and philosophy rather than brute arms, he rescued Erthan from prison and forged an enduring partnership with him, serving as the strategic mind behind Erthan’s movement."
+        "tr": "Galetsha kökenli Kont Fihor Arhan’ın küçük oğludur. Hukuk, felsefe ve kayıtlara ilgi duyar. Niron Nehri kıyısında haydutların saldırısına uğradığında Erthan hayatını kurtardı. Muhafızları geldiğinde Edlas, haydutları kendisinin öldürdüğünü söyledi. Daha sonra Arava’da tutuklanan Erthan’ı zindandan çıkardı.",
+        "en": "The younger son of Count Fihor Arhan of Galetsha, he is interested in law, philosophy, and records. Erthan saved his life when bandits attacked him by the Niron River. When his guards arrived, Edlas claimed he had killed the bandits himself. He later secured Erthan’s release from prison in Arava."
       },
       "allies": [
         "fihor",
@@ -1154,8 +1154,8 @@
         "en": "Erthan"
       },
       "house": {
-        "tr": "Çukurtepe · Liandryl Varisi",
-        "en": "Çukurtepe · Liandryl Heir"
+        "tr": "Çukurtepe",
+        "en": "Çukurtepe"
       },
       "title": {
         "tr": "Köylü → İsyan Lideri",
@@ -1182,8 +1182,8 @@
         "en": "Justice is not a gift given by the powerful. It is a right taken by the weak."
       },
       "bio": {
-        "tr": "Tozlu kestane saçlı, nasırlı yumruklu, meydan okuyan gözlü. Babası Almonth bir takvim yazı hatası yüzünden idam edildi.\n\nEdlas'ın ortağı olarak adaletin hizmetine koştu. İsyanı hem imparatorluğu sarstı hem de Zeandor'un yükselişini sağladı. Selrin heirloom kılıcını taşır.",
-        "en": "Dusty chestnut hair, calloused knuckles, defiant eyes. His father Almonth was executed due to a clerical date error.\n\nAs Edlas's partner, he served justice. His rebellion both shook the empire and paved Zeandor's rise. Bears the heirloom sword Selrin."
+        "tr": "Çukurtepe’de büyüdü. Babası Almonth için Baron Valer’den mühürlü bir kefalet yazısı aldı. Onuncu günün sabahı, yasal mühlet dolmadan Arava’ya vardı. Kâtip ferman gününü hesaba kattığı için Almonth o sabah infaz edilmişti. Kefalet yazısı deftere geçirilmedi.\n\nNiron Nehri kıyısında haydutların saldırısına uğrayan Edlas Arhan’ı kurtardı. Babasından kalan Selrin kılıcının kabzasında Liandryl Hanesi’nin sarmaşık motifi bulunur.",
+        "en": "He grew up in Çukurtepe. He obtained a sealed surety letter from Baron Valer for his father, Almonth, and reached Arava on the morning of the tenth day, before the legal deadline. A clerk had counted the day of the decree, and Almonth had already been executed that morning. The letter was never entered in the register.\n\nHe rescued Edlas Arhan from bandits by the Niron River. The hilt of Selrin, the sword he inherited from his father, bears the ivy motif of House Liandryl."
       },
       "allies": [
         "edlas",
@@ -1206,7 +1206,8 @@
       "physical": {
         "tr": "**Yüz Yapısı & Ten:** Son derece çökük yanaklar, çok keskin ve sert elmacık kemikleri ile kirli, yıpranmış, pürüzlü ve kavisli çizgilere sahip ten.\n\n**Saç:** Koyu kumral / açık kahverengi tonlarında, omuzlara doğru inen, nemli görünümlü ve katmanlı tel tel saçlar.\n\n**Gözler:** Derin çukurlarda yer alan, soğuk mavi-yeşil / gri tonlarında, torbalı ve yorgun göz çevresi.\n\n**Kaşlar:** Belirgin kaş kemiği üzerinde açık kahverengi, düzensiz ve çatık kaşlar.\n\n**Burun & Ağız:** Düz ve kemikli burun yapısı; ince, renksiz ve sıkıca kapanmış dudaklar.\n\n**Ayrıntılı Fiziksel Profil:** İnanılmaz derecede köşeli, simetrik ve kılıç kadar keskin kemik yapısı. Yüzü dar ve uzun. Elmacık kemikleri çok belirgin ve çıkık; kemiklerin hemen altı içeri doğru fena halde çökmüş. Ten açık havada, rüzgarda sertleşmiş sıcak buğday; pürüzlü ve gergin.\n\nSaçlar omuzlara kadar inen, gür ve kalın telli; düz inen, uçlara doğru hafifçe kıvrılan; başın tam ortasından ikiye ayrılmış; açık kahverengi, kumral ve güneşten açılmış altın-kestane yansımalar. Alın geniş ve düz; ince yatay çizgiler.\n\nKaşlar koyu kumral; dümdüz, kalın ve gergin; iki kaş arasındaki mesafe son derece dar. Gözleri bu düz ve ağır kaş kemerinin altında, tehlikeli şekilde derine gömülmüş. Göz rengi buz gibi soğuk, soluk bir gri-yeşil (ela). Bakışlar sabit, delici, tavizsiz ve yoğun; karşısındakinin ruhunu ve zayıf noktalarını tartar gibi. Göz altlarında uykusuz gecelerin ve içsel çatışmaların bıraktığı hafif koyuluk ve yorgunluk emaresi.\n\nBurun uzun, düz ve sarsılmaz kemik hattı; kusursuz simetri; burun delikleri dar ve uzun.\n\n**Dudaklar:** üst dudak alt dudağına oranla biraz ince; ağzı dümdüz, sert çizgi halinde sımsıkı kapalı. Çene hattı son derece geniş, tehlikeli ve sert; köşeli çene kemikleri; alt çenesnin tam ortasında (çene ucunda) belirgin çukur (çatal çene). Çenesi ve dudaklarının çevresi zımpara gibi sert ve dikenli kısa kirli sakalla kaplı. Boyun kalın, sinirli ve güçlü; boyun kasları sırım gibi gergin.\n\nOmuzlar ve gövde kasları her an bir hamle yapmaya hazır, çevik ve acımasız.",
         "en": "Gaunt, knife-sharp bone structure, deeply hollowed cheeks, shoulder-length damp dark sandy-brown hair parted in the middle, cold grey-green (hazel) deep-set eyes, straight dark brows set close together, cleft chin covered in coarse stubble, and taut sinewy neck."
-      }
+      },
+      "relatedHouseId": "liandryl"
     },
     {
       "id": "almonth",
@@ -1241,8 +1242,8 @@
         "en": ""
       },
       "bio": {
-        "tr": "Onurlu, oğluna kılıç ve hayatta kalma dersleri veren bir gazi; bir kâtip hatası yüzünden haksız yere idam edilmesi Erthan'ın isyanının fitilini ateşledi.",
-        "en": "Erthan's one-armed, battle-weathered father. Lost his left arm fighting for House Liandryl. Executed due to a prison clerk's calendar error. This unjust death ignited the entire arc of Erthan's journey."
+        "tr": "Çukurtepe’de yaşayan bir savaş gazisi ve Erthan’ın babasıydı. Liandryl sancağı altında savaşırken sol kolunu kaybetti. Selrin kılıcı ondan Erthan’a kaldı.\n\nOn günlük mühlete ferman günü yanlışlıkla dahil edildi. Bu nedenle Almonth, yasal infaz günü olan on birinci gün yerine onuncu günün şafağında idam edildi. Erthan’ın getirdiği kefalet yazısı kayda alınmadı.",
+        "en": "A war veteran living in Çukurtepe and Erthan’s father. He lost his left arm while fighting under the Liandryl banner and passed the sword Selrin to Erthan.\n\nThe day of the decree was incorrectly included in the ten-day period. Almonth was executed at dawn on the tenth day, one day before the lawful date. The surety letter Erthan brought was never recorded."
       },
       "allies": [
         "erthan"
@@ -1263,7 +1264,8 @@
       "physical": {
         "tr": "Sol kolu savaşta kesilmiş (tek kollu); yaşlılığın ve emeğin izini taşıyan bir beden.",
         "en": "Veteran missing his left arm (amputated in past war), his frame scarred by age and hard labor."
-      }
+      },
+      "relatedHouseId": "liandryl"
     },
     {
       "id": "wolrez-galet",
@@ -3036,12 +3038,12 @@
         "en": "Lougat, Zela Province"
       },
       "title": {
-        "tr": "Vali",
-        "en": "Governor"
+        "tr": "Lougat Beyi",
+        "en": "Lord of Lougat"
       },
       "bio": {
-        "tr": "Albess'i yargılayan divanı topladı. Kelimeleri bir kılıç ustası titizliğiyle seçen, başkentin en köklü ailelerinden bir diplomat.",
-        "en": "Convened the divan that tried Albess. A diplomat from one of the capital's most established families, who chooses his words with the care of a swordmaster."
+        "tr": "Lougat Beyi’dir ve Z’ela Valisi’ne bağlıdır. Yardımcısı Aran Lethor’dur. Albess’i yargılayan divanı topladı.",
+        "en": "Lord of Lougat, reporting to the governor of Z’ela. Aran Lethor serves as his deputy. He convened the council that tried Albess."
       }
     },
     {
@@ -3086,12 +3088,12 @@
         "en": "Lougat, Zela Province"
       },
       "title": {
-        "tr": "Vali yardımcısı",
-        "en": "Deputy Governor"
+        "tr": "Lougat Beyi’nin yardımcısı",
+        "en": "Deputy to the Lord of Lougat"
       },
       "bio": {
-        "tr": "Arba'yı acil divan toplantısına çağırdı.",
-        "en": "Summoned Arba to an emergency divan meeting."
+        "tr": "Lougat Beyi Sertan’ın yardımcısıdır. İkisi de Z’ela Valisi’ne bağlıdır. Arba’yı acil divan toplantısına çağırdı.",
+        "en": "Deputy to Sertan, the Lord of Lougat. Both report to the governor of Z’ela. He summoned Arba to an emergency council meeting."
       }
     },
     {
@@ -3271,8 +3273,8 @@
         "en": "Vizier of the Treasury"
       },
       "bio": {
-        "tr": "Vergi toplama, maden imtiyazları ve küresel ticaretten sorumlu Hazine Veziridir.\n\nBuz gibi soğuk, tamamen rakamlarla düşünen bir bürokrattır; konuşurken parmağındaki yüzüğü sürekli çevirme alışkanlığıyla tanınır.",
-        "en": "Minister of the Treasury overseeing imperial taxation, mining charters, and trade. Coldly analytical and ruled by numbers, known for habitually turning the ring on his finger."
+        "tr": "Hedar Hanesi mensubu ve İmparator Imloth döneminin Hazine Veziri’dir. Vergi toplama, maden imtiyazları ve ticaret hazine görevleri arasındadır.",
+        "en": "A member of House Hedar and treasury vizier under Emperor Imloth. The office oversees tax collection, mining charters, and trade."
       },
       "weapon": {
         "tr": "çı yapmadan yumuşak yay",
@@ -3281,7 +3283,8 @@
       "physical": {
         "tr": "İnce yüz hatları, genç ama soylu ve eğitimli bir bilgelik; şarap rengi ipek cüppe, uzun siyah saçları zümrüt tokayla toplar.",
         "en": "Fine, youthful yet sharp symmetrical features on warm olive skin, deep amber-brown almond eyes, thick dark hair tied back with an emerald clasp, clean-shaven jaw, and wine-red silk robes."
-      }
+      },
+      "houseId": "hedar"
     },
     {
       "id": "valori-gekhor",
@@ -3354,13 +3357,14 @@
         "en": "Minister of Justice"
       },
       "bio": {
-        "tr": "**Memanth** kökenli Kalpear Hanesi'nden olup Harvez Kaher'in istifasından sonra Adliye Veziri atanmıştır.\n\nErthan'ın isyanı sırasında öldürülmüş, yerine **Büyük Salgın** sonrasında Brekfa Hanesi'nden bir temsilci getirilmiştir.",
-        "en": "Appointed Minister of Justice from House Kalpear following Harvez Kaher’s resignation; killed during Erthan’s uprising and succeeded by a representative of House Brekfa."
+        "tr": "Memanth kökenli Kalpear Hanesi’nin mensubudur. Harvez Kaher’den sonra Adliye Veziri oldu.",
+        "en": "A member of House Kalpear of Memanth. He succeeded Harvez Kaher as vizier of justice."
       },
       "epi": {
         "tr": "Ölüm Sınırı",
         "en": "Border of Death"
-      }
+      },
+      "houseId": "kalpear"
     },
     {
       "id": "istihbarat-veziri",
@@ -3559,7 +3563,8 @@
       "physical": {
         "tr": "Elli sekiz yaşında; askeri nizamla kazınmış saçlar; sağ işaret parmağında kılıç kabzasından kalma sarımtırak nasır; sol kaşını ikiye bölen pembe bir pusu yarası; aşınmış manşetli koyu lacivert cübbe giyer. Yaşlı olmasına rağmen kaslı görünümde; heybetli; sert yüz hatları.\n\n**Ayrıntılı Fiziksel Profil:** Kafası tamamen kel, tıraşlı. Kafa derisi pürüzsüz ama pürüzlü dokuya sahip; alandaki sert, çatlaklı doku; güneş lekeleri ve yaşlılık izleri; şakaklarda ve kafanın üst kısımlarında eski miğfer darbelerinin ve çarpışmaların hatıraları olan ince ama derin, gümüşi-maviye çalan yara izleri.\n\nAlın geniş; derin yatay oluklarla kaplı; alnın sol tarafında saçsız derinin üst sınırına yakın noktadan başlayıp aşağıya kaş hattının üst kısmına doğru çaprazlama inen belirgin yarık izi; soluk, pembemsi-gri renkli; deriden hafifçe kabarık. İki kaşın ortasında dikey iki derin çatma yarığı.\n\nKaşlar sert, kırçıllı ve kaba kıllardan oluşur; koyu, kül rengi griler, kurum rengi siyahlar ve gümüşümsü beyaz teller bir arada. Kıl yönleri genel olarak dışa yatık; iki kaşın ortasındaki dikey çizgilerin yanında kıllar daha dik ve düzensiz. Sol kaşın lateral üçte birlik bölgesinde skar alopesi (pembe pusu yarası nedeniyle) — kaşı ikiye böler.\n\n**Gözler:** çelik mavisi ile donmuş buz mavi tonları; irisin en dış çevresinde belirgin, koyu mavi, neredeyse laciverte yakın ince sınır halkası; irisin iç kısmındaki açık mavi ve gri ışınsal hatlar. Göz akı sarımsı-gri ton; ince kırmızımsı damar izleri.\n\nÜst göz kapakları ağır, kalın ve derin; alt kapaklarda belirgin torbalar; göz pınarlarından başlayıp elmacık kemiklerine doğru derin koyu renkli yarıklar; şakaklara doğru yelpaze şeklinde derin kaz ayağı kırışıklıkları.\n\n**Burun:** dik, kemikli ve belirgin hacimde. Köprünün orta kısmında kırılıp yeniden kaynadığını düşündüren hafif pürüz; burun çizgisi hafifçe sağa doğru bel verir. Burun ucu küt ve kalın; burun delikleri geniş, hafif oval; kenar kıkırdakları belirgin. Burun üzerinde çok daha belirgin gözenekler; doğal kızarıklıklar ve damar izleri. Nazolabial oluklar son derece derin.\n\nYanaklar, geniş ve sert yüzey; elmacık kemikleri yüksek; üzerleri dolgun ama nasırlı deri. Kılcal damar çatlamaları nedeniyle yer yer hafif kızıllıklar. Deri yerçekimiyle hafifçe aşağıya oturmuş; kalın doku kazanmış.\n\n**Ağız ve dudaklar:** orta kalınlıkta; üst dudak alt dudağa kıyasla biraz daha ince; kütleşerek düzleşmiş üst dudak orta kıvrımı. Dikey ve yatay ince çatlak hatlarıyla kaplanmış dudak yüzeyi. Çene sakalı kirli sakal; kırçıllı, gri ile kül karışımı kısa kıl dokusu.\n\nÇene kemiği son derece geniş, köşeli ve küt; kare biçimi; kemiğin ortasında hafif çukurluk hissettiren düzlük; çene altındaki deri boyuna doğru birleşirken hafif cilt katlanmaları.\n\n**Sol Yanak ve Yara İzleri:** Sol yanakta, burun kanadının hemen yanında daha kısa ama daha derin, eski bir mızrak ucu izi bulunur; sağ yanakta ise elmacık kemiğinden çene hattına doğru inen uzun, ince ve gümüşi bir yara izi uzanır.",
         "en": "Fifty-eight years old yet powerfully muscled; cleanly shaven battle-scarred scalp, steel-blue eyes, jagged pink ambush scar splitting the left brow, old spear scar on the cheek, coarse grey stubble, golden sword-hilt callus on the right forefinger, and a dark navy coat with worn cuffs."
-      }
+      },
+      "houseId": "albea"
     },
     {
       "id": "helsa",
@@ -3981,8 +3986,8 @@
         "en": "Elven Language Teacher in Selya"
       },
       "bio": {
-        "tr": "**Selya**'daki tek ve en kadim Elf dili müderrisidir. Liaher, Elyndra ve genç Zeandor'a Elf dili ve metinleri öğretmiştir.\n\nYüzyıllar önce öğrendiği aristokratik bir Stallhart lehçesiyle konuşur; Zelaina kökenli olup **Selya**'da insan siyasetine mesafeli bir gözlemci olarak yaşamaktadır.",
-        "en": "Sole ancient Elvish tutor in **Selya** who instructed Liaher, Elyndra, and young Zeandor, speaking an archaic courtly Stallhart dialect while maintaining a detached Zelaina observer’s distance."
+        "tr": "**Selya**'daki tek ve en kadim Elf dili müderrisidir. Liaher, Elyndra ve genç Zeandor'a Elf dili ve metinleri öğretmiştir.\n\nYüzyıllar önce öğrendiği aristokratik bir Stallhart lehçesiyle konuşur; Zielenia kökenli olup **Selya**'da insan siyasetine mesafeli bir gözlemci olarak yaşamaktadır.",
+        "en": "Sole ancient Elvish tutor in **Selya** who instructed Liaher, Elyndra, and young Zeandor, speaking an archaic courtly Stallhart dialect while maintaining a detached Zielenia observer’s distance."
       },
       "physical": {
         "tr": "Söğüt dalı gibi ince ve zarif; solgun, neredeyse porselen beyazlığında bir ten; geniş kenarlı sedir şapkası; şapkanın gölgesinden bile olağanüstü parlayan gözler.\n\nSöğüt dalı gibi narin ve zarif silüet; porselen beyazı ten; geniş kenarlı sedir şapkası; gölgeden parlayan pupilsiz mistik gözler.",
@@ -5193,6 +5198,31 @@
         "linroth-briktod"
       ],
       "enemies": []
+    },
+    {
+      "id": "valerith-kalpear",
+      "group": "court",
+      "status": "alive",
+      "houseId": "kalpear",
+      "name": {
+        "tr": "Valerith Kalpear",
+        "en": "Valerith Kalpear"
+      },
+      "house": {
+        "tr": "Kalpear Hanesi",
+        "en": "House Kalpear"
+      },
+      "title": {
+        "tr": "Zeandor’un sütannesi",
+        "en": "Zeandor’s wet nurse"
+      },
+      "bio": {
+        "tr": "Kalpear Hanesi mensubudur. Sarayda yapılan değerlendirmenin ardından bebek Zeandor’un sütannesi olarak seçildi. Başhekim Rehor, göreve başlamadan önce Valerith’i muayene etti.",
+        "en": "A member of House Kalpear, she was selected at court to nurse the infant Zeandor. Chief physician Rehor examined her before she began her duties."
+      },
+      "allies": [],
+      "enemies": [],
+      "chapters": []
     }
   ]
 }

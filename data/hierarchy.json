@@ -1716,8 +1716,8 @@
         "en": "Currency (Stal), Taxation & Economy"
       },
       "currency": {
-        "tr": "Resmî para birimi Stal'dır (bakır, gümüş ve altın basımları).",
-        "en": "The official imperial currency is the Stal (minted in brass/copper, silver, and gold)."
+        "tr": "İmparatorlukta bakır, gümüş ve altın Stal kullanılır. Resmî kurda **10 bakır Stal bir gümüş Stal**, **100 gümüş Stal bir altın Stal** eder. Piyasa değerleri bu oranlardan sapabilir.",
+        "en": "The Empire uses copper, silver, and gold Stal. The official rates are **10 copper Stal to one silver Stal** and **100 silver Stal to one gold Stal**. Market values can differ."
       },
       "taxes": [
         {
@@ -1784,8 +1784,8 @@
             "en": "Law of the Guarantor"
           },
           "desc": {
-            "tr": "Soylu bir kefilin mührü avamın kellesinden ağırdır; ancak mühür çatladığında kefil de suça ortak sayılır. Kefil mühürleri Arava'daki Adliye ve Mühürdar divanına sunulur.",
-            "en": "A noble guarantor's seal outweighs a commoner's plea, yet breaking faith implicates the guarantor. All seals are adjudicated in Arava's High Court."
+            "tr": "Soylu kefil sanığın mahkeme huzuruna çıkmasını güvence altına alır. Sanık kaçarsa Adliye kefilin serveti, mülkü ve soyluluk imtiyazları hakkında hüküm verir. Almonth davasında infazın durması için mühürlü kefalet yazısının süresinde zindan kaydına geçirilmesi gerekiyordu.",
+            "en": "A noble guarantor secures the defendant’s appearance in court. If the defendant flees, the judiciary rules on the guarantor’s wealth, property, and noble privileges. In Almonth’s case, a sealed surety letter had to be entered in the prison register before the deadline to stay the execution."
           }
         },
         {
@@ -1794,8 +1794,8 @@
             "en": "Bondage Statutes"
           },
           "desc": {
-            "tr": "Kölelik yalnızca yabancı savaş esirleri ile borç kölelerini kapsar; imparatorluk tebaası (Z'ela dâhil) köleleştirilemez. Bu kısıt maden ve tersanelerde sürekli bir işgücü darlığı doğurur.",
-            "en": "Imperial subjects (including Z'ela) cannot legally be enslaved; bondage applies solely to foreign captives and debt-bondsmen."
+            "tr": "İmparatorluk tebaası kişi mülkü haline getirilemez. Borç hizmeti, borcun emekle ödenmesine ilişkin ayrı bir yükümlülüktür. Yabancı savaş esirlerinin statüsü ayrı kurallara tabidir.",
+            "en": "Imperial subjects cannot be held as personal property. Debt service is a separate obligation to repay a debt through labor. Foreign prisoners of war are subject to separate rules."
           }
         },
         {
@@ -1826,8 +1826,8 @@
         "en": "Imperial Calendar & Mourning Customs"
       },
       "summary": {
-        "tr": "İmparatorluk yılı **14 ay × 26 gün + 1 Muhafız Günü = 365 gündür**; yılın ilk günü tarafsız tanrı **Galdra (Muhafız)** adına kutlanan *Muhafız Günü*’dür.\n\nResmî yas süresi **14 gündür**; **40. gün** anma töreni bundan ayrı icra edilir.",
-        "en": "The imperial year consists of 14 months of 26 days plus 1 Guardian's Day (365 days), opening with Guardian's Day. State mourning lasts 14 days, followed separately by the 40th-day memorial rite."
+        "tr": "İmparatorluk takvimi **26 günlük 14 ay** ve **Muhafız Günü** ile düzenlenir. Hafta **7 gündür**: altı çalışma günü ve bir dinlenme günü. Muhafız Günü’nün haftalık döngüdeki yeri kesinleşmemiştir.\n\nResmî yas süresi **14 gündür**; **40. gün** anma töreni bundan ayrı icra edilir.",
+        "en": "The imperial calendar has **14 months of 26 days** and **Guardian’s Day**. A week has **seven days**: six workdays and one rest day. The place of Guardian’s Day in the weekly cycle is unsettled. State mourning lasts 14 days, followed separately by the 40th-day memorial rite."
       }
     },
     "peoplesAndMagic": {
@@ -1836,8 +1836,8 @@
         "en": "Peoples & Ancient Crafts"
       },
       "summary": {
-        "tr": "Kıtada **Cüceler (Adamen)**, **Merenler** ve **Elfler (Zelaina)** ayrı türlerdir; insan halkları ise ağırlıkla **Stallhart tebaası** ile doğuda *Ern* (halk) ve *Reth* (yönetici/askerî kast) sınıflarına bölünmüş **Arathen** toplumudur.\n\nSaat, cam, gözlük ve yalnız İmparatorluk ile Arathen elindeki barut *\"tanrıların insanlara armağanı\"* sayılır.\n\n**Büyü** ise son derece nadir ve ağır bedellidir; **Denge Konseyi** ve **Engizisyon** tarafından yasaklanmıştır.",
-        "en": "**Dwarves (Adamen)**, **Meren**, and **Elves (Zelaina)** are distinct peoples; eastern **Arathen** divides humanity into *Reth* ruling castes and *Ern* commoners.\n\nClocks, glass, spectacles, and gunpowder (*held solely by Stallhart and Arathen*) are revered as *gifts of the gods*, while **magic** remains rare, costly, and outlawed."
+        "tr": "Kıtada **Cüceler (Adamen)**, **Merenler** ve **Elfler (Zielenia)** ayrı türlerdir; insan halkları ise ağırlıkla **Stallhart tebaası** ile doğuda *Ern* (halk) ve *Reth* (yönetici/askerî kast) sınıflarına bölünmüş **Arathen** toplumudur.\n\nSaat, cam, gözlük ve yalnız İmparatorluk ile Arathen elindeki barut *\"tanrıların insanlara armağanı\"* sayılır.\n\n**Büyü** ise son derece nadir ve ağır bedellidir; **Denge Konseyi** ve **Engizisyon** tarafından yasaklanmıştır.",
+        "en": "**Dwarves (Adamen)**, **Meren**, and **Elves (Zielenia)** are distinct peoples; eastern **Arathen** divides humanity into *Reth* ruling castes and *Ern* commoners.\n\nClocks, glass, spectacles, and gunpowder (*held solely by Stallhart and Arathen*) are revered as *gifts of the gods*, while **magic** remains rare, costly, and outlawed."
       }
     },
     "specialInstitutions": {

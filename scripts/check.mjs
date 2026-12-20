@@ -80,13 +80,19 @@ dupes(chars, 'karakter', 'characters.json');
 dupes((D['chapters.json'] || {}).chapters, 'bölüm', 'chapters.json');
 dupes((D['kingdoms.json'] || {}).kingdoms, 'devlet', 'kingdoms.json');
 dupes((D['lore.json'] || {}).gods, 'tanrı', 'lore.json');
-const houses = [];
+const houses = [...((D['houses.json'] || {}).unassignedHouses || [])];
 ((D['houses.json'] || {}).provinces || []).forEach(p => (p.houses || []).forEach(h => houses.push(h)));
 dupes(houses, 'hane', 'houses.json');
 
 const ref = (id, where) => { if (id && !charIds.has(id)) err(`${where}: var olmayan karakter → "${id}"`); };
 ((D['kingdoms.json'] || {}).kingdoms || []).forEach(k => ref(k.rulerId, `kingdoms.json › ${k.id}.rulerId`));
-houses.forEach(h => (h.memberIds || []).forEach(id => ref(id, `houses.json › ${h.id}.memberIds`)));
+houses.forEach(h => ['memberIds', 'relatedCharacterIds'].forEach(field => {
+  (h[field] || []).forEach(id => ref(id, `houses.json › ${h.id}.${field}`));
+}));
+const houseIds = new Set(houses.map(h => h.id));
+chars.forEach(c => ['houseId', 'relatedHouseId'].forEach(field => {
+  if (c[field] && !houseIds.has(c[field])) err(`characters.json › ${c.id}.${field}: var olmayan hane → ${c[field]}`);
+}));
 ((D['quotes.json'] || {}).quotes || []).forEach((q, i) => ref(q.speakerId, `quotes.json › #${i}.speakerId`));
 ((D['familytree.json'] || {}).trees || []).forEach(t => {
   const ids = new Set((t.people || []).map(p => p.id));

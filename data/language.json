@@ -710,6 +710,266 @@
           "tr": "Ağır beddua ve infaz hükmü kalıpları",
           "en": "Solemn malediction and imperial execution command"
         }
+      },
+      {
+        "source": "YD-OL-01",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Era galdor!",
+        "meaning": {
+          "tr": "Era kalkanımız olsun!",
+          "en": "May Era be our shield!"
+        },
+        "usage": "Tehlike anında koruma yakarışı; Sin loth, Era galdor kalıbının kısa varyantı."
+      },
+      {
+        "source": "YD-OL-02",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Ernyar silen!",
+        "meaning": {
+          "tr": "Tanrılar duysun!",
+          "en": "Let the gods hear!"
+        },
+        "usage": "Yemin, yakarış veya öfkeli nida."
+      },
+      {
+        "source": "YD-OL-03",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Ernyar lido.",
+        "meaning": {
+          "tr": "Tanrıların hükmü.",
+          "en": "The judgment of the gods."
+        },
+        "usage": "Değiştirilemeyecek bir durumu kabullenmek; isim cümlesi/kalıp."
+      },
+      {
+        "source": "YD-OL-04",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Edron hart!",
+        "meaning": {
+          "tr": "Demir yürek!",
+          "en": "Heart of iron!"
+        },
+        "usage": "Cesaret vermek veya dayanıklılığı övmek; donmuş sıfatlı ünlem."
+      },
+      {
+        "source": "YD-OL-05",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Zin dora!",
+        "meaning": {
+          "tr": "Lanetli kader!",
+          "en": "Cursed fate!"
+        },
+        "usage": "Talihsizliğe tepki; Zindora'nın vurgulu açık biçimi."
+      },
+      {
+        "source": "YD-OL-06",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Namon rakad.",
+        "meaning": {
+          "tr": "Hiçlik aldı.",
+          "en": "The void took it."
+        },
+        "usage": "Kaybedilen veya geri gelmeyecek şey hakkında; özne Namon, geçmiş yüklem rakad, nesne bağlamdan anlaşılır."
+      },
+      {
+        "source": "YD-OL-07",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Onn dor tod.",
+        "meaning": {
+          "tr": "Ölüme kadar onur.",
+          "en": "Honor until death."
+        },
+        "usage": "Askerî veya kişisel bağlılık sözü; onaylı donmuş sıra. Üretken edat dizilişi tod dor; bu istisna genel kuralı değiştirmez."
+      },
+      {
+        "source": "YD-OL-08",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Hanar ra onn.",
+        "meaning": {
+          "tr": "Kan ve onur.",
+          "en": "Blood and honor."
+        },
+        "usage": "Soy şerefini vurgulayan ifade."
+      },
+      {
+        "source": "YD-OL-09",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Fira ra brith.",
+        "meaning": {
+          "tr": "Ateş ve buz.",
+          "en": "Fire and ice."
+        },
+        "usage": "Zıt karakterli veya uzlaşamayan iki kişi; mevcut kelime çiftinin yeni mecazi işlevi."
+      },
+      {
+        "source": "YD-OL-10",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Lun ra zeana.",
+        "meaning": {
+          "tr": "Gece ve kutsal ışık.",
+          "en": "Night and sacred light."
+        },
+        "usage": "Zor zamanlarla ümidin birlikte var olması."
+      },
+      {
+        "source": "YD-OL-11",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Heon ra vorn.",
+        "meaning": {
+          "tr": "Güneş ve ekmek.",
+          "en": "Sun and bread."
+        },
+        "usage": "Sıradan, huzurlu ve yeterli hayat."
+      },
+      {
+        "source": "YD-OL-12",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Vash ra eana.",
+        "meaning": {
+          "tr": "Rüzgâr ve su.",
+          "en": "Wind and water."
+        },
+        "usage": "Denizcilere iyi yolculuk dileği."
+      },
+      {
+        "source": "YD-OL-13",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Dora gydor.",
+        "meaning": {
+          "tr": "Zaman döner.",
+          "en": "Time turns."
+        },
+        "usage": "Kötü günlerin geçmesi veya geçmişin yeniden karşılarına çıkması; fiilsiz özdeyiş, gydor burada döngüsellik bildirir."
+      },
+      {
+        "source": "YD-OL-14",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Cros viena vordor.",
+        "meaning": {
+          "tr": "Ölüm her zaman gelir.",
+          "en": "Death always comes."
+        },
+        "usage": "Mevcut sözlük örneğinin atasözü işlevi."
+      },
+      {
+        "source": "YD-OL-15",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Galdor ohel.",
+        "meaning": {
+          "tr": "Kalkan gibi.",
+          "en": "Like a shield."
+        },
+        "usage": "Güvenilir, koruyucu kişi veya davranış."
+      },
+      {
+        "source": "YD-OL-16",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Loth ohel.",
+        "meaning": {
+          "tr": "Tuzak gibi.",
+          "en": "Like a trap."
+        },
+        "usage": "Güzel görünmesine rağmen tehlikeli teklif veya vaat."
+      },
+      {
+        "source": "YD-OL-17",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Hart lith ohel.",
+        "meaning": {
+          "tr": "Yürek kaya gibi(dir).",
+          "en": "A heart like stone."
+        },
+        "usage": "Dayanıklılık ve kararlılık; mevcut sözlük örneğinin özdeyiş olarak kullanımı. Açıklama editoryal olarak tamamlandı."
+      },
+      {
+        "source": "YD-OL-18",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Lun glew, onerkal.",
+        "meaning": {
+          "tr": "İyi geceler, yoldaş.",
+          "en": "Good night, companion."
+        },
+        "usage": "Samimi gece vedası; mevcut Lun glew ile Onerkal birleşimi. Açıklama editoryal olarak tamamlandı."
+      },
+      {
+        "source": "YD-OL-19",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Eralis nador.",
+        "meaning": {
+          "tr": "Umut asla [gelmez].",
+          "en": "Hope never [comes]."
+        },
+        "usage": "Bağlamdan tamamlanan karamsar/ironik eksiltili söz; Eralis viena nador örneğiyle ilişkili. Açıklama editoryal olarak tamamlandı; tek olası okuma olarak dayatılmaz."
+      },
+      {
+        "source": "YD-OL-20",
+        "category": {
+          "tr": "Yaşayan Dil",
+          "en": "Living Language"
+        },
+        "phrase": "Xes fael, gema fael.",
+        "meaning": {
+          "tr": "İmparator için, vatan için.",
+          "en": "For the Emperor, for the homeland."
+        },
+        "usage": "Sadakat nidası; zorunlu askerî yemin değildir. Açıklama editoryal olarak tamamlandı."
       }
     ]
   },
@@ -8023,6 +8283,1266 @@
       "meaning_en": "On (10)",
       "example": "",
       "example_en": ""
+    },
+    {
+      "word": "Aronhart",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Aron + Hart",
+      "origin_en": "Aron + Hart",
+      "meaning": "Altın yürek. Bağlama göre cömert kişi veya alaycı biçimde yalnız serveti düşünen kimse.",
+      "meaning_en": "Heart of gold",
+      "source": "YD-L-31"
+    },
+    {
+      "word": "Dorahart",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Dora + Hart",
+      "origin_en": "Dora + Hart",
+      "meaning": "Geçmiş özlemi. Geçmiş günlere, kaybedilen insanlara veya eski yaşama özlem.",
+      "meaning_en": "Longing for the past",
+      "source": "YD-L-29"
+    },
+    {
+      "word": "Doralido",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Dora + Lido",
+      "origin_en": "Dora + Lido",
+      "meaning": "Miras hükmü. Sonuçları gelecek kuşaklara uzanan siyasi veya hukuki karar.",
+      "meaning_en": "Inherited judgment",
+      "source": "YD-L-18"
+    },
+    {
+      "word": "Erador",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Era + Dor",
+      "origin_en": "Era + Dor",
+      "meaning": "İlahi sınır, kutsal ölçü. İnsanın aşmaması gerektiğine inanılan manevi sınır.",
+      "meaning_en": "Sacred boundary",
+      "source": "YD-L-01"
+    },
+    {
+      "word": "Eralido",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Era + Lido",
+      "origin_en": "Era + Lido",
+      "meaning": "İlahi hüküm. Tanrısal iradenin sonucu olduğuna inanılan karar veya olay.",
+      "meaning_en": "Divine judgment",
+      "source": "YD-L-04"
+    },
+    {
+      "word": "Erasin",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Era + Sin",
+      "origin_en": "Era + Sin",
+      "meaning": "Kutsala karşı işlenen günah. Sıradan ahlaki kusurdan farklı olarak kutsal değerlere karşı işlendiği düşünülen günah.",
+      "meaning_en": "Sacrilege",
+      "source": "YD-L-03"
+    },
+    {
+      "word": "Erdora",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Era + Dora",
+      "origin_en": "Era + Dora",
+      "meaning": "İlahi kader. Yaşanan olayların tanrısal iradeyle ilişkilendirilmesi.",
+      "meaning_en": "Divine fate",
+      "source": "YD-L-02"
+    },
+    {
+      "word": "Ernyarhart",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Ernyar + Hart",
+      "origin_en": "Ernyar + Hart",
+      "meaning": "Tanrılara duyulan gönül bağlılığı. On Beşlere karşı samimi ve kişisel inanç.",
+      "meaning_en": "Devotion to the gods",
+      "source": "YD-L-07"
+    },
+    {
+      "word": "Galdonn",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Galdor + Onn",
+      "origin_en": "Galdor + Onn",
+      "meaning": "Kalkan onuru. Koruma görevi ve silah arkadaşlarına sadakatten doğan kişisel onur.",
+      "meaning_en": "Shield honor",
+      "source": "YD-L-21"
+    },
+    {
+      "word": "Gemahart",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Gema + Hart",
+      "origin_en": "Gema + Hart",
+      "meaning": "Yurt yüreği. Memlekete, toprağa ve doğduğu eve bağlılık.",
+      "meaning_en": "Love of homeland",
+      "source": "YD-L-26"
+    },
+    {
+      "word": "Glewhart",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Glew + Hart",
+      "origin_en": "Glew + Hart",
+      "meaning": "Parlak yürek. Cesareti ve dürüstlüğüyle saygınlık kazanmış kimse.",
+      "meaning_en": "Bright heart",
+      "source": "YD-L-24"
+    },
+    {
+      "word": "Hanlido",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Hanar + Lido",
+      "origin_en": "Hanar + Lido",
+      "meaning": "Soy hükmü. Soy, miras ve veraset hakkında verilen karar.",
+      "meaning_en": "Lineage judgment",
+      "source": "YD-L-13"
+    },
+    {
+      "word": "Hanonn",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Han + Onn",
+      "origin_en": "Han + Onn",
+      "meaning": "Kan onuru. Kişinin ailesinin ve soyunun itibarını koruma anlayışı.",
+      "meaning_en": "Honor of blood",
+      "source": "YD-L-19"
+    },
+    {
+      "word": "Hanvez",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Han + Vez",
+      "origin_en": "Han + Vez",
+      "meaning": "Kan borcu. Büyünün bedeline verilen halk adı; ayrı büyü türü değildir. Bedeli kana indirgemez (L-001, KT-01).",
+      "meaning_en": "Blood debt",
+      "source": "YD-L-08"
+    },
+    {
+      "word": "Lidron",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Lido + Ron",
+      "origin_en": "Lido + Ron",
+      "meaning": "Demir hüküm. Kesin, tavizsiz veya değiştirilmesi güç karar.",
+      "meaning_en": "Iron judgment",
+      "source": "YD-L-16"
+    },
+    {
+      "word": "Lodlido",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Lodal + Lido",
+      "origin_en": "Lodal + Lido",
+      "meaning": "Yalan hüküm. Haksız veya sahte delile dayandığı düşünülen karar; eleştirel tabir.",
+      "meaning_en": "False judgment",
+      "source": "YD-L-14"
+    },
+    {
+      "word": "Lodron",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Lodal + Ron",
+      "origin_en": "Lodal + Ron",
+      "meaning": "Sahte demir. Sözüne güvenilmeyen, yeminini bozan kişi; Edron'un kültürel karşıtı.",
+      "meaning_en": "False iron",
+      "source": "YD-L-17"
+    },
+    {
+      "word": "Lunhart",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Lun + Hart",
+      "origin_en": "Lun + Hart",
+      "meaning": "Gece yüreği. İçine kapanık, duygularını gizleyen kimse.",
+      "meaning_en": "Night heart",
+      "source": "YD-L-28"
+    },
+    {
+      "word": "Namhart",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Na + Hart",
+      "origin_en": "Na + Hart",
+      "meaning": "Boş yürek. Ümitsiz, manevi açıdan tükenmiş kimse.",
+      "meaning_en": "Empty heart",
+      "source": "YD-L-27"
+    },
+    {
+      "word": "Ohehan",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Ohe + Han",
+      "origin_en": "Ohe + Han",
+      "meaning": "Kan yankısı. Atalardan devralınan şöhret, itibar veya geçmişin yükü.",
+      "meaning_en": "Echo of blood",
+      "source": "YD-L-23"
+    },
+    {
+      "word": "Onnkal",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Onn + Kal",
+      "origin_en": "Onn + Kal",
+      "meaning": "Onur yolu. Onurunu korumak uğruna benimsediği yaşam biçimi.",
+      "meaning_en": "Path of honor",
+      "source": "YD-L-20"
+    },
+    {
+      "word": "Ronhart",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Ron + Hart",
+      "origin_en": "Ron + Hart",
+      "meaning": "Demir yürek. Korkuya ve zorluğa dayanıklı kişi; bağlama göre duygusuzluk.",
+      "meaning_en": "Iron heart",
+      "source": "YD-L-22"
+    },
+    {
+      "word": "Vezdor",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Vez + Dor",
+      "origin_en": "Vez + Dor",
+      "meaning": "Büyünün sınırı. Elde edilebilecek gücün ve ödenebilecek bedelin sınırına ilişkin genel kavram; sayısal sınır koymaz.",
+      "meaning_en": "Limit of magic",
+      "source": "YD-L-09"
+    },
+    {
+      "word": "Vezhan",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Vez + Han",
+      "origin_en": "Vez + Han",
+      "meaning": "Büyü kanı. Büyüye yatkın olduğuna inanılan soy veya kişi; kesin kalıtım yasası değildir (L-003/004).",
+      "meaning_en": "Blood of magic",
+      "source": "YD-L-11"
+    },
+    {
+      "word": "Vezlido",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Vez + Lido",
+      "origin_en": "Vez + Lido",
+      "meaning": "Gizli hüküm. Kamuya açıklanmayan karar veya siyasi mutabakat.",
+      "meaning_en": "Secret judgment",
+      "source": "YD-L-15"
+    },
+    {
+      "word": "Vornhan",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Vorn + Han",
+      "origin_en": "Vorn + Han",
+      "meaning": "Ekmek bağı. Akraba olmadan uzun süre aynı sofrayı paylaşanlar arasındaki yakınlık.",
+      "meaning_en": "Bread bond",
+      "source": "YD-L-30"
+    },
+    {
+      "word": "Vornkal",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Vorn + Kal",
+      "origin_en": "Vorn + Kal",
+      "meaning": "Ekmek yolu. İnsanın geçimini sağladığı meslek veya çalışma biçimi.",
+      "meaning_en": "Path of bread",
+      "source": "YD-L-25"
+    },
+    {
+      "word": "Zeanhart",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Zean + Hart",
+      "origin_en": "Zean + Hart",
+      "meaning": "Saf yürek. Samimi inanç, içten dindarlık; gösteriş için ibadet etmeme.",
+      "meaning_en": "Pure heart",
+      "source": "YD-L-05"
+    },
+    {
+      "word": "Zeanvol",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Zeana + Vol",
+      "origin_en": "Zeana + Vol",
+      "meaning": "Kutsal nefes. Kutsama, hayır duası veya manevi esenlik.",
+      "meaning_en": "Sacred breath",
+      "source": "YD-L-06"
+    },
+    {
+      "word": "Zetme",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Zeth + Me",
+      "origin_en": "Zeth + Me",
+      "meaning": "Ruh kaybı, benliğin yitimi. Metafizik kayıpları anlatan genel terim; yeni mekanizma veya ruhun tamamının yok olması hakkında hüküm değildir.",
+      "meaning_en": "Loss of self",
+      "source": "YD-L-10"
+    },
+    {
+      "word": "Zinme",
+      "pos": "İsim / sözlüksel bileşik",
+      "pos_en": "Noun / lexical compound",
+      "origin": "Zin + Me",
+      "origin_en": "Zin + Me",
+      "meaning": "Lanetli ruh. Uğursuz veya manevi açıdan yozlaşmış kabul edilen kişi; metafizik teşhis değildir.",
+      "meaning_en": "Cursed soul",
+      "source": "YD-L-12"
+    }
+  ],
+  "sayings": [
+    {
+      "id": "TAR-01",
+      "expression": "Sağır Reanloth bile duydu.",
+      "meaning": "Herkesin bildiği, sır olmaktan çıkmış mesele."
+    },
+    {
+      "id": "TAR-02",
+      "expression": "Reanloth'a davul çalmak.",
+      "meaning": "Boşuna laf anlatmak."
+    },
+    {
+      "id": "TAR-03",
+      "expression": "Craes'in öteki gözüyle bakmak.",
+      "meaning": "Görmek istemediği bir gerçeği görmezden gelmek."
+    },
+    {
+      "id": "TAR-04",
+      "expression": "Merethorn'un merhametine kalmak.",
+      "meaning": "Kurtuluş ümidi kalmamak."
+    },
+    {
+      "id": "TAR-05",
+      "expression": "Mazurekt'in tacını giymek.",
+      "meaning": "Haksız yere elde ettiği iktidarın bedelini ödemeye yaklaşmak."
+    },
+    {
+      "id": "TAR-06",
+      "expression": "Garnor'un sabrıyla beklemek.",
+      "meaning": "Uzun yıllar boyunca sırasının gelmesini beklemek."
+    },
+    {
+      "id": "TAR-07",
+      "expression": "Altın kafese girmek.",
+      "meaning": "Refah karşılığında özgürlüğünü kaybetmek."
+    },
+    {
+      "id": "TAR-08",
+      "expression": "Nadima'nın kışına kalmak.",
+      "meaning": "Siyasi bakımdan zor ve belirsiz bir döneme girmek."
+    },
+    {
+      "id": "TAR-09",
+      "expression": "Lunrye'nin kurdu olmak.",
+      "meaning": "Küçümsendiği hâlde tehlikeli ve güçlü çıkmak."
+    },
+    {
+      "id": "TAR-10",
+      "expression": "Merethorn'u mezarında güldürmek.",
+      "meaning": "Olağanüstü zalimce bir iş yapmak."
+    },
+    {
+      "id": "TAR-11",
+      "expression": "İkinci bir Kırık Taç beklemek.",
+      "meaning": "Bir iç savaşın veya veraset krizinin yaklaştığını düşünmek."
+    },
+    {
+      "id": "TAR-12",
+      "expression": "Sağır İmparator'a sır vermek.",
+      "meaning": "Bir sırrı güvende sanarak yanlış kişiye emanet etmek."
+    },
+    {
+      "id": "DIN-01",
+      "expression": "Harp'a edilen dua, Hekim'den çalınır.",
+      "meaning": "Savaş ve yıkımın bedelini hayat öder."
+    },
+    {
+      "id": "DIN-02",
+      "expression": "Saatçi unutmaz, Zeval beklemez.",
+      "meaning": "Geçmiş silinmez, ölüm ertelenemez."
+    },
+    {
+      "id": "DIN-03",
+      "expression": "Hakim'in sustuğu yerde İsyan konuşur.",
+      "meaning": "Adaletin yokluğu isyanı doğurur."
+    },
+    {
+      "id": "DIN-04",
+      "expression": "Avcı iz sürer, İhtiras uçuruma sürer.",
+      "meaning": "Ölçülü amaç ile kör hırs arasındaki fark."
+    },
+    {
+      "id": "DIN-05",
+      "expression": "Desise'nin sofrasında hakikat aç kalır.",
+      "meaning": "Yalanın hüküm sürdüğü yerde doğru söze yer yoktur."
+    },
+    {
+      "id": "DIN-06",
+      "expression": "Mimar'ın taşı, Tufan'ın sınavından geçer.",
+      "meaning": "Bir şeyin sağlamlığı felaket anında anlaşılır."
+    },
+    {
+      "id": "DIN-07",
+      "expression": "Sükun'un da günahı vardır.",
+      "meaning": "Zulüm karşısında sessiz kalmak masumiyet değildir."
+    },
+    {
+      "id": "DIN-08",
+      "expression": "Maraz kapıyı çalar, Zeval içeri girer.",
+      "meaning": "Hastalık ölümün habercisi olabilir."
+    },
+    {
+      "id": "DIN-09",
+      "expression": "Muhafız'ın kalkanı vardır, kulağı yoktur.",
+      "meaning": "Koruyucu olmak her zaman merhametli olmak değildir."
+    },
+    {
+      "id": "DIN-10",
+      "expression": "Hardir doymadan insan doyamaz.",
+      "meaning": "Doyumsuz hırsın sonu yoktur."
+    },
+    {
+      "id": "DIN-11",
+      "expression": "Tanrılar on beş, insanın canı bir.",
+      "meaning": "İnsan gücünün ve fedakârlığının sınırı vardır."
+    },
+    {
+      "id": "DIN-12",
+      "expression": "Her duanın bir borcu vardır.",
+      "meaning": "İnanç aynı zamanda sorumluluk gerektirir."
+    },
+    {
+      "id": "DIN-13",
+      "expression": "Bir dal isteyen, Denge Ağacı'nı kesmesin.",
+      "meaning": "Küçük bir çıkar uğruna bütünü yok etmemek gerekir."
+    },
+    {
+      "id": "DIN-14",
+      "expression": "Dengeyi bozan, altında kalır.",
+      "meaning": "Aşırılığın sonuçları dönüp sahibini bulur."
+    },
+    {
+      "id": "DIN-15",
+      "expression": "Era'nın dünyasında karşılıksız nimet olmaz.",
+      "meaning": "Her kazancın bir bedeli vardır."
+    },
+    {
+      "id": "TAN-01",
+      "expression": "Lodvez'in dilini yutmuş.",
+      "meaning": "Çok iyi yalan söyleyen kimse."
+    },
+    {
+      "id": "TAN-02",
+      "expression": "Lodvez'in aynasına bakmak.",
+      "meaning": "Aldatıcı bir görüntüye inanmak."
+    },
+    {
+      "id": "TAN-03",
+      "expression": "Gydor'un defterine yazmak.",
+      "meaning": "Bir şeyi asla unutmamak."
+    },
+    {
+      "id": "TAN-04",
+      "expression": "Gydor'u bile usandırmak.",
+      "meaning": "Bir işi gereğinden fazla uzatmak."
+    },
+    {
+      "id": "TAN-05",
+      "expression": "Nazeth'in eşiğinde olmak.",
+      "meaning": "Ölümün kıyısında olmak."
+    },
+    {
+      "id": "TAN-06",
+      "expression": "Zetus'un eline düşmek.",
+      "meaning": "Ağır hastalığa yakalanmak."
+    },
+    {
+      "id": "TAN-07",
+      "expression": "Eanhar'ın yüzüne gülmesi.",
+      "meaning": "Hastalıktan kurtulmak, yeniden sağlığına kavuşmak."
+    },
+    {
+      "id": "TAN-08",
+      "expression": "Garator'un kanını taşımak.",
+      "meaning": "Kavgacı ve savaşçı olmak."
+    },
+    {
+      "id": "TAN-09",
+      "expression": "Lomera'nın uykusuna yatmak.",
+      "meaning": "Çevresinde olup bitenlere kayıtsız kalmak."
+    },
+    {
+      "id": "TAN-10",
+      "expression": "Lidros'un terazisini şaşırtmak.",
+      "meaning": "Adaleti yanıltmak."
+    },
+    {
+      "id": "TAN-11",
+      "expression": "Hardir'in sofrasına oturmak.",
+      "meaning": "Hırslarının esiri olmaya başlamak."
+    },
+    {
+      "id": "TAN-12",
+      "expression": "Raxes'in gözünden kaçmak.",
+      "meaning": "Çok dikkatli birinin fark etmediği bir iş yapmak."
+    },
+    {
+      "id": "TAN-13",
+      "expression": "Raxes'in izine düşmek.",
+      "meaning": "Bir meselenin veya kişinin peşine kararlılıkla düşmek."
+    },
+    {
+      "id": "TAN-14",
+      "expression": "On beşini birden kızdırmak.",
+      "meaning": "Başına gelebilecek bütün belaları üzerine çekmek."
+    },
+    {
+      "id": "TAN-15",
+      "expression": "Dengenin ipini koparmak.",
+      "meaning": "Ölçüyü tamamen kaçırmak."
+    },
+    {
+      "id": "KAN-01",
+      "expression": "Muhafız gibi dur.",
+      "meaning": "Mevziyi terk etmemek."
+    },
+    {
+      "id": "KAN-02",
+      "expression": "Mimar'ın temeli.",
+      "meaning": "Kalıcı, güvenilir şey."
+    },
+    {
+      "id": "KAN-03",
+      "expression": "Hardir'in pençesi seni yakaladı.",
+      "meaning": "Hırsına yenik düşmek."
+    },
+    {
+      "id": "KAN-04",
+      "expression": "Saatçi'nin gözü önünde.",
+      "meaning": "Hafıza adına yemin etmek."
+    },
+    {
+      "id": "KAN-05",
+      "expression": "Veleris önünde.",
+      "meaning": "Hakikat adına tanıklık yemini."
+    },
+    {
+      "id": "SAR-01",
+      "expression": "Taç altındandır, gölgesi demirden.",
+      "meaning": "İktidarın görünüşü görkemli, gerçekliği ağırdır."
+    },
+    {
+      "id": "SAR-02",
+      "expression": "Kılıç bir adamı, mühür bin adamı öldürür.",
+      "meaning": "Bürokratik yetkinin yıkıcı gücü."
+    },
+    {
+      "id": "SAR-03",
+      "expression": "Altın kafesin de kilidi demirdendir.",
+      "meaning": "Ayrıcalık, esareti ortadan kaldırmaz."
+    },
+    {
+      "id": "SAR-04",
+      "expression": "Sarayın kapısı büyüdükçe anahtarı küçülür.",
+      "meaning": "Büyük iktidarların kaderi küçük ayrıntılara bağlı olabilir."
+    },
+    {
+      "id": "ASK-01",
+      "expression": "Haritada kış olmaz.",
+      "meaning": "Savaş planlarının gerçek koşulları göz ardı etmesini eleştirir."
+    },
+    {
+      "id": "HAL-01",
+      "expression": "Kağan değişir, öküz yine tarlaya koşulur.",
+      "meaning": "İktidar değişse de halkın yükü değişmez."
+    },
+    {
+      "id": "HAL-02",
+      "expression": "Baronun atı arpa yer, köylüsü dua eder.",
+      "meaning": "Sınıfsal adaletsizlik."
+    },
+    {
+      "id": "HAL-03",
+      "expression": "Boş ambara on beş tanrı sığar.",
+      "meaning": "İnanç tek başına açlığı gidermez; alaycı bir söz."
+    },
+    {
+      "id": "MUH-01",
+      "expression": "Tanrılar susar, rahipler konuşur.",
+      "meaning": "Dinî otoritenin sorgulanması."
+    },
+    {
+      "id": "MUH-02",
+      "expression": "Tanrılar susalı beri rahiplerin sesi çok çıktı.",
+      "meaning": "Mabed'in otoritesine yönelik eleştiri."
+    },
+    {
+      "id": "MUH-03",
+      "expression": "Dua göğe çıkar, vergi saraya gider.",
+      "meaning": "Devlet ve din düzenine yönelik halk eleştirisi."
+    },
+    {
+      "id": "MUH-04",
+      "expression": "Bir gün Hakim de yargılanır.",
+      "meaning": "Mevcut adalet düzenine başkaldırı."
+    },
+    {
+      "id": "MUH-05",
+      "expression": "Kutsal kan da yere dökülünce kızıldır.",
+      "meaning": "Hanedan üstünlüğünü reddetmek."
+    },
+    {
+      "id": "BED-01",
+      "expression": "On Beşler aşkına!",
+      "meaning": "Şaşkınlık, sabırsızlık."
+    },
+    {
+      "id": "BED-02",
+      "expression": "Era'nın aşkına!",
+      "meaning": "Rica, bıkkınlık."
+    },
+    {
+      "id": "BED-03",
+      "expression": "Zeval alsın!",
+      "meaning": "Öfke, lanet."
+    },
+    {
+      "id": "BED-04",
+      "expression": "Zetus seni bulsun!",
+      "meaning": "Ağır beddua."
+    },
+    {
+      "id": "BED-05",
+      "expression": "Nazeth adını ansın!",
+      "meaning": "Ölüm dileği içeren ağır beddua."
+    },
+    {
+      "id": "BED-06",
+      "expression": "Tufan götürsün!",
+      "meaning": "Gündelik kızgınlık."
+    },
+    {
+      "id": "BED-07",
+      "expression": "Lodvez'in dölü!",
+      "meaning": "Yalancı veya düzenbaz kişiye hakaret."
+    },
+    {
+      "id": "BED-08",
+      "expression": "Hardir'in köpeği!",
+      "meaning": "Açgözlü ve hırslı kişiye hakaret."
+    },
+    {
+      "id": "BED-09",
+      "expression": "Lidros dilini tartsın!",
+      "meaning": "Yalan söylediğinden şüphelenilen kişiye."
+    },
+    {
+      "id": "BED-10",
+      "expression": "Saatçi seni unutsun!",
+      "meaning": "Bir kişinin adının ve hatırasının silinmesini dilemek."
+    },
+    {
+      "id": "BED-11",
+      "expression": "Reanloth'un kulağına söyle!",
+      "meaning": "İnanılmayan bir bahaneye karşı alaycı cevap."
+    },
+    {
+      "id": "BED-12",
+      "expression": "On beşinin de laneti üzerine olsun!",
+      "meaning": "En ağır dinî beddualardan biri olarak kullanılabilir."
+    },
+    {
+      "id": "BED-13",
+      "expression": "Külün bile kalmasın!",
+      "meaning": "Yok olma dileği."
+    },
+    {
+      "id": "BED-14",
+      "expression": "Mazurekt'in tacı başına!",
+      "meaning": "Hain veya gaspçı kabul edilen kişiye beddua."
+    },
+    {
+      "id": "DUA-01",
+      "expression": "Era yolunu açık etsin.",
+      "meaning": "Yolcu uğurlama."
+    },
+    {
+      "id": "DUA-02",
+      "expression": "Raxes yolunu gözetsin.",
+      "meaning": "Seyahat ve av öncesi."
+    },
+    {
+      "id": "DUA-03",
+      "expression": "Galdra kalkanın olsun.",
+      "meaning": "Askeri uğurlama."
+    },
+    {
+      "id": "DUA-04",
+      "expression": "Eanhar elini üzerinden çekmesin.",
+      "meaning": "Hastalara iyi dilek."
+    },
+    {
+      "id": "DUA-05",
+      "expression": "Lomera hanene huzur versin.",
+      "meaning": "Ailelere ve ev sahiplerine."
+    },
+    {
+      "id": "DUA-06",
+      "expression": "Brikon ocağını sağlam tutsun.",
+      "meaning": "Yeni ev ve yuva sahiplerine."
+    },
+    {
+      "id": "DUA-07",
+      "expression": "Veleris aklını aydınlatsın.",
+      "meaning": "Öğrencilere, alimlere."
+    },
+    {
+      "id": "DUA-08",
+      "expression": "Gydor güzel günlerini saklasın.",
+      "meaning": "Sevdiklerine iyi dilek."
+    },
+    {
+      "id": "DUA-09",
+      "expression": "Vazmer yolundan uzak dursun.",
+      "meaning": "Denizcileri uğurlama."
+    },
+    {
+      "id": "DUA-10",
+      "expression": "Dengen daim olsun.",
+      "meaning": "Genel selamlama veya vedalaşma."
+    },
+    {
+      "id": "DUA-11",
+      "expression": "On Beşler seni gözetsin.",
+      "meaning": "Genel koruma dileği."
+    },
+    {
+      "id": "DUA-12",
+      "expression": "Era adını unutmasın.",
+      "meaning": "Cenaze ve son vedalaşma."
+    },
+    {
+      "id": "YD-T-01",
+      "expression": "Craes'e bir göz yetti.",
+      "meaning": "İmkânların yetersizliğini bahane edenlere söylenir.",
+      "context": "I. Craes, tek gözünü kaybetti."
+    },
+    {
+      "id": "YD-T-02",
+      "expression": "Garnor daha tahta çıkmadı.",
+      "meaning": "Bir işin gerçekleşmesine daha çok zaman var.",
+      "context": "Garnor'un 1163–1197 başvezirliği."
+    },
+    {
+      "id": "YD-T-03",
+      "expression": "Nadima'nın oğlu çıkmak.",
+      "meaning": "Temelsiz bir miras veya hak iddiasında bulunmak.",
+      "context": "I. Nadima varis bırakmadı."
+    },
+    {
+      "id": "YD-T-04",
+      "expression": "Mazurekt kadar saltanat sürmek.",
+      "meaning": "Elde ettiği makamı kısa sürede kaybetmek.",
+      "context": "1275–1276 saltanatı."
+    },
+    {
+      "id": "YD-T-08",
+      "expression": "Merethorn'dan af, Tufan'dan kuru gömlek bekleme.",
+      "meaning": "İmkânsız bir beklentiye kapılmamak.",
+      "context": "I. Merethorn'un zulmü ve Vazmer'in fırtına/yıkım alanı."
+    },
+    {
+      "id": "YD-T-12",
+      "expression": "Gulon'un selamını vermek.",
+      "meaning": "Sadık göründüğü kişiye açıkça başkaldırmak.",
+      "context": "Gulon'un Jega Cal'a İsyan Selamı."
+    },
+    {
+      "id": "YD-T-14",
+      "expression": "Remal'in yaşını saymak.",
+      "meaning": "Çıkar uğruna kanunların nasıl esnetildiğini hatırlatmak.",
+      "context": "II. Remal'in 14 yaşında tahta çıkışı; 16 yaş kuralı."
+    },
+    {
+      "id": "YD-T-18",
+      "expression": "Atrion'un affı.",
+      "meaning": "Bağışlanmış görünmesine rağmen gözetim altında tutulmak.",
+      "context": "I. Atrion'un Altın Kafes Metodu."
+    },
+    {
+      "id": "YD-T-19",
+      "expression": "Mazurekt'in tacı başına bol geldi.",
+      "meaning": "Hak etmediği makamın ağırlığını taşıyamamak.",
+      "context": "Mazurekt'in gaspı ve düşüşü."
+    },
+    {
+      "id": "YD-T-25",
+      "expression": "Elron toprağı sattı, taşın derdi köylüye kaldı.",
+      "meaning": "Yöneticilerin kararlarının bedelini halkın ödemesi.",
+      "context": "Elron'un bazı eski Arathen topraklarını satması; sonuç ifadesi halk yorumu."
+    },
+    {
+      "id": "YD-D-01",
+      "expression": "Era bir, derdi on beş.",
+      "meaning": "Bir sorunun çözülürken birçok yeni sorun doğurması.",
+      "context": "Era'nın tekliği ve on beş tanrılı Konsey; alaycı halk söylemi."
+    },
+    {
+      "id": "YD-D-03",
+      "expression": "Denge Ağacı'na balta vurmak.",
+      "meaning": "Kendi varlığını sürdüren düzeni kendi eliyle yok etmek.",
+      "context": "İkinci Ezgi; DIN-13 ile aynı motifin farklı deyim biçimi."
+    },
+    {
+      "id": "YD-D-06",
+      "expression": "Kaos'un ipiyle Ordo'nun düğümünü atmak.",
+      "meaning": "Düzensiz araçlarla düzen kurmaya çalışmak.",
+      "context": "Era'nın iki yüzü, Kaos ve Ordo."
+    },
+    {
+      "id": "YD-D-08",
+      "expression": "Zeval'in acelesi yoktur.",
+      "meaning": "Ölümün eninde sonunda geleceğini hatırlatan söz.",
+      "context": "Nazeth'in ölüm alanı; DIN-02 ile farklı vurgu, çelişen nesnel hüküm değil."
+    },
+    {
+      "id": "YD-D-11",
+      "expression": "Saatçi'den dününü istemek.",
+      "meaning": "Geri alınamayacak bir şeyin peşinde koşmak.",
+      "context": "Gydor'un zaman ve hafıza alanı."
+    },
+    {
+      "id": "YD-D-14",
+      "expression": "Hakim'in terazisi kimin elinde?",
+      "meaning": "Adaletin tarafsızlığını sorgulayan siyasi ve halk söylemi.",
+      "context": "Lidros ve farklı adalet yorumları; yeni hukuk hükmü değil."
+    },
+    {
+      "id": "YD-D-17",
+      "expression": "Lomera'nın yorganına saklanmak.",
+      "meaning": "Huzur ve tarafsızlık bahanesiyle sorumluluktan kaçmak.",
+      "context": "Sükun'un pasifliği; TAN-09 ile yakın anlamlı ayrı deyim."
+    },
+    {
+      "id": "YD-D-19",
+      "expression": "Sükun'un şarabı bitmiş.",
+      "meaning": "Barışın bozulmaya, kavganın başlamaya yakın olması.",
+      "context": "Ateşkeste Lomera adına şarap dökülmesi."
+    },
+    {
+      "id": "YD-D-21",
+      "expression": "Lodvez'e yalan satmak.",
+      "meaning": "Kendisinden daha kurnaz birini kandırmaya kalkışmak.",
+      "context": "Desise'nin yanılsama ve tuzak alanı."
+    },
+    {
+      "id": "YD-D-23",
+      "expression": "Bir mumluk aklı yok.",
+      "meaning": "Akılsız veya düşüncesiz kimseye yönelik küçümseme.",
+      "context": "Veleris adına alimlerin mum yakması."
+    },
+    {
+      "id": "YD-D-25",
+      "expression": "Tufan'ın yıktığını Mimar bile kuramaz.",
+      "meaning": "Onarılması mümkün olmayan büyük zarar.",
+      "context": "Vazmer–Brikon karşıtlığı; mecaz, ilahi gücün nesnel sınırı değil."
+    },
+    {
+      "id": "YD-D-29",
+      "expression": "Hekim'in bir günü, kralın bir hazinesinden kıymetlidir.",
+      "meaning": "Sağlığın ve yaşamın servetten üstün olması.",
+      "context": "Eanhar'ın şifa ve yaşam alanı; ölüm duasındaki fazladan gün."
+    },
+    {
+      "id": "YD-D-32",
+      "expression": "Hardir'in karnı doymaz.",
+      "meaning": "Elindekiyle yetinmeyen açgözlü kişi.",
+      "context": "İhtiras'ın doyumsuzluğu; DIN-10 ile yakın anlamlı kısa halk varyantı."
+    },
+    {
+      "id": "YD-D-33",
+      "expression": "Raxes'e iz öğretmek.",
+      "meaning": "Bir ustaya kendi işini öğretmeye kalkışmak.",
+      "context": "Avcı'nın iz sürme alanı."
+    },
+    {
+      "id": "YD-U-01",
+      "expression": "Era sabır versin!",
+      "meaning": "Bıkkınlık, tahammülsüzlük.",
+      "context": "Era'nın yaratıcı konumu."
+    },
+    {
+      "id": "YD-U-03",
+      "expression": "Galdra'nın kalkanı adına!",
+      "meaning": "Tehlike karşısında şaşkınlık; askerler arasında.",
+      "context": "Muhafız ve kalkanı."
+    },
+    {
+      "id": "YD-U-04",
+      "expression": "Saatçi, şu vakti geçir!",
+      "meaning": "Sabırsızlık, sıkıcı bir işin bitmesini istemek.",
+      "context": "Gydor'un zaman alanı."
+    },
+    {
+      "id": "YD-U-05",
+      "expression": "Hangi tanrıyı kızdırdık yine?",
+      "meaning": "Ardı ardına gelen talihsizliklere tepki.",
+      "context": "On beş tanrılı Konsey; halk yorumu."
+    },
+    {
+      "id": "YD-U-07",
+      "expression": "On beşi de şahidim!",
+      "meaning": "Söylenen sözün doğruluğunu vurgulamak.",
+      "context": "Konsey panteonu."
+    },
+    {
+      "id": "YD-Y-01",
+      "expression": "Kanım ve adım üzerine.",
+      "meaning": "Soy şerefi ve kişisel itibar üzerine edilen yemin.",
+      "context": "Soy ve onur kültürü."
+    },
+    {
+      "id": "YD-Y-03",
+      "expression": "Lidros hükmümü, Gydor sözümü bilsin.",
+      "meaning": "Adalet ve hafıza adına verilen ciddi söz.",
+      "context": "Hakim ve Saatçi."
+    },
+    {
+      "id": "YD-Y-04",
+      "expression": "Yalanım varsa Veleris mumumu söndürsün.",
+      "meaning": "Doğru söylediğini vurgulayan yemin.",
+      "context": "Bilge'nin mum ritüeli ve hakikat tanıklığı."
+    },
+    {
+      "id": "YD-Y-06",
+      "expression": "Atalarımın adı üzerine.",
+      "meaning": "Soylu ve köklü ailelerde kullanılan kişisel yemin.",
+      "context": "Soy ve ataların itibarı."
+    },
+    {
+      "id": "YD-Y-07",
+      "expression": "Sözüm demir, şahidim Era.",
+      "meaning": "Kesin söz verme.",
+      "context": "Edron kavramı ve Era."
+    },
+    {
+      "id": "YD-DU-03",
+      "expression": "Harp seni görsün, Maraz görmesin.",
+      "meaning": "Sefere çıkan savaşçıya.",
+      "context": "Garator ve Zetus."
+    },
+    {
+      "id": "YD-DU-05",
+      "expression": "Brikon taşını, Era haneni korusun.",
+      "meaning": "Yeni ev kuranlara.",
+      "context": "Mimar ve yaratıcı Era."
+    },
+    {
+      "id": "YD-DU-06",
+      "expression": "Çocuğunun adını Saatçi uzun yazsın.",
+      "meaning": "Yeni doğan çocuk için uzun ömür dileği.",
+      "context": "Gydor'un zaman ve hafıza alanı; mecaz."
+    },
+    {
+      "id": "YD-DU-11",
+      "expression": "Bir sonraki güneşte görüşelim.",
+      "meaning": "Gündelik vedalaşma.",
+      "context": "Ortak Lisan'da Heon ve Yunghe güneş/zaman imgeleri."
+    },
+    {
+      "id": "YD-BE-02",
+      "expression": "On Beşler adını birbirine sorsun!",
+      "meaning": "Hiçbir tanrının kişiyi tanımamasını dilemek; ağır beddua.",
+      "context": "Konsey ve adın silinmesi motifi; metafizik sonuç iddiası yok."
+    },
+    {
+      "id": "YD-BE-05",
+      "expression": "Brikon evinin temelini unutsun!",
+      "meaning": "Yuvanın ve düzenin yıkılmasını dilemek.",
+      "context": "Mimar'ın inşa ve kalıcılık alanı."
+    },
+    {
+      "id": "YD-BE-07",
+      "expression": "Raxes izini kaybetmesin!",
+      "meaning": "Bir düşmanın kaçamamasını dilemek.",
+      "context": "Avcı'nın iz sürme alanı."
+    },
+    {
+      "id": "YD-BE-09",
+      "expression": "Denge Ağacı'nda gölgen olmasın!",
+      "meaning": "Manevi dışlanma ve yalnızlık dileği.",
+      "context": "İkinci Ezgi; mecaz."
+    },
+    {
+      "id": "YD-K-04",
+      "expression": "Kın yiğidi!",
+      "meaning": "Savaşmadan kahramanlık taslayan kimse.",
+      "context": "Kılıç ve askerlik kültürü."
+    },
+    {
+      "id": "YD-K-07",
+      "expression": "Örs kırığı!",
+      "meaning": "Özellikle zanaatkârlar arasında beceriksiz kişi.",
+      "context": "Demircilik ve zanaat kültürü."
+    },
+    {
+      "id": "YD-K-10",
+      "expression": "Boş kalkan!",
+      "meaning": "Gösterişli fakat işe yaramaz kimse.",
+      "context": "Kalkan ve askerlik kültürü."
+    },
+    {
+      "id": "YD-K-11",
+      "expression": "Mühür yalayıcısı!",
+      "meaning": "Devlet adamlarına dalkavukluk eden kişi.",
+      "context": "İmparatorluk mühür ve makam kültürü."
+    },
+    {
+      "id": "YD-K-13",
+      "expression": "Kâtip sıçanı!",
+      "meaning": "Yozlaşmış veya korkak bürokrat.",
+      "context": "Kâtiplik ve kayıt kültürü."
+    },
+    {
+      "id": "YD-K-15",
+      "expression": "Mühürsüz piç!",
+      "meaning": "Soy ve meşruiyet üzerinden aristokratik aşağılama.",
+      "context": "Soy, meşruiyet, mühür; hukuk terimi değildir."
+    },
+    {
+      "id": "YD-K-22",
+      "expression": "Hanedanın uyuz köpeği!",
+      "meaning": "Hanedan mensuplarına dalkavukluk edenlere yönelik siyasi küfür.",
+      "context": "Hanedan ve himaye ilişkileri."
+    },
+    {
+      "id": "YD-H-04",
+      "expression": "Zenginin köpeği tok, yoksulun duası çok.",
+      "meaning": "Sınıfsal eşitsizlik.",
+      "context": "Servet farklılıkları; HAL-02/03 ile ortak motif."
+    },
+    {
+      "id": "YD-H-07",
+      "expression": "Borçlu horoz ötmeden uyanır.",
+      "meaning": "Borç yüzünden huzursuz olmak.",
+      "context": "Gündelik geçim ve borç ilişkileri."
+    },
+    {
+      "id": "YD-H-13",
+      "expression": "Tohum Kağan'ın fermanını okumaz.",
+      "meaning": "Doğanın siyasi iradeye göre hareket etmemesi.",
+      "context": "Tarım ve imparatorluk ferman kültürü."
+    },
+    {
+      "id": "YD-H-17",
+      "expression": "Hasadı görmeden çuval dikme.",
+      "meaning": "Sonucu belli olmayan bir iş için erkenden hazırlık yapmamak.",
+      "context": "Tarım kültürü."
+    },
+    {
+      "id": "YD-H-21",
+      "expression": "Komşunun ocağı sönmüşse senin çorban da soğuktur.",
+      "meaning": "Toplumsal dayanışma.",
+      "context": "Hane ve komşuluk kültürü."
+    },
+    {
+      "id": "YD-H-47",
+      "expression": "Kağan'ın kışı yok, köylünün odunu.",
+      "meaning": "Yöneticilerin halkın geçim kaygılarından uzak olması.",
+      "context": "Saray ile halk arasındaki hayat şartları farkı; eksiltili söyleyiş yazar onayıyla korunur."
+    },
+    {
+      "id": "YD-H-48",
+      "expression": "Toprak benim, hesabı baronun.",
+      "meaning": "Mülk sahibi köylünün vergi ve tahsilat yüküne yönelik yakınması.",
+      "context": "Köylü mülkiyeti ve vergi düzeni; yeni hukuk hükmü değil."
+    },
+    {
+      "id": "YD-H-53",
+      "expression": "Reanloth duymuş da komşusu duymamış!",
+      "meaning": "Herkesin bildiği dedikoduyu yeni öğrenen kişiye söylenir.",
+      "context": "Reanloth'un sağırlığı; TAR/BED repertuvarındaki motif."
+    },
+    {
+      "id": "YD-H-63",
+      "expression": "Bir Stal'ı iki pazarda harcamak.",
+      "meaning": "Elinde olmayan parayı birden fazla işe ayırmak.",
+      "context": "Stal para birimi ve pazar kültürü."
+    },
+    {
+      "id": "YD-H-68",
+      "expression": "Bakır yürekli.",
+      "meaning": "Cimri veya küçük çıkarlar uğruna dostluklarını bozan kişi.",
+      "context": "Bakırın küçük maddi değer çağrışımı."
+    },
+    {
+      "id": "YD-H-69",
+      "expression": "Kapı aşındırmak.",
+      "meaning": "Sürekli yardım veya himaye istemek.",
+      "context": "Himaye ve gündelik ziyaret kültürü."
+    },
+    {
+      "id": "YD-H-70",
+      "expression": "Kırık kaşık.",
+      "meaning": "Sürekli ters giden işlere karışan, uğursuz sayılan kimse.",
+      "context": "Gündelik mutfak eşyası; uğursuzluk nesnel özellik değildir."
+    },
+    {
+      "id": "YD-B-01",
+      "expression": "Büyünün borcu kanla ödenir.",
+      "meaning": "Gücün karşılıksız elde edilemeyeceğini anlatan söz.",
+      "context": "L-001; kan kaybı olası fiziksel bedeldir, her büyünün kanla ödenmesi gerekmez."
+    },
+    {
+      "id": "YD-B-02",
+      "expression": "Büyücü ateşi yakar, kendi ömrü yanar.",
+      "meaning": "Kısa vadeli kazanç uğruna uzun vadeli kayıplar yaşamak.",
+      "context": "L-001; ömür kaybı olası metafizik bedeldir, her ateş büyüsünün ömür götürdüğü hükmü değildir."
+    },
+    {
+      "id": "YD-B-08",
+      "expression": "Büyücü ölür, laneti yetim kalmaz.",
+      "meaning": "Kötü eylemlerin sonuçlarının yapan kişi öldükten sonra da sürmesi.",
+      "context": "Zinvez çağrışımı; lanetlerin ölümden sonra zorunlu sürmesi kuralı değildir."
+    },
+    {
+      "id": "YD-V-01",
+      "expression": "Kâhin yarını bilir de kendi akşamını bilmez.",
+      "meaning": "Başkalarının geleceği hakkında konuşup kendi hayatını yönetemeyen kimse.",
+      "context": "Vize ve Vizel; kehanetin kesinliği hakkında hüküm değildir."
+    },
+    {
+      "id": "YD-BT-01",
+      "expression": "Zeval'in adını sofraya çağırma.",
+      "meaning": "Yemek sırasında ölümden bahsetmenin uğursuzluk getireceği inanışı.",
+      "context": "Nazeth'in ölüm alanı; halk inanışı, zorunlu ritüel değil."
+    },
+    {
+      "id": "YD-C-01",
+      "expression": "On dört gün yas, bir ömür hatıra.",
+      "meaning": "Yas süresi bitse de kederin devam etmesi.",
+      "context": "ST-99.01, Master §8.5; 40. gün anması ayrıdır."
+    },
+    {
+      "id": "YD-C-07",
+      "expression": "Zeval soy kütüğüne bakmaz.",
+      "meaning": "Ölüm karşısında soylu ile sıradan halkın eşitliği.",
+      "context": "Nazeth'in ölüm alanı; Kutsal Kan Doktrini veya hukuki statü hakkında nesnel hüküm değil."
+    },
+    {
+      "id": "YD-KT-01",
+      "expression": "Kan borcu.",
+      "meaning": "Büyünün bedeli için kullanılan gayriresmî tabir.",
+      "context": "L-001; bütün fiziksel/metafizik bedelleri kana indirgemez."
+    },
+    {
+      "id": "YD-KT-07",
+      "expression": "Tanrı korkusu.",
+      "meaning": "Sıradan dindarlıktan farklı olarak ilahi cezaya duyulan aşırı korku.",
+      "context": "Konsey dini; halk tabiri, tanısal veya resmî teolojik sınıf değil."
+    },
+    {
+      "id": "YD-KT-08",
+      "expression": "Gözyaşı korkusu.",
+      "meaning": "Tanrıların Gözyaşları felaketinin tekrarlanacağına yönelik dinî endişe.",
+      "context": "Tanrıların Gözyaşları anlatısı; tekrar edeceği doğrulanmaz."
+    }
+  ],
+  "figurativeUses": [
+    {
+      "id": "YD-M-01",
+      "word": "Edron",
+      "meaning": "Sarsılmaz söz ve güvenilirlik; kişinin sözünün sağlamlığına övgü.",
+      "context": "Saf irade/çelik ve elbette/sözüm söz anlamları korunur."
+    },
+    {
+      "id": "YD-M-02",
+      "word": "Lodhart",
+      "meaning": "Güveni bozan kişi ya da tutuma yönelik ihanet nitelemesi.",
+      "context": "İhanet temel anlamı korunur; sözcük yeni suç türü değildir."
+    },
+    {
+      "id": "YD-M-03",
+      "word": "Galdor",
+      "meaning": "Güvenilen insan, himaye veya destek.",
+      "context": "Kalkan/koruyucu ve askerî kullanım korunur."
+    },
+    {
+      "id": "YD-M-04",
+      "word": "Loth",
+      "meaning": "Gizli tehlike, aldatıcı vaat veya düzen.",
+      "context": "Tuzak/ağ/illüzyon/örümcek anlamları korunur; mecaz büyü teşhisi değildir."
+    },
+    {
+      "id": "YD-M-05",
+      "word": "Namon",
+      "meaning": "Geri gelmeyeceği düşünülen kayıp, hiçliğe karışma.",
+      "context": "Hiçlik/boşluk anlamları korunur; metafizik yok oluş kanıtı değildir."
+    },
+    {
+      "id": "YD-M-06",
+      "word": "Vezma",
+      "meaning": "Açıklanmayan niyet, saklı bilgi veya derin sır.",
+      "context": "Gizem/akıl/stratejik bilgi korunur."
+    },
+    {
+      "id": "YD-M-07",
+      "word": "Ohe",
+      "meaning": "Geçmiş bir sözün veya olayın süren etkisi, yankısı.",
+      "context": "Yankı/vadi anlamı korunur."
+    },
+    {
+      "id": "YD-M-08",
+      "word": "Hanar",
+      "meaning": "Aileye veya soya bağlılık, ortak geçmişin yükü.",
+      "context": "Kan ve soy anlamları korunur; ayrı bir biyolojik kural yoktur."
+    },
+    {
+      "id": "YD-M-09",
+      "word": "Lido",
+      "meaning": "Değiştirilmesi güç söz veya kesin kanaat.",
+      "context": "Karar/hüküm anlamı korunur; yeni hukuki yetki vermez."
+    },
+    {
+      "id": "YD-M-10",
+      "word": "Gema",
+      "meaning": "Aidiyet duyulan yuva ve memleket; kişinin kökleri.",
+      "context": "Toprak/ev/vatan anlamları korunur."
+    },
+    {
+      "id": "YD-M-11",
+      "word": "Eralis",
+      "meaning": "Zor durumda kalan son ümit, manevi dayanak.",
+      "context": "Umut temel anlamı korunur."
+    },
+    {
+      "id": "YD-M-12",
+      "word": "Tsha",
+      "meaning": "Gizli kalan hareket veya görünmeyen etki; gölge gibi gizlilik.",
+      "context": "Gölge/sessizlik kökü korunur; Tosh ile özdeşleştirilmez."
+    },
+    {
+      "id": "YD-M-13",
+      "word": "Gaelas",
+      "meaning": "Geçmişten kalan hatıra veya eski düzenin izi.",
+      "context": "Kalıntı/eski nesne anlamları korunur."
+    },
+    {
+      "id": "YD-M-14",
+      "word": "Kamor",
+      "meaning": "Sığınılan güvenli çevre veya dayanılan kişi/kurum.",
+      "context": "Kale/hisar anlamları korunur."
+    },
+    {
+      "id": "YD-M-15",
+      "word": "Zinhart",
+      "meaning": "Kötü niyetli, merhametsiz veya ahlaken yozlaşmış kimse.",
+      "context": "Karayürek bileşiği ve hane/soy adı kullanımı korunur; tüm soy mensuplarını nitelemez."
     }
   ]
 }

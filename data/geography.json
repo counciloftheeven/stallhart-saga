@@ -29,8 +29,8 @@
       "en": "Stal (copper daily, silver trade, gold treasury tiers; Lougat ledger-credit for major commerce)"
     },
     "worldRank": {
-      "tr": "2. sıra (9,95 puan) — Zelaina Elf İmparatorluğu’nun (10,00) hemen ardından",
-      "en": "2nd rank (9.95 points) — right behind the Elven Empire of Zelaina (10.00)"
+      "tr": "2. sıra (9,95 puan) — Zielenia Elf İmparatorluğu’nun (10,00) hemen ardından",
+      "en": "2nd rank (9.95 points) — right behind the Elven Empire of Zielenia (10.00)"
     },
     "government": {
       "tr": "Kağan (Xes) → Yüce Kurultay (Veron: 10 daimî sivil vezir + Yagbu koltuğu) → Eyalet Valileri & Melikler",
@@ -280,8 +280,8 @@
         "en": "West across the Niron to Z’ela, north to Galetsha, northeast to Memanth, southeast across the Niron fork to Onneva, south to Todfa and the Silver Way Sea."
       },
       "cities": {
-        "tr": "Arava (başkent), Harna/Kızılçay, Solinor, Amuseya, Kutna, Xeska, Aksema, Dorma/Darova, Todfa (boğaz kalesi), Kamouras, Hisar, Kaleson Maden Şehri, Dikbıyık, İki Yol Köyü, Çukurtepe.",
-        "en": "Arava (capital), Harna/Kızılçay, Solinor, Amuseya, Kutna, Xeska, Aksema, Dorma/Darova, Todfa (strait fortress), Kamouras, Hisar, Kaleson Mining Town, Dikbıyık, İki Yol Village, Çukurtepe."
+        "tr": "Arava (başkent), Harna/Kızılçay, Solinor, Amuseya, Kutna, Xeska, Aksema, Dorma/Darova, Todfa (boğaz kalesi), Kamouras, Hisar, Kaleson Maden Şehri, Dikbıyık, İki Yol Köyü, Çukurtepe (eyaletin uzak kuzeydoğu ucunda, Arava’dan yüklü kervanla altı gün).",
+        "en": "Arava (capital), Harna/Kızılçay, Solinor, Amuseya, Kutna, Xeska, Aksema, Dorma/Darova, Todfa (strait fortress), Kamouras, Hisar, Kaleson Mining Town, Dikbıyık, İki Yol Village, Çukurtepe (at the far northeastern edge of the province, six days from Arava by loaded caravan)."
       },
       "rivers": {
         "tr": "Niron Nehri (doğu yaka), Kızılçay Nehri",
@@ -396,8 +396,8 @@
         "en": "Onneva, Certfa, Dray, Sarem"
       },
       "flag": {
-        "tr": "Kömür karası zeminde kılıç ucuna dönen kızıl anka.",
-        "en": "Charcoal black field with a crimson phoenix tapering into a sword tip."
+        "tr": "Kömür karası zeminde, kanatları açık kızıl anka. Üstünde altın alev, kuyruğunda uzun ve sivri tüyler vardır.",
+        "en": "A crimson phoenix with wings spread on a coal-black field, with a golden flame above and long pointed tail feathers."
       },
       "economy": {
         "tr": "En geniş yüzölçümlü eyalet; geniş sulak ovalarda tahıl üretimi (doğu eyaletlerini besler), küçükbaş hayvancılık ve Gümüş Yol doğu liman ticareti.",
@@ -488,8 +488,8 @@
         "en": "Brekfa, Berkov, Briktod, Kalpear, Rhoven, Rhiken, Brilar, Sınglew, Riknor, Rikler"
       },
       "flag": {
-        "tr": "Zifiri zeminde kor ateşinden sarıya geçen geometrik kuzgun.",
-        "en": "Pitch-black field bearing a geometric raven fading from ember red to yellow."
+        "tr": "Mavi zeminde üç kuleli altın kale. Yüksek orta kulede kemerli giriş ve ızgaralı kapı bulunur.",
+        "en": "A gold castle with three towers on a blue field. The tall central tower has an arched entry and a portcullis."
       },
       "economy": {
         "tr": "Sınır savunma ekonomisi, yayla hayvancılığı, tahkimat ve Aleron üzerinden Örebas transit ticareti. Kışın geçitler kapandığından kalelerde 5 aylık stok tutulur.",
@@ -579,10 +579,7 @@
         "tr": "Solgar, Serbam, Gekhor, Iden, Itema",
         "en": "Solgar, Serbam, Gekhor, Iden, Itema"
       },
-      "flag": {
-        "tr": "Gece mavisi zeminde hançere dönen yusufçuk.",
-        "en": "Midnight blue field featuring a dragonfly tapering into a dagger."
-      },
+      "flag": null,
       "economy": {
         "tr": "Ticaret, imalat, finans ve verimli ovalarda tahıl tarımı. Kurultay’da Başvezirlik, Ticaret, Maarif ve Mabed koltuklarını birbirine bağlayan en güçlü hanedan bloğudur.",
         "en": "Commerce, manufacturing, finance, and fertile grain plains. Anchors the most powerful court bloc linking Grand Vizier, Commerce, Education, and Temple seats."
@@ -672,8 +669,8 @@
         "en": "Yonja, Valer, İtrez"
       },
       "flag": {
-        "tr": "Küf yeşili zeminde kenetlenmiş yılan dişleri ve hilaller.",
-        "en": "Moss-green field displaying interlocking serpent fangs and crescents."
+        "tr": "Soluk küf yeşili zeminde iki koyu hilal ve merkeze bakan dört yılan dişi. Runik işaretler, zincir motifleri ve çift çizgili kenar süsleri vardır.",
+        "en": "Two dark crescents and four inward-pointing serpent fangs on a pale moss-green field, with runes, chains, and a double-line border."
       },
       "economy": {
         "tr": "İmparatorluğun en yoğun orman örtüsü; kereste, ahşap sanayi ve iç gıda sevkiyatı. Galetsha bakırı ve Adamen demiri Lougat defter-kredisi üzerinden başkente akar.",
@@ -763,10 +760,7 @@
         "tr": "Selya, Hedon, Briktod (Selya kolu)",
         "en": "Selya, Hedon, Briktod (Selya branch)"
       },
-      "flag": {
-        "tr": "Bordo zeminde altın çerçeveli 12 ışınlı güneş ve merkezinde siyah boşluk.",
-        "en": "Burgundy field with a 12-rayed gold-bordered sun enclosing a black void."
-      },
+      "flag": null,
       "economy": {
         "tr": "Gümüş Yol ile Gamhuyha arasındaki güney deniz ticareti, tersaneler, liman vinç teknolojisi ve Yevrass kıyı tarımı. İç kesimi çöldür.",
         "en": "Southern maritime trade linking the Silver Way and Gamhuyha, shipyards, harbor crane engineering, and coastal agriculture along the Yevrass. Interior is arid desert."
@@ -1044,8 +1038,8 @@
         "en": "Navy sky, white mountain peaks, golden sun, and a ruby-inlaid hammer."
       },
       "economy": {
-        "tr": "Altın, yüksek kalite çelik döküm, taş işçiliği, cüce silah zanaatı ve Ojalo üzerinden Galantha/Otbeind deniz ticareti.",
-        "en": "Gold, high-grade steel smelting, masonry, dwarven arms craft, and maritime trade via Ojalo with Galantha and Otbeind."
+        "tr": "Altın, yüksek kalite çelik döküm, taş işçiliği, cüce silah zanaatı ve Ojalo üzerinden Galantha/Otbeit deniz ticareti.",
+        "en": "Gold, high-grade steel smelting, masonry, dwarven arms craft, and maritime trade via Ojalo with Galantha and Otbeit."
       },
       "history": {
         "tr": "I. Lun Aldris’in Razva Paktı ile tek damla kan dökülmeden imparatorluğa katıldı. Imloth döneminde Aralis hafiyeleri \"diplomatik misafir\" statüsüyle sokulmuştur.",
@@ -1447,8 +1441,8 @@
     {
       "rank": 1,
       "name": {
-        "tr": "Zelaina (Elf İmparatorluğu)",
-        "en": "Zelaina (Elven Empire)"
+        "tr": "Zielenia (Elf İmparatorluğu)",
+        "en": "Zielenia (Elven Empire)"
       },
       "score": 10,
       "population": 10500000,
@@ -1467,8 +1461,8 @@
     {
       "rank": 3,
       "name": {
-        "tr": "Rei Krallığı (Otbeind)",
-        "en": "Kingdom of Rei (Otbeind)"
+        "tr": "Rei Krallığı (Otbeit)",
+        "en": "Kingdom of Rei (Otbeit)"
       },
       "score": 7.77,
       "population": 8800000,

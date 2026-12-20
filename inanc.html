@@ -58,7 +58,7 @@ body{background:var(--bg)}
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.5"></script>
+<script src="assets/js/wiki.js?v=3.7"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script src="assets/js/wiki-article.js?v=1.3"></script>
 <script>
@@ -183,6 +183,7 @@ function render() {
     { id: 'kutsal-kan', num: '6', label: l === 'tr' ? 'Kutsal Kan Doktrini ve KS / İS Takvimi' : 'Holy Blood Doctrine & KS / IS Calendars' },
     { id: 'mabed', num: '7', label: l === 'tr' ? 'Mabed Kurumsal Yapısı ve Altı Rütbe' : 'Sanctuary Structure & Six Clerical Ranks' },
     { id: 'engizisyon', num: '7.1', label: l === 'tr' ? 'Engizisyon (Kül Cüppeliler) ve Büyü Yasağı' : 'Inquisition (Ash-Robed) & Ban on Sorcery', sub: true },
+    { id: 'buyu-kurallari', num: '7.2', label: l === 'tr' ? 'Tortu, yatkınlık ve eğitim' : 'Residue, Aptitude & Training', sub: true },
     { id: 'rituel', num: '8', label: l === 'tr' ? 'İbadet, Selamlar ve Hayat Döngüsü Ritüelleri' : 'Liturgy, Salutes & Lifecycle Rites' },
     { id: 'mezhep', num: '9', label: l === 'tr' ? 'Stallhart–Arathen Doktrin Karşılaştırması' : 'Stallhart vs. Arathen Doctrinal Split' },
     { id: 'lisan-ilk-anne', num: '10', label: l === 'tr' ? 'Dinî Lisan ve İlk Anne Kültü' : 'Liturgical Language & Cult of the First Mother' },
@@ -318,6 +319,13 @@ function render() {
       <ul class="rel-list">
         ${((rel.magicBan && rel.magicBan.costs) || []).map(c => `<li>${SWRich.inline(Lang.html(c))}</li>`).join('')}
       </ul>
+
+      ${WP.renderHeading('buyu-kurallari', l === 'tr' ? 'Tortu, yatkınlık ve eğitim' : 'Residue, Aptitude & Training', 3)}
+      <div class="wp-table-wrap">
+        <table class="wp-compare-table"><tbody>
+          ${(rel.magicBan?.principles || []).map(item => `<tr><th scope="row">${esc(t(item.title))}</th><td>${SWRich.inline(Lang.html(item.text))}</td></tr>`).join('')}
+        </tbody></table>
+      </div>
 
       ${WP.renderHeading('rituel', l === 'tr' ? 'İbadet, Selamlar ve Hayat Döngüsü Ritüelleri' : 'Liturgy, Salutes & Lifecycle Rites', 2)}
       <div class="rel-grid">

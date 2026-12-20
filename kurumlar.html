@@ -56,7 +56,7 @@ body{background:var(--bg)}
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.5"></script>
+<script src="assets/js/wiki.js?v=3.7"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script src="assets/js/wiki-article.js?v=1.3"></script>
 <script>
@@ -187,8 +187,8 @@ function render() {
   ];
 
   const leadHTML = l === 'tr'
-    ? `<strong>Stallhart İmparatorluğu'nun devlet düzeni</strong>, taht merkezli mutlakiyetçi bir monarşi altında örgütlenmiş Siyasi Divan (<em>Veron</em>), Askerî Komuta (<em>Gharion</em>) ve Dinî Nizam (<em>Mabed</em>) sütunlarına dayanır.${rHier} Başkent Arava'dan yönetilen bu aygıt; vergi ve kredi dolaşımını, Kâtipler Odası aracılığıyla tutulan eyalet kayıtlarını, Kefil ve Toprağa Bağ fermanlarını ve 365 günlük kutsal takvim düzenini tek çatı altında birleştirir.${rProv}`
-    : `<strong>The state apparatus of the Stallhart Empire</strong> rests upon three institutional pillars—Civil Governance (<em>Veron</em>), Military Command (<em>Gharion</em>), and Sacred Order (<em>Mabed</em>)—unified beneath an absolute Khaganate.${rHier} Governed from Arava, this administration binds provincial taxation and credit, scribal ledgers, imperial legal statutes, and the 365-day ritual calendar.${rProv}`;
+    ? `<strong>Stallhart İmparatorluğu'nun devlet düzeni</strong>, taht merkezli mutlakiyetçi bir monarşi altında örgütlenmiş Siyasi Divan (<em>Veron</em>), Askerî Komuta (<em>Gharion</em>) ve Dinî Nizam (<em>Mabed</em>) sütunlarına dayanır.${rHier} Kağan sivil, askerî ve adlî düzende üstün yetkiye sahiptir. Dinî meselelerdeki yetkinin kapsamı ayrı hükümlere bağlıdır. Başkent Arava’dan yönetilen bu düzen vergi ve kredi dolaşımını, Kâtipler Odası aracılığıyla tutulan eyalet kayıtlarını, Kefil ve Toprağa Bağ fermanlarını ve imparatorluk takvimini tek çatı altında birleştirir.${rProv}`
+    : `<strong>The state apparatus of the Stallhart Empire</strong> rests upon three institutional pillars—Civil Governance (<em>Veron</em>), Military Command (<em>Gharion</em>), and Sacred Order (<em>Mabed</em>)—unified beneath an absolute Khaganate.${rHier} The Khagan holds supreme authority in civil, military, and judicial affairs. Religious authority has separate limits. Governed from Arava, the administration binds provincial taxation and credit, scribal ledgers, imperial legal statutes, and the imperial calendar.${rProv}`;
 
   const navboxHTML = WP.renderNavbox({
     title: l === 'tr' ? 'İmparatorluk Kurumları ve Temel Rehberler' : 'Imperial Institutions & Core Encyclopedic Guides',
@@ -321,7 +321,7 @@ function render() {
           <tbody>
             <tr>
               <th>${l === 'tr' ? 'Yıl Yapısı' : 'Year Structure'}</th>
-              <td class="wp-num">${l === 'tr' ? '14 ay × 26 gün + 1 Muhafız Günü = 365 gün' : '14 months × 26 days + 1 Guardian’s Day = 365 days'}</td>
+              <td class="wp-num">${l === 'tr' ? '26 günlük 14 ay ve Muhafız Günü' : '14 months of 26 days and Guardian’s Day'}</td>
             </tr>
             <tr>
               <th>${l === 'tr' ? 'Yılbaşı Kutlaması' : 'New Year Observance'}</th>

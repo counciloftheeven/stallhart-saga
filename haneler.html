@@ -214,7 +214,7 @@ html[data-theme="light"] .tag-chip.on{background:var(--tint-copper)}
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.5"></script>
+<script src="assets/js/wiki.js?v=3.7"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script>
 const{Lang,loadData,initWiki,esc}=Wiki;
@@ -252,12 +252,13 @@ async function renderHouses(){
   const l=Lang.get(),t=o=>Lang.t(o);
   const q=hSearch.toLowerCase();
 
+  const groups = Wiki.houseGroups(housesData);
   buildTagFilters('h-tag-filters',hActiveTags,
-    housesData.provinces.flatMap(p=>p.houses.map(h=>h.tags)),
+    groups.flatMap(p=>p.houses.map(h=>h.tags)),
     renderHouses, ()=>{hTagListenerBound=true}, hTagListenerBound);
 
   let totalH=0,matchH=0;
-  const html=housesData.provinces.map(prov=>{
+  const html=groups.map(prov=>{
     const matches = Wiki.Fuzzy.search(prov.houses, q, h => [h.name, t(h.meaning), t(h.desc)]);
     const matched = matches.filter(h => Wiki.Tags.matches(h.tags, hActiveTags));
     totalH+=prov.houses.length; matchH+=matched.length;
@@ -265,7 +266,7 @@ async function renderHouses(){
     const cards=matched.map(h=>`
       <div class="hc">
         <div class="hc-top-bar" style="background:linear-gradient(90deg,${esc((h.colors&&h.colors[1])||(h.colors&&h.colors[0])||'var(--gold)')},${esc((h.colors&&h.colors[0])||'var(--goldd)')})"></div>
-        <span class="hc-tier ${h.tier}">${TIER_LABELS[h.tier]?.[l]||h.tier}</span>
+        ${h.tier ? `<span class="hc-tier ${h.tier}">${TIER_LABELS[h.tier]?.[l]||h.tier}</span>` : ''}
         <div class="hc-colors">${(h.colors||[]).map(c=>`<div class="hc-swatch" style="background:${c}"></div>`).join('')}</div>
         <div class="hc-head">
           ${(()=>{const b=Wiki.safeImg(h.banner);return b?`<div class="hc-flag"><img ${Wiki.imgAttrs(b,'84px')} alt="${esc(h.name)}" data-hc-flag></div>`:`<div class="hc-flag-ph" title="${l==='tr'?'Bayrak henüz yüklenmemiş':'Flag not yet uploaded'}">${esc((h.name||'?')[0])}</div>`;})()}
@@ -288,7 +289,7 @@ async function renderHouses(){
         <span class="sw-ph ph-light ph-caret-down prov-arrow" aria-hidden="true"></span>
       </div>
       <div class="prov-body">
-        ${prov.flagDesc||prov.economy||prov.neighbors||prov.cities ? `
+        ${!prov.id ? '' : prov.flagDesc||prov.economy||prov.neighbors||prov.cities ? `
         <div class="prov-geo">
           ${prov.flagDesc ? `<p><strong>${l==='tr'?'Bayrak':'Flag'}:</strong> ${SWRich.inline(Lang.html(prov.flagDesc))}</p>` : ''}
           ${prov.economy ? `<p><strong>${l==='tr'?'Geçim':'Economy'}:</strong> ${SWRich.inline(Lang.html(prov.economy))}</p>` : ''}

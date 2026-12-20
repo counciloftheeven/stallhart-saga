@@ -3198,27 +3198,79 @@
     },
     "magicBan": {
       "rule": {
-        "tr": "Büyü imparatorlukta tamamen yasaktır ve insanın sınırını aşan kibri sayılır; yakalanan büyücüler Gölge ajanları ve Engizisyon tarafından idamla yargılanır.",
-        "en": "Sorcery is strictly outlawed as mortal hubris risking another Tears of the Gods; practitioners face execution by the Inquisition and Shadow agents."
+        "tr": "Fiilî büyü kullanımı yasaktır. Kül Cüppeliler şüpheleri araştırır ve büyü suçlarını kendi mahkemelerinde görür. Aynı olay bir sivil suç da içeriyorsa Adliye o kısmı ele alır. Yatkınlık, fiilî kullanım veya suç için tek başına kanıt sayılmaz.",
+        "en": "Practicing magic is prohibited. The Ash-Robed Inquisition investigates suspected sorcery and tries magic offenses in its own courts. The civil judiciary handles any ordinary offense arising from the same case. Aptitude alone does not establish use or guilt."
       },
       "costs": [
         {
-          "tr": "Kan: Her büyü kullanıcının yaşam kanından bedel alır.",
-          "en": "Blood: Every working exacts blood from the caster."
+          "tr": "Her uygulamanın bir bedeli vardır. Deneyim, gelenek ve teknik bedelin ortaya çıkışını etkiler.",
+          "en": "Every working carries a cost. Experience, tradition, and technique influence how it manifests."
         },
         {
-          "tr": "Bedensel yıpranma: Doku kaybı, kalıcı duyu/uyuşma hasarı (ör. sağırlık) veya erken yaşlanma.",
-          "en": "Bodily toll: Tissue decay, permanent sensory loss, or premature aging."
+          "tr": "Fiziksel bedeller iyileşebilir veya kalıcı hasar bırakabilir. Küçük büyülerde fiziksel etkiler ağır basar.",
+          "en": "Physical effects may heal or leave permanent harm. Smaller workings predominantly exact a physical cost."
         },
         {
-          "tr": "Ruhsal yıpranma: Hatıra, ad veya ömür aşınması.",
-          "en": "Spiritual toll: Erasure of memory, name, or lifespan."
+          "tr": "Gerçek metafizik kayıplar kalıcıdır. Hatıra, ömür veya benlik etkilenebilir.",
+          "en": "Actual metaphysical losses are permanent and can affect memory, lifespan, or identity."
         }
       ],
       "roots": {
         "tr": "Ortak Konsey lisanında fiziksel ve kurumsal kudrete **Edor** (*Edor Xesed*), ruhsal, mistik ve ilahi kudrete **Edros** (*Edros Khaan, Edros Rez*) denir.\n\nKâhinler (**Vize**), *tanrısal artığın insan zihninde yön bulması* olarak yorumlanır.",
         "en": "Edor denotes physical/institutional might, while Edros marks spiritual/arcane power. Seers (Vize) are seen as minds channeling residual seepage."
-      }
+      },
+      "principles": [
+        {
+          "title": {
+            "tr": "Tortu ve rezonans",
+            "en": "Residue and resonance"
+          },
+          "text": {
+            "tr": "Tanrısal tortu dünyanın her yanına farklı yoğunluklarda yayılır. Büyücü bu tortuyla rezonans kurup onu yönlendirir. Kadim sızıntı alanlarında yoğunluk artabilir.",
+            "en": "Divine residue is found throughout the world in varying concentrations. A practitioner attunes to and directs it. Concentrations can rise at ancient seepage sites."
+          }
+        },
+        {
+          "title": {
+            "tr": "Yatkınlık ve kalıtım",
+            "en": "Aptitude and inheritance"
+          },
+          "text": {
+            "tr": "Rezonans potansiyeli doğuştan gelebilir veya nadir koşullarda sonradan ortaya çıkabilir. Kalıtımın etkisi sınırlıdır. Aileler bilgiyi ve geleneği kuşaklar boyunca aktarabilir.",
+            "en": "Resonance potential may be innate or emerge later in rare circumstances. Heredity plays a limited role. Families can pass down knowledge and traditions."
+          }
+        },
+        {
+          "title": {
+            "tr": "Türler arasındaki farklar",
+            "en": "Differences between peoples"
+          },
+          "text": {
+            "tr": "Türler aynı temel metafizik yasalara tabidir ve doğal yatkınlıkları farklı olabilir. Elflerde fiziksel büyü görülmez. Cücelerde fiziksel büyü yeteneği yaklaşık yüz binde bir görülür.",
+            "en": "All peoples are subject to the same metaphysical laws, with differing natural aptitudes. Elves cannot perform physical magic. Among dwarves, aptitude for physical magic occurs in roughly one in a hundred thousand."
+          }
+        },
+        {
+          "title": {
+            "tr": "Belirti ve izler",
+            "en": "Signs and traces"
+          },
+          "text": {
+            "tr": "Yatkın kişiler farklı belirtiler gösterebilir. Rezonans sezgisi ve teşhis yöntemleri yanılabilir. Bir uygulamanın bıraktığı iz, olayda büyü kullanıldığına dair bulgu sağlayabilir. Failin kimliğini veya niyetini tek başına belirlemez.",
+            "en": "Signs of aptitude vary. Intuition and methods of detection can fail. A trace may support a finding that magic occurred, but cannot by itself determine the caster’s identity or intent."
+          }
+        },
+        {
+          "title": {
+            "tr": "Eğitim ve ustalık",
+            "en": "Training and mastery"
+          },
+          "text": {
+            "tr": "Yazılı kaynaklar, sözlü gelenek, usta-çırak eğitimi ve kendi kendine öğrenme mümkündür. Kontrollü uygulama deneyim ister. Öğrenim rezonans kapasitesinden ayrıdır ve türlere özgü sınırlar geçerliliğini korur.",
+            "en": "Learning can draw on written sources, oral tradition, apprenticeship, or self-study. Controlled practice requires experience. Training is distinct from resonance capacity, and limits specific to each people still apply."
+          }
+        }
+      ]
     },
     "sectarianReadings": [
       {
@@ -3510,16 +3562,16 @@
       },
       {
         "name": {
-          "tr": "Elfler (Zelaina İmparatorluğu)",
-          "en": "Elves (Zelaina Empire)"
+          "tr": "Elfler (Zielenia İmparatorluğu)",
+          "en": "Elves (Zielenia Empire)"
         },
         "kind": {
           "tr": "Ayrı Tür · 1. Dünya Gücü (10,00)",
           "en": "Distinct Species · 1st World Power (10.00)"
         },
         "desc": {
-          "tr": "Kuzeydeki izolasyonist **Zelaina Elf İmparatorluğu**’nun halkıdır; dünya güç sıralamasında Stallhart’ın (**9,95**) hemen önünde **1. sıradadır** (**10,00**).\n\nDoğrudan müdahaleden kaçınsa da **Thaelen** gibi elçi-gözcüleri kıta limanlarında dikkatli gözlem yürütür.",
-          "en": "Inhabitants of the isolationist northern Elven Empire of Zelaina (world rank #1, score 10.00 ahead of Stallhart's 9.95), maintaining observant envoys such as Thaelen in coastal cities."
+          "tr": "Kuzeydeki izolasyonist **Zielenia Elf İmparatorluğu**’nun halkıdır; dünya güç sıralamasında Stallhart’ın (**9,95**) hemen önünde **1. sıradadır** (**10,00**).\n\nDoğrudan müdahaleden kaçınsa da **Thaelen** gibi elçi-gözcüleri kıta limanlarında dikkatli gözlem yürütür.",
+          "en": "Inhabitants of the isolationist northern Elven Empire of Zielenia (world rank #1, score 10.00 ahead of Stallhart's 9.95), maintaining observant envoys such as Thaelen in coastal cities."
         }
       },
       {
@@ -3633,8 +3685,8 @@
       {
         "rank": "1.",
         "name": {
-          "tr": "Zelaina Elf İmparatorluğu",
-          "en": "Elven Empire of Zelaina"
+          "tr": "Zielenia Elf İmparatorluğu",
+          "en": "Elven Empire of Zielenia"
         },
         "note": {
           "tr": "Skor 10,00 · İzolasyonist kıta ötesi süper güç ve gözlemci.",

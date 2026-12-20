@@ -62,7 +62,7 @@ body{background:var(--bg)}
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.5"></script>
+<script src="assets/js/wiki.js?v=3.7"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script src="assets/js/wiki-article.js?v=1.3"></script>
 <script>
@@ -289,7 +289,7 @@ function render() {
       src: '',
       alt: pName,
       placeholderHtml: bannerSvgHtml(prov),
-      caption: t(prov.flag) || (l === 'tr' ? 'Eyalet sancağı ve temsili arma' : 'Provincial standard and emblem')
+      caption: t(prov.flag) || (l === 'tr' ? 'Eyalet kaydı için kullanılan temsili işaret' : 'Placeholder emblem for the province')
     },
     sections: ibSections,
     actions: [

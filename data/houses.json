@@ -158,7 +158,7 @@
             "tr": "",
             "en": ""
           },
-          "banner": null,
+          "banner": "assets/images/banners/albea.png",
           "colors": [
             "#FFD700",
             "#C0C0C0"
@@ -546,7 +546,7 @@
             "tr": "",
             "en": ""
           },
-          "banner": null,
+          "banner": "assets/images/banners/singlew.svg",
           "colors": [
             "#1C1C1C",
             "#FFD700"
@@ -618,7 +618,7 @@
             "tr": "",
             "en": ""
           },
-          "banner": null,
+          "banner": "assets/images/banners/wolde.svg",
           "colors": [
             "#C0C0C0",
             "#2F4F4F"
@@ -813,7 +813,7 @@
             "tr": "",
             "en": ""
           },
-          "banner": null,
+          "banner": "assets/images/banners/singlew.svg",
           "colors": [
             "#1C1C1C",
             "#FFD700"
@@ -850,7 +850,7 @@
             "tr": "",
             "en": ""
           },
-          "banner": null,
+          "banner": "assets/images/banners/berkov.png",
           "colors": [
             "#808080",
             "#556B2F"
@@ -887,7 +887,7 @@
             "tr": "",
             "en": ""
           },
-          "banner": null,
+          "banner": "assets/images/banners/brekfa.svg",
           "colors": [
             "#2F4F4F",
             "#C0C0C0"
@@ -960,7 +960,7 @@
             "tr": "",
             "en": ""
           },
-          "banner": null,
+          "banner": "assets/images/banners/kalpear.png",
           "colors": [
             "#8B0000",
             "#A0522D"
@@ -978,7 +978,7 @@
             "tr": "Küçük soylu hane",
             "en": "Minor noble house"
           },
-          "memberIds": []
+          "memberIds": ["valerith-kalpear"]
         },
         {
           "id": "rhoven",
@@ -995,7 +995,7 @@
             "tr": "",
             "en": ""
           },
-          "banner": null,
+          "banner": "assets/images/banners/rhoven.svg",
           "colors": [
             "#4A4A4A",
             "#C4962A"
@@ -1121,8 +1121,8 @@
         }
       ],
       "flagDesc": {
-        "tr": "Zifiri siyah zeminde kor ateşinden sarıya dönen geometrik kuzgun",
-        "en": "A geometric raven on a pitch-black field, shading from glowing ember to yellow"
+        "tr": "Mavi zeminde üç kuleli altın kale. Yüksek orta kulede kemerli giriş ve ızgaralı kapı bulunur.",
+        "en": "A gold castle with three towers on a blue field. The tall central tower has an arched entry and a portcullis."
       },
       "economy": {
         "tr": "Sınır savunma ekonomisi",
@@ -1205,7 +1205,7 @@
             "tr": "",
             "en": ""
           },
-          "banner": null,
+          "banner": "assets/images/banners/certfa.svg",
           "colors": [
             "#C0C0C0",
             "#228B22"
@@ -1297,8 +1297,8 @@
         }
       ],
       "flagDesc": {
-        "tr": "Kömür karası zeminde kırmızı anka kuşu, gövdesi kılıç ucuna dönüşüyor",
-        "en": "A red phoenix on a coal-black field, its body turning into a sword tip"
+        "tr": "Kömür karası zeminde, kanatları açık kızıl anka. Üstünde altın alev, kuyruğunda uzun ve sivri tüyler vardır.",
+        "en": "A crimson phoenix with wings spread on a coal-black field, with a golden flame above and long pointed tail feathers."
       },
       "economy": {
         "tr": "Tahıl/tarım ambarı; imparatorluğun ekonomik can damarı",
@@ -1334,8 +1334,8 @@
             "en": "Silver Land"
           },
           "symbol": {
-            "tr": "Gümüş yelkenli gemi",
-            "en": "Silver sailing ship"
+            "tr": "Koyu bordo zeminde on iki ışınlı altın güneş. Ortasında ince altın çerçeveli siyah daire bulunur.",
+            "en": "A twelve-rayed golden sun on deep burgundy, centered on a black disc with a thin golden border."
           },
           "motto": {
             "tr": "",
@@ -1348,8 +1348,8 @@
           ],
           "tier": "major",
           "desc": {
-            "tr": "Lacivert deniz ortasından yükselen gümüş yelkenli gemi. Celios Selya bu hanenin lordu.",
-            "en": "Silver sailing ship rising from navy sea. Celios Selya is this house's lord."
+            "tr": "Celios Selya bu hanenin lordudur.",
+            "en": "Celios Selya is this house’s lord."
           },
           "notable": [
             "celios",
@@ -1418,10 +1418,7 @@
           ]
         }
       ],
-      "flagDesc": {
-        "tr": "Bordo zeminde altın çerçeveli 12 ışınlı güneş, merkezde siyah boşluk",
-        "en": "A 12-rayed sun in a gold frame on a burgundy field, with a black void at the center"
-      },
+      "flagDesc": null,
       "economy": {
         "tr": "Deniz ticareti, tersaneler, liman ekonomisi",
         "en": "Maritime trade, shipyards, harbor economy"
@@ -1456,8 +1453,8 @@
             "en": "Lone Wrath"
           },
           "symbol": {
-            "tr": "Dev siyah şimşek",
-            "en": "Massive black lightning"
+            "tr": "Koyu lacivert zeminde altın hançer gövdeli yusufçuk. Dört kıvrımlı kanadında geometrik örgüler vardır. Hançerin ucu aşağı bakar.",
+            "en": "A gold dragonfly with a dagger-shaped body on deep navy. Its four curved wings bear geometric interlace, and the dagger points down."
           },
           "motto": {
             "tr": "",
@@ -1470,8 +1467,8 @@
           ],
           "tier": "major",
           "desc": {
-            "tr": "Dev siyah şimşek, eyaletin kudretini isminde taşıyan hane. Edun ve Reun Solgar bu haneye mensuptur.",
-            "en": "Massive black lightning. Edun and Reun Solgar are members of this house."
+            "tr": "Edun ve Reun Solgar bu hanenin mensuplarıdır.",
+            "en": "Edun and Reun Solgar belong to this house."
           },
           "notable": [
             "edun-solgar",
@@ -1590,10 +1587,7 @@
           "memberIds": []
         }
       ],
-      "flagDesc": {
-        "tr": "Gece mavisi zeminde gövdesi hançere dönüşen yusufçuk",
-        "en": "A dragonfly whose body turns into a dagger, on a midnight-blue field"
-      },
+      "flagDesc": null,
       "economy": {
         "tr": "Ticaret, endüstri zenginliği",
         "en": "Trade, industrial wealth"
@@ -1711,7 +1705,7 @@
             "tr": "",
             "en": ""
           },
-          "banner": null,
+          "banner": "assets/images/banners/vizelar.svg",
           "colors": [
             "#4B0082",
             "#FFD700"
@@ -1887,7 +1881,7 @@
             "tr": "",
             "en": ""
           },
-          "banner": null,
+          "banner": "assets/images/banners/triala.svg",
           "colors": [
             "#4682B4",
             "#FFFFFF"
@@ -2097,7 +2091,7 @@
             "tr": "",
             "en": ""
           },
-          "banner": null,
+          "banner": "assets/images/banners/itrez.svg",
           "colors": [
             "#696969",
             "#C0C0C0"
@@ -2124,8 +2118,8 @@
         }
       ],
       "flagDesc": {
-        "tr": "Küf yeşili zeminde kenetli yılan dişi/hilal motifleri",
-        "en": "Interlocked serpent-fang/crescent motifs on a mold-green field"
+        "tr": "Soluk küf yeşili zeminde iki koyu hilal ve merkeze bakan dört yılan dişi. Runik işaretler, zincir motifleri ve çift çizgili kenar süsleri vardır.",
+        "en": "Two dark crescents and four inward-pointing serpent fangs on a pale moss-green field, with runes, chains, and a double-line border."
       },
       "economy": {
         "tr": "Kereste, maden, tarım/gıda merkezi",
@@ -2169,6 +2163,7 @@
         {
           "id": "saert",
           "name": "Saert",
+          "banner": "assets/images/banners/saert.svg",
           "meaning": {
             "tr": "Örsün Sarsılmaz Valiliği",
             "en": "Steadfast Governorship of the Anvil"
@@ -2328,6 +2323,46 @@
         "en": "Seltanya (cliffside citadel), Jilan/İlan, Sado, Gado, Aleksanya, Sanctuary Gate"
       },
       "houses": []
+    }
+  ],
+  "unassignedHouses": [
+    {
+      "id": "liandryl",
+      "name": "Liandryl",
+      "banner": "assets/images/banners/liandryl.png",
+      "symbol": {
+        "tr": "Sarmaşık",
+        "en": "Ivy"
+      },
+      "colors": [
+        "#083a24",
+        "#f3efdc"
+      ],
+      "desc": {
+        "tr": "Liandryl, sarmaşık motifiyle anılan bir hanedir. Bu motif, Almonth’tan Erthan’a kalan Selrin’in kabzasında da görülür.",
+        "en": "House Liandryl is associated with the ivy motif. It also appears on the hilt of Selrin, the sword passed from Almonth to Erthan."
+      },
+      "origin": {
+        "tr": "Çukurtepe’yle bağlantılı savaş gazisi Almonth, Liandryl sancağı altında savaşmış ve sol kolunu kaybetmiştir. Hanenin merkezi ve resmî statüsü kayda geçmemiştir.",
+        "en": "Almonth, a veteran associated with Çukurtepe, fought under the Liandryl banner and lost his left arm. The house’s seat and formal rank are unrecorded."
+      },
+      "memberIds": [],
+      "relatedCharacterIds": [
+        "erthan",
+        "almonth"
+      ]
+    },
+    {
+      "id": "hedar",
+      "name": "Hedar",
+      "banner": "assets/images/banners/hedar.png",
+      "desc": {
+        "tr": "Hedar Hanesi’nin kayıtlarda adı geçen mensubu, İmparator Imloth döneminin Hazine Veziri Selith Hedar’dır.",
+        "en": "The recorded member of House Hedar is Selith Hedar, the treasury vizier under Emperor Imloth."
+      },
+      "memberIds": [
+        "selith-hedar"
+      ]
     }
   ]
 }

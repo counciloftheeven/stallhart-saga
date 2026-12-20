@@ -6,7 +6,7 @@
    ═══════════════════════════════════════════════════════════════ */
 'use strict';
 
-const CACHE_NAME = 'stallhart-v30';
+const CACHE_NAME = 'stallhart-v34';
 const MAX_CACHE_ENTRIES = 140;
 
 // Önbellek üst sınırı koruması (Cache Eviction / FIFO)
@@ -83,7 +83,7 @@ const PRECACHE_ASSETS = [
   '/assets/js/patches.js',
   '/assets/js/patches.js?v=3.2',
   '/assets/js/wiki.js',
-  '/assets/js/wiki.js?v=3.5',
+  '/assets/js/wiki.js?v=3.7',
   '/assets/js/wiki-article.js',
   '/assets/js/wiki-article.js?v=1.3',
   '/assets/js/sw-rich.js',

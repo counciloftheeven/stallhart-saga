@@ -1364,6 +1364,17 @@ function loadCDNScript(src) {
   });
 }
 
+function houseGroups(data) {
+  const provinces = data?.provinces || [];
+  const unassigned = data?.unassignedHouses || [];
+  return unassigned.length ? [...provinces, {
+    id: '',
+    name: { tr: 'Eyaleti kayda geçmemiş haneler', en: 'Houses with no recorded province' },
+    color: 'var(--gold)',
+    houses: unassigned
+  }] : provinces;
+}
+
 const Search = (() => {
   let records = [], fuse = null, loaded = false, building = null, focusIdx = -1, gen = 0;
 
@@ -1402,12 +1413,12 @@ const Search = (() => {
           bio: Lang.t(g.def),
           url: base + R.href('evren', g.id)
         }))],
-        ['houses.json', d => (d.provinces || []).forEach(p => (p.houses || []).forEach(h => push({
+        ['houses.json', d => houseGroups(d).forEach(p => (p.houses || []).forEach(h => push({
           type: 'hane', typeLabel: { tr: 'Hane', en: 'House' },
           id: h.id,
-          name: h.name + ' — ' + Lang.t(h.meaning),
+          name: [h.name, Lang.t(h.meaning)].filter(Boolean).join(' — '),
           searchName: h.name,
-          sub: [Lang.t(h.meaning), Lang.t(p.name)].filter(Boolean).join(' · '),
+          sub: [Lang.t(h.meaning), p.id ? Lang.t(p.name) : ''].filter(Boolean).join(' · '),
           bio: Lang.t(h.desc),
           extra: [Lang.t(h.origin)],
           url: base + R.href('hane', h.id)
@@ -1492,7 +1503,7 @@ const Search = (() => {
             type: 'sozluk', typeLabel: { tr: 'Dil Rehberi', en: 'Language Guide' },
             id: 'lisan-main',
             name: Lang.get() === 'en' ? 'Common Tongue — Grammar, 36 Colors & Dictionary' : 'Ortak Lisan — Dilbilgisi, 36 Renk & Etimolojik Sözlük',
-            sub: (d && d.dictionary ? d.dictionary.length : 596) + (Lang.get() === 'en' ? ' dictionary entries' : ' sözlük maddesi'),
+            sub: (d && d.dictionary ? d.dictionary.length : 627) + (Lang.get() === 'en' ? ' dictionary entries' : ' sözlük maddesi'),
             bio: Lang.t(d && d.grammar && d.grammar.phonetics) || '',
             url: base + 'lisan.html'
           });
@@ -2617,12 +2628,12 @@ const Tooltip = (() => {
       /* ── Haneler ── */
       const houseRec = Object.create(null);
       const houseMap = Object.create(null);
-      (hd.provinces || []).forEach(p => (p.houses || []).forEach(h => {
+      houseGroups(hd).forEach(p => (p.houses || []).forEach(h => {
         if (!h.name) return;
         const hAccent = (h.colors && (h.colors[1] || h.colors[0])) || '#c4962a';
         const rec = {
           uid: 'hane:' + h.id, kind: 'hane', title: h.name,
-          sub: [tt(h.meaning), tt(p.name)].filter(Boolean).join(' · '),
+          sub: [tt(h.meaning), p.id ? tt(p.name) : ''].filter(Boolean).join(' · '),
           body: snip(tt(h.desc) || tt(h.origin), 170), cs: true,
           url: url(R.href('hane', h.id)),
           portrait: safeImg(h.banner),
@@ -4482,8 +4493,8 @@ const Book = (() => {
       const names = [g.trueName, tr(g.epithet)].filter(Boolean);
       add('god', g.id, (tr(g.epithet) ? tr(g.epithet) + ' — ' : '') + (g.trueName || ''), 'Tanrı', names);
     }));
-    await safe('houses.json', d => (d.provinces || []).forEach(p => (p.houses || []).forEach(h =>
-      add('house', h.id, h.name, tr(p.name), variantsOf(h.name)))));
+    await safe('houses.json', d => houseGroups(d).forEach(p => (p.houses || []).forEach(h =>
+      add('house', h.id, h.name, p.id ? tr(p.name) : 'Hane', variantsOf(h.name)))));
     await safe('kingdoms.json', d => (d.kingdoms || []).forEach(k => {
       const nm = tr(k.name), names = variantsOf(nm);
       const first = nm.split(/\s+/)[0];
@@ -5075,7 +5086,7 @@ function autoLink(container, opts) { return AutoLink.run(container, opts); }
 Object.assign(window.Wiki, {
   renderRichText,
   LivePatches,
-  Lang, Theme, FontSize, ParchmentAtmosphere, loadData, Store, Search, Fuzzy, Tooltip, Bookmarks, ReadTracker, Book,
+  Lang, Theme, FontSize, ParchmentAtmosphere, loadData, Store, Search, Fuzzy, Tooltip, Bookmarks, ReadTracker, Book, houseGroups,
   initWiki, injectNav, groupClass, esc, safeImg, godImgHTML, wireGodImgs, godImgSources,
   getBasePath, BASE_PATH, renderError, showFatal, Tags, Prefetch, SelectionLookup, QuoteCard, Preview,
   Img, imgAttrs: Img.attrs, imgUrl: Img.url, initOfflineIndicator, autoLink

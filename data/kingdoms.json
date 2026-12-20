@@ -214,8 +214,8 @@
       "type": "empire",
       "status": "active",
       "name": {
-        "tr": "Zelaina Elfin İmparatorluğu",
-        "en": "Zelaina Elven Empire"
+        "tr": "Zielenia Elfin İmparatorluğu",
+        "en": "Zielenia Elven Empire"
       },
       "capital": {
         "tr": "Bilinmiyor",
@@ -338,8 +338,8 @@
         "en": "Not yet documented."
       },
       "desc": {
-        "tr": "Büyük güçlerin oyuncağına dönmüş küçük devlet; hem **Stallhart**, hem **Arathen** hem de **Zelaina**'nın nüfuz mücadelesinde tampon bölge konumundadır.\n\nSüregelen iç istikrarsızlığı, krallığı dış müdahaleye açık bırakır.",
-        "en": "A small state caught as a pawn among great powers, serving as a buffer zone between **Stallhart**, **Arathen**, and **Zelaina**.\n\nChronic internal instability leaves the realm perpetually exposed to foreign intervention."
+        "tr": "Büyük güçlerin oyuncağına dönmüş küçük devlet; hem **Stallhart**, hem **Arathen** hem de **Zielenia**'nın nüfuz mücadelesinde tampon bölge konumundadır.\n\nSüregelen iç istikrarsızlığı, krallığı dış müdahaleye açık bırakır.",
+        "en": "A small state caught as a pawn among great powers, serving as a buffer zone between **Stallhart**, **Arathen**, and **Zielenia**.\n\nChronic internal instability leaves the realm perpetually exposed to foreign intervention."
       },
       "strengths": {
         "tr": [
@@ -644,8 +644,8 @@
     {
       "rank": 1,
       "name": {
-        "tr": "Zelaina (Elf İmparatorluğu)",
-        "en": "Zelaina (Elven Empire)"
+        "tr": "Zielenia (Elf İmparatorluğu)",
+        "en": "Zielenia (Elven Empire)"
       },
       "score": 10,
       "population": 10500000,
@@ -664,8 +664,8 @@
     {
       "rank": 3,
       "name": {
-        "tr": "Rei Krallığı (Otbeind)",
-        "en": "Kingdom of Rei (Otbeind)"
+        "tr": "Rei Krallığı (Otbeit)",
+        "en": "Kingdom of Rei (Otbeit)"
       },
       "score": 7.77,
       "population": 8800000,

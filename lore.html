@@ -1551,7 +1551,7 @@ html[data-theme="light"] .lore-stat-card.lore-hierarchy-card:hover {
         <div class="lore-stat-sub" data-tr="Unvanlar, sihir ve terimler" data-en="Titles, magic &amp; terms">Unvanlar, sihir ve terimler</div>
       </div>
       <div class="lore-stat-card" data-tab-target="dil">
-        <div class="lore-stat-num" id="stat-lang">596</div>
+        <div class="lore-stat-num" id="stat-lang">627</div>
         <div class="lore-stat-title" data-tr="Ortak Lisan" data-en="Common Tongue">Ortak Lisan</div>
         <div class="lore-stat-sub" data-tr="Kadim sözcük hazinesi" data-en="Ancient vocabulary">Kadim sözcük hazinesi</div>
       </div>
@@ -1836,7 +1836,7 @@ html[data-theme="light"] .lore-stat-card.lore-hierarchy-card:hover {
           <div class="lhb-emblem"><span class="sw-ic"><span class="ph-light ph-chat-circle" aria-hidden="true"></span><span class="sw-ic-t">🗣️</span></span></div>
           <div class="lhb-info">
             <div class="lhb-badge" data-tr="ORTAK KONSEY LİSANI" data-en="COMMON COUNCIL TONGUE">ORTAK KONSEY LİSANI</div>
-            <h3 class="lhb-title" data-tr="Tam Dilbilgisi, Ses Yasaları, 36 Renk ve 596 Kelimelik Etimolojik Sözlük" data-en="Full Grammar, Sound Laws, 36 Colors &amp; 596-Entry Etymological Dictionary">Tam Dilbilgisi, Ses Yasaları, 36 Renk ve 596 Kelimelik Etimolojik Sözlük</h3>
+            <h3 class="lhb-title" data-tr="Tam Dilbilgisi, Ses Yasaları, 36 Renk ve 627 Kelimelik Etimolojik Sözlük" data-en="Full Grammar, Sound Laws, 36 Colors &amp; 627-Entry Etymological Dictionary">Tam Dilbilgisi, Ses Yasaları, 36 Renk ve 627 Kelimelik Etimolojik Sözlük</h3>
             <p class="lhb-desc" data-tr="Zamirler, zaman kipleri, zarflar, ekler, akrabalık terimleri, gündelik eşyalar ve renk kartelasının tam Viki rehberini açın." data-en="Open the dedicated Wiki guide for pronouns, tenses, adverbs, affixes, kinship terms, everyday items, and color swatches.">Zamirler, zaman kipleri, zarflar, ekler, akrabalık terimleri, gündelik eşyalar ve renk kartelasının tam Viki rehberini açın.</p>
           </div>
         </div>
@@ -1870,7 +1870,7 @@ html[data-theme="light"] .lore-stat-card.lore-hierarchy-card:hover {
 
 <script src="assets/js/config.js?v=3.2"></script>
 <script src="assets/js/patches.js?v=3.2"></script>
-<script src="assets/js/wiki.js?v=3.5"></script>
+<script src="assets/js/wiki.js?v=3.7"></script>
 <script src="assets/js/community.js?v=3.2"></script>
 <script src="assets/js/travel-calc.js?v=1.1"></script>
 <script>
@@ -2496,9 +2496,9 @@ function renderLanguage() {
           </div>
           <div class="lang-phrases-wrap">
             ${g.templatePhrases.map(p => `
-              <div class="lang-phrase-item" title="${esc(t(p.meaning))}">
+              <div class="lang-phrase-item" title="${esc(t(p.meaning || p.translation))}">
                 <span>🗣️ "${esc(p.phrase)}"</span>
-                <span style="font-size:.75rem;color:var(--parchd);font-style:italic;margin-left:.3rem">(${esc(t(p.meaning))})</span>
+                <span style="font-size:.75rem;color:var(--parchd);font-style:italic;margin-left:.3rem">(${esc(t(p.meaning || p.translation))})</span>
               </div>
             `).join('')}
           </div>
@@ -3030,7 +3030,7 @@ async function init() {
   const godsCount = (loreData?.gods || []).length || 15;
   const evCount   = (loreData?.events || []).length || 60;
   const glsCount  = (loreData?.glossary || []).length || 50;
-  const langCount = (langData?.dictionary || []).length || 596;
+  const langCount = (langData?.dictionary || []).length || 627;
 
   const sp = document.getElementById('stat-provinces');
   if (sp) sp.textContent = provCount >= 13 ? '12+1' : String(provCount);
